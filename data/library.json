@@ -1,0 +1,1287 @@
+{
+ "categories": [
+  {
+   "id": "human",
+   "icon": "🌍",
+   "en": "Big History & the Human Story",
+   "vi": "Lịch Sử Vĩ Đại & Câu Chuyện Con Người"
+  },
+  {
+   "id": "biology",
+   "icon": "🧬",
+   "en": "Biology & Life",
+   "vi": "Sinh Học & Sự Sống"
+  },
+  {
+   "id": "ecology",
+   "icon": "🌱",
+   "en": "Ecology, Earth & Place",
+   "vi": "Sinh Thái, Trái Đất & Địa Điểm"
+  },
+  {
+   "id": "mind",
+   "icon": "🧠",
+   "en": "Mind, Brain & Behavior",
+   "vi": "Tâm Trí, Não Bộ & Hành Vi"
+  },
+  {
+   "id": "society",
+   "icon": "🏛️",
+   "en": "Society, Economy & Future",
+   "vi": "Xã Hội, Kinh Tế & Tương Lai"
+  },
+  {
+   "id": "philosophy",
+   "icon": "☯️",
+   "en": "Philosophy & Meaning",
+   "vi": "Triết Học & Ý Nghĩa"
+  }
+ ],
+ "books": [
+  {
+   "slug": "biology-2e",
+   "category": "biology",
+   "icon": "🧬",
+   "color": "#16a34a",
+   "fields": [
+    "Evolution",
+    "Cell",
+    "Ecology",
+    "Genetics"
+   ],
+   "source_url": "https://openstax.org/details/books/biology-2e",
+   "license": "Web reader · PDFCC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Biology 2e",
+    "author": "OpenStax · College majors",
+    "summary": "Two-semester introduction for science majors, evolution as the unifying thread, with practice questions."
+   },
+   "vi": {
+    "title": "Sinh Học 2e",
+    "author": "OpenStax · Đại học chuyên ngành",
+    "summary": "Giáo trình hai học kỳ cho sinh viên khoa học, lấy tiến hóa làm sợi chỉ xuyên suốt, kèm câu hỏi luyện tập."
+   }
+  },
+  {
+   "slug": "anatomy-and-physiology-2e",
+   "category": "biology",
+   "icon": "🫀",
+   "color": "#dc2626",
+   "fields": [
+    "Anatomy",
+    "Physiology",
+    "Health"
+   ],
+   "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+   "license": "Web reader · PDFCC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Anatomy and Physiology 2e",
+    "author": "OpenStax · College / health",
+    "summary": "Systems-based human body reference for life-science and health tracks, rich diagrams and media."
+   },
+   "vi": {
+    "title": "Giải Phẫu và Sinh Lý Học 2e",
+    "author": "OpenStax · Đại học / y tế",
+    "summary": "Tài liệu cơ thể người theo hệ cơ quan cho ngành khoa học sự sống và y tế, nhiều hình minh họa."
+   }
+  },
+  {
+   "slug": "fundamentals-of-cell-biology",
+   "category": "biology",
+   "icon": "🔬",
+   "color": "#7c3aed",
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Methods"
+   ],
+   "source_url": "https://open.oregonstate.education/cellbiology/",
+   "license": "Web readerOpen license on site",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Fundamentals of Cell Biology",
+    "author": "Oregon State Open Textbooks · Upper-division",
+    "summary": "Modern cell biology emphasizing 21st-century experimental methods, 200+ illustrations and animations."
+   },
+   "vi": {
+    "title": "Nền Tảng Sinh Học Tế Bào",
+    "author": "Oregon State Open Textbooks · Đại học nâng cao",
+    "summary": "Sinh học tế bào hiện đại, nhấn mạnh phương pháp thực nghiệm thế kỷ 21, hơn 200 hình và hoạt họa."
+   }
+  },
+  {
+   "slug": "concepts-of-biology",
+   "category": "biology",
+   "icon": "🌱",
+   "color": "#0891b2",
+   "fields": [
+    "Cell",
+    "Ecology",
+    "Evolution",
+    "Health"
+   ],
+   "source_url": "https://openstax.org/details/books/concepts-biology",
+   "license": "Web reader · PDFCC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Concepts of Biology",
+    "author": "OpenStax · Non-majors / high school+",
+    "summary": "Everyday applications and scientific literacy — the friendliest first door into biology."
+   },
+   "vi": {
+    "title": "Khái Niệm Sinh Học",
+    "author": "OpenStax · Không chuyên / phổ thông+",
+    "summary": "Ứng dụng đời thường và hiểu biết khoa học — cánh cửa đầu tiên thân thiện nhất vào sinh học."
+   }
+  },
+  {
+   "slug": "concepts-of-biology-1st-canadian-edition",
+   "category": "biology",
+   "icon": "🍁",
+   "color": "#ea580c",
+   "fields": [
+    "Ecology",
+    "Cell",
+    "Evolution"
+   ],
+   "source_url": "https://opentextbc.ca/biology/",
+   "license": "Web reader · PDF · EPUBCC BY (check edition page)",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Concepts of Biology — 1st Canadian Edition",
+    "author": "BCcampus Open Education · Non-majors",
+    "summary": "British Columbia adaptation of the intro survey, close to home for BC learners."
+   },
+   "vi": {
+    "title": "Khái Niệm Sinh Học — Ấn Bản Canada",
+    "author": "BCcampus Open Education · Không chuyên",
+    "summary": "Bản thích ứng tại British Columbia của giáo trình nhập môn, gần gũi với người học ở BC."
+   }
+  },
+  {
+   "slug": "ck-12-biology",
+   "category": "biology",
+   "icon": "📘",
+   "color": "#2563eb",
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Anatomy"
+   ],
+   "source_url": "https://www.ck12.org/book/ck-12-biology/",
+   "license": "Web reader · PDFCK-12 open terms (check site)",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "CK-12 Biology",
+    "author": "CK-12 Foundation · High school",
+    "summary": "Unit-based open text: cells, genetics, ecology and human systems, bite-size lessons."
+   },
+   "vi": {
+    "title": "Sinh Học CK-12",
+    "author": "CK-12 Foundation · Trung học",
+    "summary": "Giáo trình mở theo đơn vị: tế bào, di truyền, sinh thái và cơ thể người, bài học ngắn gọn."
+   }
+  },
+  {
+   "slug": "open-textbook-library-biology",
+   "category": "biology",
+   "icon": "📚",
+   "color": "#0f766e",
+   "fields": [
+    "Catalog",
+    "Ecology",
+    "Evolution",
+    "Cell"
+   ],
+   "source_url": "https://open.umn.edu/opentextbooks/subjects/biology",
+   "license": "Catalog · PDF/EPUBPer-title open licenses",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Open Textbook Library — Biology",
+    "author": "Open Textbook Library (UMN) · All levels",
+    "summary": "Peer-reviewed open biology textbooks catalog — start here to compare before you commit."
+   },
+   "vi": {
+    "title": "Thư Viện Giáo Trình Mở — Sinh Học",
+    "author": "Open Textbook Library (UMN) · Mọi trình độ",
+    "summary": "Danh mục giáo trình sinh học mở đã bình duyệt — bắt đầu tại đây để so sánh trước khi chọn."
+   }
+  },
+  {
+   "slug": "open-library-biology",
+   "category": "biology",
+   "icon": "🏛️",
+   "color": "#92400e",
+   "fields": [
+    "Catalog",
+    "History",
+    "Ecology"
+   ],
+   "source_url": "https://openlibrary.org/subjects/biology",
+   "license": "Borrowable scans · catalogPer-title; borrowing terms apply",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Open Library — Biology",
+    "author": "Open Library / Internet Archive · All levels",
+    "summary": "Vast biology collection including classics — borrowable digital editions."
+   },
+   "vi": {
+    "title": "Thư Viện Mở — Sinh Học",
+    "author": "Open Library / Internet Archive · Mọi trình độ",
+    "summary": "Bộ sưu tập sinh học đồ sộ gồm cả tác phẩm kinh điển — bản số cho mượn."
+   }
+  },
+  {
+   "slug": "u-of-alberta-biological-sciences-guide",
+   "category": "biology",
+   "icon": "🎓",
+   "color": "#15803d",
+   "fields": [
+    "Research",
+    "Catalog",
+    "Ecology"
+   ],
+   "source_url": "https://guides.library.ualberta.ca/biology/eresources",
+   "license": "Research guideGuide; linked resources vary",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "U. of Alberta Biological Sciences Guide",
+    "author": "University of Alberta Library · College / research",
+    "summary": "Canadian academic gateway to open texts, theses and databases."
+   },
+   "vi": {
+    "title": "Hướng Dẫn Khoa Học Sinh Học — ĐH Alberta",
+    "author": "University of Alberta Library · Đại học / nghiên cứu",
+    "summary": "Cổng học thuật Canada tới giáo trình mở, luận văn và cơ sở dữ liệu."
+   }
+  },
+  {
+   "slug": "ibiology",
+   "category": "biology",
+   "icon": "🎥",
+   "color": "#be185d",
+   "fields": [
+    "Cell",
+    "Methods",
+    "Research",
+    "Genetics"
+   ],
+   "source_url": "https://www.ibiology.org/",
+   "license": "Video lecturesFree educational use (check site)",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "iBiology",
+    "author": "iBiology / ASCB · College / research",
+    "summary": "Lectures by working scientists plus experimental-design training — see how biology is actually done."
+   },
+   "vi": {
+    "title": "iBiology — Bài Giảng Sinh Học",
+    "author": "iBiology / ASCB · Đại học / nghiên cứu",
+    "summary": "Bài giảng của nhà khoa học đang làm việc và huấn luyện thiết kế thí nghiệm — thấy sinh học thật được làm thế nào."
+   }
+  },
+  {
+   "slug": "introduction-to-systems-biology",
+   "category": "biology",
+   "icon": "🕸️",
+   "color": "#0e7490",
+   "fields": [
+    "Cell",
+    "Methods",
+    "Research"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Introduction to Systems Biology",
+    "author": "Open Book Publishers, 2023 · Upper-division",
+    "summary": "Biochemical networks, metabolic modeling and system dynamics across disciplines."
+   },
+   "vi": {
+    "title": "Nhập Môn Sinh Học Hệ Thống",
+    "author": "Open Book Publishers, 2023 · Đại học nâng cao",
+    "summary": "Mạng sinh hóa, mô hình chuyển hóa và động lực hệ thống liên ngành."
+   }
+  },
+  {
+   "slug": "radiobiology-textbook",
+   "category": "biology",
+   "icon": "☢️",
+   "color": "#b45309",
+   "fields": [
+    "Health",
+    "Methods",
+    "Research"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Radiobiology Textbook",
+    "author": "Springer, 2023 · Upper-division / health",
+    "summary": "Radiation biology, physics, radiopharmacy, nuclear medicine and protection."
+   },
+   "vi": {
+    "title": "Giáo Trình Sinh Học Phóng Xạ",
+    "author": "Springer, 2023 · Nâng cao / y tế",
+    "summary": "Sinh học phóng xạ, vật lý, dược phóng xạ, y học hạt nhân và bảo vệ bức xạ."
+   }
+  },
+  {
+   "slug": "behaviour-development-and-evolution",
+   "category": "biology",
+   "icon": "🦋",
+   "color": "#65a30d",
+   "fields": [
+    "Evolution",
+    "Research"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Behaviour, Development and Evolution",
+    "author": "Open Book Publishers, 2017 · College",
+    "summary": "Whole systems, not simple causes, in development and evolution."
+   },
+   "vi": {
+    "title": "Hành Vi, Phát Triển và Tiến Hóa",
+    "author": "Open Book Publishers, 2017 · Đại học",
+    "summary": "Hệ thống toàn thể, không phải nguyên nhân đơn giản, trong phát triển và tiến hóa."
+   }
+  },
+  {
+   "slug": "biology-and-its-makers",
+   "category": "biology",
+   "icon": "📜",
+   "color": "#92400e",
+   "fields": [
+    "History",
+    "Evolution"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Biology and its Makers",
+    "author": "H. Holt, 1908 · All levels / history",
+    "summary": "Classic untechnical story of biology through its leaders' lives."
+   },
+   "vi": {
+    "title": "Sinh Học và Những Người Kiến Tạo",
+    "author": "H. Holt, 1908 · Mọi trình độ / lịch sử",
+    "summary": "Câu chuyện kinh điển dễ hiểu về sinh học qua cuộc đời các nhà tiên phong."
+   }
+  },
+  {
+   "slug": "boundless-biology",
+   "category": "biology",
+   "icon": "🌐",
+   "color": "#2563eb",
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Evolution"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Boundless Biology",
+    "author": "Lumen Learning, 2017 · College",
+    "summary": "Brain activity, genetic engineering and evolution in one open survey."
+   },
+   "vi": {
+    "title": "Sinh Học Boundless",
+    "author": "Lumen Learning, 2017 · Đại học",
+    "summary": "Hoạt động não, kỹ thuật di truyền và tiến hóa trong một giáo trình mở."
+   }
+  },
+  {
+   "slug": "general-biology-wikibooks",
+   "category": "biology",
+   "icon": "📖",
+   "color": "#0891b2",
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Evolution"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "General Biology — Wikibooks",
+    "author": "Wikibooks, 2013 · High school / college",
+    "summary": "Chemical building blocks, cells, genetics, classification, evolution, systems."
+   },
+   "vi": {
+    "title": "Sinh Học Đại Cương — Wikibooks",
+    "author": "Wikibooks, 2013 · Trung học / đại học",
+    "summary": "Khối xây dựng hóa học, tế bào, di truyền, phân loại, tiến hóa, hệ cơ quan."
+   }
+  },
+  {
+   "slug": "biology-answering-the-big-questions-of-life",
+   "category": "biology",
+   "icon": "❓",
+   "color": "#16a34a",
+   "fields": [
+    "Cell",
+    "Ecology",
+    "Evolution"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Biology: Answering the Big Questions of Life",
+    "author": "Wikibooks, 2012 · College intro",
+    "summary": "Readable introductory lectures, easy to browse by anyone."
+   },
+   "vi": {
+    "title": "Sinh Học: Trả Lời Những Câu Hỏi Lớn Của Sự Sống",
+    "author": "Wikibooks, 2012 · Nhập môn đại học",
+    "summary": "Bài giảng nhập môn dễ đọc, ai cũng tra cứu được."
+   }
+  },
+  {
+   "slug": "sensory-systems",
+   "category": "biology",
+   "icon": "👁️",
+   "color": "#7c3aed",
+   "fields": [
+    "Anatomy",
+    "Physiology",
+    "Methods"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Sensory Systems",
+    "author": "Wikibooks, 2012 · Upper-division",
+    "summary": "Senses from engineering and information-processing viewpoints."
+   },
+   "vi": {
+    "title": "Hệ Giác Quan",
+    "author": "Wikibooks, 2012 · Đại học nâng cao",
+    "summary": "Giác quan dưới góc nhìn kỹ thuật và xử lý thông tin."
+   }
+  },
+  {
+   "slug": "mathematical-biology",
+   "category": "biology",
+   "icon": "∑",
+   "color": "#0f766e",
+   "fields": [
+    "Methods",
+    "Research",
+    "Ecology"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Mathematical Biology",
+    "author": "HKUST, 2010 · Upper-division",
+    "summary": "Mathematical modeling with biology as the application area."
+   },
+   "vi": {
+    "title": "Sinh Học Toán Học",
+    "author": "HKUST, 2010 · Đại học nâng cao",
+    "summary": "Mô hình toán học với sinh học là lĩnh vực ứng dụng."
+   }
+  },
+  {
+   "slug": "tissue-engineering",
+   "category": "biology",
+   "icon": "🧫",
+   "color": "#dc2626",
+   "fields": [
+    "Health",
+    "Cell",
+    "Research"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Tissue Engineering",
+    "author": "InTech, 2010 · Upper-division / health",
+    "summary": "Starting point and obstacles in tissue engineering applications."
+   },
+   "vi": {
+    "title": "Kỹ Thuật Mô",
+    "author": "InTech, 2010 · Nâng cao / y tế",
+    "summary": "Điểm khởi đầu và thách thức trong ứng dụng kỹ thuật mô."
+   }
+  },
+  {
+   "slug": "rediscovering-biology",
+   "category": "biology",
+   "icon": "🔭",
+   "color": "#ea580c",
+   "fields": [
+    "Research",
+    "Methods",
+    "Genetics"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Rediscovering Biology",
+    "author": "2010 · Teachers / college",
+    "summary": "New discoveries and research methods for biology teachers."
+   },
+   "vi": {
+    "title": "Khám Phá Lại Sinh Học",
+    "author": "2010 · Giáo viên / đại học",
+    "summary": "Khám phá mới và phương pháp nghiên cứu cho giáo viên sinh học."
+   }
+  },
+  {
+   "slug": "practical-biology",
+   "category": "biology",
+   "icon": "🌿",
+   "color": "#a16207",
+   "fields": [
+    "Cell",
+    "Ecology",
+    "History"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Practical Biology",
+    "author": "Allyn and Bacon, 1916 · High school / history",
+    "summary": "Simple, flexible classic course in plain language."
+   },
+   "vi": {
+    "title": "Sinh Học Thực Hành",
+    "author": "Allyn and Bacon, 1916 · Trung học / lịch sử",
+    "summary": "Giáo trình kinh điển đơn giản, linh hoạt, ngôn ngữ dễ hiểu."
+   }
+  },
+  {
+   "slug": "biology-for-beginners",
+   "category": "biology",
+   "icon": "🌱",
+   "color": "#15803d",
+   "fields": [
+    "Evolution",
+    "Cell"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Biology for Beginners",
+    "author": "H. Holt, 1921 · Beginners",
+    "summary": "Fundamental facts of elementary biology, evolution as unity."
+   },
+   "vi": {
+    "title": "Sinh Học Cho Người Mới Bắt Đầu",
+    "author": "H. Holt, 1921 · Người mới",
+    "summary": "Kiến thức nền tảng sinh học sơ cấp, tiến hóa là sợi thống nhất."
+   }
+  },
+  {
+   "slug": "proteomics",
+   "category": "biology",
+   "icon": "🧪",
+   "color": "#be185d",
+   "fields": [
+    "Cell",
+    "Methods",
+    "Genetics"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Proteomics",
+    "author": "Wikibooks, 2009 · Undergraduate",
+    "summary": "Analytical methods and data analysis for protein separation."
+   },
+   "vi": {
+    "title": "Hệ Protein Học",
+    "author": "Wikibooks, 2009 · Đại học",
+    "summary": "Phương pháp phân tích và xử lý dữ liệu tách protein."
+   }
+  },
+  {
+   "slug": "ck-12-life-science",
+   "category": "biology",
+   "icon": "🐸",
+   "color": "#0284c7",
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Anatomy"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "CK-12 Life Science",
+    "author": "CK-12 Foundation, 2009 · Middle / high school",
+    "summary": "Seven units: living things, cells, genetics, kingdoms, human body, ecology."
+   },
+   "vi": {
+    "title": "Khoa Học Sự Sống CK-12",
+    "author": "CK-12 Foundation, 2009 · Trung học",
+    "summary": "Bảy đơn vị: sinh vật, tế bào, di truyền, các giới, cơ thể người, sinh thái."
+   }
+  },
+  {
+   "slug": "introduction-to-cancer-biology",
+   "category": "biology",
+   "icon": "🎗️",
+   "color": "#991b1b",
+   "fields": [
+    "Health",
+    "Cell",
+    "Genetics"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Introduction to Cancer Biology",
+    "author": "BookBoon, 2009 · College / health",
+    "summary": "Short primer on how cancers develop, six basic principles."
+   },
+   "vi": {
+    "title": "Nhập Môn Sinh Học Ung Thư",
+    "author": "BookBoon, 2009 · Đại học / y tế",
+    "summary": "Nhập môn ngắn về ung thư hình thành, sáu nguyên lý cơ bản."
+   }
+  },
+  {
+   "slug": "kimball-s-biology-pages",
+   "category": "biology",
+   "icon": "🗂️",
+   "color": "#334155",
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Evolution",
+    "Anatomy"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Kimball's Biology Pages",
+    "author": "John W. Kimball, 2008 · All levels",
+    "summary": "Vast reference: DNA, cancer, aging, development, ecology, diversity."
+   },
+   "vi": {
+    "title": "Trang Sinh Học Kimball",
+    "author": "John W. Kimball, 2008 · Mọi trình độ",
+    "summary": "Tài liệu đồ sộ: DNA, ung thư, lão hóa, phát triển, sinh thái, đa dạng."
+   }
+  },
+  {
+   "slug": "guide-to-life-science-careers",
+   "category": "biology",
+   "icon": "🧭",
+   "color": "#b45309",
+   "fields": [
+    "Research",
+    "Catalog"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Guide to Life Science Careers",
+    "author": "NPG Education, 2010 · Students",
+    "summary": "Assess yourself and explore life-science career paths."
+   },
+   "vi": {
+    "title": "Hướng Dẫn Nghề Nghiệp Khoa Học Sự Sống",
+    "author": "NPG Education, 2010 · Học sinh, sinh viên",
+    "summary": "Tự đánh giá và khám phá các con đường nghề nghiệp khoa học sự sống."
+   }
+  },
+  {
+   "slug": "an-introduction-to-biological-aging-theory",
+   "category": "biology",
+   "icon": "⏳",
+   "color": "#57534e",
+   "fields": [
+    "Health",
+    "Evolution",
+    "Research"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "An Introduction to Biological Aging Theory",
+    "author": "Azinet Press, 2011 · College / health",
+    "summary": "Aging theories, mortality functions, mechanisms and medicine."
+   },
+   "vi": {
+    "title": "Nhập Môn Lý Thuyết Lão Hóa Sinh Học",
+    "author": "Azinet Press, 2011 · Đại học / y tế",
+    "summary": "Lý thuyết lão hóa, hàm tử vong, cơ chế và y học."
+   }
+  },
+  {
+   "slug": "bone-wars",
+   "category": "biology",
+   "icon": "🦕",
+   "color": "#78350f",
+   "fields": [
+    "History",
+    "Evolution"
+   ],
+   "source_url": "https://www.e-booksdirectory.com/listing.php?category=6",
+   "license": "Free ebook via E-Books DirectoryFree at EBD; license per publisher — check before reuse",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Bone Wars",
+    "author": "Univ. of Pittsburgh Press, 2001 · All levels / history",
+    "summary": "Cultural history of early paleontology and Carnegie's dinosaur."
+   },
+   "vi": {
+    "title": "Chiến Tranh Xương Khủng Long",
+    "author": "Univ. of Pittsburgh Press, 2001 · Mọi trình độ / lịch sử",
+    "summary": "Lịch sử văn hóa cổ sinh học buổi đầu và khủng long Carnegie."
+   }
+  },
+  {
+   "slug": "freebookcentre-biology-books-online",
+   "category": "biology",
+   "icon": "🌍",
+   "color": "#0d9488",
+   "fields": [
+    "Catalog",
+    "Cell",
+    "Ecology",
+    "Genetics"
+   ],
+   "source_url": "https://www.freebookcentre.net/Biology/Biology-Books-Online.html",
+   "license": "Catalog · free ebooksPer-title; check publisher license",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "FreeBookCentre — Biology Books Online",
+    "author": "FreeBookCentre · All levels",
+    "summary": "Large free biology ebook directory by subfield — a discovery shelf beside the peer-reviewed core."
+   },
+   "vi": {
+    "title": "FreeBookCentre — Sách Sinh Học Trực Tuyến",
+    "author": "FreeBookCentre · Mọi trình độ",
+    "summary": "Danh mục sách sinh học miễn phí lớn theo chuyên ngành — kệ khám phá bên cạnh lõi giáo trình bình duyệt."
+   }
+  },
+  {
+   "slug": "sapiens",
+   "category": "human",
+   "icon": "🌍",
+   "color": "#b45309",
+   "fields": [
+    "History",
+    "Evolution"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "summary": "How shared stories, money, empires and science let Homo sapiens cooperate at planetary scale.",
+    "chapters": "Cognitive Revolution · Agricultural Revolution · Unification · Scientific Revolution"
+   },
+   "vi": {
+    "title": "Sapiens: Lược Sử Loài Người",
+    "author": "Yuval Noah Harari",
+    "summary": "Cách những câu chuyện chung, tiền bạc, đế chế và khoa học giúp Homo sapiens hợp tác ở quy mô hành tinh.",
+    "chapters": "Cách mạng Nhận thức · Cách mạng Nông nghiệp · Thống nhất · Cách mạng Khoa học"
+   }
+  },
+  {
+   "slug": "homo-deus",
+   "category": "human",
+   "icon": "🤖",
+   "color": "#7c3aed",
+   "fields": [
+    "History",
+    "Future"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Homo Deus: A Brief History of Tomorrow",
+    "author": "Yuval Noah Harari",
+    "summary": "What happens when famine, plague and war recede and humans chase immortality, happiness and godlike powers.",
+    "chapters": "Homo sapiens conquers · Homo sapiens gives meaning · Homo sapiens loses control"
+   },
+   "vi": {
+    "title": "Homo Deus: Lược Sử Tương Lai",
+    "author": "Yuval Noah Harari",
+    "summary": "Điều gì xảy ra khi đói nghèo, dịch bệnh và chiến tranh lùi xa, con người theo đuổi bất tử, hạnh phúc và quyền năng như thần thánh.",
+    "chapters": "Homo sapiens chinh phục · Homo sapiens tạo ý nghĩa · Homo sapiens mất kiểm soát"
+   }
+  },
+  {
+   "slug": "21-lessons-21st-century",
+   "category": "human",
+   "icon": "🧭",
+   "color": "#0f766e",
+   "fields": [
+    "Society",
+    "Future"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "21 Lessons for the 21st Century",
+    "author": "Yuval Noah Harari",
+    "summary": "A field guide to technology, politics, truth, resilience and meaning in a disorienting century.",
+    "chapters": "Technological challenge · Political challenge · Despair and hope · Truth · Resilience"
+   },
+   "vi": {
+    "title": "21 Bài Học Cho Thế Kỷ 21",
+    "author": "Yuval Noah Harari",
+    "summary": "Cẩm nang về công nghệ, chính trị, sự thật, khả năng thích ứng và ý nghĩa trong một thế kỷ đầy biến động.",
+    "chapters": "Thách thức công nghệ · Thách thức chính trị · Tuyệt vọng và hy vọng · Sự thật · Thích ứng"
+   }
+  },
+  {
+   "slug": "why-nations-fail",
+   "category": "society",
+   "icon": "🏛️",
+   "color": "#92400e",
+   "fields": [
+    "Economics",
+    "History"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Why Nations Fail",
+    "author": "Daron Acemoglu & James A. Robinson",
+    "summary": "Inclusive institutions spread opportunity and innovation; extractive institutions concentrate power and stall prosperity.",
+    "chapters": "Institutions · Critical junctures · Inclusive and extractive systems · Case studies"
+   },
+   "vi": {
+    "title": "Vì Sao Các Quốc Gia Thất Bại",
+    "author": "Daron Acemoglu & James A. Robinson",
+    "summary": "Thể chế bao trùm lan tỏa cơ hội và đổi mới; thể chế chiếm đoạt tập trung quyền lực và kìm hãm thịnh vượng.",
+    "chapters": "Thể chế · Bước ngoặt lịch sử · Hệ thống bao trùm và chiếm đoạt · Nghiên cứu trường hợp"
+   }
+  },
+  {
+   "slug": "essentials-of-ecology",
+   "category": "ecology",
+   "icon": "🌱",
+   "color": "#15803d",
+   "fields": [
+    "Ecology"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Essentials of Ecology",
+    "author": "Michael Begon, Robert W. Howarth & Colin R. Townsend",
+    "summary": "Populations, communities, ecosystems and the human footprint, built from evidence and clear models.",
+    "chapters": "Organisms · Populations · Communities · Ecosystems · Global change"
+   },
+   "vi": {
+    "title": "Những Nền Tảng Của Sinh Thái Học",
+    "author": "Michael Begon, Robert W. Howarth & Colin R. Townsend",
+    "summary": "Quần thể, quần xã, hệ sinh thái và dấu chân con người, xây dựng từ bằng chứng và mô hình rõ ràng.",
+    "chapters": "Sinh vật · Quần thể · Quần xã · Hệ sinh thái · Biến đổi toàn cầu"
+   }
+  },
+  {
+   "slug": "plant-ecology",
+   "category": "ecology",
+   "icon": "🌿",
+   "color": "#166534",
+   "fields": [
+    "Ecology",
+    "Botany"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Plant Ecology",
+    "author": "Ernst-Detlef Schulze et al.",
+    "summary": "How plants capture light, water and nutrients, compete, cooperate and shape whole landscapes.",
+    "chapters": "Plant and environment · Growth · Competition · Ecosystems"
+   },
+   "vi": {
+    "title": "Sinh Thái Học Thực Vật",
+    "author": "Ernst-Detlef Schulze et al.",
+    "summary": "Cách thực vật thu nhận ánh sáng, nước và dinh dưỡng, cạnh tranh, hợp tác và định hình cảnh quan.",
+    "chapters": "Thực vật và môi trường · Sinh trưởng · Cạnh tranh · Hệ sinh thái"
+   }
+  },
+  {
+   "slug": "introduction-human-geography",
+   "category": "ecology",
+   "icon": "🗺️",
+   "color": "#0369a1",
+   "fields": [
+    "Geography",
+    "Society"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Introduction to Human Geography",
+    "author": "Human Geography authors",
+    "summary": "Place, migration, cities, culture and globalization: how people make landscapes and landscapes remake people.",
+    "chapters": "Place and space · Population · Culture · Cities · Globalization"
+   },
+   "vi": {
+    "title": "Nhập Môn Địa Lý Nhân Văn",
+    "author": "Human Geography authors",
+    "summary": "Địa điểm, di cư, đô thị, văn hóa và toàn cầu hóa: con người tạo cảnh quan và cảnh quan tái tạo con người.",
+    "chapters": "Địa điểm và không gian · Dân số · Văn hóa · Đô thị · Toàn cầu hóa"
+   }
+  },
+  {
+   "slug": "atomic-habits",
+   "category": "mind",
+   "icon": "⚛️",
+   "color": "#ea580c",
+   "fields": [
+    "Psychology",
+    "Habits"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "summary": "Tiny improvements compound: make good habits obvious, attractive, easy and satisfying.",
+    "chapters": "Fundamentals · Make it obvious · Attractive · Easy · Satisfying"
+   },
+   "vi": {
+    "title": "Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ",
+    "author": "James Clear",
+    "summary": "Cải thiện nhỏ tích lũy thành kết quả lớn: làm thói quen tốt rõ ràng, hấp dẫn, dễ dàng và thỏa mãn.",
+    "chapters": "Nền tảng · Rõ ràng · Hấp dẫn · Dễ dàng · Thỏa mãn"
+   }
+  },
+  {
+   "slug": "cognitive-neuroscience-very-short-introduction",
+   "category": "mind",
+   "icon": "🧠",
+   "color": "#6d28d9",
+   "fields": [
+    "Neuroscience",
+    "Psychology"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Cognitive Neuroscience: A Very Short Introduction",
+    "author": "Richard Passingham",
+    "summary": "How brain networks produce perception, memory, language, decision and consciousness.",
+    "chapters": "Brain organization · Perception · Memory · Language · Consciousness"
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Nhận Thức: Dẫn Nhập Ngắn",
+    "author": "Richard Passingham",
+    "summary": "Cách các mạng lưới não tạo ra tri giác, trí nhớ, ngôn ngữ, quyết định và ý thức.",
+    "chapters": "Tổ chức não · Tri giác · Trí nhớ · Ngôn ngữ · Ý thức"
+   }
+  },
+  {
+   "slug": "braintrust",
+   "category": "mind",
+   "icon": "🤝",
+   "color": "#be185d",
+   "fields": [
+    "Neuroscience",
+    "Ethics"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Braintrust",
+    "author": "Patricia S. Churchland",
+    "summary": "Morality grows from brain systems for care, attachment, reward and social learning.",
+    "chapters": "Care · Attachment · Conscience · Social learning"
+   },
+   "vi": {
+    "title": "Braintrust: Não Bộ Và Đạo Đức",
+    "author": "Patricia S. Churchland",
+    "summary": "Đạo đức nảy sinh từ các hệ thống não về chăm sóc, gắn bó, phần thưởng và học tập xã hội.",
+    "chapters": "Chăm sóc · Gắn bó · Lương tâm · Học tập xã hội"
+   }
+  },
+  {
+   "slug": "understanding-psychology",
+   "category": "mind",
+   "icon": "🪞",
+   "color": "#2563eb",
+   "fields": [
+    "Psychology"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Understanding Psychology",
+    "author": "Glencoe / McGraw-Hill",
+    "summary": "A structured tour of mind, behavior, development, learning, personality and mental health.",
+    "chapters": "Mind and behavior · Development · Learning · Personality · Disorders"
+   },
+   "vi": {
+    "title": "Hiểu Về Tâm Lý Học",
+    "author": "Glencoe / McGraw-Hill",
+    "summary": "Hành trình có hệ thống về tâm trí, hành vi, phát triển, học tập, nhân cách và sức khỏe tinh thần.",
+    "chapters": "Tâm trí và hành vi · Phát triển · Học tập · Nhân cách · Rối loạn"
+   }
+  },
+  {
+   "slug": "essential-neuroscience",
+   "category": "mind",
+   "icon": "⚡",
+   "color": "#0891b2",
+   "fields": [
+    "Neuroscience",
+    "Medicine"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Essential Neuroscience",
+    "author": "Allan Siegel & Hreday N. Sapru",
+    "summary": "Neural signaling, sensory and motor systems, cognition and clinical correlations in one map.",
+    "chapters": "Neurons · Sensory systems · Motor systems · Cognition"
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Thiết Yếu",
+    "author": "Allan Siegel & Hreday N. Sapru",
+    "summary": "Tín hiệu thần kinh, hệ cảm giác và vận động, nhận thức và liên hệ lâm sàng trong một bản đồ.",
+    "chapters": "Nơ-ron · Hệ cảm giác · Hệ vận động · Nhận thức"
+   }
+  },
+  {
+   "slug": "rise-of-the-robots",
+   "category": "society",
+   "icon": "🦾",
+   "color": "#475569",
+   "fields": [
+    "Economics",
+    "Technology"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Rise of the Robots",
+    "author": "Martin Ford",
+    "summary": "Automation, artificial intelligence and the future of jobs, income and economic security.",
+    "chapters": "Automation wave · White-collar robots · Education · Policy responses"
+   },
+   "vi": {
+    "title": "Sự Trỗi Dậy Của Robot",
+    "author": "Martin Ford",
+    "summary": "Tự động hóa, trí tuệ nhân tạo và tương lai việc làm, thu nhập cùng an ninh kinh tế.",
+    "chapters": "Làn sóng tự động hóa · Robot trí thức · Giáo dục · Phản ứng chính sách"
+   }
+  },
+  {
+   "slug": "architects-of-intelligence",
+   "category": "society",
+   "icon": "✨",
+   "color": "#4338ca",
+   "fields": [
+    "AI",
+    "Future"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Architects of Intelligence",
+    "author": "Martin Ford (editor)",
+    "summary": "Leading AI researchers explain where artificial intelligence is going and what could go wrong.",
+    "chapters": "Deep learning · General intelligence · Safety · Society"
+   },
+   "vi": {
+    "title": "Những Kiến Trúc Sư Của Trí Tuệ",
+    "author": "Martin Ford (editor)",
+    "summary": "Các nhà nghiên cứu AI hàng đầu giải thích trí tuệ nhân tạo sẽ đi về đâu và rủi ro có thể xảy ra.",
+    "chapters": "Học sâu · Trí tuệ tổng quát · An toàn · Xã hội"
+   }
+  },
+  {
+   "slug": "tao-of-physics",
+   "category": "philosophy",
+   "icon": "☯️",
+   "color": "#0e7490",
+   "fields": [
+    "Philosophy",
+    "Physics"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Tao of Physics",
+    "author": "Fritjof Capra",
+    "summary": "A dialogue between modern physics and Eastern thought on interconnection, change and unity.",
+    "chapters": "Ways of knowing · Eastern thought · New physics · Parallels"
+   },
+   "vi": {
+    "title": "Đạo Của Vật Lý",
+    "author": "Fritjof Capra",
+    "summary": "Đối thoại giữa vật lý hiện đại và tư tưởng phương Đông về liên kết, biến đổi và thống nhất.",
+    "chapters": "Cách nhận thức · Tư tưởng phương Đông · Vật lý mới · Những tương đồng"
+   }
+  },
+  {
+   "slug": "western-esotericism-guide",
+   "category": "philosophy",
+   "icon": "🔮",
+   "color": "#86198f",
+   "fields": [
+    "Philosophy",
+    "History"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Western Esotericism: A Guide for the Perplexed",
+    "author": "Wouter J. Hanegraaff",
+    "summary": "A scholarly map of esoteric currents, their history, claims and cultural influence.",
+    "chapters": "Definitions · Ancient roots · Renaissance · Modern esotericism"
+   },
+   "vi": {
+    "title": "Huyền Học Phương Tây: Cẩm Nang Dẫn Đường",
+    "author": "Wouter J. Hanegraaff",
+    "summary": "Bản đồ học thuật về các dòng huyền học, lịch sử, luận điểm và ảnh hưởng văn hóa của chúng.",
+    "chapters": "Định nghĩa · Cội nguồn cổ đại · Phục hưng · Huyền học hiện đại"
+   }
+  },
+  {
+   "slug": "evolution-third-edition",
+   "category": "biology",
+   "icon": "🦋",
+   "color": "#65a30d",
+   "fields": [
+    "Evolution"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Evolution",
+    "author": "Evolution textbook authors",
+    "summary": "Variation, selection, speciation and the evidence linking all life in one branching tree.",
+    "chapters": "Evidence · Mechanisms · Adaptation · Speciation · Macroevolution"
+   },
+   "vi": {
+    "title": "Tiến Hóa",
+    "author": "Evolution textbook authors",
+    "summary": "Biến dị, chọn lọc, hình thành loài và bằng chứng nối mọi sự sống trong một cây phân nhánh.",
+    "chapters": "Bằng chứng · Cơ chế · Thích nghi · Hình thành loài · Tiến hóa vĩ mô"
+   }
+  },
+  {
+   "slug": "lives-of-a-cell",
+   "category": "biology",
+   "icon": "🔬",
+   "color": "#0d9488",
+   "fields": [
+    "Cell",
+    "Essays"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Lives of a Cell",
+    "author": "Lewis Thomas",
+    "summary": "Lyrical essays seeing cells, organisms and Earth as interdependent living systems.",
+    "chapters": "Cell as ecosystem · Symbiosis · Language · Earth as organism"
+   },
+   "vi": {
+    "title": "Những Cuộc Đời Của Một Tế Bào",
+    "author": "Lewis Thomas",
+    "summary": "Tiểu luận giàu hình ảnh nhìn tế bào, sinh vật và Trái Đất như hệ sống phụ thuộc lẫn nhau.",
+    "chapters": "Tế bào như hệ sinh thái · Cộng sinh · Ngôn ngữ · Trái Đất như sinh vật"
+   }
+  }
+ ]
+}
