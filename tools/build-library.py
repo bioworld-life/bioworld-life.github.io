@@ -12,7 +12,7 @@ def e(x): return html.escape(str(x or ''))
 def rel(lang,path): return ('../'+path) if lang=='vi' else path
 def book_url(lang,b,from_home=False):
     if from_home: return ('vi/books/%s/'%b['slug']) if lang=='vi' else ('books/%s/'%b['slug'])
-    return ('../%s/'%b['slug'])
+    return ('%s/'%b['slug'])
 def card(lang,b,from_home=False):
     x=b[lang]; search=(b['en']['title']+' '+b['vi']['title']+' '+x['summary']+' '+' '.join(b['fields'])).lower()
     status={'available':('Open book page','Mở trang sách'),'in-production':('Summary · audio in production','Tóm lược · âm thanh đang làm')}[b['status']][lang=='vi']
