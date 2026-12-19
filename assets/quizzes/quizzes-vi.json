@@ -1,0 +1,2612 @@
+{
+  "lang": "vi",
+  "titles": 31,
+  "questions_per_title": 5,
+  "total_questions": 155,
+  "quizzes": [
+    {
+      "slug": "biology-2e",
+      "title": "Sinh Học 2e",
+      "lang": "vi",
+      "license_gate": "adapt-with-conditions",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "biology-2e-vi-q1",
+          "field": "Evolution",
+          "question": "Tiến hóa là sự thay đổi qua các thế hệ của…",
+          "choices": [
+            "Đặc điểm di truyền trong một quần thể",
+            "Thói quen của một cá thể",
+            "Chỉ thời tiết",
+            "Kích thước một tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Thay đổi di truyền ở cấp quần thể là tiến hóa.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-vi-q2",
+          "field": "Evolution",
+          "question": "Chọn lọc tự nhiên tác động trực tiếp lên…",
+          "choices": [
+            "Kiểu hình ảnh hưởng đến sống sót và sinh sản",
+            "Nhu cầu tương lai",
+            "Gen có kế hoạch",
+            "Ước muốn ngẫu nhiên"
+          ],
+          "answer_index": 0,
+          "explanation": "Chọn lọc ưu tiên đặc điểm gắn với thành công sinh sản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-vi-q3",
+          "field": "Evolution",
+          "question": "Cấu trúc tương đồng ở các loài khác nhau có thể cho thấy…",
+          "choices": [
+            "Tổ tiên chung",
+            "Luôn cùng môi trường sống",
+            "Không thay đổi theo thời gian",
+            "Tự sinh"
+          ],
+          "answer_index": 0,
+          "explanation": "Tương đồng phản ánh nguồn gốc chung kèm biến đổi.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-vi-q4",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-vi-q5",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "anatomy-and-physiology-2e",
+      "title": "Giải Phẫu và Sinh Lý Học 2e",
+      "lang": "vi",
+      "license_gate": "adapt-with-conditions",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "anatomy-and-physiology-2e-vi-q1",
+          "field": "Anatomy",
+          "question": "Cấp tổ chức nào lớn hơn: mô hay cơ quan?",
+          "choices": [
+            "Cơ quan",
+            "Mô",
+            "Tế bào",
+            "Phân tử"
+          ],
+          "answer_index": 0,
+          "explanation": "Cơ quan được tạo từ nhiều mô.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-vi-q2",
+          "field": "Anatomy",
+          "question": "Tim và mạch máu thuộc hệ nào?",
+          "choices": [
+            "Hệ tim mạch",
+            "Hệ tiêu hóa",
+            "Hệ xương",
+            "Chỉ hệ nội tiết"
+          ],
+          "answer_index": 0,
+          "explanation": "Chúng tuần hoàn máu.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-vi-q3",
+          "field": "Anatomy",
+          "question": "Cân bằng nội môi có nghĩa là…",
+          "choices": [
+            "Duy trì môi trường trong ổn định",
+            "Ngừng mọi thay đổi",
+            "Tăng trưởng không giới hạn",
+            "Tránh phản hồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Phản hồi giữ điều kiện trong cơ thể trong khoảng phù hợp.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-vi-q4",
+          "field": "Physiology",
+          "question": "Phản hồi âm thường…",
+          "choices": [
+            "Chống lại một thay đổi",
+            "Khuếch đại mọi thay đổi",
+            "Ngừng trao đổi chất",
+            "Loại bỏ mọi hormone"
+          ],
+          "answer_index": 0,
+          "explanation": "Nó khôi phục khoảng ổn định.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-vi-q5",
+          "field": "Physiology",
+          "question": "Trao đổi khí trong phổi người diễn ra ở…",
+          "choices": [
+            "Phế nang",
+            "Chỉ phế quản",
+            "Khí quản",
+            "Cơ hoành"
+          ],
+          "answer_index": 0,
+          "explanation": "Phế nang có bề mặt mỏng và rộng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "fundamentals-of-cell-biology",
+      "title": "Nền Tảng Sinh Học Tế Bào",
+      "lang": "vi",
+      "license_gate": "verify-then-adapt",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "fundamentals-of-cell-biology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-vi-q4",
+          "field": "Genetics",
+          "question": "Phân tử nào lưu giữ thông tin di truyền ở hầu hết sinh vật?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "Trình tự DNA mã hóa thông tin di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-vi-q5",
+          "field": "Genetics",
+          "question": "Sự thay đổi trình tự DNA được gọi là…",
+          "choices": [
+            "Đột biến",
+            "Dịch mã",
+            "Khuếch tán",
+            "Lên men"
+          ],
+          "answer_index": 0,
+          "explanation": "Đột biến tạo biến dị di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "concepts-of-biology",
+      "title": "Khái Niệm Sinh Học",
+      "lang": "vi",
+      "license_gate": "adapt-with-conditions",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "concepts-of-biology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-vi-q4",
+          "field": "Ecology",
+          "question": "Tất cả quần thể sống trong một khu vực tạo thành…",
+          "choices": [
+            "Quần xã",
+            "Hệ gen",
+            "Hệ cơ quan",
+            "Loài"
+          ],
+          "answer_index": 0,
+          "explanation": "Quần xã gồm các quần thể tương tác trong một khu vực.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-vi-q5",
+          "field": "Ecology",
+          "question": "Sinh vật nào thu nhận năng lượng ánh sáng trong hầu hết hệ sinh thái?",
+          "choices": [
+            "Sinh vật sản xuất",
+            "Chỉ sinh vật phân hủy",
+            "Động vật ăn cỏ",
+            "Động vật săn mồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Sinh vật sản xuất là nền năng lượng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "concepts-of-biology-1st-canadian-edition",
+      "title": "Khái Niệm Sinh Học — Ấn Bản Canada",
+      "lang": "vi",
+      "license_gate": "adapt-with-conditions",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-vi-q1",
+          "field": "Ecology",
+          "question": "Tất cả quần thể sống trong một khu vực tạo thành…",
+          "choices": [
+            "Quần xã",
+            "Hệ gen",
+            "Hệ cơ quan",
+            "Loài"
+          ],
+          "answer_index": 0,
+          "explanation": "Quần xã gồm các quần thể tương tác trong một khu vực.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-vi-q2",
+          "field": "Ecology",
+          "question": "Sinh vật nào thu nhận năng lượng ánh sáng trong hầu hết hệ sinh thái?",
+          "choices": [
+            "Sinh vật sản xuất",
+            "Chỉ sinh vật phân hủy",
+            "Động vật ăn cỏ",
+            "Động vật săn mồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Sinh vật sản xuất là nền năng lượng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-vi-q3",
+          "field": "Ecology",
+          "question": "Dòng năng lượng trong lưới thức ăn được mô tả đúng nhất là…",
+          "choices": [
+            "Một chiều, có hao phí dưới dạng nhiệt",
+            "Tái chế hoàn hảo",
+            "Do động vật săn mồi tạo ra",
+            "Không phụ thuộc sinh vật sản xuất"
+          ],
+          "answer_index": 0,
+          "explanation": "Năng lượng đi vào, chuyển giao và tiêu tán.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-vi-q4",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-vi-q5",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "ck-12-biology",
+      "title": "Sinh Học CK-12",
+      "lang": "vi",
+      "license_gate": "adapt-with-conditions",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "ck-12-biology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-vi-q4",
+          "field": "Genetics",
+          "question": "Phân tử nào lưu giữ thông tin di truyền ở hầu hết sinh vật?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "Trình tự DNA mã hóa thông tin di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-vi-q5",
+          "field": "Genetics",
+          "question": "Sự thay đổi trình tự DNA được gọi là…",
+          "choices": [
+            "Đột biến",
+            "Dịch mã",
+            "Khuếch tán",
+            "Lên men"
+          ],
+          "answer_index": 0,
+          "explanation": "Đột biến tạo biến dị di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "open-textbook-library-biology",
+      "title": "Thư Viện Giáo Trình Mở — Sinh Học",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "open-textbook-library-biology-vi-q1",
+          "field": "Catalog",
+          "question": "Trước khi tái sử dụng giáo trình mở, trước hết kiểm tra…",
+          "choices": [
+            "Giấy phép và ấn bản chính xác",
+            "Màu bìa",
+            "Tốc độ tải",
+            "Chỉ dung lượng tệp"
+          ],
+          "answer_index": 0,
+          "explanation": "Giấy phép khác nhau theo đầu sách và ấn bản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-vi-q2",
+          "field": "Catalog",
+          "question": "Hồ sơ danh mục hữu ích nhất để…",
+          "choices": [
+            "Tìm, so sánh và trích dẫn một đầu sách",
+            "Thay thế việc đọc",
+            "Đảm bảo điều khoản giấy phép",
+            "Bỏ ghi nguồn"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm tra điều khoản tại nguồn.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-vi-q3",
+          "field": "Catalog",
+          "question": "Ghi nguồn cần gồm…",
+          "choices": [
+            "Tác giả, tiêu đề, nguồn và giấy phép",
+            "Chỉ một thẻ bắt đầu bằng dấu thăng",
+            "Không bao giờ có liên kết",
+            "Tiêu đề đã đổi"
+          ],
+          "answer_index": 0,
+          "explanation": "Ghi nguồn đầy đủ tôn trọng giấy phép.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-vi-q4",
+          "field": "Ecology",
+          "question": "Tất cả quần thể sống trong một khu vực tạo thành…",
+          "choices": [
+            "Quần xã",
+            "Hệ gen",
+            "Hệ cơ quan",
+            "Loài"
+          ],
+          "answer_index": 0,
+          "explanation": "Quần xã gồm các quần thể tương tác trong một khu vực.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-vi-q5",
+          "field": "Ecology",
+          "question": "Sinh vật nào thu nhận năng lượng ánh sáng trong hầu hết hệ sinh thái?",
+          "choices": [
+            "Sinh vật sản xuất",
+            "Chỉ sinh vật phân hủy",
+            "Động vật ăn cỏ",
+            "Động vật săn mồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Sinh vật sản xuất là nền năng lượng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "open-library-biology",
+      "title": "Thư Viện Mở — Sinh Học",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "open-library-biology-vi-q1",
+          "field": "Catalog",
+          "question": "Trước khi tái sử dụng giáo trình mở, trước hết kiểm tra…",
+          "choices": [
+            "Giấy phép và ấn bản chính xác",
+            "Màu bìa",
+            "Tốc độ tải",
+            "Chỉ dung lượng tệp"
+          ],
+          "answer_index": 0,
+          "explanation": "Giấy phép khác nhau theo đầu sách và ấn bản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-vi-q2",
+          "field": "Catalog",
+          "question": "Hồ sơ danh mục hữu ích nhất để…",
+          "choices": [
+            "Tìm, so sánh và trích dẫn một đầu sách",
+            "Thay thế việc đọc",
+            "Đảm bảo điều khoản giấy phép",
+            "Bỏ ghi nguồn"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm tra điều khoản tại nguồn.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-vi-q3",
+          "field": "Catalog",
+          "question": "Ghi nguồn cần gồm…",
+          "choices": [
+            "Tác giả, tiêu đề, nguồn và giấy phép",
+            "Chỉ một thẻ bắt đầu bằng dấu thăng",
+            "Không bao giờ có liên kết",
+            "Tiêu đề đã đổi"
+          ],
+          "answer_index": 0,
+          "explanation": "Ghi nguồn đầy đủ tôn trọng giấy phép.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-vi-q4",
+          "field": "History",
+          "question": "Lịch sử sinh học giúp người học thấy…",
+          "choices": [
+            "Bằng chứng đã thay đổi ý tưởng theo thời gian như thế nào",
+            "Ý tưởng cũ luôn đúng",
+            "Thí nghiệm không cần thiết",
+            "Chỉ tên và ngày tháng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nó dạy cách khoa học tự sửa sai.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-vi-q5",
+          "field": "History",
+          "question": "Nguồn sơ cấp là…",
+          "choices": [
+            "Bản ghi trực tiếp từ thời kỳ hoặc nhà nghiên cứu",
+            "Chỉ bản tóm tắt hiện đại",
+            "Tin đồn",
+            "Quảng cáo"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguồn sơ cấp gần sự kiện nhất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "u-of-alberta-biological-sciences-guide",
+      "title": "Hướng Dẫn Khoa Học Sinh Học — ĐH Alberta",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "u-of-alberta-biological-sciences-guide-vi-q1",
+          "field": "Research",
+          "question": "Câu hỏi nghiên cứu tốt là câu hỏi…",
+          "choices": [
+            "Cụ thể và kiểm chứng được",
+            "Không thể bác bỏ",
+            "Đã được trả lời bằng ý kiến",
+            "Quá rộng để đo"
+          ],
+          "answer_index": 0,
+          "explanation": "Tính kiểm chứng định hướng thiết kế.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-vi-q2",
+          "field": "Research",
+          "question": "Bình duyệt ngang hàng chủ yếu giúp…",
+          "choices": [
+            "Kiểm tra độc lập phương pháp và kết luận",
+            "Đảm bảo sự thật",
+            "Thay thế dữ liệu",
+            "Che giấu hạn chế"
+          ],
+          "answer_index": 0,
+          "explanation": "Bình duyệt cải thiện kiểm soát chất lượng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-vi-q3",
+          "field": "Research",
+          "question": "Dữ liệu thô cần được giữ vì chúng cho phép…",
+          "choices": [
+            "Kiểm tra và phân tích lại",
+            "Xóa phương pháp",
+            "Tránh lặp lại",
+            "Thay đổi kết quả"
+          ],
+          "answer_index": 0,
+          "explanation": "Minh bạch hỗ trợ kiểm chứng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-vi-q4",
+          "field": "Catalog",
+          "question": "Trước khi tái sử dụng giáo trình mở, trước hết kiểm tra…",
+          "choices": [
+            "Giấy phép và ấn bản chính xác",
+            "Màu bìa",
+            "Tốc độ tải",
+            "Chỉ dung lượng tệp"
+          ],
+          "answer_index": 0,
+          "explanation": "Giấy phép khác nhau theo đầu sách và ấn bản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-vi-q5",
+          "field": "Catalog",
+          "question": "Hồ sơ danh mục hữu ích nhất để…",
+          "choices": [
+            "Tìm, so sánh và trích dẫn một đầu sách",
+            "Thay thế việc đọc",
+            "Đảm bảo điều khoản giấy phép",
+            "Bỏ ghi nguồn"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm tra điều khoản tại nguồn.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "ibiology",
+      "title": "iBiology — Bài Giảng Sinh Học",
+      "lang": "vi",
+      "license_gate": "link-only-no-derivative",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "ibiology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-vi-q4",
+          "field": "Methods",
+          "question": "Thí nghiệm có kiểm soát thay đổi…",
+          "choices": [
+            "Một biến chính, giữ các yếu tố khác càng không đổi càng tốt",
+            "Mọi thứ cùng lúc",
+            "Không gì cả",
+            "Chỉ kết luận"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm soát giúp tách nguyên nhân và kết quả.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-vi-q5",
+          "field": "Methods",
+          "question": "Lặp lại thí nghiệm chủ yếu cải thiện…",
+          "choices": [
+            "Độ tin cậy của kết quả",
+            "Cách viết giả thuyết",
+            "Màu mẫu",
+            "Tốc độ xuất bản"
+          ],
+          "answer_index": 0,
+          "explanation": "Lặp lại kiểm tra tính vững chắc.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "introduction-to-systems-biology",
+      "title": "Nhập Môn Sinh Học Hệ Thống",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "introduction-to-systems-biology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-vi-q4",
+          "field": "Methods",
+          "question": "Thí nghiệm có kiểm soát thay đổi…",
+          "choices": [
+            "Một biến chính, giữ các yếu tố khác càng không đổi càng tốt",
+            "Mọi thứ cùng lúc",
+            "Không gì cả",
+            "Chỉ kết luận"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm soát giúp tách nguyên nhân và kết quả.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-vi-q5",
+          "field": "Methods",
+          "question": "Lặp lại thí nghiệm chủ yếu cải thiện…",
+          "choices": [
+            "Độ tin cậy của kết quả",
+            "Cách viết giả thuyết",
+            "Màu mẫu",
+            "Tốc độ xuất bản"
+          ],
+          "answer_index": 0,
+          "explanation": "Lặp lại kiểm tra tính vững chắc.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "radiobiology-textbook",
+      "title": "Giáo Trình Sinh Học Phóng Xạ",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "radiobiology-textbook-vi-q1",
+          "field": "Health",
+          "question": "Yếu tố nguy cơ là…",
+          "choices": [
+            "Điều liên quan đến xác suất bệnh cao hơn",
+            "Nguyên nhân chắc chắn",
+            "Phương pháp điều trị",
+            "Chỉ là triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguy cơ mang tính xác suất, không phải định mệnh.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-vi-q2",
+          "field": "Health",
+          "question": "Thực hành nào trực tiếp giảm nhiều nguy cơ bệnh truyền nhiễm nhất?",
+          "choices": [
+            "Tiêm chủng và vệ sinh tay",
+            "Thiếu ngủ",
+            "Tránh mọi vận động",
+            "Bỏ qua triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Phòng ngừa giảm phơi nhiễm và tính nhạy cảm.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-vi-q3",
+          "field": "Health",
+          "question": "Sàng lọc hữu ích khi nó…",
+          "choices": [
+            "Phát hiện bệnh đủ sớm để cải thiện kết quả",
+            "Thay thế mọi chẩn đoán",
+            "Đảm bảo chữa khỏi",
+            "Không có dương tính giả"
+          ],
+          "answer_index": 0,
+          "explanation": "Lợi ích phụ thuộc độ chính xác và theo dõi tiếp.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-vi-q4",
+          "field": "Methods",
+          "question": "Thí nghiệm có kiểm soát thay đổi…",
+          "choices": [
+            "Một biến chính, giữ các yếu tố khác càng không đổi càng tốt",
+            "Mọi thứ cùng lúc",
+            "Không gì cả",
+            "Chỉ kết luận"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm soát giúp tách nguyên nhân và kết quả.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-vi-q5",
+          "field": "Methods",
+          "question": "Lặp lại thí nghiệm chủ yếu cải thiện…",
+          "choices": [
+            "Độ tin cậy của kết quả",
+            "Cách viết giả thuyết",
+            "Màu mẫu",
+            "Tốc độ xuất bản"
+          ],
+          "answer_index": 0,
+          "explanation": "Lặp lại kiểm tra tính vững chắc.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "behaviour-development-and-evolution",
+      "title": "Hành Vi, Phát Triển và Tiến Hóa",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "behaviour-development-and-evolution-vi-q1",
+          "field": "Evolution",
+          "question": "Tiến hóa là sự thay đổi qua các thế hệ của…",
+          "choices": [
+            "Đặc điểm di truyền trong một quần thể",
+            "Thói quen của một cá thể",
+            "Chỉ thời tiết",
+            "Kích thước một tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Thay đổi di truyền ở cấp quần thể là tiến hóa.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-vi-q2",
+          "field": "Evolution",
+          "question": "Chọn lọc tự nhiên tác động trực tiếp lên…",
+          "choices": [
+            "Kiểu hình ảnh hưởng đến sống sót và sinh sản",
+            "Nhu cầu tương lai",
+            "Gen có kế hoạch",
+            "Ước muốn ngẫu nhiên"
+          ],
+          "answer_index": 0,
+          "explanation": "Chọn lọc ưu tiên đặc điểm gắn với thành công sinh sản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-vi-q3",
+          "field": "Evolution",
+          "question": "Cấu trúc tương đồng ở các loài khác nhau có thể cho thấy…",
+          "choices": [
+            "Tổ tiên chung",
+            "Luôn cùng môi trường sống",
+            "Không thay đổi theo thời gian",
+            "Tự sinh"
+          ],
+          "answer_index": 0,
+          "explanation": "Tương đồng phản ánh nguồn gốc chung kèm biến đổi.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-vi-q4",
+          "field": "Research",
+          "question": "Câu hỏi nghiên cứu tốt là câu hỏi…",
+          "choices": [
+            "Cụ thể và kiểm chứng được",
+            "Không thể bác bỏ",
+            "Đã được trả lời bằng ý kiến",
+            "Quá rộng để đo"
+          ],
+          "answer_index": 0,
+          "explanation": "Tính kiểm chứng định hướng thiết kế.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-vi-q5",
+          "field": "Research",
+          "question": "Bình duyệt ngang hàng chủ yếu giúp…",
+          "choices": [
+            "Kiểm tra độc lập phương pháp và kết luận",
+            "Đảm bảo sự thật",
+            "Thay thế dữ liệu",
+            "Che giấu hạn chế"
+          ],
+          "answer_index": 0,
+          "explanation": "Bình duyệt cải thiện kiểm soát chất lượng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "biology-and-its-makers",
+      "title": "Sinh Học và Những Người Kiến Tạo",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "biology-and-its-makers-vi-q1",
+          "field": "History",
+          "question": "Lịch sử sinh học giúp người học thấy…",
+          "choices": [
+            "Bằng chứng đã thay đổi ý tưởng theo thời gian như thế nào",
+            "Ý tưởng cũ luôn đúng",
+            "Thí nghiệm không cần thiết",
+            "Chỉ tên và ngày tháng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nó dạy cách khoa học tự sửa sai.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-vi-q2",
+          "field": "History",
+          "question": "Nguồn sơ cấp là…",
+          "choices": [
+            "Bản ghi trực tiếp từ thời kỳ hoặc nhà nghiên cứu",
+            "Chỉ bản tóm tắt hiện đại",
+            "Tin đồn",
+            "Quảng cáo"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguồn sơ cấp gần sự kiện nhất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-vi-q3",
+          "field": "History",
+          "question": "Khi đọc sách sinh học cũ, cần kiểm tra…",
+          "choices": [
+            "Ngày xuất bản, bối cảnh và bằng chứng sau này đã thay đổi gì",
+            "Chỉ bìa sách",
+            "Chỉ số trang",
+            "Chỉ danh tiếng tác giả"
+          ],
+          "answer_index": 0,
+          "explanation": "Bối cảnh tránh coi khẳng định lỗi thời là hiện tại.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-vi-q4",
+          "field": "Evolution",
+          "question": "Tiến hóa là sự thay đổi qua các thế hệ của…",
+          "choices": [
+            "Đặc điểm di truyền trong một quần thể",
+            "Thói quen của một cá thể",
+            "Chỉ thời tiết",
+            "Kích thước một tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Thay đổi di truyền ở cấp quần thể là tiến hóa.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-vi-q5",
+          "field": "Evolution",
+          "question": "Chọn lọc tự nhiên tác động trực tiếp lên…",
+          "choices": [
+            "Kiểu hình ảnh hưởng đến sống sót và sinh sản",
+            "Nhu cầu tương lai",
+            "Gen có kế hoạch",
+            "Ước muốn ngẫu nhiên"
+          ],
+          "answer_index": 0,
+          "explanation": "Chọn lọc ưu tiên đặc điểm gắn với thành công sinh sản.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "boundless-biology",
+      "title": "Sinh Học Boundless",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "boundless-biology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-vi-q4",
+          "field": "Genetics",
+          "question": "Phân tử nào lưu giữ thông tin di truyền ở hầu hết sinh vật?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "Trình tự DNA mã hóa thông tin di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-vi-q5",
+          "field": "Genetics",
+          "question": "Sự thay đổi trình tự DNA được gọi là…",
+          "choices": [
+            "Đột biến",
+            "Dịch mã",
+            "Khuếch tán",
+            "Lên men"
+          ],
+          "answer_index": 0,
+          "explanation": "Đột biến tạo biến dị di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "general-biology-wikibooks",
+      "title": "Sinh Học Đại Cương — Wikibooks",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "general-biology-wikibooks-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-vi-q4",
+          "field": "Genetics",
+          "question": "Phân tử nào lưu giữ thông tin di truyền ở hầu hết sinh vật?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "Trình tự DNA mã hóa thông tin di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-vi-q5",
+          "field": "Genetics",
+          "question": "Sự thay đổi trình tự DNA được gọi là…",
+          "choices": [
+            "Đột biến",
+            "Dịch mã",
+            "Khuếch tán",
+            "Lên men"
+          ],
+          "answer_index": 0,
+          "explanation": "Đột biến tạo biến dị di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "biology-answering-the-big-questions-of-life",
+      "title": "Sinh Học: Trả Lời Những Câu Hỏi Lớn Của Sự Sống",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "biology-answering-the-big-questions-of-life-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-vi-q4",
+          "field": "Ecology",
+          "question": "Tất cả quần thể sống trong một khu vực tạo thành…",
+          "choices": [
+            "Quần xã",
+            "Hệ gen",
+            "Hệ cơ quan",
+            "Loài"
+          ],
+          "answer_index": 0,
+          "explanation": "Quần xã gồm các quần thể tương tác trong một khu vực.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-vi-q5",
+          "field": "Ecology",
+          "question": "Sinh vật nào thu nhận năng lượng ánh sáng trong hầu hết hệ sinh thái?",
+          "choices": [
+            "Sinh vật sản xuất",
+            "Chỉ sinh vật phân hủy",
+            "Động vật ăn cỏ",
+            "Động vật săn mồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Sinh vật sản xuất là nền năng lượng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "sensory-systems",
+      "title": "Hệ Giác Quan",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "sensory-systems-vi-q1",
+          "field": "Anatomy",
+          "question": "Cấp tổ chức nào lớn hơn: mô hay cơ quan?",
+          "choices": [
+            "Cơ quan",
+            "Mô",
+            "Tế bào",
+            "Phân tử"
+          ],
+          "answer_index": 0,
+          "explanation": "Cơ quan được tạo từ nhiều mô.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-vi-q2",
+          "field": "Anatomy",
+          "question": "Tim và mạch máu thuộc hệ nào?",
+          "choices": [
+            "Hệ tim mạch",
+            "Hệ tiêu hóa",
+            "Hệ xương",
+            "Chỉ hệ nội tiết"
+          ],
+          "answer_index": 0,
+          "explanation": "Chúng tuần hoàn máu.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-vi-q3",
+          "field": "Anatomy",
+          "question": "Cân bằng nội môi có nghĩa là…",
+          "choices": [
+            "Duy trì môi trường trong ổn định",
+            "Ngừng mọi thay đổi",
+            "Tăng trưởng không giới hạn",
+            "Tránh phản hồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Phản hồi giữ điều kiện trong cơ thể trong khoảng phù hợp.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-vi-q4",
+          "field": "Physiology",
+          "question": "Phản hồi âm thường…",
+          "choices": [
+            "Chống lại một thay đổi",
+            "Khuếch đại mọi thay đổi",
+            "Ngừng trao đổi chất",
+            "Loại bỏ mọi hormone"
+          ],
+          "answer_index": 0,
+          "explanation": "Nó khôi phục khoảng ổn định.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-vi-q5",
+          "field": "Physiology",
+          "question": "Trao đổi khí trong phổi người diễn ra ở…",
+          "choices": [
+            "Phế nang",
+            "Chỉ phế quản",
+            "Khí quản",
+            "Cơ hoành"
+          ],
+          "answer_index": 0,
+          "explanation": "Phế nang có bề mặt mỏng và rộng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "mathematical-biology",
+      "title": "Sinh Học Toán Học",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "mathematical-biology-vi-q1",
+          "field": "Methods",
+          "question": "Thí nghiệm có kiểm soát thay đổi…",
+          "choices": [
+            "Một biến chính, giữ các yếu tố khác càng không đổi càng tốt",
+            "Mọi thứ cùng lúc",
+            "Không gì cả",
+            "Chỉ kết luận"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm soát giúp tách nguyên nhân và kết quả.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-vi-q2",
+          "field": "Methods",
+          "question": "Lặp lại thí nghiệm chủ yếu cải thiện…",
+          "choices": [
+            "Độ tin cậy của kết quả",
+            "Cách viết giả thuyết",
+            "Màu mẫu",
+            "Tốc độ xuất bản"
+          ],
+          "answer_index": 0,
+          "explanation": "Lặp lại kiểm tra tính vững chắc.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-vi-q3",
+          "field": "Methods",
+          "question": "Tương quan đơn thuần không chứng minh…",
+          "choices": [
+            "Quan hệ nhân quả",
+            "Sự liên quan",
+            "Đo lường",
+            "Quan sát"
+          ],
+          "answer_index": 0,
+          "explanation": "Yếu tố gây nhiễu có thể giải thích sự liên quan.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-vi-q4",
+          "field": "Research",
+          "question": "Câu hỏi nghiên cứu tốt là câu hỏi…",
+          "choices": [
+            "Cụ thể và kiểm chứng được",
+            "Không thể bác bỏ",
+            "Đã được trả lời bằng ý kiến",
+            "Quá rộng để đo"
+          ],
+          "answer_index": 0,
+          "explanation": "Tính kiểm chứng định hướng thiết kế.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-vi-q5",
+          "field": "Research",
+          "question": "Bình duyệt ngang hàng chủ yếu giúp…",
+          "choices": [
+            "Kiểm tra độc lập phương pháp và kết luận",
+            "Đảm bảo sự thật",
+            "Thay thế dữ liệu",
+            "Che giấu hạn chế"
+          ],
+          "answer_index": 0,
+          "explanation": "Bình duyệt cải thiện kiểm soát chất lượng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "tissue-engineering",
+      "title": "Kỹ Thuật Mô",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "tissue-engineering-vi-q1",
+          "field": "Health",
+          "question": "Yếu tố nguy cơ là…",
+          "choices": [
+            "Điều liên quan đến xác suất bệnh cao hơn",
+            "Nguyên nhân chắc chắn",
+            "Phương pháp điều trị",
+            "Chỉ là triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguy cơ mang tính xác suất, không phải định mệnh.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-vi-q2",
+          "field": "Health",
+          "question": "Thực hành nào trực tiếp giảm nhiều nguy cơ bệnh truyền nhiễm nhất?",
+          "choices": [
+            "Tiêm chủng và vệ sinh tay",
+            "Thiếu ngủ",
+            "Tránh mọi vận động",
+            "Bỏ qua triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Phòng ngừa giảm phơi nhiễm và tính nhạy cảm.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-vi-q3",
+          "field": "Health",
+          "question": "Sàng lọc hữu ích khi nó…",
+          "choices": [
+            "Phát hiện bệnh đủ sớm để cải thiện kết quả",
+            "Thay thế mọi chẩn đoán",
+            "Đảm bảo chữa khỏi",
+            "Không có dương tính giả"
+          ],
+          "answer_index": 0,
+          "explanation": "Lợi ích phụ thuộc độ chính xác và theo dõi tiếp.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-vi-q4",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-vi-q5",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "rediscovering-biology",
+      "title": "Khám Phá Lại Sinh Học",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "rediscovering-biology-vi-q1",
+          "field": "Research",
+          "question": "Câu hỏi nghiên cứu tốt là câu hỏi…",
+          "choices": [
+            "Cụ thể và kiểm chứng được",
+            "Không thể bác bỏ",
+            "Đã được trả lời bằng ý kiến",
+            "Quá rộng để đo"
+          ],
+          "answer_index": 0,
+          "explanation": "Tính kiểm chứng định hướng thiết kế.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-vi-q2",
+          "field": "Research",
+          "question": "Bình duyệt ngang hàng chủ yếu giúp…",
+          "choices": [
+            "Kiểm tra độc lập phương pháp và kết luận",
+            "Đảm bảo sự thật",
+            "Thay thế dữ liệu",
+            "Che giấu hạn chế"
+          ],
+          "answer_index": 0,
+          "explanation": "Bình duyệt cải thiện kiểm soát chất lượng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-vi-q3",
+          "field": "Research",
+          "question": "Dữ liệu thô cần được giữ vì chúng cho phép…",
+          "choices": [
+            "Kiểm tra và phân tích lại",
+            "Xóa phương pháp",
+            "Tránh lặp lại",
+            "Thay đổi kết quả"
+          ],
+          "answer_index": 0,
+          "explanation": "Minh bạch hỗ trợ kiểm chứng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-vi-q4",
+          "field": "Methods",
+          "question": "Thí nghiệm có kiểm soát thay đổi…",
+          "choices": [
+            "Một biến chính, giữ các yếu tố khác càng không đổi càng tốt",
+            "Mọi thứ cùng lúc",
+            "Không gì cả",
+            "Chỉ kết luận"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm soát giúp tách nguyên nhân và kết quả.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-vi-q5",
+          "field": "Methods",
+          "question": "Lặp lại thí nghiệm chủ yếu cải thiện…",
+          "choices": [
+            "Độ tin cậy của kết quả",
+            "Cách viết giả thuyết",
+            "Màu mẫu",
+            "Tốc độ xuất bản"
+          ],
+          "answer_index": 0,
+          "explanation": "Lặp lại kiểm tra tính vững chắc.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "practical-biology",
+      "title": "Sinh Học Thực Hành",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "practical-biology-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-vi-q4",
+          "field": "Ecology",
+          "question": "Tất cả quần thể sống trong một khu vực tạo thành…",
+          "choices": [
+            "Quần xã",
+            "Hệ gen",
+            "Hệ cơ quan",
+            "Loài"
+          ],
+          "answer_index": 0,
+          "explanation": "Quần xã gồm các quần thể tương tác trong một khu vực.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-vi-q5",
+          "field": "Ecology",
+          "question": "Sinh vật nào thu nhận năng lượng ánh sáng trong hầu hết hệ sinh thái?",
+          "choices": [
+            "Sinh vật sản xuất",
+            "Chỉ sinh vật phân hủy",
+            "Động vật ăn cỏ",
+            "Động vật săn mồi"
+          ],
+          "answer_index": 0,
+          "explanation": "Sinh vật sản xuất là nền năng lượng.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "biology-for-beginners",
+      "title": "Sinh Học Cho Người Mới Bắt Đầu",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "biology-for-beginners-vi-q1",
+          "field": "Evolution",
+          "question": "Tiến hóa là sự thay đổi qua các thế hệ của…",
+          "choices": [
+            "Đặc điểm di truyền trong một quần thể",
+            "Thói quen của một cá thể",
+            "Chỉ thời tiết",
+            "Kích thước một tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Thay đổi di truyền ở cấp quần thể là tiến hóa.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-vi-q2",
+          "field": "Evolution",
+          "question": "Chọn lọc tự nhiên tác động trực tiếp lên…",
+          "choices": [
+            "Kiểu hình ảnh hưởng đến sống sót và sinh sản",
+            "Nhu cầu tương lai",
+            "Gen có kế hoạch",
+            "Ước muốn ngẫu nhiên"
+          ],
+          "answer_index": 0,
+          "explanation": "Chọn lọc ưu tiên đặc điểm gắn với thành công sinh sản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-vi-q3",
+          "field": "Evolution",
+          "question": "Cấu trúc tương đồng ở các loài khác nhau có thể cho thấy…",
+          "choices": [
+            "Tổ tiên chung",
+            "Luôn cùng môi trường sống",
+            "Không thay đổi theo thời gian",
+            "Tự sinh"
+          ],
+          "answer_index": 0,
+          "explanation": "Tương đồng phản ánh nguồn gốc chung kèm biến đổi.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-vi-q4",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-vi-q5",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "proteomics",
+      "title": "Hệ Protein Học",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "proteomics-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-vi-q4",
+          "field": "Methods",
+          "question": "Thí nghiệm có kiểm soát thay đổi…",
+          "choices": [
+            "Một biến chính, giữ các yếu tố khác càng không đổi càng tốt",
+            "Mọi thứ cùng lúc",
+            "Không gì cả",
+            "Chỉ kết luận"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm soát giúp tách nguyên nhân và kết quả.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-vi-q5",
+          "field": "Methods",
+          "question": "Lặp lại thí nghiệm chủ yếu cải thiện…",
+          "choices": [
+            "Độ tin cậy của kết quả",
+            "Cách viết giả thuyết",
+            "Màu mẫu",
+            "Tốc độ xuất bản"
+          ],
+          "answer_index": 0,
+          "explanation": "Lặp lại kiểm tra tính vững chắc.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "ck-12-life-science",
+      "title": "Khoa Học Sự Sống CK-12",
+      "lang": "vi",
+      "license_gate": "adapt-with-conditions",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "ck-12-life-science-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-vi-q4",
+          "field": "Genetics",
+          "question": "Phân tử nào lưu giữ thông tin di truyền ở hầu hết sinh vật?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "Trình tự DNA mã hóa thông tin di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-vi-q5",
+          "field": "Genetics",
+          "question": "Sự thay đổi trình tự DNA được gọi là…",
+          "choices": [
+            "Đột biến",
+            "Dịch mã",
+            "Khuếch tán",
+            "Lên men"
+          ],
+          "answer_index": 0,
+          "explanation": "Đột biến tạo biến dị di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "introduction-to-cancer-biology",
+      "title": "Nhập Môn Sinh Học Ung Thư",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "introduction-to-cancer-biology-vi-q1",
+          "field": "Health",
+          "question": "Yếu tố nguy cơ là…",
+          "choices": [
+            "Điều liên quan đến xác suất bệnh cao hơn",
+            "Nguyên nhân chắc chắn",
+            "Phương pháp điều trị",
+            "Chỉ là triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguy cơ mang tính xác suất, không phải định mệnh.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-vi-q2",
+          "field": "Health",
+          "question": "Thực hành nào trực tiếp giảm nhiều nguy cơ bệnh truyền nhiễm nhất?",
+          "choices": [
+            "Tiêm chủng và vệ sinh tay",
+            "Thiếu ngủ",
+            "Tránh mọi vận động",
+            "Bỏ qua triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Phòng ngừa giảm phơi nhiễm và tính nhạy cảm.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-vi-q3",
+          "field": "Health",
+          "question": "Sàng lọc hữu ích khi nó…",
+          "choices": [
+            "Phát hiện bệnh đủ sớm để cải thiện kết quả",
+            "Thay thế mọi chẩn đoán",
+            "Đảm bảo chữa khỏi",
+            "Không có dương tính giả"
+          ],
+          "answer_index": 0,
+          "explanation": "Lợi ích phụ thuộc độ chính xác và theo dõi tiếp.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-vi-q4",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-vi-q5",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "kimball-s-biology-pages",
+      "title": "Trang Sinh Học Kimball",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "kimball-s-biology-pages-vi-q1",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-vi-q2",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-vi-q3",
+          "field": "Cell",
+          "question": "Phần lớn ATP trong tế bào nhân thực được tạo ra ở đâu?",
+          "choices": [
+            "Ti thể",
+            "Nhân",
+            "Bộ máy Golgi",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Ti thể thực hiện hô hấp hiếu khí.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-vi-q4",
+          "field": "Genetics",
+          "question": "Phân tử nào lưu giữ thông tin di truyền ở hầu hết sinh vật?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "Trình tự DNA mã hóa thông tin di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-vi-q5",
+          "field": "Genetics",
+          "question": "Sự thay đổi trình tự DNA được gọi là…",
+          "choices": [
+            "Đột biến",
+            "Dịch mã",
+            "Khuếch tán",
+            "Lên men"
+          ],
+          "answer_index": 0,
+          "explanation": "Đột biến tạo biến dị di truyền.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "guide-to-life-science-careers",
+      "title": "Hướng Dẫn Nghề Nghiệp Khoa Học Sự Sống",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "guide-to-life-science-careers-vi-q1",
+          "field": "Research",
+          "question": "Câu hỏi nghiên cứu tốt là câu hỏi…",
+          "choices": [
+            "Cụ thể và kiểm chứng được",
+            "Không thể bác bỏ",
+            "Đã được trả lời bằng ý kiến",
+            "Quá rộng để đo"
+          ],
+          "answer_index": 0,
+          "explanation": "Tính kiểm chứng định hướng thiết kế.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-vi-q2",
+          "field": "Research",
+          "question": "Bình duyệt ngang hàng chủ yếu giúp…",
+          "choices": [
+            "Kiểm tra độc lập phương pháp và kết luận",
+            "Đảm bảo sự thật",
+            "Thay thế dữ liệu",
+            "Che giấu hạn chế"
+          ],
+          "answer_index": 0,
+          "explanation": "Bình duyệt cải thiện kiểm soát chất lượng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-vi-q3",
+          "field": "Research",
+          "question": "Dữ liệu thô cần được giữ vì chúng cho phép…",
+          "choices": [
+            "Kiểm tra và phân tích lại",
+            "Xóa phương pháp",
+            "Tránh lặp lại",
+            "Thay đổi kết quả"
+          ],
+          "answer_index": 0,
+          "explanation": "Minh bạch hỗ trợ kiểm chứng.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-vi-q4",
+          "field": "Catalog",
+          "question": "Trước khi tái sử dụng giáo trình mở, trước hết kiểm tra…",
+          "choices": [
+            "Giấy phép và ấn bản chính xác",
+            "Màu bìa",
+            "Tốc độ tải",
+            "Chỉ dung lượng tệp"
+          ],
+          "answer_index": 0,
+          "explanation": "Giấy phép khác nhau theo đầu sách và ấn bản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-vi-q5",
+          "field": "Catalog",
+          "question": "Hồ sơ danh mục hữu ích nhất để…",
+          "choices": [
+            "Tìm, so sánh và trích dẫn một đầu sách",
+            "Thay thế việc đọc",
+            "Đảm bảo điều khoản giấy phép",
+            "Bỏ ghi nguồn"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm tra điều khoản tại nguồn.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "an-introduction-to-biological-aging-theory",
+      "title": "Nhập Môn Lý Thuyết Lão Hóa Sinh Học",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "an-introduction-to-biological-aging-theory-vi-q1",
+          "field": "Health",
+          "question": "Yếu tố nguy cơ là…",
+          "choices": [
+            "Điều liên quan đến xác suất bệnh cao hơn",
+            "Nguyên nhân chắc chắn",
+            "Phương pháp điều trị",
+            "Chỉ là triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguy cơ mang tính xác suất, không phải định mệnh.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-vi-q2",
+          "field": "Health",
+          "question": "Thực hành nào trực tiếp giảm nhiều nguy cơ bệnh truyền nhiễm nhất?",
+          "choices": [
+            "Tiêm chủng và vệ sinh tay",
+            "Thiếu ngủ",
+            "Tránh mọi vận động",
+            "Bỏ qua triệu chứng"
+          ],
+          "answer_index": 0,
+          "explanation": "Phòng ngừa giảm phơi nhiễm và tính nhạy cảm.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-vi-q3",
+          "field": "Health",
+          "question": "Sàng lọc hữu ích khi nó…",
+          "choices": [
+            "Phát hiện bệnh đủ sớm để cải thiện kết quả",
+            "Thay thế mọi chẩn đoán",
+            "Đảm bảo chữa khỏi",
+            "Không có dương tính giả"
+          ],
+          "answer_index": 0,
+          "explanation": "Lợi ích phụ thuộc độ chính xác và theo dõi tiếp.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-vi-q4",
+          "field": "Evolution",
+          "question": "Tiến hóa là sự thay đổi qua các thế hệ của…",
+          "choices": [
+            "Đặc điểm di truyền trong một quần thể",
+            "Thói quen của một cá thể",
+            "Chỉ thời tiết",
+            "Kích thước một tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Thay đổi di truyền ở cấp quần thể là tiến hóa.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-vi-q5",
+          "field": "Evolution",
+          "question": "Chọn lọc tự nhiên tác động trực tiếp lên…",
+          "choices": [
+            "Kiểu hình ảnh hưởng đến sống sót và sinh sản",
+            "Nhu cầu tương lai",
+            "Gen có kế hoạch",
+            "Ước muốn ngẫu nhiên"
+          ],
+          "answer_index": 0,
+          "explanation": "Chọn lọc ưu tiên đặc điểm gắn với thành công sinh sản.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "bone-wars",
+      "title": "Chiến Tranh Xương Khủng Long",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "bone-wars-vi-q1",
+          "field": "History",
+          "question": "Lịch sử sinh học giúp người học thấy…",
+          "choices": [
+            "Bằng chứng đã thay đổi ý tưởng theo thời gian như thế nào",
+            "Ý tưởng cũ luôn đúng",
+            "Thí nghiệm không cần thiết",
+            "Chỉ tên và ngày tháng"
+          ],
+          "answer_index": 0,
+          "explanation": "Nó dạy cách khoa học tự sửa sai.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-vi-q2",
+          "field": "History",
+          "question": "Nguồn sơ cấp là…",
+          "choices": [
+            "Bản ghi trực tiếp từ thời kỳ hoặc nhà nghiên cứu",
+            "Chỉ bản tóm tắt hiện đại",
+            "Tin đồn",
+            "Quảng cáo"
+          ],
+          "answer_index": 0,
+          "explanation": "Nguồn sơ cấp gần sự kiện nhất.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-vi-q3",
+          "field": "History",
+          "question": "Khi đọc sách sinh học cũ, cần kiểm tra…",
+          "choices": [
+            "Ngày xuất bản, bối cảnh và bằng chứng sau này đã thay đổi gì",
+            "Chỉ bìa sách",
+            "Chỉ số trang",
+            "Chỉ danh tiếng tác giả"
+          ],
+          "answer_index": 0,
+          "explanation": "Bối cảnh tránh coi khẳng định lỗi thời là hiện tại.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-vi-q4",
+          "field": "Evolution",
+          "question": "Tiến hóa là sự thay đổi qua các thế hệ của…",
+          "choices": [
+            "Đặc điểm di truyền trong một quần thể",
+            "Thói quen của một cá thể",
+            "Chỉ thời tiết",
+            "Kích thước một tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Thay đổi di truyền ở cấp quần thể là tiến hóa.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-vi-q5",
+          "field": "Evolution",
+          "question": "Chọn lọc tự nhiên tác động trực tiếp lên…",
+          "choices": [
+            "Kiểu hình ảnh hưởng đến sống sót và sinh sản",
+            "Nhu cầu tương lai",
+            "Gen có kế hoạch",
+            "Ước muốn ngẫu nhiên"
+          ],
+          "answer_index": 0,
+          "explanation": "Chọn lọc ưu tiên đặc điểm gắn với thành công sinh sản.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "freebookcentre-biology-books-online",
+      "title": "FreeBookCentre — Sách Sinh Học Trực Tuyến",
+      "lang": "vi",
+      "license_gate": "original-only-link",
+      "note": "Câu hỏi nguyên gốc về kiến thức chung; không chép câu hỏi trong sách.",
+      "questions": [
+        {
+          "id": "freebookcentre-biology-books-online-vi-q1",
+          "field": "Catalog",
+          "question": "Trước khi tái sử dụng giáo trình mở, trước hết kiểm tra…",
+          "choices": [
+            "Giấy phép và ấn bản chính xác",
+            "Màu bìa",
+            "Tốc độ tải",
+            "Chỉ dung lượng tệp"
+          ],
+          "answer_index": 0,
+          "explanation": "Giấy phép khác nhau theo đầu sách và ấn bản.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-vi-q2",
+          "field": "Catalog",
+          "question": "Hồ sơ danh mục hữu ích nhất để…",
+          "choices": [
+            "Tìm, so sánh và trích dẫn một đầu sách",
+            "Thay thế việc đọc",
+            "Đảm bảo điều khoản giấy phép",
+            "Bỏ ghi nguồn"
+          ],
+          "answer_index": 0,
+          "explanation": "Kiểm tra điều khoản tại nguồn.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-vi-q3",
+          "field": "Catalog",
+          "question": "Ghi nguồn cần gồm…",
+          "choices": [
+            "Tác giả, tiêu đề, nguồn và giấy phép",
+            "Chỉ một thẻ bắt đầu bằng dấu thăng",
+            "Không bao giờ có liên kết",
+            "Tiêu đề đã đổi"
+          ],
+          "answer_index": 0,
+          "explanation": "Ghi nguồn đầy đủ tôn trọng giấy phép.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-vi-q4",
+          "field": "Cell",
+          "question": "Đơn vị nhỏ nhất có thể thực hiện các hoạt động cơ bản của sự sống là gì?",
+          "choices": [
+            "Tế bào",
+            "Nguyên tử",
+            "Cơ quan",
+            "Mô"
+          ],
+          "answer_index": 0,
+          "explanation": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của sự sống.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-vi-q5",
+          "field": "Cell",
+          "question": "Cấu trúc nào kiểm soát chất đi vào và đi ra khỏi tế bào?",
+          "choices": [
+            "Màng tế bào",
+            "Ribosome",
+            "Không bào",
+            "Chỉ khung xương tế bào"
+          ],
+          "answer_index": 0,
+          "explanation": "Màng chọn lọc điều hòa sự trao đổi chất.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2612 @@
+{
+  "lang": "en",
+  "titles": 31,
+  "questions_per_title": 5,
+  "total_questions": 155,
+  "quizzes": [
+    {
+      "slug": "biology-2e",
+      "title": "Biology 2e",
+      "lang": "en",
+      "license_gate": "adapt-with-conditions",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "biology-2e-en-q1",
+          "field": "Evolution",
+          "question": "Evolution is change over generations in…",
+          "choices": [
+            "Inherited traits in a population",
+            "One individual's habits",
+            "Weather only",
+            "A single cell's size"
+          ],
+          "answer_index": 0,
+          "explanation": "Population-level inherited change is evolution.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-en-q2",
+          "field": "Evolution",
+          "question": "Natural selection acts directly on…",
+          "choices": [
+            "Phenotypes that affect survival and reproduction",
+            "Future needs",
+            "Genes with a plan",
+            "Random wishes"
+          ],
+          "answer_index": 0,
+          "explanation": "Selection favours traits linked to reproductive success.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-en-q3",
+          "field": "Evolution",
+          "question": "Shared structures in different species can indicate…",
+          "choices": [
+            "Common ancestry",
+            "Identical habitats always",
+            "No change over time",
+            "Spontaneous generation"
+          ],
+          "answer_index": 0,
+          "explanation": "Homology reflects descent with modification.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-en-q4",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-2e-en-q5",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "anatomy-and-physiology-2e",
+      "title": "Anatomy and Physiology 2e",
+      "lang": "en",
+      "license_gate": "adapt-with-conditions",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "anatomy-and-physiology-2e-en-q1",
+          "field": "Anatomy",
+          "question": "Which level is larger: tissue or organ?",
+          "choices": [
+            "Organ",
+            "Tissue",
+            "Cell",
+            "Molecule"
+          ],
+          "answer_index": 0,
+          "explanation": "Organs are built from multiple tissues.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-en-q2",
+          "field": "Anatomy",
+          "question": "The heart and blood vessels belong to which system?",
+          "choices": [
+            "Cardiovascular system",
+            "Digestive system",
+            "Skeletal system",
+            "Endocrine system only"
+          ],
+          "answer_index": 0,
+          "explanation": "They circulate blood.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-en-q3",
+          "field": "Anatomy",
+          "question": "Homeostasis means…",
+          "choices": [
+            "Maintaining a stable internal environment",
+            "Stopping all change",
+            "Growing without limit",
+            "Avoiding feedback"
+          ],
+          "answer_index": 0,
+          "explanation": "Feedback keeps internal conditions in range.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-en-q4",
+          "field": "Physiology",
+          "question": "Negative feedback usually…",
+          "choices": [
+            "Counteracts a change",
+            "Amplifies every change",
+            "Stops metabolism",
+            "Removes all hormones"
+          ],
+          "answer_index": 0,
+          "explanation": "It restores a set range.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "anatomy-and-physiology-2e-en-q5",
+          "field": "Physiology",
+          "question": "Gas exchange in human lungs occurs in the…",
+          "choices": [
+            "Alveoli",
+            "Bronchi only",
+            "Trachea",
+            "Diaphragm"
+          ],
+          "answer_index": 0,
+          "explanation": "Alveoli provide a large thin surface.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "fundamentals-of-cell-biology",
+      "title": "Fundamentals of Cell Biology",
+      "lang": "en",
+      "license_gate": "verify-then-adapt",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "fundamentals-of-cell-biology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-en-q4",
+          "field": "Genetics",
+          "question": "What molecule stores inherited instructions in most organisms?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "DNA sequences encode genetic information.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "fundamentals-of-cell-biology-en-q5",
+          "field": "Genetics",
+          "question": "A change in a DNA sequence is called a…",
+          "choices": [
+            "Mutation",
+            "Translation",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer_index": 0,
+          "explanation": "Mutations create genetic variation.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "concepts-of-biology",
+      "title": "Concepts of Biology",
+      "lang": "en",
+      "license_gate": "adapt-with-conditions",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "concepts-of-biology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-en-q4",
+          "field": "Ecology",
+          "question": "All the populations living in one area form a…",
+          "choices": [
+            "Community",
+            "Genome",
+            "Organ system",
+            "Species"
+          ],
+          "answer_index": 0,
+          "explanation": "A community is interacting populations in an area.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-en-q5",
+          "field": "Ecology",
+          "question": "Which organisms capture light energy in most ecosystems?",
+          "choices": [
+            "Producers",
+            "Decomposers only",
+            "Herbivores",
+            "Predators"
+          ],
+          "answer_index": 0,
+          "explanation": "Producers form the energy base.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "concepts-of-biology-1st-canadian-edition",
+      "title": "Concepts of Biology — 1st Canadian Edition",
+      "lang": "en",
+      "license_gate": "adapt-with-conditions",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-en-q1",
+          "field": "Ecology",
+          "question": "All the populations living in one area form a…",
+          "choices": [
+            "Community",
+            "Genome",
+            "Organ system",
+            "Species"
+          ],
+          "answer_index": 0,
+          "explanation": "A community is interacting populations in an area.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-en-q2",
+          "field": "Ecology",
+          "question": "Which organisms capture light energy in most ecosystems?",
+          "choices": [
+            "Producers",
+            "Decomposers only",
+            "Herbivores",
+            "Predators"
+          ],
+          "answer_index": 0,
+          "explanation": "Producers form the energy base.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-en-q3",
+          "field": "Ecology",
+          "question": "Energy flow through a food web is best described as…",
+          "choices": [
+            "One-way, with losses as heat",
+            "Perfectly recycled",
+            "Created by predators",
+            "Independent of producers"
+          ],
+          "answer_index": 0,
+          "explanation": "Energy enters, transfers, and dissipates.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-en-q4",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "concepts-of-biology-1st-canadian-edition-en-q5",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "ck-12-biology",
+      "title": "CK-12 Biology",
+      "lang": "en",
+      "license_gate": "adapt-with-conditions",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "ck-12-biology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-en-q4",
+          "field": "Genetics",
+          "question": "What molecule stores inherited instructions in most organisms?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "DNA sequences encode genetic information.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-biology-en-q5",
+          "field": "Genetics",
+          "question": "A change in a DNA sequence is called a…",
+          "choices": [
+            "Mutation",
+            "Translation",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer_index": 0,
+          "explanation": "Mutations create genetic variation.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "open-textbook-library-biology",
+      "title": "Open Textbook Library — Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "open-textbook-library-biology-en-q1",
+          "field": "Catalog",
+          "question": "Before reusing an open textbook, first check…",
+          "choices": [
+            "Its exact license and edition",
+            "Its cover colour",
+            "Download speed",
+            "File size only"
+          ],
+          "answer_index": 0,
+          "explanation": "Licenses vary by title and edition.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-en-q2",
+          "field": "Catalog",
+          "question": "A catalog record is most useful for…",
+          "choices": [
+            "Finding, comparing, and citing a title",
+            "Replacing reading",
+            "Guaranteeing license terms",
+            "Removing attribution"
+          ],
+          "answer_index": 0,
+          "explanation": "Verify terms at the source.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-en-q3",
+          "field": "Catalog",
+          "question": "Attribution should include…",
+          "choices": [
+            "Creator, title, source, and license",
+            "Only a hashtag",
+            "No link ever",
+            "A changed title"
+          ],
+          "answer_index": 0,
+          "explanation": "Complete credit respects the license.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-en-q4",
+          "field": "Ecology",
+          "question": "All the populations living in one area form a…",
+          "choices": [
+            "Community",
+            "Genome",
+            "Organ system",
+            "Species"
+          ],
+          "answer_index": 0,
+          "explanation": "A community is interacting populations in an area.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-textbook-library-biology-en-q5",
+          "field": "Ecology",
+          "question": "Which organisms capture light energy in most ecosystems?",
+          "choices": [
+            "Producers",
+            "Decomposers only",
+            "Herbivores",
+            "Predators"
+          ],
+          "answer_index": 0,
+          "explanation": "Producers form the energy base.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "open-library-biology",
+      "title": "Open Library — Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "open-library-biology-en-q1",
+          "field": "Catalog",
+          "question": "Before reusing an open textbook, first check…",
+          "choices": [
+            "Its exact license and edition",
+            "Its cover colour",
+            "Download speed",
+            "File size only"
+          ],
+          "answer_index": 0,
+          "explanation": "Licenses vary by title and edition.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-en-q2",
+          "field": "Catalog",
+          "question": "A catalog record is most useful for…",
+          "choices": [
+            "Finding, comparing, and citing a title",
+            "Replacing reading",
+            "Guaranteeing license terms",
+            "Removing attribution"
+          ],
+          "answer_index": 0,
+          "explanation": "Verify terms at the source.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-en-q3",
+          "field": "Catalog",
+          "question": "Attribution should include…",
+          "choices": [
+            "Creator, title, source, and license",
+            "Only a hashtag",
+            "No link ever",
+            "A changed title"
+          ],
+          "answer_index": 0,
+          "explanation": "Complete credit respects the license.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-en-q4",
+          "field": "History",
+          "question": "History of biology helps learners by showing…",
+          "choices": [
+            "How evidence changed ideas over time",
+            "That old ideas are always right",
+            "That experiments are unnecessary",
+            "Only names and dates"
+          ],
+          "answer_index": 0,
+          "explanation": "It teaches how science self-corrects.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "open-library-biology-en-q5",
+          "field": "History",
+          "question": "A primary source is…",
+          "choices": [
+            "A first-hand record from the time or researcher",
+            "A modern summary only",
+            "A rumour",
+            "An advertisement"
+          ],
+          "answer_index": 0,
+          "explanation": "Primary sources are closest to the event.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "u-of-alberta-biological-sciences-guide",
+      "title": "U. of Alberta Biological Sciences Guide",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "u-of-alberta-biological-sciences-guide-en-q1",
+          "field": "Research",
+          "question": "A good research question is…",
+          "choices": [
+            "Specific and testable",
+            "Unfalsifiable",
+            "Already answered by opinion",
+            "Too broad to measure"
+          ],
+          "answer_index": 0,
+          "explanation": "Testability guides design.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-en-q2",
+          "field": "Research",
+          "question": "Peer review mainly helps by…",
+          "choices": [
+            "Independent checking of methods and claims",
+            "Guaranteeing truth",
+            "Replacing data",
+            "Hiding limitations"
+          ],
+          "answer_index": 0,
+          "explanation": "Review improves quality control.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-en-q3",
+          "field": "Research",
+          "question": "Raw data should be kept because they allow…",
+          "choices": [
+            "Checking and reanalysis",
+            "Deleting methods",
+            "Avoiding replication",
+            "Changing results"
+          ],
+          "answer_index": 0,
+          "explanation": "Transparency supports verification.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-en-q4",
+          "field": "Catalog",
+          "question": "Before reusing an open textbook, first check…",
+          "choices": [
+            "Its exact license and edition",
+            "Its cover colour",
+            "Download speed",
+            "File size only"
+          ],
+          "answer_index": 0,
+          "explanation": "Licenses vary by title and edition.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "u-of-alberta-biological-sciences-guide-en-q5",
+          "field": "Catalog",
+          "question": "A catalog record is most useful for…",
+          "choices": [
+            "Finding, comparing, and citing a title",
+            "Replacing reading",
+            "Guaranteeing license terms",
+            "Removing attribution"
+          ],
+          "answer_index": 0,
+          "explanation": "Verify terms at the source.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "ibiology",
+      "title": "iBiology",
+      "lang": "en",
+      "license_gate": "link-only-no-derivative",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "ibiology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-en-q4",
+          "field": "Methods",
+          "question": "A controlled experiment changes…",
+          "choices": [
+            "One main variable while holding others as constant as possible",
+            "Everything at once",
+            "Nothing",
+            "Only the conclusion"
+          ],
+          "answer_index": 0,
+          "explanation": "Control isolates cause and effect.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ibiology-en-q5",
+          "field": "Methods",
+          "question": "Repeating an experiment mainly improves…",
+          "choices": [
+            "Confidence that results are reliable",
+            "The hypothesis wording",
+            "Sample colour",
+            "Publication speed"
+          ],
+          "answer_index": 0,
+          "explanation": "Replication tests robustness.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "introduction-to-systems-biology",
+      "title": "Introduction to Systems Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "introduction-to-systems-biology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-en-q4",
+          "field": "Methods",
+          "question": "A controlled experiment changes…",
+          "choices": [
+            "One main variable while holding others as constant as possible",
+            "Everything at once",
+            "Nothing",
+            "Only the conclusion"
+          ],
+          "answer_index": 0,
+          "explanation": "Control isolates cause and effect.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-systems-biology-en-q5",
+          "field": "Methods",
+          "question": "Repeating an experiment mainly improves…",
+          "choices": [
+            "Confidence that results are reliable",
+            "The hypothesis wording",
+            "Sample colour",
+            "Publication speed"
+          ],
+          "answer_index": 0,
+          "explanation": "Replication tests robustness.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "radiobiology-textbook",
+      "title": "Radiobiology Textbook",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "radiobiology-textbook-en-q1",
+          "field": "Health",
+          "question": "A risk factor is…",
+          "choices": [
+            "Something associated with higher disease probability",
+            "A guaranteed cause",
+            "A treatment",
+            "A symptom only"
+          ],
+          "answer_index": 0,
+          "explanation": "Risk is probabilistic, not destiny.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-en-q2",
+          "field": "Health",
+          "question": "Which practice most directly reduces many infectious-disease risks?",
+          "choices": [
+            "Vaccination and hand hygiene",
+            "Skipping sleep",
+            "Avoiding all exercise",
+            "Ignoring symptoms"
+          ],
+          "answer_index": 0,
+          "explanation": "Prevention lowers exposure and susceptibility.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-en-q3",
+          "field": "Health",
+          "question": "Screening is useful when it…",
+          "choices": [
+            "Detects disease early enough to improve outcomes",
+            "Replaces all diagnosis",
+            "Guarantees cure",
+            "Has no false positives"
+          ],
+          "answer_index": 0,
+          "explanation": "Benefit depends on accuracy and follow-up.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-en-q4",
+          "field": "Methods",
+          "question": "A controlled experiment changes…",
+          "choices": [
+            "One main variable while holding others as constant as possible",
+            "Everything at once",
+            "Nothing",
+            "Only the conclusion"
+          ],
+          "answer_index": 0,
+          "explanation": "Control isolates cause and effect.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "radiobiology-textbook-en-q5",
+          "field": "Methods",
+          "question": "Repeating an experiment mainly improves…",
+          "choices": [
+            "Confidence that results are reliable",
+            "The hypothesis wording",
+            "Sample colour",
+            "Publication speed"
+          ],
+          "answer_index": 0,
+          "explanation": "Replication tests robustness.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "behaviour-development-and-evolution",
+      "title": "Behaviour, Development and Evolution",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "behaviour-development-and-evolution-en-q1",
+          "field": "Evolution",
+          "question": "Evolution is change over generations in…",
+          "choices": [
+            "Inherited traits in a population",
+            "One individual's habits",
+            "Weather only",
+            "A single cell's size"
+          ],
+          "answer_index": 0,
+          "explanation": "Population-level inherited change is evolution.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-en-q2",
+          "field": "Evolution",
+          "question": "Natural selection acts directly on…",
+          "choices": [
+            "Phenotypes that affect survival and reproduction",
+            "Future needs",
+            "Genes with a plan",
+            "Random wishes"
+          ],
+          "answer_index": 0,
+          "explanation": "Selection favours traits linked to reproductive success.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-en-q3",
+          "field": "Evolution",
+          "question": "Shared structures in different species can indicate…",
+          "choices": [
+            "Common ancestry",
+            "Identical habitats always",
+            "No change over time",
+            "Spontaneous generation"
+          ],
+          "answer_index": 0,
+          "explanation": "Homology reflects descent with modification.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-en-q4",
+          "field": "Research",
+          "question": "A good research question is…",
+          "choices": [
+            "Specific and testable",
+            "Unfalsifiable",
+            "Already answered by opinion",
+            "Too broad to measure"
+          ],
+          "answer_index": 0,
+          "explanation": "Testability guides design.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "behaviour-development-and-evolution-en-q5",
+          "field": "Research",
+          "question": "Peer review mainly helps by…",
+          "choices": [
+            "Independent checking of methods and claims",
+            "Guaranteeing truth",
+            "Replacing data",
+            "Hiding limitations"
+          ],
+          "answer_index": 0,
+          "explanation": "Review improves quality control.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "biology-and-its-makers",
+      "title": "Biology and its Makers",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "biology-and-its-makers-en-q1",
+          "field": "History",
+          "question": "History of biology helps learners by showing…",
+          "choices": [
+            "How evidence changed ideas over time",
+            "That old ideas are always right",
+            "That experiments are unnecessary",
+            "Only names and dates"
+          ],
+          "answer_index": 0,
+          "explanation": "It teaches how science self-corrects.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-en-q2",
+          "field": "History",
+          "question": "A primary source is…",
+          "choices": [
+            "A first-hand record from the time or researcher",
+            "A modern summary only",
+            "A rumour",
+            "An advertisement"
+          ],
+          "answer_index": 0,
+          "explanation": "Primary sources are closest to the event.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-en-q3",
+          "field": "History",
+          "question": "When reading an old biology book, check…",
+          "choices": [
+            "Date, context, and what later evidence changed",
+            "Only the cover",
+            "Page count only",
+            "Author fame only"
+          ],
+          "answer_index": 0,
+          "explanation": "Context prevents outdated claims being taken as current.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-en-q4",
+          "field": "Evolution",
+          "question": "Evolution is change over generations in…",
+          "choices": [
+            "Inherited traits in a population",
+            "One individual's habits",
+            "Weather only",
+            "A single cell's size"
+          ],
+          "answer_index": 0,
+          "explanation": "Population-level inherited change is evolution.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-and-its-makers-en-q5",
+          "field": "Evolution",
+          "question": "Natural selection acts directly on…",
+          "choices": [
+            "Phenotypes that affect survival and reproduction",
+            "Future needs",
+            "Genes with a plan",
+            "Random wishes"
+          ],
+          "answer_index": 0,
+          "explanation": "Selection favours traits linked to reproductive success.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "boundless-biology",
+      "title": "Boundless Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "boundless-biology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-en-q4",
+          "field": "Genetics",
+          "question": "What molecule stores inherited instructions in most organisms?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "DNA sequences encode genetic information.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "boundless-biology-en-q5",
+          "field": "Genetics",
+          "question": "A change in a DNA sequence is called a…",
+          "choices": [
+            "Mutation",
+            "Translation",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer_index": 0,
+          "explanation": "Mutations create genetic variation.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "general-biology-wikibooks",
+      "title": "General Biology — Wikibooks",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "general-biology-wikibooks-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-en-q4",
+          "field": "Genetics",
+          "question": "What molecule stores inherited instructions in most organisms?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "DNA sequences encode genetic information.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "general-biology-wikibooks-en-q5",
+          "field": "Genetics",
+          "question": "A change in a DNA sequence is called a…",
+          "choices": [
+            "Mutation",
+            "Translation",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer_index": 0,
+          "explanation": "Mutations create genetic variation.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "biology-answering-the-big-questions-of-life",
+      "title": "Biology: Answering the Big Questions of Life",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "biology-answering-the-big-questions-of-life-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-en-q4",
+          "field": "Ecology",
+          "question": "All the populations living in one area form a…",
+          "choices": [
+            "Community",
+            "Genome",
+            "Organ system",
+            "Species"
+          ],
+          "answer_index": 0,
+          "explanation": "A community is interacting populations in an area.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-answering-the-big-questions-of-life-en-q5",
+          "field": "Ecology",
+          "question": "Which organisms capture light energy in most ecosystems?",
+          "choices": [
+            "Producers",
+            "Decomposers only",
+            "Herbivores",
+            "Predators"
+          ],
+          "answer_index": 0,
+          "explanation": "Producers form the energy base.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "sensory-systems",
+      "title": "Sensory Systems",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "sensory-systems-en-q1",
+          "field": "Anatomy",
+          "question": "Which level is larger: tissue or organ?",
+          "choices": [
+            "Organ",
+            "Tissue",
+            "Cell",
+            "Molecule"
+          ],
+          "answer_index": 0,
+          "explanation": "Organs are built from multiple tissues.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-en-q2",
+          "field": "Anatomy",
+          "question": "The heart and blood vessels belong to which system?",
+          "choices": [
+            "Cardiovascular system",
+            "Digestive system",
+            "Skeletal system",
+            "Endocrine system only"
+          ],
+          "answer_index": 0,
+          "explanation": "They circulate blood.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-en-q3",
+          "field": "Anatomy",
+          "question": "Homeostasis means…",
+          "choices": [
+            "Maintaining a stable internal environment",
+            "Stopping all change",
+            "Growing without limit",
+            "Avoiding feedback"
+          ],
+          "answer_index": 0,
+          "explanation": "Feedback keeps internal conditions in range.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-en-q4",
+          "field": "Physiology",
+          "question": "Negative feedback usually…",
+          "choices": [
+            "Counteracts a change",
+            "Amplifies every change",
+            "Stops metabolism",
+            "Removes all hormones"
+          ],
+          "answer_index": 0,
+          "explanation": "It restores a set range.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "sensory-systems-en-q5",
+          "field": "Physiology",
+          "question": "Gas exchange in human lungs occurs in the…",
+          "choices": [
+            "Alveoli",
+            "Bronchi only",
+            "Trachea",
+            "Diaphragm"
+          ],
+          "answer_index": 0,
+          "explanation": "Alveoli provide a large thin surface.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "mathematical-biology",
+      "title": "Mathematical Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "mathematical-biology-en-q1",
+          "field": "Methods",
+          "question": "A controlled experiment changes…",
+          "choices": [
+            "One main variable while holding others as constant as possible",
+            "Everything at once",
+            "Nothing",
+            "Only the conclusion"
+          ],
+          "answer_index": 0,
+          "explanation": "Control isolates cause and effect.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-en-q2",
+          "field": "Methods",
+          "question": "Repeating an experiment mainly improves…",
+          "choices": [
+            "Confidence that results are reliable",
+            "The hypothesis wording",
+            "Sample colour",
+            "Publication speed"
+          ],
+          "answer_index": 0,
+          "explanation": "Replication tests robustness.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-en-q3",
+          "field": "Methods",
+          "question": "A correlation alone does not prove…",
+          "choices": [
+            "Causation",
+            "Association",
+            "Measurement",
+            "Observation"
+          ],
+          "answer_index": 0,
+          "explanation": "Confounders may explain association.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-en-q4",
+          "field": "Research",
+          "question": "A good research question is…",
+          "choices": [
+            "Specific and testable",
+            "Unfalsifiable",
+            "Already answered by opinion",
+            "Too broad to measure"
+          ],
+          "answer_index": 0,
+          "explanation": "Testability guides design.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "mathematical-biology-en-q5",
+          "field": "Research",
+          "question": "Peer review mainly helps by…",
+          "choices": [
+            "Independent checking of methods and claims",
+            "Guaranteeing truth",
+            "Replacing data",
+            "Hiding limitations"
+          ],
+          "answer_index": 0,
+          "explanation": "Review improves quality control.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "tissue-engineering",
+      "title": "Tissue Engineering",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "tissue-engineering-en-q1",
+          "field": "Health",
+          "question": "A risk factor is…",
+          "choices": [
+            "Something associated with higher disease probability",
+            "A guaranteed cause",
+            "A treatment",
+            "A symptom only"
+          ],
+          "answer_index": 0,
+          "explanation": "Risk is probabilistic, not destiny.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-en-q2",
+          "field": "Health",
+          "question": "Which practice most directly reduces many infectious-disease risks?",
+          "choices": [
+            "Vaccination and hand hygiene",
+            "Skipping sleep",
+            "Avoiding all exercise",
+            "Ignoring symptoms"
+          ],
+          "answer_index": 0,
+          "explanation": "Prevention lowers exposure and susceptibility.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-en-q3",
+          "field": "Health",
+          "question": "Screening is useful when it…",
+          "choices": [
+            "Detects disease early enough to improve outcomes",
+            "Replaces all diagnosis",
+            "Guarantees cure",
+            "Has no false positives"
+          ],
+          "answer_index": 0,
+          "explanation": "Benefit depends on accuracy and follow-up.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-en-q4",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "tissue-engineering-en-q5",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "rediscovering-biology",
+      "title": "Rediscovering Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "rediscovering-biology-en-q1",
+          "field": "Research",
+          "question": "A good research question is…",
+          "choices": [
+            "Specific and testable",
+            "Unfalsifiable",
+            "Already answered by opinion",
+            "Too broad to measure"
+          ],
+          "answer_index": 0,
+          "explanation": "Testability guides design.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-en-q2",
+          "field": "Research",
+          "question": "Peer review mainly helps by…",
+          "choices": [
+            "Independent checking of methods and claims",
+            "Guaranteeing truth",
+            "Replacing data",
+            "Hiding limitations"
+          ],
+          "answer_index": 0,
+          "explanation": "Review improves quality control.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-en-q3",
+          "field": "Research",
+          "question": "Raw data should be kept because they allow…",
+          "choices": [
+            "Checking and reanalysis",
+            "Deleting methods",
+            "Avoiding replication",
+            "Changing results"
+          ],
+          "answer_index": 0,
+          "explanation": "Transparency supports verification.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-en-q4",
+          "field": "Methods",
+          "question": "A controlled experiment changes…",
+          "choices": [
+            "One main variable while holding others as constant as possible",
+            "Everything at once",
+            "Nothing",
+            "Only the conclusion"
+          ],
+          "answer_index": 0,
+          "explanation": "Control isolates cause and effect.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "rediscovering-biology-en-q5",
+          "field": "Methods",
+          "question": "Repeating an experiment mainly improves…",
+          "choices": [
+            "Confidence that results are reliable",
+            "The hypothesis wording",
+            "Sample colour",
+            "Publication speed"
+          ],
+          "answer_index": 0,
+          "explanation": "Replication tests robustness.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "practical-biology",
+      "title": "Practical Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "practical-biology-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-en-q4",
+          "field": "Ecology",
+          "question": "All the populations living in one area form a…",
+          "choices": [
+            "Community",
+            "Genome",
+            "Organ system",
+            "Species"
+          ],
+          "answer_index": 0,
+          "explanation": "A community is interacting populations in an area.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "practical-biology-en-q5",
+          "field": "Ecology",
+          "question": "Which organisms capture light energy in most ecosystems?",
+          "choices": [
+            "Producers",
+            "Decomposers only",
+            "Herbivores",
+            "Predators"
+          ],
+          "answer_index": 0,
+          "explanation": "Producers form the energy base.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "biology-for-beginners",
+      "title": "Biology for Beginners",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "biology-for-beginners-en-q1",
+          "field": "Evolution",
+          "question": "Evolution is change over generations in…",
+          "choices": [
+            "Inherited traits in a population",
+            "One individual's habits",
+            "Weather only",
+            "A single cell's size"
+          ],
+          "answer_index": 0,
+          "explanation": "Population-level inherited change is evolution.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-en-q2",
+          "field": "Evolution",
+          "question": "Natural selection acts directly on…",
+          "choices": [
+            "Phenotypes that affect survival and reproduction",
+            "Future needs",
+            "Genes with a plan",
+            "Random wishes"
+          ],
+          "answer_index": 0,
+          "explanation": "Selection favours traits linked to reproductive success.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-en-q3",
+          "field": "Evolution",
+          "question": "Shared structures in different species can indicate…",
+          "choices": [
+            "Common ancestry",
+            "Identical habitats always",
+            "No change over time",
+            "Spontaneous generation"
+          ],
+          "answer_index": 0,
+          "explanation": "Homology reflects descent with modification.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-en-q4",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "biology-for-beginners-en-q5",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "proteomics",
+      "title": "Proteomics",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "proteomics-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-en-q4",
+          "field": "Methods",
+          "question": "A controlled experiment changes…",
+          "choices": [
+            "One main variable while holding others as constant as possible",
+            "Everything at once",
+            "Nothing",
+            "Only the conclusion"
+          ],
+          "answer_index": 0,
+          "explanation": "Control isolates cause and effect.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "proteomics-en-q5",
+          "field": "Methods",
+          "question": "Repeating an experiment mainly improves…",
+          "choices": [
+            "Confidence that results are reliable",
+            "The hypothesis wording",
+            "Sample colour",
+            "Publication speed"
+          ],
+          "answer_index": 0,
+          "explanation": "Replication tests robustness.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "ck-12-life-science",
+      "title": "CK-12 Life Science",
+      "lang": "en",
+      "license_gate": "adapt-with-conditions",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "ck-12-life-science-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-en-q4",
+          "field": "Genetics",
+          "question": "What molecule stores inherited instructions in most organisms?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "DNA sequences encode genetic information.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "ck-12-life-science-en-q5",
+          "field": "Genetics",
+          "question": "A change in a DNA sequence is called a…",
+          "choices": [
+            "Mutation",
+            "Translation",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer_index": 0,
+          "explanation": "Mutations create genetic variation.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "introduction-to-cancer-biology",
+      "title": "Introduction to Cancer Biology",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "introduction-to-cancer-biology-en-q1",
+          "field": "Health",
+          "question": "A risk factor is…",
+          "choices": [
+            "Something associated with higher disease probability",
+            "A guaranteed cause",
+            "A treatment",
+            "A symptom only"
+          ],
+          "answer_index": 0,
+          "explanation": "Risk is probabilistic, not destiny.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-en-q2",
+          "field": "Health",
+          "question": "Which practice most directly reduces many infectious-disease risks?",
+          "choices": [
+            "Vaccination and hand hygiene",
+            "Skipping sleep",
+            "Avoiding all exercise",
+            "Ignoring symptoms"
+          ],
+          "answer_index": 0,
+          "explanation": "Prevention lowers exposure and susceptibility.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-en-q3",
+          "field": "Health",
+          "question": "Screening is useful when it…",
+          "choices": [
+            "Detects disease early enough to improve outcomes",
+            "Replaces all diagnosis",
+            "Guarantees cure",
+            "Has no false positives"
+          ],
+          "answer_index": 0,
+          "explanation": "Benefit depends on accuracy and follow-up.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-en-q4",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "introduction-to-cancer-biology-en-q5",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "kimball-s-biology-pages",
+      "title": "Kimball's Biology Pages",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "kimball-s-biology-pages-en-q1",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-en-q2",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-en-q3",
+          "field": "Cell",
+          "question": "Where does most ATP production occur in eukaryotic cells?",
+          "choices": [
+            "Mitochondria",
+            "Nucleus",
+            "Golgi apparatus",
+            "Lysosome"
+          ],
+          "answer_index": 0,
+          "explanation": "Mitochondria carry out aerobic respiration.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-en-q4",
+          "field": "Genetics",
+          "question": "What molecule stores inherited instructions in most organisms?",
+          "choices": [
+            "DNA",
+            "ATP",
+            "Glucose",
+            "Collagen"
+          ],
+          "answer_index": 0,
+          "explanation": "DNA sequences encode genetic information.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "kimball-s-biology-pages-en-q5",
+          "field": "Genetics",
+          "question": "A change in a DNA sequence is called a…",
+          "choices": [
+            "Mutation",
+            "Translation",
+            "Diffusion",
+            "Fermentation"
+          ],
+          "answer_index": 0,
+          "explanation": "Mutations create genetic variation.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "guide-to-life-science-careers",
+      "title": "Guide to Life Science Careers",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "guide-to-life-science-careers-en-q1",
+          "field": "Research",
+          "question": "A good research question is…",
+          "choices": [
+            "Specific and testable",
+            "Unfalsifiable",
+            "Already answered by opinion",
+            "Too broad to measure"
+          ],
+          "answer_index": 0,
+          "explanation": "Testability guides design.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-en-q2",
+          "field": "Research",
+          "question": "Peer review mainly helps by…",
+          "choices": [
+            "Independent checking of methods and claims",
+            "Guaranteeing truth",
+            "Replacing data",
+            "Hiding limitations"
+          ],
+          "answer_index": 0,
+          "explanation": "Review improves quality control.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-en-q3",
+          "field": "Research",
+          "question": "Raw data should be kept because they allow…",
+          "choices": [
+            "Checking and reanalysis",
+            "Deleting methods",
+            "Avoiding replication",
+            "Changing results"
+          ],
+          "answer_index": 0,
+          "explanation": "Transparency supports verification.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-en-q4",
+          "field": "Catalog",
+          "question": "Before reusing an open textbook, first check…",
+          "choices": [
+            "Its exact license and edition",
+            "Its cover colour",
+            "Download speed",
+            "File size only"
+          ],
+          "answer_index": 0,
+          "explanation": "Licenses vary by title and edition.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "guide-to-life-science-careers-en-q5",
+          "field": "Catalog",
+          "question": "A catalog record is most useful for…",
+          "choices": [
+            "Finding, comparing, and citing a title",
+            "Replacing reading",
+            "Guaranteeing license terms",
+            "Removing attribution"
+          ],
+          "answer_index": 0,
+          "explanation": "Verify terms at the source.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "an-introduction-to-biological-aging-theory",
+      "title": "An Introduction to Biological Aging Theory",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "an-introduction-to-biological-aging-theory-en-q1",
+          "field": "Health",
+          "question": "A risk factor is…",
+          "choices": [
+            "Something associated with higher disease probability",
+            "A guaranteed cause",
+            "A treatment",
+            "A symptom only"
+          ],
+          "answer_index": 0,
+          "explanation": "Risk is probabilistic, not destiny.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-en-q2",
+          "field": "Health",
+          "question": "Which practice most directly reduces many infectious-disease risks?",
+          "choices": [
+            "Vaccination and hand hygiene",
+            "Skipping sleep",
+            "Avoiding all exercise",
+            "Ignoring symptoms"
+          ],
+          "answer_index": 0,
+          "explanation": "Prevention lowers exposure and susceptibility.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-en-q3",
+          "field": "Health",
+          "question": "Screening is useful when it…",
+          "choices": [
+            "Detects disease early enough to improve outcomes",
+            "Replaces all diagnosis",
+            "Guarantees cure",
+            "Has no false positives"
+          ],
+          "answer_index": 0,
+          "explanation": "Benefit depends on accuracy and follow-up.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-en-q4",
+          "field": "Evolution",
+          "question": "Evolution is change over generations in…",
+          "choices": [
+            "Inherited traits in a population",
+            "One individual's habits",
+            "Weather only",
+            "A single cell's size"
+          ],
+          "answer_index": 0,
+          "explanation": "Population-level inherited change is evolution.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "an-introduction-to-biological-aging-theory-en-q5",
+          "field": "Evolution",
+          "question": "Natural selection acts directly on…",
+          "choices": [
+            "Phenotypes that affect survival and reproduction",
+            "Future needs",
+            "Genes with a plan",
+            "Random wishes"
+          ],
+          "answer_index": 0,
+          "explanation": "Selection favours traits linked to reproductive success.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "bone-wars",
+      "title": "Bone Wars",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "bone-wars-en-q1",
+          "field": "History",
+          "question": "History of biology helps learners by showing…",
+          "choices": [
+            "How evidence changed ideas over time",
+            "That old ideas are always right",
+            "That experiments are unnecessary",
+            "Only names and dates"
+          ],
+          "answer_index": 0,
+          "explanation": "It teaches how science self-corrects.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-en-q2",
+          "field": "History",
+          "question": "A primary source is…",
+          "choices": [
+            "A first-hand record from the time or researcher",
+            "A modern summary only",
+            "A rumour",
+            "An advertisement"
+          ],
+          "answer_index": 0,
+          "explanation": "Primary sources are closest to the event.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-en-q3",
+          "field": "History",
+          "question": "When reading an old biology book, check…",
+          "choices": [
+            "Date, context, and what later evidence changed",
+            "Only the cover",
+            "Page count only",
+            "Author fame only"
+          ],
+          "answer_index": 0,
+          "explanation": "Context prevents outdated claims being taken as current.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-en-q4",
+          "field": "Evolution",
+          "question": "Evolution is change over generations in…",
+          "choices": [
+            "Inherited traits in a population",
+            "One individual's habits",
+            "Weather only",
+            "A single cell's size"
+          ],
+          "answer_index": 0,
+          "explanation": "Population-level inherited change is evolution.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "bone-wars-en-q5",
+          "field": "Evolution",
+          "question": "Natural selection acts directly on…",
+          "choices": [
+            "Phenotypes that affect survival and reproduction",
+            "Future needs",
+            "Genes with a plan",
+            "Random wishes"
+          ],
+          "answer_index": 0,
+          "explanation": "Selection favours traits linked to reproductive success.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    },
+    {
+      "slug": "freebookcentre-biology-books-online",
+      "title": "FreeBookCentre — Biology Books Online",
+      "lang": "en",
+      "license_gate": "original-only-link",
+      "note": "Original questions on general facts; no textbook questions copied.",
+      "questions": [
+        {
+          "id": "freebookcentre-biology-books-online-en-q1",
+          "field": "Catalog",
+          "question": "Before reusing an open textbook, first check…",
+          "choices": [
+            "Its exact license and edition",
+            "Its cover colour",
+            "Download speed",
+            "File size only"
+          ],
+          "answer_index": 0,
+          "explanation": "Licenses vary by title and edition.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-en-q2",
+          "field": "Catalog",
+          "question": "A catalog record is most useful for…",
+          "choices": [
+            "Finding, comparing, and citing a title",
+            "Replacing reading",
+            "Guaranteeing license terms",
+            "Removing attribution"
+          ],
+          "answer_index": 0,
+          "explanation": "Verify terms at the source.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-en-q3",
+          "field": "Catalog",
+          "question": "Attribution should include…",
+          "choices": [
+            "Creator, title, source, and license",
+            "Only a hashtag",
+            "No link ever",
+            "A changed title"
+          ],
+          "answer_index": 0,
+          "explanation": "Complete credit respects the license.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-en-q4",
+          "field": "Cell",
+          "question": "What is the smallest unit that can carry out the basic activities of life?",
+          "choices": [
+            "The cell",
+            "The atom",
+            "The organ",
+            "The tissue"
+          ],
+          "answer_index": 0,
+          "explanation": "Cells are the basic structural and functional units of life.",
+          "shuffle_choices": true,
+          "original": true
+        },
+        {
+          "id": "freebookcentre-biology-books-online-en-q5",
+          "field": "Cell",
+          "question": "Which structure controls what enters and leaves a cell?",
+          "choices": [
+            "The cell membrane",
+            "The ribosome",
+            "The vacuole",
+            "The cytoskeleton only"
+          ],
+          "answer_index": 0,
+          "explanation": "The selectively permeable membrane regulates exchange.",
+          "shuffle_choices": true,
+          "original": true
+        }
+      ]
+    }
+  ]
+}
