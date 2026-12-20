@@ -5,13 +5,13 @@
      segments (copyright + ~28h storage). JS clock sync: drift correct
      >0.25s, seek/play/pause/rate mirrored. -->
 <div class="nfx">
- <div class="vid"><video id="nfxv" controls playsinline crossorigin="anonymous"
-   preload="metadata" poster="https://archive.org/download/CanadaAPeoplesHistory/CanadaAPeoplesHistory.thumbs/01WhenTheWorldBegan15000BcTo1800Ad_000724.jpg">
+ <div class="vid"><video id="nfxv" controls playsinline
+   preload="none" poster="/assets/canada-vi/ep01-poster.jpg">
   <source src="https://archive.org/download/CanadaAPeoplesHistory/01WhenTheWorldBegan15000BcTo1800Ad.mp4" type="video/mp4">
   <track id="trk-en" kind="subtitles" srclang="en" label="English" src="/assets/canada-vi/ep01-en.vtt">
   <track id="trk-vi" kind="subtitles" srclang="vi" label="Tiếng Việt" src="/assets/canada-vi/ep01-vi.vtt">
  </video></div>
- <audio id="nfxa" preload="auto" crossorigin="anonymous" src="https://archive.org/download/canada-peoples-history-vi/ep01-pilot-vi.mp3"></audio>
+ <audio id="nfxa" preload="metadata" src="https://archive.org/download/canada-peoples-history-vi/ep01-pilot-vi.mp3"></audio>
  <div class="nfx-bar">
   <label>🎧 Audio <select id="nfx-audio">
    <option value="en">English (original)</option>
@@ -45,6 +45,7 @@ v.addEventListener('seeking',function(){sync(true);});
 v.addEventListener('ratechange',function(){a.playbackRate=v.playbackRate;});
 v.addEventListener('timeupdate',function(){sync(false);
  if(mode==='vi')note.textContent='sync Δ '+Math.abs(a.currentTime-v.currentTime).toFixed(2)+'s';});
+if(selA.value==='vi'){mode='vi';v.muted=true;} subs();
 })();
 </script>
 <p class="credit">Pilot assets: <a href="https://archive.org/details/canada-peoples-history-vi" target="_blank" rel="noopener">archive.org/details/canada-peoples-history-vi</a> · <a href="https://archive.org/details/CanadaAPeoplesHistory" target="_blank" rel="noopener">original series item</a></p></main></body></html>
