@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Không tìm thấy trang — BioWorld</title>
+<script>
+// Smart legacy-language redirect: old relative toggles produced URLs like
+// /concepts/vi/ or /books/<slug>/vi/ — move the stray 'vi' segment to the
+// front (/vi/concepts/, /vi/books/<slug>/). Mirror: strip a stray 'en'
+// segment (/vi/books/<slug>/en/ -> /books/<slug>/, /en/... -> /...).
+(function () {
+  var p = location.pathname;
+  var seg = p.split('/').filter(Boolean);
+  var target = null;
+  var vi = seg.indexOf('vi');
+  var en = seg.indexOf('en');
+  if (vi > 0) {
+    seg.splice(vi, 1);
+    target = '/vi/' + seg.join('/') + (seg.length ? '/' : '');
+  } else if (en === 0) {
+    seg.splice(0, 1);
+    target = '/' + seg.join('/') + (seg.length ? '/' : '');
+  } else if (en > 0) {
+    seg.splice(en, 1);
+    if (seg[0] === 'vi') seg.splice(0, 1);
+    target = '/' + seg.join('/') + (seg.length ? '/' : '');
+  }
+  if (target && target !== p) {
+    location.replace(target + location.search + location.hash);
+  }
+})();
+</script>
+<style>
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#06130d;color:#e8f5ec;
+display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;padding:24px;box-sizing:border-box}
+main{max-width:520px;text-align:center}
+h1{font-size:64px;margin:0 0 8px}
+p{color:#b9d8c2;line-height:1.6}
+a{color:#7fe3a8}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.links a{border:1px solid #2c5c3e;border-radius:999px;padding:10px 18px;text-decoration:none}
+</style>
+</head><body><main>
+<h1>404</h1>
+<p>This page could not be found.<br>Không tìm thấy trang này.</p>
+<div class="links">
+<a href="/">🌍 English home</a>
+<a href="/vi/">🇻🇳 Trang chủ Tiếng Việt</a>
+<a href="/vi/browse/">🔎 Tìm kiếm / Search</a>
+<a href="/vi/concepts/">💡 Khái niệm / Concepts</a>
+</div>
+</main></body></html>
