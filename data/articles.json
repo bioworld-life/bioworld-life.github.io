@@ -500,6 +500,21 @@
      "desc_vi": "Lập danh mục sự sống trên Trái Đất và đáp robot lên Sao Hỏa."
     }
    ]
+  },
+  {
+   "id": "ai-revolution",
+   "icon": "🤖",
+   "en": "AI Revolution",
+   "vi": "Cách Mạng Trí Tuệ Nhân Tạo",
+   "subcategories": [
+    {
+     "desc_en": "From Turing to today, and sourced scenarios for the next 5 and 10 years.",
+     "desc_vi": "Từ Turing đến hôm nay, và các kịch bản có nguồn cho 5 và 10 năm tới.",
+     "en": "History and Forecast",
+     "id": "history-and-forecast",
+     "vi": "Lịch Sử và Dự Báo"
+    }
+   ]
   }
  ],
  "thresholds": [
@@ -16936,6 +16951,55 @@
    "updated": "2026-12-19",
    "path_order": 519,
    "trending": true
+  },
+  {
+   "id": "ai-revolution-history-forecast",
+   "type": "article",
+   "icon": "🤖",
+   "color": "#0e7490",
+   "category": "ai-revolution",
+   "category_label": {
+    "en": "AI Revolution",
+    "vi": "Cách Mạng Trí Tuệ Nhân Tạo"
+   },
+   "subcategory": "history-and-forecast",
+   "subcategory_label": {
+    "en": "History and Forecast",
+    "vi": "Lịch Sử và Dự Báo"
+   },
+   "threshold": "ai-revolution",
+   "threshold_label": {
+    "en": "The AI Revolution",
+    "vi": "Cách Mạng Trí Tuệ Nhân Tạo"
+   },
+   "fields": [
+    "AI",
+    "History",
+    "Future",
+    "Economics",
+    "Energy",
+    "concept-artificial-intelligence",
+    "concept-robots",
+    "concept-collective-learning",
+    "threshold-ai-revolution"
+   ],
+   "en": {
+    "title": "The AI Revolution: From Turing to Today — and the Next 5 and 10 Years",
+    "author": "Bio World Encyclopedia",
+    "summary": "A sourced history of artificial intelligence from 1950 to now, then attributed forecasts and scenarios for about 2031 and 2036: jobs, economy, science, education, energy, safety, Viet Nam and Canada. Forecasts are labelled as forecasts, never as fact."
+   },
+   "vi": {
+    "title": "Cách Mạng Trí Tuệ Nhân Tạo: Từ Turing Đến Hôm Nay — và 5, 10 Năm Tới",
+    "author": "Bách Khoa Bio World",
+    "summary": "Lịch sử trí tuệ nhân tạo từ 1950 đến nay có nguồn dẫn, rồi các dự báo và kịch bản có ghi rõ tác giả cho khoảng 2031 và 2036: việc làm, kinh tế, khoa học, giáo dục, năng lượng, an toàn, Việt Nam và Canada. Dự báo luôn được gọi là dự báo, không bao giờ là sự thật chắc chắn."
+   },
+   "url": {
+    "en": "/articles/ai-revolution-history-forecast/",
+    "vi": "/vi/articles/ai-revolution-history-forecast/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 520,
+   "trending": false
   }
  ]
 }

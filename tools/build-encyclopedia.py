@@ -12,7 +12,8 @@ CATS=[
 ('history-society','🏛️','History & Society','Lịch Sử & Xã Hội'),('science-tech','🔬','Science & Tech','Khoa Học & Công Nghệ'),
 ('geography-travel','🌍','Geography & Travel','Địa Lý & Du Hành'),('arts-culture','🎨','Arts & Culture','Nghệ Thuật & Văn Hóa'),
 ('procon','⚖️','ProCon','Tranh Luận Hai Chiều'),('money','💰','Money','Kinh Tế & Tiền Bạc'),
-('games-quizzes','🎮','Games & Quizzes','Trò Chơi & Trắc Nghiệm'),('videos','🎥','Videos','Video')]
+('games-quizzes','🎮','Games & Quizzes','Trò Chơi & Trắc Nghiệm'),('videos','🎥','Videos','Video'),
+('ai-revolution','🤖','AI Revolution','Cách Mạng Trí Tuệ Nhân Tạo')]
 CATM={c[0]:c for c in CATS}
 def cat_of(b):
  s=b['slug'];f=set(b['fields'])
@@ -184,7 +185,7 @@ def searchbox(lang):
  return f'''<form class="searchbox" id="ency-form" role="search"><input id="ency-search" autocomplete="off" placeholder="{"Tìm khái niệm, sách, tác giả, ngưỡng…" if lang=="vi" else "Search concepts, books, authors, thresholds…"}" aria-label="Search"><button type="submit">🔎</button><div class="suggest" id="suggest" hidden></div></form>'''
 def home_block(lang):
  root='/vi/' if lang=='vi' else '/'
- cats=''.join(f'<a class="cat" href="{root}category/{c[0]}/"><span class="ic2">{c[1]}</span><b>{e(c[3] if lang=="vi" else c[2])}</b><span>{sum(1 for a in articles if a["category"]==c[0])} {"bài" if lang=="vi" else "articles"}</span></a>' for c in CATS)
+ cats=''.join(f'<a class="cat" href="{root}category/{c[0]}/"><span class="ic2">{c[1]}</span><b>{e(c[3] if lang=="vi" else c[2])}</b><span>{sum(1 for a in articles if a["category"]==c[0])} {"bài" if lang=="vi" else ("article" if sum(1 for a in articles if a["category"]==c[0])==1 else "articles")}</span></a>' for c in CATS)
  return f'''<section id="encyclopedia"><p class="eyebrow">{"Bách khoa sống · Lịch Sử Vĩ Đại" if lang=="vi" else "Living encyclopedia · Big History"}</p><h2 style="font-size:clamp(32px,5vw,54px);margin:6px 0">{"Khám phá mọi thứ, từ Vũ Trụ đến tương lai" if lang=="vi" else "Explore everything, from the Universe to the future"}</h2>{searchbox(lang)}
  <div class="feature"><a class="feature-main" id="daily-article" href="{root}browse/"><span class="eyebrow">{"Bài của ngày" if lang=="vi" else "Article of the day"}</span><h2>Bio World</h2></a><div class="rail" id="trending"></div></div>
  <h2>{"Duyệt theo chủ đề" if lang=="vi" else "Browse by category"}</h2><div class="catgrid">{cats}</div>
