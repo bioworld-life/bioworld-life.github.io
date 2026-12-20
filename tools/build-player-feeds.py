@@ -8,7 +8,7 @@ Run hourly by cron; player app also fetches live JSON at runtime.
 """
 import json, os, re, html
 from datetime import datetime, timezone
-from email.utils import format_datetime
+from email.utils import format_datetime, parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import sys as _sys;_sys.path.insert(0,os.path.join(ROOT,'tools'));import cjk_guard;cjk_guard.check(ROOT)
 BASE = "https:" + "//bioworld-life.github.io"
@@ -56,20 +56,34 @@ def tracks():
                   "bytes":info.get("bytes",0),"duration":info.get("duration",0),
                   "page":BASE+a["url"][lang]})
     return out
-def rss(title,desc,link,items,lang="en"):
-    now=format_datetime(datetime.now(timezone.utc))
-    body=[]
+def rss(title,desc,link,items,lang="en",feed_name=None):
+    # Stable dates (Dec 20 fix): preserve each existing item's pubDate by guid,
+    # so hourly rebuilds do not re-publish every item as new or churn commits.
+    # Only genuinely new guids get the current time.
+    now_dt=datetime.now(timezone.utc); now=format_datetime(now_dt)
+    old={}
+    if feed_name:
+        fp=os.path.join(ROOT,"feeds",feed_name)
+        if os.path.exists(fp):
+            old=dict(re.findall(r"<guid[^>]*>([^<]+)</guid><description>.*?</description><pubDate>([^<]+)</pubDate>",
+                                open(fp,encoding="utf-8").read()))
+    body=[]; dates=[]
     for it in items:
+        pub=old.get(it["guid"],now); dates.append(pub)
         enc=""
         if it.get("enclosure"):
             e=it["enclosure"]; enc=f'<enclosure url="{esc(e["url"])}" length="{e["bytes"]}" type="audio/mpeg"/>'
         body.append(f"<item><title>{esc(it['title'])}</title><link>{esc(it['link'])}</link>"
           f"<guid isPermaLink=\"false\">{esc(it['guid'])}</guid><description>{esc(it['desc'])}</description>"
-          f"<pubDate>{now}</pubDate>{enc}</item>")
+          f"<pubDate>{pub}</pubDate>{enc}</item>")
+    try:
+        last=max(dates,key=lambda d:parsedate_to_datetime(d)) if dates else now
+    except Exception:
+        last=now
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" '
       'xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>'
       f"<title>{esc(title)}</title><link>{esc(link)}</link><description>{esc(desc)}</description>"
-      f"<language>{'vi' if lang=='vi' else 'en'}</language><lastBuildDate>{now}</lastBuildDate>"
+      f"<language>{'vi' if lang=='vi' else 'en'}</language><lastBuildDate>{last}</lastBuildDate>"
       + "".join(body) + "</channel></rss>\n")
 def main():
     art=load("data/articles.json")["articles"]; tr=tracks()
@@ -83,19 +97,30 @@ def main():
         {"id":"timeline","en":"⏳ Timeline","vi":"⏳ Dòng Thời Gian","url":"/timeline/","url_vi":"/vi/timeline/"},
         {"id":"videos","en":"🎬 Videos","vi":"🎬 Video","url":"/category/videos/","url_vi":"/vi/category/videos/"},
         {"id":"educators","en":"🎓 Educators","vi":"🎓 Giáo Dục","url":"/educators/","url_vi":"/vi/educators/"}]}
-    with open(os.path.join(ROOT,"data/player.json"),"w",encoding="utf-8") as f:
-        json.dump(data,f,ensure_ascii=False,indent=1)
+    pj=os.path.join(ROOT,"data/player.json")
+    if os.path.exists(pj):
+        try:
+            prev=json.load(open(pj,encoding="utf-8"))
+            if {k:v for k,v in prev.items() if k!="generated"}=={k:v for k,v in data.items() if k!="generated"}:
+                data["generated"]=prev.get("generated",data["generated"])
+        except Exception:
+            pass
+    new_text=json.dumps(data,ensure_ascii=False,indent=1)
+    if not os.path.exists(pj) or open(pj,encoding="utf-8").read()!=new_text:
+        open(pj,"w",encoding="utf-8").write(new_text)
     os.makedirs(os.path.join(ROOT,"feeds"),exist_ok=True)
     def write(name,content):
         assert not BANNED.search(content.replace("no audiophile, music, CD or karaoke","").replace("không audiophile, nhạc, CD hay karaoke","")), name
-        open(os.path.join(ROOT,"feeds",name),"w",encoding="utf-8").write(content)
+        fp=os.path.join(ROOT,"feeds",name)
+        if not os.path.exists(fp) or open(fp,encoding="utf-8").read()!=content:
+            open(fp,"w",encoding="utf-8").write(content)
     for lang in ("en","vi"):
         items=[{"title":t["title"],"link":t["page"],"guid":"bw-"+t["id"],"desc":t["desc"],
                 "enclosure":{"url":t["url"],"bytes":t["bytes"]}} for t in tr if t["lang"]==lang]
         write(f"audio-{lang}.xml",rss(
           "Bio World Audio Lessons" if lang=="en" else "Bio World — Bài Học Âm Thanh",
           "Big History chapter audio lessons. BioWorld content only." if lang=="en" else "Bài học âm thanh Lịch Sử Vĩ Đại. Chỉ nội dung BioWorld.",
-          f"{BASE}/{'vi/' if lang=='vi' else ''}player/",items,lang))
+          f"{BASE}/{'vi/' if lang=='vi' else ''}player/",items,lang,f"audio-{lang}.xml"))
         for typ,name_en,name_vi in (("book","Books","Sách"),("concept","Key Concepts","Khái Niệm Then Chốt"),(None,"Articles","Bài Viết")):
             sel=[a for a in art if typ is None or a["type"]==typ]
             reg={}
@@ -111,9 +136,9 @@ def main():
             fn=f"{'articles' if typ is None else typ+'s'}-{lang}.xml"
             write(fn,rss(f"Bio World — {name_en}" if lang=="en" else f"Bio World — {name_vi}",
               "BioWorld/Big History encyclopedia updates only." if lang=="en" else "Cập nhật bách khoa BioWorld/Lịch Sử Vĩ Đại.",
-              BASE+("/vi/" if lang=="vi" else "/"),items,lang))
+              BASE+("/vi/" if lang=="vi" else "/"),items,lang,fn))
     items=[{"title":t["title"],"link":t["page"],"guid":"bw-"+t["id"],"desc":t["desc"],
             "enclosure":{"url":t["url"],"bytes":t["bytes"]}} for t in tr]
-    write("audio-all.xml",rss("Bio World Audio — EN + VI","All Big History audio lessons, English and Vietnamese.",BASE+"/player/",items))
+    write("audio-all.xml",rss("Bio World Audio — EN + VI","All Big History audio lessons, English and Vietnamese.",BASE+"/player/",items,"en","audio-all.xml"))
     print(f"tracks={len(tr)} articles={len(art)} feeds=9")
 if __name__=="__main__": main()
