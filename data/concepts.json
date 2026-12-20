@@ -1,0 +1,4266 @@
+{
+ "concepts": [
+  {
+   "slug": "cell",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "cell",
+   "en": {
+    "title": "Cell",
+    "definition": "Cell is a key concept linking cell to the Big History story.",
+    "explanation": "In Bio World, cell is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Tế Bào",
+    "definition": "Tế Bào là khái niệm then chốt nối cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tế bào được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration",
+    "evolution"
+   ]
+  },
+  {
+   "slug": "dna",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Genetics",
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "DNA",
+    "definition": "DNA is a key concept linking genetics, cell to the Big History story.",
+    "explanation": "In Bio World, dna is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "DNA",
+    "definition": "DNA là khái niệm then chốt nối genetics, cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, dna được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration",
+    "evolution"
+   ]
+  },
+  {
+   "slug": "gene",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Genetics"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Gene",
+    "definition": "Gene is a key concept linking genetics to the Big History story.",
+    "explanation": "In Bio World, gene is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Gen",
+    "definition": "Gen là khái niệm then chốt nối genetics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, gen được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "ck-12-biology",
+    "ibiology",
+    "boundless-biology",
+    "general-biology-wikibooks",
+    "rediscovering-biology",
+    "proteomics"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "protein",
+    "photosynthesis",
+    "respiration",
+    "evolution"
+   ]
+  },
+  {
+   "slug": "protein",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Cell",
+    "Genetics"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Protein",
+    "definition": "Protein is a key concept linking cell, genetics to the Big History story.",
+    "explanation": "In Bio World, protein is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Protein",
+    "definition": "Protein là khái niệm then chốt nối cell, genetics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, protein được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "photosynthesis",
+    "respiration",
+    "evolution"
+   ]
+  },
+  {
+   "slug": "photosynthesis",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Cell",
+    "Ecology"
+   ],
+   "threshold": "life",
+   "diagram": "photosynthesis-respiration",
+   "en": {
+    "title": "Photosynthesis",
+    "definition": "Photosynthesis is a key concept linking cell, ecology to the Big History story.",
+    "explanation": "In Bio World, photosynthesis is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Quang Hợp",
+    "definition": "Quang Hợp là khái niệm then chốt nối cell, ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, quang hợp được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "respiration",
+    "evolution"
+   ]
+  },
+  {
+   "slug": "respiration",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "photosynthesis-respiration",
+   "en": {
+    "title": "Cellular Respiration",
+    "definition": "Cellular Respiration is a key concept linking cell to the Big History story.",
+    "explanation": "In Bio World, cellular respiration is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Hô Hấp Tế Bào",
+    "definition": "Hô Hấp Tế Bào là khái niệm then chốt nối cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, hô hấp tế bào được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "evolution"
+   ]
+  },
+  {
+   "slug": "evolution",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Evolution"
+   ],
+   "threshold": "life",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Evolution",
+    "definition": "Evolution is a key concept linking evolution to the Big History story.",
+    "explanation": "In Bio World, evolution is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Tiến Hóa",
+    "definition": "Tiến Hóa là khái niệm then chốt nối evolution với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tiến hóa được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "open-textbook-library-biology",
+    "behaviour-development-and-evolution",
+    "biology-and-its-makers",
+    "boundless-biology",
+    "general-biology-wikibooks"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "natural-selection",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Evolution"
+   ],
+   "threshold": "life",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Natural Selection",
+    "definition": "Natural Selection is a key concept linking evolution to the Big History story.",
+    "explanation": "In Bio World, natural selection is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Chọn Lọc Tự Nhiên",
+    "definition": "Chọn Lọc Tự Nhiên là khái niệm then chốt nối evolution với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, chọn lọc tự nhiên được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "open-textbook-library-biology",
+    "behaviour-development-and-evolution",
+    "biology-and-its-makers",
+    "boundless-biology",
+    "general-biology-wikibooks"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "species",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Evolution",
+    "Ecology"
+   ],
+   "threshold": "life",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Species",
+    "definition": "Species is a key concept linking evolution, ecology to the Big History story.",
+    "explanation": "In Bio World, species is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Loài",
+    "definition": "Loài là khái niệm then chốt nối evolution, ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, loài được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "behaviour-development-and-evolution"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "ecosystem",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology"
+   ],
+   "threshold": "life",
+   "diagram": "food-web",
+   "en": {
+    "title": "Ecosystem",
+    "definition": "Ecosystem is a key concept linking ecology to the Big History story.",
+    "explanation": "In Bio World, ecosystem is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Hệ Sinh Thái",
+    "definition": "Hệ Sinh Thái là khái niệm then chốt nối ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, hệ sinh thái được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "food-web",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology"
+   ],
+   "threshold": "life",
+   "diagram": "food-web",
+   "en": {
+    "title": "Food Web",
+    "definition": "Food Web is a key concept linking ecology to the Big History story.",
+    "explanation": "In Bio World, food web is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Lưới Thức Ăn",
+    "definition": "Lưới Thức Ăn là khái niệm then chốt nối ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, lưới thức ăn được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "energy-pyramid",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology"
+   ],
+   "threshold": "life",
+   "diagram": "energy-pyramid",
+   "en": {
+    "title": "Energy Pyramid",
+    "definition": "Energy Pyramid is a key concept linking ecology to the Big History story.",
+    "explanation": "In Bio World, energy pyramid is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Tháp Năng Lượng",
+    "definition": "Tháp Năng Lượng là khái niệm then chốt nối ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tháp năng lượng được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "feedback-loop",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology",
+    "Methods"
+   ],
+   "threshold": "life",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Feedback Loop",
+    "definition": "Feedback Loop is a key concept linking ecology, methods to the Big History story.",
+    "explanation": "In Bio World, feedback loop is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Vòng Phản Hồi",
+    "definition": "Vòng Phản Hồi là khái niệm then chốt nối ecology, methods với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, vòng phản hồi được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "genetics",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Genetics"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Genetics",
+    "definition": "Genetics is a key concept linking genetics to the Big History story.",
+    "explanation": "In Bio World, genetics is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Di Truyền Học",
+    "definition": "Di Truyền Học là khái niệm then chốt nối genetics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, di truyền học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "ck-12-biology",
+    "ibiology",
+    "boundless-biology",
+    "general-biology-wikibooks",
+    "rediscovering-biology",
+    "proteomics"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "mutation",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Genetics",
+    "Evolution"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Mutation",
+    "definition": "Mutation is a key concept linking genetics, evolution to the Big History story.",
+    "explanation": "In Bio World, mutation is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Đột Biến",
+    "definition": "Đột Biến là khái niệm then chốt nối genetics, evolution với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, đột biến được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "behaviour-development-and-evolution"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "mitosis",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "cell-division",
+   "en": {
+    "title": "Mitosis",
+    "definition": "Mitosis is a key concept linking cell to the Big History story.",
+    "explanation": "In Bio World, mitosis is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Nguyên Phân",
+    "definition": "Nguyên Phân là khái niệm then chốt nối cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, nguyên phân được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "meiosis",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Cell",
+    "Genetics"
+   ],
+   "threshold": "life",
+   "diagram": "cell-division",
+   "en": {
+    "title": "Meiosis",
+    "definition": "Meiosis is a key concept linking cell, genetics to the Big History story.",
+    "explanation": "In Bio World, meiosis is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Giảm Phân",
+    "definition": "Giảm Phân là khái niệm then chốt nối cell, genetics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, giảm phân được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "anatomy",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Anatomy"
+   ],
+   "threshold": "life",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Anatomy",
+    "definition": "Anatomy is a key concept linking anatomy to the Big History story.",
+    "explanation": "In Bio World, anatomy is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Giải Phẫu Học",
+    "definition": "Giải Phẫu Học là khái niệm then chốt nối anatomy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, giải phẫu học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "ck-12-biology",
+    "sensory-systems",
+    "ck-12-life-science",
+    "kimball-s-biology-pages"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "physiology",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physiology"
+   ],
+   "threshold": "life",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Physiology",
+    "definition": "Physiology is a key concept linking physiology to the Big History story.",
+    "explanation": "In Bio World, physiology is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Sinh Lý Học",
+    "definition": "Sinh Lý Học là khái niệm then chốt nối physiology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, sinh lý học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "sensory-systems"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "homeostasis",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physiology",
+    "Health"
+   ],
+   "threshold": "life",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Homeostasis",
+    "definition": "Homeostasis is a key concept linking physiology, health to the Big History story.",
+    "explanation": "In Bio World, homeostasis is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Cân Bằng Nội Môi",
+    "definition": "Cân Bằng Nội Môi là khái niệm then chốt nối physiology, health với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, cân bằng nội môi được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "concepts-of-biology",
+    "radiobiology-textbook",
+    "sensory-systems",
+    "tissue-engineering",
+    "introduction-to-cancer-biology",
+    "an-introduction-to-biological-aging-theory"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "immune-system",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Health",
+    "Anatomy"
+   ],
+   "threshold": "life",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Immune System",
+    "definition": "Immune System is a key concept linking health, anatomy to the Big History story.",
+    "explanation": "In Bio World, immune system is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Hệ Miễn Dịch",
+    "definition": "Hệ Miễn Dịch là khái niệm then chốt nối health, anatomy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, hệ miễn dịch được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "concepts-of-biology",
+    "ck-12-biology",
+    "radiobiology-textbook",
+    "sensory-systems",
+    "tissue-engineering",
+    "ck-12-life-science",
+    "introduction-to-cancer-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "cancer",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Health",
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "cell-division",
+   "en": {
+    "title": "Cancer",
+    "definition": "Cancer is a key concept linking health, cell to the Big History story.",
+    "explanation": "In Bio World, cancer is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Ung Thư",
+    "definition": "Ung Thư là khái niệm then chốt nối health, cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, ung thư được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "anatomy-and-physiology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "aging",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Health",
+    "Evolution"
+   ],
+   "threshold": "life",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Aging",
+    "definition": "Aging is a key concept linking health, evolution to the Big History story.",
+    "explanation": "In Bio World, aging is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Lão Hóa",
+    "definition": "Lão Hóa là khái niệm then chốt nối health, evolution với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, lão hóa được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "anatomy-and-physiology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "open-textbook-library-biology",
+    "radiobiology-textbook",
+    "behaviour-development-and-evolution",
+    "biology-and-its-makers"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "brain",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Neuroscience",
+    "Anatomy"
+   ],
+   "threshold": "humans",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Brain",
+    "definition": "Brain is a key concept linking neuroscience, anatomy to the Big History story.",
+    "explanation": "In Bio World, brain is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Bộ Não",
+    "definition": "Bộ Não là khái niệm then chốt nối neuroscience, anatomy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, bộ não được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "ck-12-biology",
+    "sensory-systems",
+    "ck-12-life-science",
+    "kimball-s-biology-pages",
+    "cognitive-neuroscience-very-short-introduction",
+    "braintrust",
+    "essential-neuroscience"
+   ],
+   "related": [
+    "anatomy",
+    "immune-system",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "habit"
+   ]
+  },
+  {
+   "slug": "neuron",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Neuroscience"
+   ],
+   "threshold": "humans",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Neuron",
+    "definition": "Neuron is a key concept linking neuroscience to the Big History story.",
+    "explanation": "In Bio World, neuron is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Cognitive Neuroscience: A Very Short Introduction."
+   },
+   "vi": {
+    "title": "Tế Bào Thần Kinh",
+    "definition": "Tế Bào Thần Kinh là khái niệm then chốt nối neuroscience với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tế bào thần kinh được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Khoa Học Thần Kinh Nhận Thức: Dẫn Nhập Ngắn."
+   },
+   "books": [
+    "cognitive-neuroscience-very-short-introduction",
+    "braintrust",
+    "essential-neuroscience"
+   ],
+   "related": [
+    "brain",
+    "consciousness",
+    "psychology",
+    "habit",
+    "collective-learning",
+    "philosophy"
+   ]
+  },
+  {
+   "slug": "consciousness",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Neuroscience",
+    "Philosophy"
+   ],
+   "threshold": "humans",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Consciousness",
+    "definition": "Consciousness is a key concept linking neuroscience, philosophy to the Big History story.",
+    "explanation": "In Bio World, consciousness is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Cognitive Neuroscience: A Very Short Introduction."
+   },
+   "vi": {
+    "title": "Ý Thức",
+    "definition": "Ý Thức là khái niệm then chốt nối neuroscience, philosophy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, ý thức được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Khoa Học Thần Kinh Nhận Thức: Dẫn Nhập Ngắn."
+   },
+   "books": [
+    "cognitive-neuroscience-very-short-introduction",
+    "braintrust",
+    "essential-neuroscience",
+    "tao-of-physics",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "psychology",
+    "habit",
+    "collective-learning",
+    "universe"
+   ]
+  },
+  {
+   "slug": "psychology",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Psychology"
+   ],
+   "threshold": "humans",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Psychology",
+    "definition": "Psychology is a key concept linking psychology to the Big History story.",
+    "explanation": "In Bio World, psychology is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Atomic Habits."
+   },
+   "vi": {
+    "title": "Tâm Lý Học",
+    "definition": "Tâm Lý Học là khái niệm then chốt nối psychology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tâm lý học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ."
+   },
+   "books": [
+    "atomic-habits",
+    "cognitive-neuroscience-very-short-introduction",
+    "understanding-psychology"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "habit",
+    "collective-learning",
+    "philosophy"
+   ]
+  },
+  {
+   "slug": "habit",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Habits",
+    "Psychology"
+   ],
+   "threshold": "humans",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Habit",
+    "definition": "Habit is a key concept linking habits, psychology to the Big History story.",
+    "explanation": "In Bio World, habit is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Atomic Habits."
+   },
+   "vi": {
+    "title": "Thói Quen",
+    "definition": "Thói Quen là khái niệm then chốt nối habits, psychology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, thói quen được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ."
+   },
+   "books": [
+    "atomic-habits",
+    "cognitive-neuroscience-very-short-introduction",
+    "understanding-psychology"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "collective-learning",
+    "philosophy"
+   ]
+  },
+  {
+   "slug": "collective-learning",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History",
+    "Society"
+   ],
+   "threshold": "humans",
+   "diagram": "research-workflow",
+   "en": {
+    "title": "Collective Learning",
+    "definition": "Collective Learning is a key concept linking history, society to the Big History story.",
+    "explanation": "In Bio World, collective learning is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Học Tập Thể",
+    "definition": "Học Tập Thể là khái niệm then chốt nối history, society với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, học tập thể được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "21-lessons-21st-century",
+    "why-nations-fail"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "habit",
+    "agriculture"
+   ]
+  },
+  {
+   "slug": "agriculture",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History",
+    "Ecology"
+   ],
+   "threshold": "agriculture",
+   "diagram": "energy-pyramid",
+   "en": {
+    "title": "Agriculture",
+    "definition": "Agriculture is a key concept linking history, ecology to the Big History story.",
+    "explanation": "In Bio World, agriculture is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Nông Nghiệp",
+    "definition": "Nông Nghiệp là khái niệm then chốt nối history, ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, nông nghiệp được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "biology-and-its-makers"
+   ],
+   "related": [
+    "photosynthesis",
+    "species",
+    "ecosystem",
+    "food-web",
+    "energy-pyramid",
+    "feedback-loop"
+   ]
+  },
+  {
+   "slug": "civilization",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History",
+    "Society"
+   ],
+   "threshold": "agriculture",
+   "diagram": "food-web",
+   "en": {
+    "title": "Civilization",
+    "definition": "Civilization is a key concept linking history, society to the Big History story.",
+    "explanation": "In Bio World, civilization is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Văn Minh",
+    "definition": "Văn Minh là khái niệm then chốt nối history, society với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, văn minh được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "21-lessons-21st-century",
+    "why-nations-fail"
+   ],
+   "related": [
+    "collective-learning",
+    "agriculture",
+    "institutions",
+    "money",
+    "empire",
+    "big-bang"
+   ]
+  },
+  {
+   "slug": "institutions",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Economics",
+    "History"
+   ],
+   "threshold": "agriculture",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Institutions",
+    "definition": "Institutions is a key concept linking economics, history to the Big History story.",
+    "explanation": "In Bio World, institutions is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Thể Chế",
+    "definition": "Thể Chế là khái niệm then chốt nối economics, history với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, thể chế được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "why-nations-fail",
+    "rise-of-the-robots"
+   ],
+   "related": [
+    "collective-learning",
+    "agriculture",
+    "civilization",
+    "money",
+    "empire",
+    "automation"
+   ]
+  },
+  {
+   "slug": "money",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Economics",
+    "History"
+   ],
+   "threshold": "agriculture",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Money",
+    "definition": "Money is a key concept linking economics, history to the Big History story.",
+    "explanation": "In Bio World, money is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Tiền Bạc",
+    "definition": "Tiền Bạc là khái niệm then chốt nối economics, history với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tiền bạc được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "why-nations-fail",
+    "rise-of-the-robots"
+   ],
+   "related": [
+    "collective-learning",
+    "agriculture",
+    "civilization",
+    "institutions",
+    "empire",
+    "automation"
+   ]
+  },
+  {
+   "slug": "empire",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History"
+   ],
+   "threshold": "agriculture",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Empire",
+    "definition": "Empire is a key concept linking history to the Big History story.",
+    "explanation": "In Bio World, empire is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Đế Chế",
+    "definition": "Đế Chế là khái niệm then chốt nối history với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, đế chế được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "why-nations-fail",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "collective-learning",
+    "agriculture",
+    "civilization",
+    "institutions",
+    "money",
+    "big-bang"
+   ]
+  },
+  {
+   "slug": "science",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Research",
+    "Methods"
+   ],
+   "threshold": "modern",
+   "diagram": "scientific-method",
+   "en": {
+    "title": "Science",
+    "definition": "Science is a key concept linking research, methods to the Big History story.",
+    "explanation": "In Bio World, science is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Modern Revolution threshold, and what it changes today.",
+    "example": "See it in action in Fundamentals of Cell Biology."
+   },
+   "vi": {
+    "title": "Khoa Học",
+    "definition": "Khoa Học là khái niệm then chốt nối research, methods với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, khoa học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Cách Mạng Hiện Đại, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Nền Tảng Sinh Học Tế Bào."
+   },
+   "books": [
+    "fundamentals-of-cell-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "ibiology",
+    "introduction-to-systems-biology",
+    "radiobiology-textbook",
+    "behaviour-development-and-evolution",
+    "sensory-systems",
+    "mathematical-biology"
+   ],
+   "related": [
+    "feedback-loop",
+    "scientific-method",
+    "technology",
+    "systems-biology",
+    "proteomics",
+    "radiobiology"
+   ]
+  },
+  {
+   "slug": "scientific-method",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Methods",
+    "Research"
+   ],
+   "threshold": "modern",
+   "diagram": "scientific-method",
+   "en": {
+    "title": "Scientific Method",
+    "definition": "Scientific Method is a key concept linking methods, research to the Big History story.",
+    "explanation": "In Bio World, scientific method is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Modern Revolution threshold, and what it changes today.",
+    "example": "See it in action in Fundamentals of Cell Biology."
+   },
+   "vi": {
+    "title": "Phương Pháp Khoa Học",
+    "definition": "Phương Pháp Khoa Học là khái niệm then chốt nối methods, research với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, phương pháp khoa học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Cách Mạng Hiện Đại, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Nền Tảng Sinh Học Tế Bào."
+   },
+   "books": [
+    "fundamentals-of-cell-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "ibiology",
+    "introduction-to-systems-biology",
+    "radiobiology-textbook",
+    "behaviour-development-and-evolution",
+    "sensory-systems",
+    "mathematical-biology"
+   ],
+   "related": [
+    "feedback-loop",
+    "science",
+    "technology",
+    "systems-biology",
+    "proteomics",
+    "radiobiology"
+   ]
+  },
+  {
+   "slug": "technology",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Technology",
+    "AI"
+   ],
+   "threshold": "modern",
+   "diagram": "research-workflow",
+   "en": {
+    "title": "Technology",
+    "definition": "Technology is a key concept linking technology, ai to the Big History story.",
+    "explanation": "In Bio World, technology is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Modern Revolution threshold, and what it changes today.",
+    "example": "See it in action in Rise of the Robots."
+   },
+   "vi": {
+    "title": "Công Nghệ",
+    "definition": "Công Nghệ là khái niệm then chốt nối technology, ai với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, công nghệ được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Cách Mạng Hiện Đại, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sự Trỗi Dậy Của Robot."
+   },
+   "books": [
+    "rise-of-the-robots",
+    "architects-of-intelligence"
+   ],
+   "related": [
+    "science",
+    "scientific-method",
+    "artificial-intelligence",
+    "automation",
+    "information",
+    "inequality"
+   ]
+  },
+  {
+   "slug": "artificial-intelligence",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "AI",
+    "Technology"
+   ],
+   "threshold": "future",
+   "diagram": "research-workflow",
+   "en": {
+    "title": "Artificial Intelligence",
+    "definition": "Artificial Intelligence is a key concept linking ai, technology to the Big History story.",
+    "explanation": "In Bio World, artificial intelligence is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Future threshold, and what it changes today.",
+    "example": "See it in action in Rise of the Robots."
+   },
+   "vi": {
+    "title": "Trí Tuệ Nhân Tạo",
+    "definition": "Trí Tuệ Nhân Tạo là khái niệm then chốt nối ai, technology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, trí tuệ nhân tạo được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Tương Lai, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sự Trỗi Dậy Của Robot."
+   },
+   "books": [
+    "rise-of-the-robots",
+    "architects-of-intelligence"
+   ],
+   "related": [
+    "technology",
+    "automation",
+    "future",
+    "meaning",
+    "information",
+    "robots"
+   ]
+  },
+  {
+   "slug": "automation",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Technology",
+    "Economics"
+   ],
+   "threshold": "future",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Automation",
+    "definition": "Automation is a key concept linking technology, economics to the Big History story.",
+    "explanation": "In Bio World, automation is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Future threshold, and what it changes today.",
+    "example": "See it in action in Why Nations Fail."
+   },
+   "vi": {
+    "title": "Tự Động Hóa",
+    "definition": "Tự Động Hóa là khái niệm then chốt nối technology, economics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tự động hóa được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Tương Lai, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Vì Sao Các Quốc Gia Thất Bại."
+   },
+   "books": [
+    "why-nations-fail",
+    "rise-of-the-robots"
+   ],
+   "related": [
+    "institutions",
+    "money",
+    "technology",
+    "artificial-intelligence",
+    "future",
+    "meaning"
+   ]
+  },
+  {
+   "slug": "future",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Future"
+   ],
+   "threshold": "future",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "The Future",
+    "definition": "The Future is a key concept linking future to the Big History story.",
+    "explanation": "In Bio World, the future is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Future threshold, and what it changes today.",
+    "example": "See it in action in Homo Deus: A Brief History of Tomorrow."
+   },
+   "vi": {
+    "title": "Tương Lai",
+    "definition": "Tương Lai là khái niệm then chốt nối future với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, tương lai được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Tương Lai, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Homo Deus: Lược Sử Tương Lai."
+   },
+   "books": [
+    "homo-deus",
+    "21-lessons-21st-century",
+    "architects-of-intelligence"
+   ],
+   "related": [
+    "artificial-intelligence",
+    "automation",
+    "meaning",
+    "robots",
+    "careers"
+   ]
+  },
+  {
+   "slug": "universe",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physics",
+    "Philosophy"
+   ],
+   "threshold": "universe",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Universe",
+    "definition": "Universe is a key concept linking physics, philosophy to the Big History story.",
+    "explanation": "In Bio World, universe is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Universe threshold, and what it changes today.",
+    "example": "See it in action in The Tao of Physics."
+   },
+   "vi": {
+    "title": "Vũ Trụ",
+    "definition": "Vũ Trụ là khái niệm then chốt nối physics, philosophy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, vũ trụ được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Vũ Trụ, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Đạo Của Vật Lý."
+   },
+   "books": [
+    "tao-of-physics",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "consciousness",
+    "big-bang",
+    "stars",
+    "elements",
+    "philosophy",
+    "ethics"
+   ]
+  },
+  {
+   "slug": "big-bang",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physics",
+    "History"
+   ],
+   "threshold": "universe",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Big Bang",
+    "definition": "Big Bang is a key concept linking physics, history to the Big History story.",
+    "explanation": "In Bio World, big bang is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Universe threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Vụ Nổ Lớn",
+    "definition": "Vụ Nổ Lớn là khái niệm then chốt nối physics, history với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, vụ nổ lớn được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Vũ Trụ, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "why-nations-fail",
+    "tao-of-physics"
+   ],
+   "related": [
+    "collective-learning",
+    "agriculture",
+    "civilization",
+    "institutions",
+    "money",
+    "empire"
+   ]
+  },
+  {
+   "slug": "stars",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physics"
+   ],
+   "threshold": "stars",
+   "diagram": "energy-pyramid",
+   "en": {
+    "title": "Stars",
+    "definition": "Stars is a key concept linking physics to the Big History story.",
+    "explanation": "In Bio World, stars is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Stars & Elements threshold, and what it changes today.",
+    "example": "See it in action in The Tao of Physics."
+   },
+   "vi": {
+    "title": "Các Ngôi Sao",
+    "definition": "Các Ngôi Sao là khái niệm then chốt nối physics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, các ngôi sao được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sao & Nguyên Tố, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Đạo Của Vật Lý."
+   },
+   "books": [
+    "tao-of-physics"
+   ],
+   "related": [
+    "universe",
+    "big-bang",
+    "elements",
+    "energy",
+    "tao"
+   ]
+  },
+  {
+   "slug": "elements",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physics",
+    "Cell"
+   ],
+   "threshold": "stars",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Chemical Elements",
+    "definition": "Chemical Elements is a key concept linking physics, cell to the Big History story.",
+    "explanation": "In Bio World, chemical elements is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Stars & Elements threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Nguyên Tố Hóa Học",
+    "definition": "Nguyên Tố Hóa Học là khái niệm then chốt nối physics, cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, nguyên tố hóa học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sao & Nguyên Tố, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "protein",
+    "photosynthesis",
+    "respiration",
+    "mitosis"
+   ]
+  },
+  {
+   "slug": "earth",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology",
+    "Geography"
+   ],
+   "threshold": "earth",
+   "diagram": "food-web",
+   "en": {
+    "title": "Earth",
+    "definition": "Earth is a key concept linking ecology, geography to the Big History story.",
+    "explanation": "In Bio World, earth is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Earth & Solar System threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Trái Đất",
+    "definition": "Trái Đất là khái niệm then chốt nối ecology, geography với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, trái đất được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Trái Đất & Hệ Mặt Trời, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "photosynthesis",
+    "species",
+    "ecosystem",
+    "food-web",
+    "energy-pyramid",
+    "feedback-loop"
+   ]
+  },
+  {
+   "slug": "climate",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology",
+    "Geography"
+   ],
+   "threshold": "earth",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Climate",
+    "definition": "Climate is a key concept linking ecology, geography to the Big History story.",
+    "explanation": "In Bio World, climate is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Earth & Solar System threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Khí Hậu",
+    "definition": "Khí Hậu là khái niệm then chốt nối ecology, geography với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, khí hậu được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Trái Đất & Hệ Mặt Trời, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "photosynthesis",
+    "species",
+    "ecosystem",
+    "food-web",
+    "energy-pyramid",
+    "feedback-loop"
+   ]
+  },
+  {
+   "slug": "geography",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Geography"
+   ],
+   "threshold": "earth",
+   "diagram": "food-web",
+   "en": {
+    "title": "Geography",
+    "definition": "Geography is a key concept linking geography to the Big History story.",
+    "explanation": "In Bio World, geography is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Earth & Solar System threshold, and what it changes today.",
+    "example": "See it in action in Introduction to Human Geography."
+   },
+   "vi": {
+    "title": "Địa Lý",
+    "definition": "Địa Lý là khái niệm then chốt nối geography với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, địa lý được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Trái Đất & Hệ Mặt Trời, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Nhập Môn Địa Lý Nhân Văn."
+   },
+   "books": [
+    "introduction-human-geography"
+   ],
+   "related": [
+    "earth",
+    "climate"
+   ]
+  },
+  {
+   "slug": "philosophy",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Philosophy"
+   ],
+   "threshold": "humans",
+   "diagram": "scientific-method",
+   "en": {
+    "title": "Philosophy",
+    "definition": "Philosophy is a key concept linking philosophy to the Big History story.",
+    "explanation": "In Bio World, philosophy is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in The Tao of Physics."
+   },
+   "vi": {
+    "title": "Triết Học",
+    "definition": "Triết Học là khái niệm then chốt nối philosophy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, triết học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Đạo Của Vật Lý."
+   },
+   "books": [
+    "tao-of-physics",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "habit",
+    "collective-learning"
+   ]
+  },
+  {
+   "slug": "ethics",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ethics",
+    "Philosophy"
+   ],
+   "threshold": "humans",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Ethics",
+    "definition": "Ethics is a key concept linking ethics, philosophy to the Big History story.",
+    "explanation": "In Bio World, ethics is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Braintrust."
+   },
+   "vi": {
+    "title": "Đạo Đức Học",
+    "definition": "Đạo Đức Học là khái niệm then chốt nối ethics, philosophy với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, đạo đức học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Braintrust: Não Bộ Và Đạo Đức."
+   },
+   "books": [
+    "braintrust",
+    "tao-of-physics",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "habit",
+    "collective-learning"
+   ]
+  },
+  {
+   "slug": "meaning",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Philosophy",
+    "Future"
+   ],
+   "threshold": "future",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Meaning",
+    "definition": "Meaning is a key concept linking philosophy, future to the Big History story.",
+    "explanation": "In Bio World, meaning is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Future threshold, and what it changes today.",
+    "example": "See it in action in Homo Deus: A Brief History of Tomorrow."
+   },
+   "vi": {
+    "title": "Ý Nghĩa",
+    "definition": "Ý Nghĩa là khái niệm then chốt nối philosophy, future với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, ý nghĩa được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Tương Lai, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Homo Deus: Lược Sử Tương Lai."
+   },
+   "books": [
+    "homo-deus",
+    "21-lessons-21st-century",
+    "architects-of-intelligence",
+    "tao-of-physics",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "consciousness",
+    "artificial-intelligence",
+    "automation",
+    "future",
+    "universe",
+    "philosophy"
+   ]
+  },
+  {
+   "slug": "systems-biology",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Methods",
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Systems Biology",
+    "definition": "Systems Biology is a key concept linking methods, cell to the Big History story.",
+    "explanation": "In Bio World, systems biology is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Sinh Học Hệ Thống",
+    "definition": "Sinh Học Hệ Thống là khái niệm then chốt nối methods, cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, sinh học hệ thống được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "proteomics",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Methods",
+    "Genetics"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Proteomics",
+    "definition": "Proteomics is a key concept linking methods, genetics to the Big History story.",
+    "explanation": "In Bio World, proteomics is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Hệ Protein Học",
+    "definition": "Hệ Protein Học là khái niệm then chốt nối methods, genetics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, hệ protein học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "ck-12-biology",
+    "ibiology",
+    "introduction-to-systems-biology",
+    "radiobiology-textbook",
+    "boundless-biology",
+    "general-biology-wikibooks"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "tissue-engineering",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Health",
+    "Cell"
+   ],
+   "threshold": "life",
+   "diagram": "cell-division",
+   "en": {
+    "title": "Tissue Engineering",
+    "definition": "Tissue Engineering is a key concept linking health, cell to the Big History story.",
+    "explanation": "In Bio World, tissue engineering is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Kỹ Thuật Mô",
+    "definition": "Kỹ Thuật Mô là khái niệm then chốt nối health, cell với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, kỹ thuật mô được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "anatomy-and-physiology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "ibiology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "radiobiology",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Health",
+    "Methods"
+   ],
+   "threshold": "life",
+   "diagram": "cell",
+   "en": {
+    "title": "Radiobiology",
+    "definition": "Radiobiology is a key concept linking health, methods to the Big History story.",
+    "explanation": "In Bio World, radiobiology is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Sinh Học Phóng Xạ",
+    "definition": "Sinh Học Phóng Xạ là khái niệm then chốt nối health, methods với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, sinh học phóng xạ được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "fundamentals-of-cell-biology",
+    "concepts-of-biology",
+    "ibiology",
+    "introduction-to-systems-biology",
+    "radiobiology-textbook",
+    "sensory-systems",
+    "mathematical-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "sensory-systems",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Anatomy",
+    "Physiology"
+   ],
+   "threshold": "life",
+   "diagram": "human-systems",
+   "en": {
+    "title": "Sensory Systems",
+    "definition": "Sensory Systems is a key concept linking anatomy, physiology to the Big History story.",
+    "explanation": "In Bio World, sensory systems is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Anatomy and Physiology 2e."
+   },
+   "vi": {
+    "title": "Hệ Giác Quan",
+    "definition": "Hệ Giác Quan là khái niệm then chốt nối anatomy, physiology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, hệ giác quan được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Giải Phẫu và Sinh Lý Học 2e."
+   },
+   "books": [
+    "anatomy-and-physiology-2e",
+    "ck-12-biology",
+    "sensory-systems",
+    "ck-12-life-science",
+    "kimball-s-biology-pages"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "plant-ecology",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Botany",
+    "Ecology"
+   ],
+   "threshold": "life",
+   "diagram": "food-web",
+   "en": {
+    "title": "Plant Ecology",
+    "definition": "Plant Ecology is a key concept linking botany, ecology to the Big History story.",
+    "explanation": "In Bio World, plant ecology is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Sinh Thái Thực Vật",
+    "definition": "Sinh Thái Thực Vật là khái niệm then chốt nối botany, ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, sinh thái thực vật được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "population",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Ecology",
+    "Society"
+   ],
+   "threshold": "agriculture",
+   "diagram": "energy-pyramid",
+   "en": {
+    "title": "Population",
+    "definition": "Population is a key concept linking ecology, society to the Big History story.",
+    "explanation": "In Bio World, population is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Quần Thể & Dân Số",
+    "definition": "Quần Thể & Dân Số là khái niệm then chốt nối ecology, society với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, quần thể & dân số được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "photosynthesis",
+    "species",
+    "ecosystem",
+    "food-web",
+    "energy-pyramid",
+    "feedback-loop"
+   ]
+  },
+  {
+   "slug": "complexity",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History",
+    "Methods"
+   ],
+   "threshold": "universe",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Complexity",
+    "definition": "Complexity is a key concept linking history, methods to the Big History story.",
+    "explanation": "In Bio World, complexity is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Universe threshold, and what it changes today.",
+    "example": "See it in action in Fundamentals of Cell Biology."
+   },
+   "vi": {
+    "title": "Độ Phức Tạp",
+    "definition": "Độ Phức Tạp là khái niệm then chốt nối history, methods với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, độ phức tạp được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Vũ Trụ, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Nền Tảng Sinh Học Tế Bào."
+   },
+   "books": [
+    "fundamentals-of-cell-biology",
+    "open-library-biology",
+    "ibiology",
+    "introduction-to-systems-biology",
+    "radiobiology-textbook",
+    "biology-and-its-makers",
+    "sensory-systems",
+    "mathematical-biology"
+   ],
+   "related": [
+    "feedback-loop",
+    "collective-learning",
+    "agriculture",
+    "civilization",
+    "institutions",
+    "money"
+   ]
+  },
+  {
+   "slug": "energy",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Physics",
+    "Ecology"
+   ],
+   "threshold": "universe",
+   "diagram": "energy-pyramid",
+   "en": {
+    "title": "Energy",
+    "definition": "Energy is a key concept linking physics, ecology to the Big History story.",
+    "explanation": "In Bio World, energy is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Universe threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Năng Lượng",
+    "definition": "Năng Lượng là khái niệm then chốt nối physics, ecology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, năng lượng được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Vũ Trụ, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "concepts-of-biology",
+    "concepts-of-biology-1st-canadian-edition",
+    "ck-12-biology",
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "boundless-biology"
+   ],
+   "related": [
+    "photosynthesis",
+    "species",
+    "ecosystem",
+    "food-web",
+    "energy-pyramid",
+    "feedback-loop"
+   ]
+  },
+  {
+   "slug": "information",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Genetics",
+    "AI"
+   ],
+   "threshold": "life",
+   "diagram": "dna-to-protein",
+   "en": {
+    "title": "Information",
+    "definition": "Information is a key concept linking genetics, ai to the Big History story.",
+    "explanation": "In Bio World, information is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Life threshold, and what it changes today.",
+    "example": "See it in action in Biology 2e."
+   },
+   "vi": {
+    "title": "Thông Tin",
+    "definition": "Thông Tin là khái niệm then chốt nối genetics, ai với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, thông tin được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Sự Sống, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sinh Học 2e."
+   },
+   "books": [
+    "biology-2e",
+    "fundamentals-of-cell-biology",
+    "ck-12-biology",
+    "ibiology",
+    "boundless-biology",
+    "general-biology-wikibooks",
+    "rediscovering-biology",
+    "proteomics"
+   ],
+   "related": [
+    "cell",
+    "dna",
+    "gene",
+    "protein",
+    "photosynthesis",
+    "respiration"
+   ]
+  },
+  {
+   "slug": "language",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History",
+    "Psychology"
+   ],
+   "threshold": "humans",
+   "diagram": "research-workflow",
+   "en": {
+    "title": "Language",
+    "definition": "Language is a key concept linking history, psychology to the Big History story.",
+    "explanation": "In Bio World, language is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Ngôn Ngữ",
+    "definition": "Ngôn Ngữ là khái niệm then chốt nối history, psychology với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, ngôn ngữ được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "why-nations-fail",
+    "atomic-habits"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "habit",
+    "collective-learning"
+   ]
+  },
+  {
+   "slug": "culture",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "History",
+    "Society"
+   ],
+   "threshold": "humans",
+   "diagram": "food-web",
+   "en": {
+    "title": "Culture",
+    "definition": "Culture is a key concept linking history, society to the Big History story.",
+    "explanation": "In Bio World, culture is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Humans threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Văn Hóa",
+    "definition": "Văn Hóa là khái niệm then chốt nối history, society với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, văn hóa được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Con Người, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "21-lessons-21st-century",
+    "why-nations-fail"
+   ],
+   "related": [
+    "brain",
+    "neuron",
+    "consciousness",
+    "psychology",
+    "habit",
+    "collective-learning"
+   ]
+  },
+  {
+   "slug": "economics",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Economics"
+   ],
+   "threshold": "agriculture",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Economics",
+    "definition": "Economics is a key concept linking economics to the Big History story.",
+    "explanation": "In Bio World, economics is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Why Nations Fail."
+   },
+   "vi": {
+    "title": "Kinh Tế Học",
+    "definition": "Kinh Tế Học là khái niệm then chốt nối economics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, kinh tế học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Vì Sao Các Quốc Gia Thất Bại."
+   },
+   "books": [
+    "why-nations-fail",
+    "rise-of-the-robots"
+   ],
+   "related": [
+    "agriculture",
+    "civilization",
+    "institutions",
+    "money",
+    "empire",
+    "automation"
+   ]
+  },
+  {
+   "slug": "inequality",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Economics",
+    "Society"
+   ],
+   "threshold": "modern",
+   "diagram": "energy-pyramid",
+   "en": {
+    "title": "Inequality",
+    "definition": "Inequality is a key concept linking economics, society to the Big History story.",
+    "explanation": "In Bio World, inequality is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Modern Revolution threshold, and what it changes today.",
+    "example": "See it in action in 21 Lessons for the 21st Century."
+   },
+   "vi": {
+    "title": "Bất Bình Đẳng",
+    "definition": "Bất Bình Đẳng là khái niệm then chốt nối economics, society với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, bất bình đẳng được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Cách Mạng Hiện Đại, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong 21 Bài Học Cho Thế Kỷ 21."
+   },
+   "books": [
+    "21-lessons-21st-century",
+    "why-nations-fail",
+    "introduction-human-geography",
+    "rise-of-the-robots"
+   ],
+   "related": [
+    "collective-learning",
+    "civilization",
+    "institutions",
+    "money",
+    "science",
+    "scientific-method"
+   ]
+  },
+  {
+   "slug": "robots",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Technology",
+    "AI"
+   ],
+   "threshold": "future",
+   "diagram": "research-workflow",
+   "en": {
+    "title": "Robots",
+    "definition": "Robots is a key concept linking technology, ai to the Big History story.",
+    "explanation": "In Bio World, robots is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Future threshold, and what it changes today.",
+    "example": "See it in action in Rise of the Robots."
+   },
+   "vi": {
+    "title": "Robot",
+    "definition": "Robot là khái niệm then chốt nối technology, ai với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, robot được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Tương Lai, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Sự Trỗi Dậy Của Robot."
+   },
+   "books": [
+    "rise-of-the-robots",
+    "architects-of-intelligence"
+   ],
+   "related": [
+    "technology",
+    "artificial-intelligence",
+    "automation",
+    "future",
+    "meaning",
+    "information"
+   ]
+  },
+  {
+   "slug": "esotericism",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Philosophy",
+    "History"
+   ],
+   "threshold": "agriculture",
+   "diagram": "evolution-tree",
+   "en": {
+    "title": "Esotericism",
+    "definition": "Esotericism is a key concept linking philosophy, history to the Big History story.",
+    "explanation": "In Bio World, esotericism is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Agriculture & Civilization threshold, and what it changes today.",
+    "example": "See it in action in Open Library — Biology."
+   },
+   "vi": {
+    "title": "Huyền Học",
+    "definition": "Huyền Học là khái niệm then chốt nối philosophy, history với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, huyền học được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Nông Nghiệp & Văn Minh, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Mở — Sinh Học."
+   },
+   "books": [
+    "open-library-biology",
+    "biology-and-its-makers",
+    "practical-biology",
+    "bone-wars",
+    "sapiens",
+    "homo-deus",
+    "why-nations-fail",
+    "tao-of-physics"
+   ],
+   "related": [
+    "consciousness",
+    "collective-learning",
+    "agriculture",
+    "civilization",
+    "institutions",
+    "money"
+   ]
+  },
+  {
+   "slug": "tao",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Philosophy",
+    "Physics"
+   ],
+   "threshold": "universe",
+   "diagram": "feedback-loop",
+   "en": {
+    "title": "Tao",
+    "definition": "Tao is a key concept linking philosophy, physics to the Big History story.",
+    "explanation": "In Bio World, tao is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Universe threshold, and what it changes today.",
+    "example": "See it in action in The Tao of Physics."
+   },
+   "vi": {
+    "title": "Đạo",
+    "definition": "Đạo là khái niệm then chốt nối philosophy, physics với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, đạo được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Vũ Trụ, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Đạo Của Vật Lý."
+   },
+   "books": [
+    "tao-of-physics",
+    "western-esotericism-guide"
+   ],
+   "related": [
+    "consciousness",
+    "universe",
+    "big-bang",
+    "stars",
+    "elements",
+    "philosophy"
+   ]
+  },
+  {
+   "slug": "careers",
+   "icon": "💡",
+   "color": "#0e7490",
+   "fields": [
+    "Research",
+    "Catalog"
+   ],
+   "threshold": "future",
+   "diagram": "research-workflow",
+   "en": {
+    "title": "Life-Science Careers",
+    "definition": "Life-Science Careers is a key concept linking research, catalog to the Big History story.",
+    "explanation": "In Bio World, life-science careers is studied through evidence, examples and connections: what it is, how it works, why it emerged at the Future threshold, and what it changes today.",
+    "example": "See it in action in Open Textbook Library — Biology."
+   },
+   "vi": {
+    "title": "Nghề Khoa Học Sự Sống",
+    "definition": "Nghề Khoa Học Sự Sống là khái niệm then chốt nối research, catalog với câu chuyện Lịch Sử Vĩ Đại.",
+    "explanation": "Trong Bio World, nghề khoa học sự sống được học qua bằng chứng, ví dụ và liên hệ: nó là gì, vận hành thế nào, vì sao xuất hiện ở ngưỡng Tương Lai, và hôm nay nó thay đổi điều gì.",
+    "example": "Xem trong Thư Viện Giáo Trình Mở — Sinh Học."
+   },
+   "books": [
+    "open-textbook-library-biology",
+    "open-library-biology",
+    "u-of-alberta-biological-sciences-guide",
+    "ibiology",
+    "introduction-to-systems-biology",
+    "radiobiology-textbook",
+    "behaviour-development-and-evolution",
+    "mathematical-biology"
+   ],
+   "related": [
+    "science",
+    "scientific-method",
+    "artificial-intelligence",
+    "automation",
+    "future",
+    "meaning"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "cell",
+   "to": "dna"
+  },
+  {
+   "from": "cell",
+   "to": "gene"
+  },
+  {
+   "from": "cell",
+   "to": "protein"
+  },
+  {
+   "from": "cell",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "cell",
+   "to": "respiration"
+  },
+  {
+   "from": "cell",
+   "to": "evolution"
+  },
+  {
+   "from": "dna",
+   "to": "cell"
+  },
+  {
+   "from": "dna",
+   "to": "gene"
+  },
+  {
+   "from": "dna",
+   "to": "protein"
+  },
+  {
+   "from": "dna",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "dna",
+   "to": "respiration"
+  },
+  {
+   "from": "dna",
+   "to": "evolution"
+  },
+  {
+   "from": "gene",
+   "to": "cell"
+  },
+  {
+   "from": "gene",
+   "to": "dna"
+  },
+  {
+   "from": "gene",
+   "to": "protein"
+  },
+  {
+   "from": "gene",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "gene",
+   "to": "respiration"
+  },
+  {
+   "from": "gene",
+   "to": "evolution"
+  },
+  {
+   "from": "protein",
+   "to": "cell"
+  },
+  {
+   "from": "protein",
+   "to": "dna"
+  },
+  {
+   "from": "protein",
+   "to": "gene"
+  },
+  {
+   "from": "protein",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "protein",
+   "to": "respiration"
+  },
+  {
+   "from": "protein",
+   "to": "evolution"
+  },
+  {
+   "from": "photosynthesis",
+   "to": "cell"
+  },
+  {
+   "from": "photosynthesis",
+   "to": "dna"
+  },
+  {
+   "from": "photosynthesis",
+   "to": "gene"
+  },
+  {
+   "from": "photosynthesis",
+   "to": "protein"
+  },
+  {
+   "from": "photosynthesis",
+   "to": "respiration"
+  },
+  {
+   "from": "photosynthesis",
+   "to": "evolution"
+  },
+  {
+   "from": "respiration",
+   "to": "cell"
+  },
+  {
+   "from": "respiration",
+   "to": "dna"
+  },
+  {
+   "from": "respiration",
+   "to": "gene"
+  },
+  {
+   "from": "respiration",
+   "to": "protein"
+  },
+  {
+   "from": "respiration",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "respiration",
+   "to": "evolution"
+  },
+  {
+   "from": "evolution",
+   "to": "cell"
+  },
+  {
+   "from": "evolution",
+   "to": "dna"
+  },
+  {
+   "from": "evolution",
+   "to": "gene"
+  },
+  {
+   "from": "evolution",
+   "to": "protein"
+  },
+  {
+   "from": "evolution",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "evolution",
+   "to": "respiration"
+  },
+  {
+   "from": "natural-selection",
+   "to": "cell"
+  },
+  {
+   "from": "natural-selection",
+   "to": "dna"
+  },
+  {
+   "from": "natural-selection",
+   "to": "gene"
+  },
+  {
+   "from": "natural-selection",
+   "to": "protein"
+  },
+  {
+   "from": "natural-selection",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "natural-selection",
+   "to": "respiration"
+  },
+  {
+   "from": "species",
+   "to": "cell"
+  },
+  {
+   "from": "species",
+   "to": "dna"
+  },
+  {
+   "from": "species",
+   "to": "gene"
+  },
+  {
+   "from": "species",
+   "to": "protein"
+  },
+  {
+   "from": "species",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "species",
+   "to": "respiration"
+  },
+  {
+   "from": "ecosystem",
+   "to": "cell"
+  },
+  {
+   "from": "ecosystem",
+   "to": "dna"
+  },
+  {
+   "from": "ecosystem",
+   "to": "gene"
+  },
+  {
+   "from": "ecosystem",
+   "to": "protein"
+  },
+  {
+   "from": "ecosystem",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "ecosystem",
+   "to": "respiration"
+  },
+  {
+   "from": "food-web",
+   "to": "cell"
+  },
+  {
+   "from": "food-web",
+   "to": "dna"
+  },
+  {
+   "from": "food-web",
+   "to": "gene"
+  },
+  {
+   "from": "food-web",
+   "to": "protein"
+  },
+  {
+   "from": "food-web",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "food-web",
+   "to": "respiration"
+  },
+  {
+   "from": "energy-pyramid",
+   "to": "cell"
+  },
+  {
+   "from": "energy-pyramid",
+   "to": "dna"
+  },
+  {
+   "from": "energy-pyramid",
+   "to": "gene"
+  },
+  {
+   "from": "energy-pyramid",
+   "to": "protein"
+  },
+  {
+   "from": "energy-pyramid",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "energy-pyramid",
+   "to": "respiration"
+  },
+  {
+   "from": "feedback-loop",
+   "to": "cell"
+  },
+  {
+   "from": "feedback-loop",
+   "to": "dna"
+  },
+  {
+   "from": "feedback-loop",
+   "to": "gene"
+  },
+  {
+   "from": "feedback-loop",
+   "to": "protein"
+  },
+  {
+   "from": "feedback-loop",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "feedback-loop",
+   "to": "respiration"
+  },
+  {
+   "from": "genetics",
+   "to": "cell"
+  },
+  {
+   "from": "genetics",
+   "to": "dna"
+  },
+  {
+   "from": "genetics",
+   "to": "gene"
+  },
+  {
+   "from": "genetics",
+   "to": "protein"
+  },
+  {
+   "from": "genetics",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "genetics",
+   "to": "respiration"
+  },
+  {
+   "from": "mutation",
+   "to": "cell"
+  },
+  {
+   "from": "mutation",
+   "to": "dna"
+  },
+  {
+   "from": "mutation",
+   "to": "gene"
+  },
+  {
+   "from": "mutation",
+   "to": "protein"
+  },
+  {
+   "from": "mutation",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "mutation",
+   "to": "respiration"
+  },
+  {
+   "from": "mitosis",
+   "to": "cell"
+  },
+  {
+   "from": "mitosis",
+   "to": "dna"
+  },
+  {
+   "from": "mitosis",
+   "to": "gene"
+  },
+  {
+   "from": "mitosis",
+   "to": "protein"
+  },
+  {
+   "from": "mitosis",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "mitosis",
+   "to": "respiration"
+  },
+  {
+   "from": "meiosis",
+   "to": "cell"
+  },
+  {
+   "from": "meiosis",
+   "to": "dna"
+  },
+  {
+   "from": "meiosis",
+   "to": "gene"
+  },
+  {
+   "from": "meiosis",
+   "to": "protein"
+  },
+  {
+   "from": "meiosis",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "meiosis",
+   "to": "respiration"
+  },
+  {
+   "from": "anatomy",
+   "to": "cell"
+  },
+  {
+   "from": "anatomy",
+   "to": "dna"
+  },
+  {
+   "from": "anatomy",
+   "to": "gene"
+  },
+  {
+   "from": "anatomy",
+   "to": "protein"
+  },
+  {
+   "from": "anatomy",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "anatomy",
+   "to": "respiration"
+  },
+  {
+   "from": "physiology",
+   "to": "cell"
+  },
+  {
+   "from": "physiology",
+   "to": "dna"
+  },
+  {
+   "from": "physiology",
+   "to": "gene"
+  },
+  {
+   "from": "physiology",
+   "to": "protein"
+  },
+  {
+   "from": "physiology",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "physiology",
+   "to": "respiration"
+  },
+  {
+   "from": "homeostasis",
+   "to": "cell"
+  },
+  {
+   "from": "homeostasis",
+   "to": "dna"
+  },
+  {
+   "from": "homeostasis",
+   "to": "gene"
+  },
+  {
+   "from": "homeostasis",
+   "to": "protein"
+  },
+  {
+   "from": "homeostasis",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "homeostasis",
+   "to": "respiration"
+  },
+  {
+   "from": "immune-system",
+   "to": "cell"
+  },
+  {
+   "from": "immune-system",
+   "to": "dna"
+  },
+  {
+   "from": "immune-system",
+   "to": "gene"
+  },
+  {
+   "from": "immune-system",
+   "to": "protein"
+  },
+  {
+   "from": "immune-system",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "immune-system",
+   "to": "respiration"
+  },
+  {
+   "from": "cancer",
+   "to": "cell"
+  },
+  {
+   "from": "cancer",
+   "to": "dna"
+  },
+  {
+   "from": "cancer",
+   "to": "gene"
+  },
+  {
+   "from": "cancer",
+   "to": "protein"
+  },
+  {
+   "from": "cancer",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "cancer",
+   "to": "respiration"
+  },
+  {
+   "from": "aging",
+   "to": "cell"
+  },
+  {
+   "from": "aging",
+   "to": "dna"
+  },
+  {
+   "from": "aging",
+   "to": "gene"
+  },
+  {
+   "from": "aging",
+   "to": "protein"
+  },
+  {
+   "from": "aging",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "aging",
+   "to": "respiration"
+  },
+  {
+   "from": "brain",
+   "to": "anatomy"
+  },
+  {
+   "from": "brain",
+   "to": "immune-system"
+  },
+  {
+   "from": "brain",
+   "to": "neuron"
+  },
+  {
+   "from": "brain",
+   "to": "consciousness"
+  },
+  {
+   "from": "brain",
+   "to": "psychology"
+  },
+  {
+   "from": "brain",
+   "to": "habit"
+  },
+  {
+   "from": "neuron",
+   "to": "brain"
+  },
+  {
+   "from": "neuron",
+   "to": "consciousness"
+  },
+  {
+   "from": "neuron",
+   "to": "psychology"
+  },
+  {
+   "from": "neuron",
+   "to": "habit"
+  },
+  {
+   "from": "neuron",
+   "to": "collective-learning"
+  },
+  {
+   "from": "neuron",
+   "to": "philosophy"
+  },
+  {
+   "from": "consciousness",
+   "to": "brain"
+  },
+  {
+   "from": "consciousness",
+   "to": "neuron"
+  },
+  {
+   "from": "consciousness",
+   "to": "psychology"
+  },
+  {
+   "from": "consciousness",
+   "to": "habit"
+  },
+  {
+   "from": "consciousness",
+   "to": "collective-learning"
+  },
+  {
+   "from": "consciousness",
+   "to": "universe"
+  },
+  {
+   "from": "psychology",
+   "to": "brain"
+  },
+  {
+   "from": "psychology",
+   "to": "neuron"
+  },
+  {
+   "from": "psychology",
+   "to": "consciousness"
+  },
+  {
+   "from": "psychology",
+   "to": "habit"
+  },
+  {
+   "from": "psychology",
+   "to": "collective-learning"
+  },
+  {
+   "from": "psychology",
+   "to": "philosophy"
+  },
+  {
+   "from": "habit",
+   "to": "brain"
+  },
+  {
+   "from": "habit",
+   "to": "neuron"
+  },
+  {
+   "from": "habit",
+   "to": "consciousness"
+  },
+  {
+   "from": "habit",
+   "to": "psychology"
+  },
+  {
+   "from": "habit",
+   "to": "collective-learning"
+  },
+  {
+   "from": "habit",
+   "to": "philosophy"
+  },
+  {
+   "from": "collective-learning",
+   "to": "brain"
+  },
+  {
+   "from": "collective-learning",
+   "to": "neuron"
+  },
+  {
+   "from": "collective-learning",
+   "to": "consciousness"
+  },
+  {
+   "from": "collective-learning",
+   "to": "psychology"
+  },
+  {
+   "from": "collective-learning",
+   "to": "habit"
+  },
+  {
+   "from": "collective-learning",
+   "to": "agriculture"
+  },
+  {
+   "from": "agriculture",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "agriculture",
+   "to": "species"
+  },
+  {
+   "from": "agriculture",
+   "to": "ecosystem"
+  },
+  {
+   "from": "agriculture",
+   "to": "food-web"
+  },
+  {
+   "from": "agriculture",
+   "to": "energy-pyramid"
+  },
+  {
+   "from": "agriculture",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "civilization",
+   "to": "collective-learning"
+  },
+  {
+   "from": "civilization",
+   "to": "agriculture"
+  },
+  {
+   "from": "civilization",
+   "to": "institutions"
+  },
+  {
+   "from": "civilization",
+   "to": "money"
+  },
+  {
+   "from": "civilization",
+   "to": "empire"
+  },
+  {
+   "from": "civilization",
+   "to": "big-bang"
+  },
+  {
+   "from": "institutions",
+   "to": "collective-learning"
+  },
+  {
+   "from": "institutions",
+   "to": "agriculture"
+  },
+  {
+   "from": "institutions",
+   "to": "civilization"
+  },
+  {
+   "from": "institutions",
+   "to": "money"
+  },
+  {
+   "from": "institutions",
+   "to": "empire"
+  },
+  {
+   "from": "institutions",
+   "to": "automation"
+  },
+  {
+   "from": "money",
+   "to": "collective-learning"
+  },
+  {
+   "from": "money",
+   "to": "agriculture"
+  },
+  {
+   "from": "money",
+   "to": "civilization"
+  },
+  {
+   "from": "money",
+   "to": "institutions"
+  },
+  {
+   "from": "money",
+   "to": "empire"
+  },
+  {
+   "from": "money",
+   "to": "automation"
+  },
+  {
+   "from": "empire",
+   "to": "collective-learning"
+  },
+  {
+   "from": "empire",
+   "to": "agriculture"
+  },
+  {
+   "from": "empire",
+   "to": "civilization"
+  },
+  {
+   "from": "empire",
+   "to": "institutions"
+  },
+  {
+   "from": "empire",
+   "to": "money"
+  },
+  {
+   "from": "empire",
+   "to": "big-bang"
+  },
+  {
+   "from": "science",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "science",
+   "to": "scientific-method"
+  },
+  {
+   "from": "science",
+   "to": "technology"
+  },
+  {
+   "from": "science",
+   "to": "systems-biology"
+  },
+  {
+   "from": "science",
+   "to": "proteomics"
+  },
+  {
+   "from": "science",
+   "to": "radiobiology"
+  },
+  {
+   "from": "scientific-method",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "scientific-method",
+   "to": "science"
+  },
+  {
+   "from": "scientific-method",
+   "to": "technology"
+  },
+  {
+   "from": "scientific-method",
+   "to": "systems-biology"
+  },
+  {
+   "from": "scientific-method",
+   "to": "proteomics"
+  },
+  {
+   "from": "scientific-method",
+   "to": "radiobiology"
+  },
+  {
+   "from": "technology",
+   "to": "science"
+  },
+  {
+   "from": "technology",
+   "to": "scientific-method"
+  },
+  {
+   "from": "technology",
+   "to": "artificial-intelligence"
+  },
+  {
+   "from": "technology",
+   "to": "automation"
+  },
+  {
+   "from": "technology",
+   "to": "information"
+  },
+  {
+   "from": "technology",
+   "to": "inequality"
+  },
+  {
+   "from": "artificial-intelligence",
+   "to": "technology"
+  },
+  {
+   "from": "artificial-intelligence",
+   "to": "automation"
+  },
+  {
+   "from": "artificial-intelligence",
+   "to": "future"
+  },
+  {
+   "from": "artificial-intelligence",
+   "to": "meaning"
+  },
+  {
+   "from": "artificial-intelligence",
+   "to": "information"
+  },
+  {
+   "from": "artificial-intelligence",
+   "to": "robots"
+  },
+  {
+   "from": "automation",
+   "to": "institutions"
+  },
+  {
+   "from": "automation",
+   "to": "money"
+  },
+  {
+   "from": "automation",
+   "to": "technology"
+  },
+  {
+   "from": "automation",
+   "to": "artificial-intelligence"
+  },
+  {
+   "from": "automation",
+   "to": "future"
+  },
+  {
+   "from": "automation",
+   "to": "meaning"
+  },
+  {
+   "from": "future",
+   "to": "artificial-intelligence"
+  },
+  {
+   "from": "future",
+   "to": "automation"
+  },
+  {
+   "from": "future",
+   "to": "meaning"
+  },
+  {
+   "from": "future",
+   "to": "robots"
+  },
+  {
+   "from": "future",
+   "to": "careers"
+  },
+  {
+   "from": "universe",
+   "to": "consciousness"
+  },
+  {
+   "from": "universe",
+   "to": "big-bang"
+  },
+  {
+   "from": "universe",
+   "to": "stars"
+  },
+  {
+   "from": "universe",
+   "to": "elements"
+  },
+  {
+   "from": "universe",
+   "to": "philosophy"
+  },
+  {
+   "from": "universe",
+   "to": "ethics"
+  },
+  {
+   "from": "big-bang",
+   "to": "collective-learning"
+  },
+  {
+   "from": "big-bang",
+   "to": "agriculture"
+  },
+  {
+   "from": "big-bang",
+   "to": "civilization"
+  },
+  {
+   "from": "big-bang",
+   "to": "institutions"
+  },
+  {
+   "from": "big-bang",
+   "to": "money"
+  },
+  {
+   "from": "big-bang",
+   "to": "empire"
+  },
+  {
+   "from": "stars",
+   "to": "universe"
+  },
+  {
+   "from": "stars",
+   "to": "big-bang"
+  },
+  {
+   "from": "stars",
+   "to": "elements"
+  },
+  {
+   "from": "stars",
+   "to": "energy"
+  },
+  {
+   "from": "stars",
+   "to": "tao"
+  },
+  {
+   "from": "elements",
+   "to": "cell"
+  },
+  {
+   "from": "elements",
+   "to": "dna"
+  },
+  {
+   "from": "elements",
+   "to": "protein"
+  },
+  {
+   "from": "elements",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "elements",
+   "to": "respiration"
+  },
+  {
+   "from": "elements",
+   "to": "mitosis"
+  },
+  {
+   "from": "earth",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "earth",
+   "to": "species"
+  },
+  {
+   "from": "earth",
+   "to": "ecosystem"
+  },
+  {
+   "from": "earth",
+   "to": "food-web"
+  },
+  {
+   "from": "earth",
+   "to": "energy-pyramid"
+  },
+  {
+   "from": "earth",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "climate",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "climate",
+   "to": "species"
+  },
+  {
+   "from": "climate",
+   "to": "ecosystem"
+  },
+  {
+   "from": "climate",
+   "to": "food-web"
+  },
+  {
+   "from": "climate",
+   "to": "energy-pyramid"
+  },
+  {
+   "from": "climate",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "geography",
+   "to": "earth"
+  },
+  {
+   "from": "geography",
+   "to": "climate"
+  },
+  {
+   "from": "philosophy",
+   "to": "brain"
+  },
+  {
+   "from": "philosophy",
+   "to": "neuron"
+  },
+  {
+   "from": "philosophy",
+   "to": "consciousness"
+  },
+  {
+   "from": "philosophy",
+   "to": "psychology"
+  },
+  {
+   "from": "philosophy",
+   "to": "habit"
+  },
+  {
+   "from": "philosophy",
+   "to": "collective-learning"
+  },
+  {
+   "from": "ethics",
+   "to": "brain"
+  },
+  {
+   "from": "ethics",
+   "to": "neuron"
+  },
+  {
+   "from": "ethics",
+   "to": "consciousness"
+  },
+  {
+   "from": "ethics",
+   "to": "psychology"
+  },
+  {
+   "from": "ethics",
+   "to": "habit"
+  },
+  {
+   "from": "ethics",
+   "to": "collective-learning"
+  },
+  {
+   "from": "meaning",
+   "to": "consciousness"
+  },
+  {
+   "from": "meaning",
+   "to": "artificial-intelligence"
+  },
+  {
+   "from": "meaning",
+   "to": "automation"
+  },
+  {
+   "from": "meaning",
+   "to": "future"
+  },
+  {
+   "from": "meaning",
+   "to": "universe"
+  },
+  {
+   "from": "meaning",
+   "to": "philosophy"
+  },
+  {
+   "from": "systems-biology",
+   "to": "cell"
+  },
+  {
+   "from": "systems-biology",
+   "to": "dna"
+  },
+  {
+   "from": "systems-biology",
+   "to": "gene"
+  },
+  {
+   "from": "systems-biology",
+   "to": "protein"
+  },
+  {
+   "from": "systems-biology",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "systems-biology",
+   "to": "respiration"
+  },
+  {
+   "from": "proteomics",
+   "to": "cell"
+  },
+  {
+   "from": "proteomics",
+   "to": "dna"
+  },
+  {
+   "from": "proteomics",
+   "to": "gene"
+  },
+  {
+   "from": "proteomics",
+   "to": "protein"
+  },
+  {
+   "from": "proteomics",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "proteomics",
+   "to": "respiration"
+  },
+  {
+   "from": "tissue-engineering",
+   "to": "cell"
+  },
+  {
+   "from": "tissue-engineering",
+   "to": "dna"
+  },
+  {
+   "from": "tissue-engineering",
+   "to": "gene"
+  },
+  {
+   "from": "tissue-engineering",
+   "to": "protein"
+  },
+  {
+   "from": "tissue-engineering",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "tissue-engineering",
+   "to": "respiration"
+  },
+  {
+   "from": "radiobiology",
+   "to": "cell"
+  },
+  {
+   "from": "radiobiology",
+   "to": "dna"
+  },
+  {
+   "from": "radiobiology",
+   "to": "gene"
+  },
+  {
+   "from": "radiobiology",
+   "to": "protein"
+  },
+  {
+   "from": "radiobiology",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "radiobiology",
+   "to": "respiration"
+  },
+  {
+   "from": "sensory-systems",
+   "to": "cell"
+  },
+  {
+   "from": "sensory-systems",
+   "to": "dna"
+  },
+  {
+   "from": "sensory-systems",
+   "to": "gene"
+  },
+  {
+   "from": "sensory-systems",
+   "to": "protein"
+  },
+  {
+   "from": "sensory-systems",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "sensory-systems",
+   "to": "respiration"
+  },
+  {
+   "from": "plant-ecology",
+   "to": "cell"
+  },
+  {
+   "from": "plant-ecology",
+   "to": "dna"
+  },
+  {
+   "from": "plant-ecology",
+   "to": "gene"
+  },
+  {
+   "from": "plant-ecology",
+   "to": "protein"
+  },
+  {
+   "from": "plant-ecology",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "plant-ecology",
+   "to": "respiration"
+  },
+  {
+   "from": "population",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "population",
+   "to": "species"
+  },
+  {
+   "from": "population",
+   "to": "ecosystem"
+  },
+  {
+   "from": "population",
+   "to": "food-web"
+  },
+  {
+   "from": "population",
+   "to": "energy-pyramid"
+  },
+  {
+   "from": "population",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "complexity",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "complexity",
+   "to": "collective-learning"
+  },
+  {
+   "from": "complexity",
+   "to": "agriculture"
+  },
+  {
+   "from": "complexity",
+   "to": "civilization"
+  },
+  {
+   "from": "complexity",
+   "to": "institutions"
+  },
+  {
+   "from": "complexity",
+   "to": "money"
+  },
+  {
+   "from": "energy",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "energy",
+   "to": "species"
+  },
+  {
+   "from": "energy",
+   "to": "ecosystem"
+  },
+  {
+   "from": "energy",
+   "to": "food-web"
+  },
+  {
+   "from": "energy",
+   "to": "energy-pyramid"
+  },
+  {
+   "from": "energy",
+   "to": "feedback-loop"
+  },
+  {
+   "from": "information",
+   "to": "cell"
+  },
+  {
+   "from": "information",
+   "to": "dna"
+  },
+  {
+   "from": "information",
+   "to": "gene"
+  },
+  {
+   "from": "information",
+   "to": "protein"
+  },
+  {
+   "from": "information",
+   "to": "photosynthesis"
+  },
+  {
+   "from": "information",
+   "to": "respiration"
+  },
+  {
+   "from": "language",
+   "to": "brain"
+  },
+  {
+   "from": "language",
+   "to": "neuron"
+  },
+  {
+   "from": "language",
+   "to": "consciousness"
+  },
+  {
+   "from": "language",
+   "to": "psychology"
+  },
+  {
+   "from": "language",
+   "to": "habit"
+  },
+  {
+   "from": "language",
+   "to": "collective-learning"
+  },
+  {
+   "from": "culture",
+   "to": "brain"
+  },
+  {
+   "from": "culture",
+   "to": "neuron"
+  },
+  {
+   "from": "culture",
+   "to": "consciousness"
+  },
+  {
+   "from": "culture",
+   "to": "psychology"
+  },
+  {
+   "from": "culture",
+   "to": "habit"
+  },
+  {
+   "from": "culture",
+   "to": "collective-learning"
+  },
+  {
+   "from": "economics",
+   "to": "agriculture"
+  },
+  {
+   "from": "economics",
+   "to": "civilization"
+  },
+  {
+   "from": "economics",
+   "to": "institutions"
+  },
+  {
+   "from": "economics",
+   "to": "money"
+  },
+  {
+   "from": "economics",
+   "to": "empire"
+  },
+  {
+   "from": "economics",
+   "to": "automation"
+  },
+  {
+   "from": "inequality",
+   "to": "collective-learning"
+  },
+  {
+   "from": "inequality",
+   "to": "civilization"
+  },
+  {
+   "from": "inequality",
+   "to": "institutions"
+  },
+  {
+   "from": "inequality",
+   "to": "money"
+  },
+  {
+   "from": "inequality",
+   "to": "science"
+  },
+  {
+   "from": "inequality",
+   "to": "scientific-method"
+  },
+  {
+   "from": "robots",
+   "to": "technology"
+  },
+  {
+   "from": "robots",
+   "to": "artificial-intelligence"
+  },
+  {
+   "from": "robots",
+   "to": "automation"
+  },
+  {
+   "from": "robots",
+   "to": "future"
+  },
+  {
+   "from": "robots",
+   "to": "meaning"
+  },
+  {
+   "from": "robots",
+   "to": "information"
+  },
+  {
+   "from": "esotericism",
+   "to": "consciousness"
+  },
+  {
+   "from": "esotericism",
+   "to": "collective-learning"
+  },
+  {
+   "from": "esotericism",
+   "to": "agriculture"
+  },
+  {
+   "from": "esotericism",
+   "to": "civilization"
+  },
+  {
+   "from": "esotericism",
+   "to": "institutions"
+  },
+  {
+   "from": "esotericism",
+   "to": "money"
+  },
+  {
+   "from": "tao",
+   "to": "consciousness"
+  },
+  {
+   "from": "tao",
+   "to": "universe"
+  },
+  {
+   "from": "tao",
+   "to": "big-bang"
+  },
+  {
+   "from": "tao",
+   "to": "stars"
+  },
+  {
+   "from": "tao",
+   "to": "elements"
+  },
+  {
+   "from": "tao",
+   "to": "philosophy"
+  },
+  {
+   "from": "careers",
+   "to": "science"
+  },
+  {
+   "from": "careers",
+   "to": "scientific-method"
+  },
+  {
+   "from": "careers",
+   "to": "artificial-intelligence"
+  },
+  {
+   "from": "careers",
+   "to": "automation"
+  },
+  {
+   "from": "careers",
+   "to": "future"
+  },
+  {
+   "from": "careers",
+   "to": "meaning"
+  }
+ ]
+}

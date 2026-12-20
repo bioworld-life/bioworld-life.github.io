@@ -1,0 +1,4815 @@
+{
+ "generated": "2026-12-20",
+ "categories": [
+  {
+   "id": "biographies",
+   "icon": "👤",
+   "en": "Biographies",
+   "vi": "Tiểu Sử"
+  },
+  {
+   "id": "animals-nature",
+   "icon": "🦋",
+   "en": "Animals & Nature",
+   "vi": "Động Vật & Thiên Nhiên"
+  },
+  {
+   "id": "history-society",
+   "icon": "🏛️",
+   "en": "History & Society",
+   "vi": "Lịch Sử & Xã Hội"
+  },
+  {
+   "id": "science-tech",
+   "icon": "🔬",
+   "en": "Science & Tech",
+   "vi": "Khoa Học & Công Nghệ"
+  },
+  {
+   "id": "geography-travel",
+   "icon": "🌍",
+   "en": "Geography & Travel",
+   "vi": "Địa Lý & Du Hành"
+  },
+  {
+   "id": "arts-culture",
+   "icon": "🎨",
+   "en": "Arts & Culture",
+   "vi": "Nghệ Thuật & Văn Hóa"
+  },
+  {
+   "id": "procon",
+   "icon": "⚖️",
+   "en": "ProCon",
+   "vi": "Tranh Luận Hai Chiều"
+  },
+  {
+   "id": "money",
+   "icon": "💰",
+   "en": "Money",
+   "vi": "Kinh Tế & Tiền Bạc"
+  },
+  {
+   "id": "games-quizzes",
+   "icon": "🎮",
+   "en": "Games & Quizzes",
+   "vi": "Trò Chơi & Trắc Nghiệm"
+  },
+  {
+   "id": "videos",
+   "icon": "🎥",
+   "en": "Videos",
+   "vi": "Video"
+  }
+ ],
+ "thresholds": [
+  {
+   "id": "universe",
+   "n": 1,
+   "icon": "🌌",
+   "en": "Universe",
+   "vi": "Vũ Trụ",
+   "time": "13.8 billion years ago",
+   "time_vi": "13,8 tỉ năm trước",
+   "chapter": "chapter-1-universe.html"
+  },
+  {
+   "id": "stars",
+   "n": 2,
+   "icon": "⭐",
+   "en": "Stars & Elements",
+   "vi": "Sao & Nguyên Tố",
+   "time": "13.6–4.6 billion years ago",
+   "time_vi": "13,6–4,6 tỉ năm trước",
+   "chapter": "chapter-1-universe.html"
+  },
+  {
+   "id": "earth",
+   "n": 3,
+   "icon": "🌍",
+   "en": "Earth & Solar System",
+   "vi": "Trái Đất & Hệ Mặt Trời",
+   "time": "4.6 billion years ago",
+   "time_vi": "4,6 tỉ năm trước",
+   "chapter": "chapter-2-solar-system-earth.html"
+  },
+  {
+   "id": "life",
+   "n": 4,
+   "icon": "🧬",
+   "en": "Life",
+   "vi": "Sự Sống",
+   "time": "3.8 billion years ago → today",
+   "time_vi": "3,8 tỉ năm trước → nay",
+   "chapter": "chapter-3-life.html"
+  },
+  {
+   "id": "humans",
+   "n": 5,
+   "icon": "🧠",
+   "en": "Humans",
+   "vi": "Con Người",
+   "time": "300,000 years ago → today",
+   "time_vi": "300.000 năm trước → nay",
+   "chapter": "chapter-4-humans.html"
+  },
+  {
+   "id": "agriculture",
+   "n": 6,
+   "icon": "🌾",
+   "en": "Agriculture & Civilization",
+   "vi": "Nông Nghiệp & Văn Minh",
+   "time": "12,000 years ago → today",
+   "time_vi": "12.000 năm trước → nay",
+   "chapter": "chapter-4-humans.html"
+  },
+  {
+   "id": "modern",
+   "n": 7,
+   "icon": "🏭",
+   "en": "Modern Revolution",
+   "vi": "Cách Mạng Hiện Đại",
+   "time": "500 years ago → today",
+   "time_vi": "500 năm trước → nay",
+   "chapter": "chapter-5-modern-revolution-future.html"
+  },
+  {
+   "id": "future",
+   "n": 8,
+   "icon": "🚀",
+   "en": "Future",
+   "vi": "Tương Lai",
+   "time": "Today → tomorrow",
+   "time_vi": "Hôm nay → ngày mai",
+   "chapter": "chapter-5-modern-revolution-future.html"
+  }
+ ],
+ "articles": [
+  {
+   "id": "biology-2e",
+   "type": "book",
+   "icon": "🧬",
+   "color": "#16a34a",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution",
+    "Cell",
+    "Ecology",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Biology 2e",
+    "author": "OpenStax · College majors",
+    "summary": "Two-semester introduction for science majors, evolution as the unifying thread, with practice questions."
+   },
+   "vi": {
+    "title": "Sinh Học 2e",
+    "author": "OpenStax · Đại học chuyên ngành",
+    "summary": "Giáo trình hai học kỳ cho sinh viên khoa học, lấy tiến hóa làm sợi chỉ xuyên suốt, kèm câu hỏi luyện tập."
+   },
+   "url": {
+    "en": "/books/biology-2e/",
+    "vi": "/vi/books/biology-2e/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 0,
+   "trending": true
+  },
+  {
+   "id": "anatomy-and-physiology-2e",
+   "type": "book",
+   "icon": "🫀",
+   "color": "#dc2626",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Anatomy",
+    "Physiology",
+    "Health"
+   ],
+   "en": {
+    "title": "Anatomy and Physiology 2e",
+    "author": "OpenStax · College / health",
+    "summary": "Systems-based human body reference for life-science and health tracks, rich diagrams and media."
+   },
+   "vi": {
+    "title": "Giải Phẫu và Sinh Lý Học 2e",
+    "author": "OpenStax · Đại học / y tế",
+    "summary": "Tài liệu cơ thể người theo hệ cơ quan cho ngành khoa học sự sống và y tế, nhiều hình minh họa."
+   },
+   "url": {
+    "en": "/books/anatomy-and-physiology-2e/",
+    "vi": "/vi/books/anatomy-and-physiology-2e/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 1,
+   "trending": false
+  },
+  {
+   "id": "fundamentals-of-cell-biology",
+   "type": "book",
+   "icon": "🔬",
+   "color": "#7c3aed",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Methods"
+   ],
+   "en": {
+    "title": "Fundamentals of Cell Biology",
+    "author": "Oregon State Open Textbooks · Upper-division",
+    "summary": "Modern cell biology emphasizing 21st-century experimental methods, 200+ illustrations and animations."
+   },
+   "vi": {
+    "title": "Nền Tảng Sinh Học Tế Bào",
+    "author": "Oregon State Open Textbooks · Đại học nâng cao",
+    "summary": "Sinh học tế bào hiện đại, nhấn mạnh phương pháp thực nghiệm thế kỷ 21, hơn 200 hình và hoạt họa."
+   },
+   "url": {
+    "en": "/books/fundamentals-of-cell-biology/",
+    "vi": "/vi/books/fundamentals-of-cell-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 2,
+   "trending": false
+  },
+  {
+   "id": "concepts-of-biology",
+   "type": "book",
+   "icon": "🌱",
+   "color": "#0891b2",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Ecology",
+    "Evolution",
+    "Health"
+   ],
+   "en": {
+    "title": "Concepts of Biology",
+    "author": "OpenStax · Non-majors / high school+",
+    "summary": "Everyday applications and scientific literacy — the friendliest first door into biology."
+   },
+   "vi": {
+    "title": "Khái Niệm Sinh Học",
+    "author": "OpenStax · Không chuyên / phổ thông+",
+    "summary": "Ứng dụng đời thường và hiểu biết khoa học — cánh cửa đầu tiên thân thiện nhất vào sinh học."
+   },
+   "url": {
+    "en": "/books/concepts-of-biology/",
+    "vi": "/vi/books/concepts-of-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 3,
+   "trending": false
+  },
+  {
+   "id": "concepts-of-biology-1st-canadian-edition",
+   "type": "book",
+   "icon": "🍁",
+   "color": "#ea580c",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Ecology",
+    "Cell",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Concepts of Biology — 1st Canadian Edition",
+    "author": "BCcampus Open Education · Non-majors",
+    "summary": "British Columbia adaptation of the intro survey, close to home for BC learners."
+   },
+   "vi": {
+    "title": "Khái Niệm Sinh Học — Ấn Bản Canada",
+    "author": "BCcampus Open Education · Không chuyên",
+    "summary": "Bản thích ứng tại British Columbia của giáo trình nhập môn, gần gũi với người học ở BC."
+   },
+   "url": {
+    "en": "/books/concepts-of-biology-1st-canadian-edition/",
+    "vi": "/vi/books/concepts-of-biology-1st-canadian-edition/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 4,
+   "trending": false
+  },
+  {
+   "id": "ck-12-biology",
+   "type": "book",
+   "icon": "📘",
+   "color": "#2563eb",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Anatomy"
+   ],
+   "en": {
+    "title": "CK-12 Biology",
+    "author": "CK-12 Foundation · High school",
+    "summary": "Unit-based open text: cells, genetics, ecology and human systems, bite-size lessons."
+   },
+   "vi": {
+    "title": "Sinh Học CK-12",
+    "author": "CK-12 Foundation · Trung học",
+    "summary": "Giáo trình mở theo đơn vị: tế bào, di truyền, sinh thái và cơ thể người, bài học ngắn gọn."
+   },
+   "url": {
+    "en": "/books/ck-12-biology/",
+    "vi": "/vi/books/ck-12-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 5,
+   "trending": false
+  },
+  {
+   "id": "open-textbook-library-biology",
+   "type": "book",
+   "icon": "📚",
+   "color": "#0f766e",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Catalog",
+    "Ecology",
+    "Evolution",
+    "Cell"
+   ],
+   "en": {
+    "title": "Open Textbook Library — Biology",
+    "author": "Open Textbook Library (UMN) · All levels",
+    "summary": "Peer-reviewed open biology textbooks catalog — start here to compare before you commit."
+   },
+   "vi": {
+    "title": "Thư Viện Giáo Trình Mở — Sinh Học",
+    "author": "Open Textbook Library (UMN) · Mọi trình độ",
+    "summary": "Danh mục giáo trình sinh học mở đã bình duyệt — bắt đầu tại đây để so sánh trước khi chọn."
+   },
+   "url": {
+    "en": "/books/open-textbook-library-biology/",
+    "vi": "/vi/books/open-textbook-library-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 6,
+   "trending": false
+  },
+  {
+   "id": "open-library-biology",
+   "type": "book",
+   "icon": "🏛️",
+   "color": "#92400e",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Catalog",
+    "History",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Open Library — Biology",
+    "author": "Open Library / Internet Archive · All levels",
+    "summary": "Vast biology collection including classics — borrowable digital editions."
+   },
+   "vi": {
+    "title": "Thư Viện Mở — Sinh Học",
+    "author": "Open Library / Internet Archive · Mọi trình độ",
+    "summary": "Bộ sưu tập sinh học đồ sộ gồm cả tác phẩm kinh điển — bản số cho mượn."
+   },
+   "url": {
+    "en": "/books/open-library-biology/",
+    "vi": "/vi/books/open-library-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 7,
+   "trending": false
+  },
+  {
+   "id": "u-of-alberta-biological-sciences-guide",
+   "type": "book",
+   "icon": "🎓",
+   "color": "#15803d",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Research",
+    "Catalog",
+    "Ecology"
+   ],
+   "en": {
+    "title": "U. of Alberta Biological Sciences Guide",
+    "author": "University of Alberta Library · College / research",
+    "summary": "Canadian academic gateway to open texts, theses and databases."
+   },
+   "vi": {
+    "title": "Hướng Dẫn Khoa Học Sinh Học — ĐH Alberta",
+    "author": "University of Alberta Library · Đại học / nghiên cứu",
+    "summary": "Cổng học thuật Canada tới giáo trình mở, luận văn và cơ sở dữ liệu."
+   },
+   "url": {
+    "en": "/books/u-of-alberta-biological-sciences-guide/",
+    "vi": "/vi/books/u-of-alberta-biological-sciences-guide/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 8,
+   "trending": false
+  },
+  {
+   "id": "ibiology",
+   "type": "book",
+   "icon": "🎥",
+   "color": "#be185d",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Methods",
+    "Research",
+    "Genetics"
+   ],
+   "en": {
+    "title": "iBiology",
+    "author": "iBiology / ASCB · College / research",
+    "summary": "Lectures by working scientists plus experimental-design training — see how biology is actually done."
+   },
+   "vi": {
+    "title": "iBiology — Bài Giảng Sinh Học",
+    "author": "iBiology / ASCB · Đại học / nghiên cứu",
+    "summary": "Bài giảng của nhà khoa học đang làm việc và huấn luyện thiết kế thí nghiệm — thấy sinh học thật được làm thế nào."
+   },
+   "url": {
+    "en": "/books/ibiology/",
+    "vi": "/vi/books/ibiology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 9,
+   "trending": false
+  },
+  {
+   "id": "introduction-to-systems-biology",
+   "type": "book",
+   "icon": "🕸️",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Methods",
+    "Research"
+   ],
+   "en": {
+    "title": "Introduction to Systems Biology",
+    "author": "Open Book Publishers, 2023 · Upper-division",
+    "summary": "Biochemical networks, metabolic modeling and system dynamics across disciplines."
+   },
+   "vi": {
+    "title": "Nhập Môn Sinh Học Hệ Thống",
+    "author": "Open Book Publishers, 2023 · Đại học nâng cao",
+    "summary": "Mạng sinh hóa, mô hình chuyển hóa và động lực hệ thống liên ngành."
+   },
+   "url": {
+    "en": "/books/introduction-to-systems-biology/",
+    "vi": "/vi/books/introduction-to-systems-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 10,
+   "trending": false
+  },
+  {
+   "id": "radiobiology-textbook",
+   "type": "book",
+   "icon": "☢️",
+   "color": "#b45309",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Methods",
+    "Research"
+   ],
+   "en": {
+    "title": "Radiobiology Textbook",
+    "author": "Springer, 2023 · Upper-division / health",
+    "summary": "Radiation biology, physics, radiopharmacy, nuclear medicine and protection."
+   },
+   "vi": {
+    "title": "Giáo Trình Sinh Học Phóng Xạ",
+    "author": "Springer, 2023 · Nâng cao / y tế",
+    "summary": "Sinh học phóng xạ, vật lý, dược phóng xạ, y học hạt nhân và bảo vệ bức xạ."
+   },
+   "url": {
+    "en": "/books/radiobiology-textbook/",
+    "vi": "/vi/books/radiobiology-textbook/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 11,
+   "trending": false
+  },
+  {
+   "id": "behaviour-development-and-evolution",
+   "type": "book",
+   "icon": "🦋",
+   "color": "#65a30d",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution",
+    "Research"
+   ],
+   "en": {
+    "title": "Behaviour, Development and Evolution",
+    "author": "Open Book Publishers, 2017 · College",
+    "summary": "Whole systems, not simple causes, in development and evolution."
+   },
+   "vi": {
+    "title": "Hành Vi, Phát Triển và Tiến Hóa",
+    "author": "Open Book Publishers, 2017 · Đại học",
+    "summary": "Hệ thống toàn thể, không phải nguyên nhân đơn giản, trong phát triển và tiến hóa."
+   },
+   "url": {
+    "en": "/books/behaviour-development-and-evolution/",
+    "vi": "/vi/books/behaviour-development-and-evolution/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 12,
+   "trending": false
+  },
+  {
+   "id": "biology-and-its-makers",
+   "type": "book",
+   "icon": "📜",
+   "color": "#92400e",
+   "category": "biographies",
+   "category_label": {
+    "en": "Biographies",
+    "vi": "Tiểu Sử"
+   },
+   "threshold": "modern",
+   "threshold_label": {
+    "en": "Modern Revolution",
+    "vi": "Cách Mạng Hiện Đại"
+   },
+   "fields": [
+    "History",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Biology and its Makers",
+    "author": "H. Holt, 1908 · All levels / history",
+    "summary": "Classic untechnical story of biology through its leaders' lives."
+   },
+   "vi": {
+    "title": "Sinh Học và Những Người Kiến Tạo",
+    "author": "H. Holt, 1908 · Mọi trình độ / lịch sử",
+    "summary": "Câu chuyện kinh điển dễ hiểu về sinh học qua cuộc đời các nhà tiên phong."
+   },
+   "url": {
+    "en": "/books/biology-and-its-makers/",
+    "vi": "/vi/books/biology-and-its-makers/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 13,
+   "trending": false
+  },
+  {
+   "id": "boundless-biology",
+   "type": "book",
+   "icon": "🌐",
+   "color": "#2563eb",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Boundless Biology",
+    "author": "Lumen Learning, 2017 · College",
+    "summary": "Brain activity, genetic engineering and evolution in one open survey."
+   },
+   "vi": {
+    "title": "Sinh Học Boundless",
+    "author": "Lumen Learning, 2017 · Đại học",
+    "summary": "Hoạt động não, kỹ thuật di truyền và tiến hóa trong một giáo trình mở."
+   },
+   "url": {
+    "en": "/books/boundless-biology/",
+    "vi": "/vi/books/boundless-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 14,
+   "trending": false
+  },
+  {
+   "id": "general-biology-wikibooks",
+   "type": "book",
+   "icon": "📖",
+   "color": "#0891b2",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Evolution"
+   ],
+   "en": {
+    "title": "General Biology — Wikibooks",
+    "author": "Wikibooks, 2013 · High school / college",
+    "summary": "Chemical building blocks, cells, genetics, classification, evolution, systems."
+   },
+   "vi": {
+    "title": "Sinh Học Đại Cương — Wikibooks",
+    "author": "Wikibooks, 2013 · Trung học / đại học",
+    "summary": "Khối xây dựng hóa học, tế bào, di truyền, phân loại, tiến hóa, hệ cơ quan."
+   },
+   "url": {
+    "en": "/books/general-biology-wikibooks/",
+    "vi": "/vi/books/general-biology-wikibooks/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 15,
+   "trending": false
+  },
+  {
+   "id": "biology-answering-the-big-questions-of-life",
+   "type": "book",
+   "icon": "❓",
+   "color": "#16a34a",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Ecology",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Biology: Answering the Big Questions of Life",
+    "author": "Wikibooks, 2012 · College intro",
+    "summary": "Readable introductory lectures, easy to browse by anyone."
+   },
+   "vi": {
+    "title": "Sinh Học: Trả Lời Những Câu Hỏi Lớn Của Sự Sống",
+    "author": "Wikibooks, 2012 · Nhập môn đại học",
+    "summary": "Bài giảng nhập môn dễ đọc, ai cũng tra cứu được."
+   },
+   "url": {
+    "en": "/books/biology-answering-the-big-questions-of-life/",
+    "vi": "/vi/books/biology-answering-the-big-questions-of-life/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 16,
+   "trending": false
+  },
+  {
+   "id": "sensory-systems",
+   "type": "book",
+   "icon": "👁️",
+   "color": "#7c3aed",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Anatomy",
+    "Physiology",
+    "Methods"
+   ],
+   "en": {
+    "title": "Sensory Systems",
+    "author": "Wikibooks, 2012 · Upper-division",
+    "summary": "Senses from engineering and information-processing viewpoints."
+   },
+   "vi": {
+    "title": "Hệ Giác Quan",
+    "author": "Wikibooks, 2012 · Đại học nâng cao",
+    "summary": "Giác quan dưới góc nhìn kỹ thuật và xử lý thông tin."
+   },
+   "url": {
+    "en": "/books/sensory-systems/",
+    "vi": "/vi/books/sensory-systems/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 17,
+   "trending": false
+  },
+  {
+   "id": "mathematical-biology",
+   "type": "book",
+   "icon": "∑",
+   "color": "#0f766e",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Methods",
+    "Research",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Mathematical Biology",
+    "author": "HKUST, 2010 · Upper-division",
+    "summary": "Mathematical modeling with biology as the application area."
+   },
+   "vi": {
+    "title": "Sinh Học Toán Học",
+    "author": "HKUST, 2010 · Đại học nâng cao",
+    "summary": "Mô hình toán học với sinh học là lĩnh vực ứng dụng."
+   },
+   "url": {
+    "en": "/books/mathematical-biology/",
+    "vi": "/vi/books/mathematical-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 18,
+   "trending": false
+  },
+  {
+   "id": "tissue-engineering",
+   "type": "book",
+   "icon": "🧫",
+   "color": "#dc2626",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Cell",
+    "Research"
+   ],
+   "en": {
+    "title": "Tissue Engineering",
+    "author": "InTech, 2010 · Upper-division / health",
+    "summary": "Starting point and obstacles in tissue engineering applications."
+   },
+   "vi": {
+    "title": "Kỹ Thuật Mô",
+    "author": "InTech, 2010 · Nâng cao / y tế",
+    "summary": "Điểm khởi đầu và thách thức trong ứng dụng kỹ thuật mô."
+   },
+   "url": {
+    "en": "/books/tissue-engineering/",
+    "vi": "/vi/books/tissue-engineering/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 19,
+   "trending": false
+  },
+  {
+   "id": "rediscovering-biology",
+   "type": "book",
+   "icon": "🔭",
+   "color": "#ea580c",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Research",
+    "Methods",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Rediscovering Biology",
+    "author": "2010 · Teachers / college",
+    "summary": "New discoveries and research methods for biology teachers."
+   },
+   "vi": {
+    "title": "Khám Phá Lại Sinh Học",
+    "author": "2010 · Giáo viên / đại học",
+    "summary": "Khám phá mới và phương pháp nghiên cứu cho giáo viên sinh học."
+   },
+   "url": {
+    "en": "/books/rediscovering-biology/",
+    "vi": "/vi/books/rediscovering-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 20,
+   "trending": false
+  },
+  {
+   "id": "practical-biology",
+   "type": "book",
+   "icon": "🌿",
+   "color": "#a16207",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Ecology",
+    "History"
+   ],
+   "en": {
+    "title": "Practical Biology",
+    "author": "Allyn and Bacon, 1916 · High school / history",
+    "summary": "Simple, flexible classic course in plain language."
+   },
+   "vi": {
+    "title": "Sinh Học Thực Hành",
+    "author": "Allyn and Bacon, 1916 · Trung học / lịch sử",
+    "summary": "Giáo trình kinh điển đơn giản, linh hoạt, ngôn ngữ dễ hiểu."
+   },
+   "url": {
+    "en": "/books/practical-biology/",
+    "vi": "/vi/books/practical-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 21,
+   "trending": false
+  },
+  {
+   "id": "biology-for-beginners",
+   "type": "book",
+   "icon": "🌱",
+   "color": "#15803d",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution",
+    "Cell"
+   ],
+   "en": {
+    "title": "Biology for Beginners",
+    "author": "H. Holt, 1921 · Beginners",
+    "summary": "Fundamental facts of elementary biology, evolution as unity."
+   },
+   "vi": {
+    "title": "Sinh Học Cho Người Mới Bắt Đầu",
+    "author": "H. Holt, 1921 · Người mới",
+    "summary": "Kiến thức nền tảng sinh học sơ cấp, tiến hóa là sợi thống nhất."
+   },
+   "url": {
+    "en": "/books/biology-for-beginners/",
+    "vi": "/vi/books/biology-for-beginners/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 22,
+   "trending": false
+  },
+  {
+   "id": "proteomics",
+   "type": "book",
+   "icon": "🧪",
+   "color": "#be185d",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Methods",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Proteomics",
+    "author": "Wikibooks, 2009 · Undergraduate",
+    "summary": "Analytical methods and data analysis for protein separation."
+   },
+   "vi": {
+    "title": "Hệ Protein Học",
+    "author": "Wikibooks, 2009 · Đại học",
+    "summary": "Phương pháp phân tích và xử lý dữ liệu tách protein."
+   },
+   "url": {
+    "en": "/books/proteomics/",
+    "vi": "/vi/books/proteomics/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 23,
+   "trending": false
+  },
+  {
+   "id": "ck-12-life-science",
+   "type": "book",
+   "icon": "🐸",
+   "color": "#0284c7",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Anatomy"
+   ],
+   "en": {
+    "title": "CK-12 Life Science",
+    "author": "CK-12 Foundation, 2009 · Middle / high school",
+    "summary": "Seven units: living things, cells, genetics, kingdoms, human body, ecology."
+   },
+   "vi": {
+    "title": "Khoa Học Sự Sống CK-12",
+    "author": "CK-12 Foundation, 2009 · Trung học",
+    "summary": "Bảy đơn vị: sinh vật, tế bào, di truyền, các giới, cơ thể người, sinh thái."
+   },
+   "url": {
+    "en": "/books/ck-12-life-science/",
+    "vi": "/vi/books/ck-12-life-science/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 24,
+   "trending": false
+  },
+  {
+   "id": "introduction-to-cancer-biology",
+   "type": "book",
+   "icon": "🎗️",
+   "color": "#991b1b",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Cell",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Introduction to Cancer Biology",
+    "author": "BookBoon, 2009 · College / health",
+    "summary": "Short primer on how cancers develop, six basic principles."
+   },
+   "vi": {
+    "title": "Nhập Môn Sinh Học Ung Thư",
+    "author": "BookBoon, 2009 · Đại học / y tế",
+    "summary": "Nhập môn ngắn về ung thư hình thành, sáu nguyên lý cơ bản."
+   },
+   "url": {
+    "en": "/books/introduction-to-cancer-biology/",
+    "vi": "/vi/books/introduction-to-cancer-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 25,
+   "trending": false
+  },
+  {
+   "id": "kimball-s-biology-pages",
+   "type": "book",
+   "icon": "🗂️",
+   "color": "#334155",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics",
+    "Ecology",
+    "Evolution",
+    "Anatomy"
+   ],
+   "en": {
+    "title": "Kimball's Biology Pages",
+    "author": "John W. Kimball, 2008 · All levels",
+    "summary": "Vast reference: DNA, cancer, aging, development, ecology, diversity."
+   },
+   "vi": {
+    "title": "Trang Sinh Học Kimball",
+    "author": "John W. Kimball, 2008 · Mọi trình độ",
+    "summary": "Tài liệu đồ sộ: DNA, ung thư, lão hóa, phát triển, sinh thái, đa dạng."
+   },
+   "url": {
+    "en": "/books/kimball-s-biology-pages/",
+    "vi": "/vi/books/kimball-s-biology-pages/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 26,
+   "trending": false
+  },
+  {
+   "id": "guide-to-life-science-careers",
+   "type": "book",
+   "icon": "🧭",
+   "color": "#b45309",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Research",
+    "Catalog"
+   ],
+   "en": {
+    "title": "Guide to Life Science Careers",
+    "author": "NPG Education, 2010 · Students",
+    "summary": "Assess yourself and explore life-science career paths."
+   },
+   "vi": {
+    "title": "Hướng Dẫn Nghề Nghiệp Khoa Học Sự Sống",
+    "author": "NPG Education, 2010 · Học sinh, sinh viên",
+    "summary": "Tự đánh giá và khám phá các con đường nghề nghiệp khoa học sự sống."
+   },
+   "url": {
+    "en": "/books/guide-to-life-science-careers/",
+    "vi": "/vi/books/guide-to-life-science-careers/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 27,
+   "trending": false
+  },
+  {
+   "id": "an-introduction-to-biological-aging-theory",
+   "type": "book",
+   "icon": "⏳",
+   "color": "#57534e",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Evolution",
+    "Research"
+   ],
+   "en": {
+    "title": "An Introduction to Biological Aging Theory",
+    "author": "Azinet Press, 2011 · College / health",
+    "summary": "Aging theories, mortality functions, mechanisms and medicine."
+   },
+   "vi": {
+    "title": "Nhập Môn Lý Thuyết Lão Hóa Sinh Học",
+    "author": "Azinet Press, 2011 · Đại học / y tế",
+    "summary": "Lý thuyết lão hóa, hàm tử vong, cơ chế và y học."
+   },
+   "url": {
+    "en": "/books/an-introduction-to-biological-aging-theory/",
+    "vi": "/vi/books/an-introduction-to-biological-aging-theory/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 28,
+   "trending": false
+  },
+  {
+   "id": "bone-wars",
+   "type": "book",
+   "icon": "🦕",
+   "color": "#78350f",
+   "category": "biographies",
+   "category_label": {
+    "en": "Biographies",
+    "vi": "Tiểu Sử"
+   },
+   "threshold": "earth",
+   "threshold_label": {
+    "en": "Earth & Solar System",
+    "vi": "Trái Đất & Hệ Mặt Trời"
+   },
+   "fields": [
+    "History",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Bone Wars",
+    "author": "Univ. of Pittsburgh Press, 2001 · All levels / history",
+    "summary": "Cultural history of early paleontology and Carnegie's dinosaur."
+   },
+   "vi": {
+    "title": "Chiến Tranh Xương Khủng Long",
+    "author": "Univ. of Pittsburgh Press, 2001 · Mọi trình độ / lịch sử",
+    "summary": "Lịch sử văn hóa cổ sinh học buổi đầu và khủng long Carnegie."
+   },
+   "url": {
+    "en": "/books/bone-wars/",
+    "vi": "/vi/books/bone-wars/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 29,
+   "trending": false
+  },
+  {
+   "id": "freebookcentre-biology-books-online",
+   "type": "book",
+   "icon": "🌍",
+   "color": "#0d9488",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Catalog",
+    "Cell",
+    "Ecology",
+    "Genetics"
+   ],
+   "en": {
+    "title": "FreeBookCentre — Biology Books Online",
+    "author": "FreeBookCentre · All levels",
+    "summary": "Large free biology ebook directory by subfield — a discovery shelf beside the peer-reviewed core."
+   },
+   "vi": {
+    "title": "FreeBookCentre — Sách Sinh Học Trực Tuyến",
+    "author": "FreeBookCentre · Mọi trình độ",
+    "summary": "Danh mục sách sinh học miễn phí lớn theo chuyên ngành — kệ khám phá bên cạnh lõi giáo trình bình duyệt."
+   },
+   "url": {
+    "en": "/books/freebookcentre-biology-books-online/",
+    "vi": "/vi/books/freebookcentre-biology-books-online/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 30,
+   "trending": false
+  },
+  {
+   "id": "sapiens",
+   "type": "book",
+   "icon": "🌍",
+   "color": "#b45309",
+   "category": "biographies",
+   "category_label": {
+    "en": "Biographies",
+    "vi": "Tiểu Sử"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "History",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "summary": "How shared stories, money, empires and science let Homo sapiens cooperate at planetary scale.",
+    "chapters": "Cognitive Revolution · Agricultural Revolution · Unification · Scientific Revolution"
+   },
+   "vi": {
+    "title": "Sapiens: Lược Sử Loài Người",
+    "author": "Yuval Noah Harari",
+    "summary": "Cách những câu chuyện chung, tiền bạc, đế chế và khoa học giúp Homo sapiens hợp tác ở quy mô hành tinh.",
+    "chapters": "Cách mạng Nhận thức · Cách mạng Nông nghiệp · Thống nhất · Cách mạng Khoa học"
+   },
+   "url": {
+    "en": "/books/sapiens/",
+    "vi": "/vi/books/sapiens/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 31,
+   "trending": true
+  },
+  {
+   "id": "homo-deus",
+   "type": "book",
+   "icon": "🤖",
+   "color": "#7c3aed",
+   "category": "biographies",
+   "category_label": {
+    "en": "Biographies",
+    "vi": "Tiểu Sử"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "History",
+    "Future"
+   ],
+   "en": {
+    "title": "Homo Deus: A Brief History of Tomorrow",
+    "author": "Yuval Noah Harari",
+    "summary": "What happens when famine, plague and war recede and humans chase immortality, happiness and godlike powers.",
+    "chapters": "Homo sapiens conquers · Homo sapiens gives meaning · Homo sapiens loses control"
+   },
+   "vi": {
+    "title": "Homo Deus: Lược Sử Tương Lai",
+    "author": "Yuval Noah Harari",
+    "summary": "Điều gì xảy ra khi đói nghèo, dịch bệnh và chiến tranh lùi xa, con người theo đuổi bất tử, hạnh phúc và quyền năng như thần thánh.",
+    "chapters": "Homo sapiens chinh phục · Homo sapiens tạo ý nghĩa · Homo sapiens mất kiểm soát"
+   },
+   "url": {
+    "en": "/books/homo-deus/",
+    "vi": "/vi/books/homo-deus/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 32,
+   "trending": false
+  },
+  {
+   "id": "21-lessons-21st-century",
+   "type": "book",
+   "icon": "🧭",
+   "color": "#0f766e",
+   "category": "biographies",
+   "category_label": {
+    "en": "Biographies",
+    "vi": "Tiểu Sử"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Society",
+    "Future"
+   ],
+   "en": {
+    "title": "21 Lessons for the 21st Century",
+    "author": "Yuval Noah Harari",
+    "summary": "A field guide to technology, politics, truth, resilience and meaning in a disorienting century.",
+    "chapters": "Technological challenge · Political challenge · Despair and hope · Truth · Resilience"
+   },
+   "vi": {
+    "title": "21 Bài Học Cho Thế Kỷ 21",
+    "author": "Yuval Noah Harari",
+    "summary": "Cẩm nang về công nghệ, chính trị, sự thật, khả năng thích ứng và ý nghĩa trong một thế kỷ đầy biến động.",
+    "chapters": "Thách thức công nghệ · Thách thức chính trị · Tuyệt vọng và hy vọng · Sự thật · Thích ứng"
+   },
+   "url": {
+    "en": "/books/21-lessons-21st-century/",
+    "vi": "/vi/books/21-lessons-21st-century/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 33,
+   "trending": false
+  },
+  {
+   "id": "why-nations-fail",
+   "type": "book",
+   "icon": "🏛️",
+   "color": "#92400e",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Economics",
+    "History"
+   ],
+   "en": {
+    "title": "Why Nations Fail",
+    "author": "Daron Acemoglu & James A. Robinson",
+    "summary": "Inclusive institutions spread opportunity and innovation; extractive institutions concentrate power and stall prosperity.",
+    "chapters": "Institutions · Critical junctures · Inclusive and extractive systems · Case studies"
+   },
+   "vi": {
+    "title": "Vì Sao Các Quốc Gia Thất Bại",
+    "author": "Daron Acemoglu & James A. Robinson",
+    "summary": "Thể chế bao trùm lan tỏa cơ hội và đổi mới; thể chế chiếm đoạt tập trung quyền lực và kìm hãm thịnh vượng.",
+    "chapters": "Thể chế · Bước ngoặt lịch sử · Hệ thống bao trùm và chiếm đoạt · Nghiên cứu trường hợp"
+   },
+   "url": {
+    "en": "/books/why-nations-fail/",
+    "vi": "/vi/books/why-nations-fail/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 34,
+   "trending": true
+  },
+  {
+   "id": "essentials-of-ecology",
+   "type": "book",
+   "icon": "🌱",
+   "color": "#15803d",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "earth",
+   "threshold_label": {
+    "en": "Earth & Solar System",
+    "vi": "Trái Đất & Hệ Mặt Trời"
+   },
+   "fields": [
+    "Ecology"
+   ],
+   "en": {
+    "title": "Essentials of Ecology",
+    "author": "Michael Begon, Robert W. Howarth & Colin R. Townsend",
+    "summary": "Populations, communities, ecosystems and the human footprint, built from evidence and clear models.",
+    "chapters": "Organisms · Populations · Communities · Ecosystems · Global change"
+   },
+   "vi": {
+    "title": "Những Nền Tảng Của Sinh Thái Học",
+    "author": "Michael Begon, Robert W. Howarth & Colin R. Townsend",
+    "summary": "Quần thể, quần xã, hệ sinh thái và dấu chân con người, xây dựng từ bằng chứng và mô hình rõ ràng.",
+    "chapters": "Sinh vật · Quần thể · Quần xã · Hệ sinh thái · Biến đổi toàn cầu"
+   },
+   "url": {
+    "en": "/books/essentials-of-ecology/",
+    "vi": "/vi/books/essentials-of-ecology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 35,
+   "trending": false
+  },
+  {
+   "id": "plant-ecology",
+   "type": "book",
+   "icon": "🌿",
+   "color": "#166534",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Ecology",
+    "Botany"
+   ],
+   "en": {
+    "title": "Plant Ecology",
+    "author": "Ernst-Detlef Schulze et al.",
+    "summary": "How plants capture light, water and nutrients, compete, cooperate and shape whole landscapes.",
+    "chapters": "Plant and environment · Growth · Competition · Ecosystems"
+   },
+   "vi": {
+    "title": "Sinh Thái Học Thực Vật",
+    "author": "Ernst-Detlef Schulze et al.",
+    "summary": "Cách thực vật thu nhận ánh sáng, nước và dinh dưỡng, cạnh tranh, hợp tác và định hình cảnh quan.",
+    "chapters": "Thực vật và môi trường · Sinh trưởng · Cạnh tranh · Hệ sinh thái"
+   },
+   "url": {
+    "en": "/books/plant-ecology/",
+    "vi": "/vi/books/plant-ecology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 36,
+   "trending": false
+  },
+  {
+   "id": "introduction-human-geography",
+   "type": "book",
+   "icon": "🗺️",
+   "color": "#0369a1",
+   "category": "animals-nature",
+   "category_label": {
+    "en": "Animals & Nature",
+    "vi": "Động Vật & Thiên Nhiên"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Geography",
+    "Society"
+   ],
+   "en": {
+    "title": "Introduction to Human Geography",
+    "author": "Human Geography authors",
+    "summary": "Place, migration, cities, culture and globalization: how people make landscapes and landscapes remake people.",
+    "chapters": "Place and space · Population · Culture · Cities · Globalization"
+   },
+   "vi": {
+    "title": "Nhập Môn Địa Lý Nhân Văn",
+    "author": "Human Geography authors",
+    "summary": "Địa điểm, di cư, đô thị, văn hóa và toàn cầu hóa: con người tạo cảnh quan và cảnh quan tái tạo con người.",
+    "chapters": "Địa điểm và không gian · Dân số · Văn hóa · Đô thị · Toàn cầu hóa"
+   },
+   "url": {
+    "en": "/books/introduction-human-geography/",
+    "vi": "/vi/books/introduction-human-geography/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 37,
+   "trending": false
+  },
+  {
+   "id": "atomic-habits",
+   "type": "book",
+   "icon": "⚛️",
+   "color": "#ea580c",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Psychology",
+    "Habits"
+   ],
+   "en": {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "summary": "Tiny improvements compound: make good habits obvious, attractive, easy and satisfying.",
+    "chapters": "Fundamentals · Make it obvious · Attractive · Easy · Satisfying"
+   },
+   "vi": {
+    "title": "Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ",
+    "author": "James Clear",
+    "summary": "Cải thiện nhỏ tích lũy thành kết quả lớn: làm thói quen tốt rõ ràng, hấp dẫn, dễ dàng và thỏa mãn.",
+    "chapters": "Nền tảng · Rõ ràng · Hấp dẫn · Dễ dàng · Thỏa mãn"
+   },
+   "url": {
+    "en": "/books/atomic-habits/",
+    "vi": "/vi/books/atomic-habits/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 38,
+   "trending": true
+  },
+  {
+   "id": "cognitive-neuroscience-very-short-introduction",
+   "type": "book",
+   "icon": "🧠",
+   "color": "#6d28d9",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Neuroscience",
+    "Psychology"
+   ],
+   "en": {
+    "title": "Cognitive Neuroscience: A Very Short Introduction",
+    "author": "Richard Passingham",
+    "summary": "How brain networks produce perception, memory, language, decision and consciousness.",
+    "chapters": "Brain organization · Perception · Memory · Language · Consciousness"
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Nhận Thức: Dẫn Nhập Ngắn",
+    "author": "Richard Passingham",
+    "summary": "Cách các mạng lưới não tạo ra tri giác, trí nhớ, ngôn ngữ, quyết định và ý thức.",
+    "chapters": "Tổ chức não · Tri giác · Trí nhớ · Ngôn ngữ · Ý thức"
+   },
+   "url": {
+    "en": "/books/cognitive-neuroscience-very-short-introduction/",
+    "vi": "/vi/books/cognitive-neuroscience-very-short-introduction/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 39,
+   "trending": false
+  },
+  {
+   "id": "braintrust",
+   "type": "book",
+   "icon": "🤝",
+   "color": "#be185d",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Neuroscience",
+    "Ethics"
+   ],
+   "en": {
+    "title": "Braintrust",
+    "author": "Patricia S. Churchland",
+    "summary": "Morality grows from brain systems for care, attachment, reward and social learning.",
+    "chapters": "Care · Attachment · Conscience · Social learning"
+   },
+   "vi": {
+    "title": "Braintrust: Não Bộ Và Đạo Đức",
+    "author": "Patricia S. Churchland",
+    "summary": "Đạo đức nảy sinh từ các hệ thống não về chăm sóc, gắn bó, phần thưởng và học tập xã hội.",
+    "chapters": "Chăm sóc · Gắn bó · Lương tâm · Học tập xã hội"
+   },
+   "url": {
+    "en": "/books/braintrust/",
+    "vi": "/vi/books/braintrust/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 40,
+   "trending": false
+  },
+  {
+   "id": "understanding-psychology",
+   "type": "book",
+   "icon": "🪞",
+   "color": "#2563eb",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Psychology"
+   ],
+   "en": {
+    "title": "Understanding Psychology",
+    "author": "Glencoe / McGraw-Hill",
+    "summary": "A structured tour of mind, behavior, development, learning, personality and mental health.",
+    "chapters": "Mind and behavior · Development · Learning · Personality · Disorders"
+   },
+   "vi": {
+    "title": "Hiểu Về Tâm Lý Học",
+    "author": "Glencoe / McGraw-Hill",
+    "summary": "Hành trình có hệ thống về tâm trí, hành vi, phát triển, học tập, nhân cách và sức khỏe tinh thần.",
+    "chapters": "Tâm trí và hành vi · Phát triển · Học tập · Nhân cách · Rối loạn"
+   },
+   "url": {
+    "en": "/books/understanding-psychology/",
+    "vi": "/vi/books/understanding-psychology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 41,
+   "trending": false
+  },
+  {
+   "id": "essential-neuroscience",
+   "type": "book",
+   "icon": "⚡",
+   "color": "#0891b2",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Neuroscience",
+    "Medicine"
+   ],
+   "en": {
+    "title": "Essential Neuroscience",
+    "author": "Allan Siegel & Hreday N. Sapru",
+    "summary": "Neural signaling, sensory and motor systems, cognition and clinical correlations in one map.",
+    "chapters": "Neurons · Sensory systems · Motor systems · Cognition"
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Thiết Yếu",
+    "author": "Allan Siegel & Hreday N. Sapru",
+    "summary": "Tín hiệu thần kinh, hệ cảm giác và vận động, nhận thức và liên hệ lâm sàng trong một bản đồ.",
+    "chapters": "Nơ-ron · Hệ cảm giác · Hệ vận động · Nhận thức"
+   },
+   "url": {
+    "en": "/books/essential-neuroscience/",
+    "vi": "/vi/books/essential-neuroscience/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 42,
+   "trending": false
+  },
+  {
+   "id": "rise-of-the-robots",
+   "type": "book",
+   "icon": "🦾",
+   "color": "#475569",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Economics",
+    "Technology"
+   ],
+   "en": {
+    "title": "Rise of the Robots",
+    "author": "Martin Ford",
+    "summary": "Automation, artificial intelligence and the future of jobs, income and economic security.",
+    "chapters": "Automation wave · White-collar robots · Education · Policy responses"
+   },
+   "vi": {
+    "title": "Sự Trỗi Dậy Của Robot",
+    "author": "Martin Ford",
+    "summary": "Tự động hóa, trí tuệ nhân tạo và tương lai việc làm, thu nhập cùng an ninh kinh tế.",
+    "chapters": "Làn sóng tự động hóa · Robot trí thức · Giáo dục · Phản ứng chính sách"
+   },
+   "url": {
+    "en": "/books/rise-of-the-robots/",
+    "vi": "/vi/books/rise-of-the-robots/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 43,
+   "trending": false
+  },
+  {
+   "id": "architects-of-intelligence",
+   "type": "book",
+   "icon": "✨",
+   "color": "#4338ca",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "AI",
+    "Future"
+   ],
+   "en": {
+    "title": "Architects of Intelligence",
+    "author": "Martin Ford (editor)",
+    "summary": "Leading AI researchers explain where artificial intelligence is going and what could go wrong.",
+    "chapters": "Deep learning · General intelligence · Safety · Society"
+   },
+   "vi": {
+    "title": "Những Kiến Trúc Sư Của Trí Tuệ",
+    "author": "Martin Ford (editor)",
+    "summary": "Các nhà nghiên cứu AI hàng đầu giải thích trí tuệ nhân tạo sẽ đi về đâu và rủi ro có thể xảy ra.",
+    "chapters": "Học sâu · Trí tuệ tổng quát · An toàn · Xã hội"
+   },
+   "url": {
+    "en": "/books/architects-of-intelligence/",
+    "vi": "/vi/books/architects-of-intelligence/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 44,
+   "trending": false
+  },
+  {
+   "id": "tao-of-physics",
+   "type": "book",
+   "icon": "☯️",
+   "color": "#0e7490",
+   "category": "arts-culture",
+   "category_label": {
+    "en": "Arts & Culture",
+    "vi": "Nghệ Thuật & Văn Hóa"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "Philosophy",
+    "Physics"
+   ],
+   "en": {
+    "title": "The Tao of Physics",
+    "author": "Fritjof Capra",
+    "summary": "A dialogue between modern physics and Eastern thought on interconnection, change and unity.",
+    "chapters": "Ways of knowing · Eastern thought · New physics · Parallels"
+   },
+   "vi": {
+    "title": "Đạo Của Vật Lý",
+    "author": "Fritjof Capra",
+    "summary": "Đối thoại giữa vật lý hiện đại và tư tưởng phương Đông về liên kết, biến đổi và thống nhất.",
+    "chapters": "Cách nhận thức · Tư tưởng phương Đông · Vật lý mới · Những tương đồng"
+   },
+   "url": {
+    "en": "/books/tao-of-physics/",
+    "vi": "/vi/books/tao-of-physics/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 45,
+   "trending": true
+  },
+  {
+   "id": "western-esotericism-guide",
+   "type": "book",
+   "icon": "🔮",
+   "color": "#86198f",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Philosophy",
+    "History"
+   ],
+   "en": {
+    "title": "Western Esotericism: A Guide for the Perplexed",
+    "author": "Wouter J. Hanegraaff",
+    "summary": "A scholarly map of esoteric currents, their history, claims and cultural influence.",
+    "chapters": "Definitions · Ancient roots · Renaissance · Modern esotericism"
+   },
+   "vi": {
+    "title": "Huyền Học Phương Tây: Cẩm Nang Dẫn Đường",
+    "author": "Wouter J. Hanegraaff",
+    "summary": "Bản đồ học thuật về các dòng huyền học, lịch sử, luận điểm và ảnh hưởng văn hóa của chúng.",
+    "chapters": "Định nghĩa · Cội nguồn cổ đại · Phục hưng · Huyền học hiện đại"
+   },
+   "url": {
+    "en": "/books/western-esotericism-guide/",
+    "vi": "/vi/books/western-esotericism-guide/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 46,
+   "trending": false
+  },
+  {
+   "id": "evolution-third-edition",
+   "type": "book",
+   "icon": "🦋",
+   "color": "#65a30d",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution"
+   ],
+   "en": {
+    "title": "Evolution",
+    "author": "Evolution textbook authors",
+    "summary": "Variation, selection, speciation and the evidence linking all life in one branching tree.",
+    "chapters": "Evidence · Mechanisms · Adaptation · Speciation · Macroevolution"
+   },
+   "vi": {
+    "title": "Tiến Hóa",
+    "author": "Evolution textbook authors",
+    "summary": "Biến dị, chọn lọc, hình thành loài và bằng chứng nối mọi sự sống trong một cây phân nhánh.",
+    "chapters": "Bằng chứng · Cơ chế · Thích nghi · Hình thành loài · Tiến hóa vĩ mô"
+   },
+   "url": {
+    "en": "/books/evolution-third-edition/",
+    "vi": "/vi/books/evolution-third-edition/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 47,
+   "trending": false
+  },
+  {
+   "id": "lives-of-a-cell",
+   "type": "book",
+   "icon": "🔬",
+   "color": "#0d9488",
+   "category": "biographies",
+   "category_label": {
+    "en": "Biographies",
+    "vi": "Tiểu Sử"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Essays"
+   ],
+   "en": {
+    "title": "The Lives of a Cell",
+    "author": "Lewis Thomas",
+    "summary": "Lyrical essays seeing cells, organisms and Earth as interdependent living systems.",
+    "chapters": "Cell as ecosystem · Symbiosis · Language · Earth as organism"
+   },
+   "vi": {
+    "title": "Những Cuộc Đời Của Một Tế Bào",
+    "author": "Lewis Thomas",
+    "summary": "Tiểu luận giàu hình ảnh nhìn tế bào, sinh vật và Trái Đất như hệ sống phụ thuộc lẫn nhau.",
+    "chapters": "Tế bào như hệ sinh thái · Cộng sinh · Ngôn ngữ · Trái Đất như sinh vật"
+   },
+   "url": {
+    "en": "/books/lives-of-a-cell/",
+    "vi": "/vi/books/lives-of-a-cell/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 48,
+   "trending": false
+  },
+  {
+   "id": "concept-cell",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell"
+   ],
+   "en": {
+    "title": "Cell",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Cell is a key concept linking cell to the Big History story."
+   },
+   "vi": {
+    "title": "Tế Bào",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tế Bào là khái niệm then chốt nối cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/cell/",
+    "vi": "/vi/concepts/cell/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 100,
+   "trending": true
+  },
+  {
+   "id": "concept-dna",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Genetics",
+    "Cell"
+   ],
+   "en": {
+    "title": "DNA",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "DNA is a key concept linking genetics, cell to the Big History story."
+   },
+   "vi": {
+    "title": "DNA",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "DNA là khái niệm then chốt nối genetics, cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/dna/",
+    "vi": "/vi/concepts/dna/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 101,
+   "trending": false
+  },
+  {
+   "id": "concept-gene",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Genetics"
+   ],
+   "en": {
+    "title": "Gene",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Gene is a key concept linking genetics to the Big History story."
+   },
+   "vi": {
+    "title": "Gen",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Gen là khái niệm then chốt nối genetics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/gene/",
+    "vi": "/vi/concepts/gene/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 102,
+   "trending": false
+  },
+  {
+   "id": "concept-protein",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Protein",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Protein is a key concept linking cell, genetics to the Big History story."
+   },
+   "vi": {
+    "title": "Protein",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Protein là khái niệm then chốt nối cell, genetics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/protein/",
+    "vi": "/vi/concepts/protein/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 103,
+   "trending": false
+  },
+  {
+   "id": "concept-photosynthesis",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Photosynthesis",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Photosynthesis is a key concept linking cell, ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Quang Hợp",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Quang Hợp là khái niệm then chốt nối cell, ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/photosynthesis/",
+    "vi": "/vi/concepts/photosynthesis/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 104,
+   "trending": false
+  },
+  {
+   "id": "concept-respiration",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell"
+   ],
+   "en": {
+    "title": "Cellular Respiration",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Cellular Respiration is a key concept linking cell to the Big History story."
+   },
+   "vi": {
+    "title": "Hô Hấp Tế Bào",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Hô Hấp Tế Bào là khái niệm then chốt nối cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/respiration/",
+    "vi": "/vi/concepts/respiration/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 105,
+   "trending": false
+  },
+  {
+   "id": "concept-evolution",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution"
+   ],
+   "en": {
+    "title": "Evolution",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Evolution is a key concept linking evolution to the Big History story."
+   },
+   "vi": {
+    "title": "Tiến Hóa",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tiến Hóa là khái niệm then chốt nối evolution với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/evolution/",
+    "vi": "/vi/concepts/evolution/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 106,
+   "trending": true
+  },
+  {
+   "id": "concept-natural-selection",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution"
+   ],
+   "en": {
+    "title": "Natural Selection",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Natural Selection is a key concept linking evolution to the Big History story."
+   },
+   "vi": {
+    "title": "Chọn Lọc Tự Nhiên",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Chọn Lọc Tự Nhiên là khái niệm then chốt nối evolution với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/natural-selection/",
+    "vi": "/vi/concepts/natural-selection/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 107,
+   "trending": false
+  },
+  {
+   "id": "concept-species",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Evolution",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Species",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Species is a key concept linking evolution, ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Loài",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Loài là khái niệm then chốt nối evolution, ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/species/",
+    "vi": "/vi/concepts/species/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 108,
+   "trending": false
+  },
+  {
+   "id": "concept-ecosystem",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Ecology"
+   ],
+   "en": {
+    "title": "Ecosystem",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Ecosystem is a key concept linking ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Hệ Sinh Thái",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Hệ Sinh Thái là khái niệm then chốt nối ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/ecosystem/",
+    "vi": "/vi/concepts/ecosystem/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 109,
+   "trending": false
+  },
+  {
+   "id": "concept-food-web",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Ecology"
+   ],
+   "en": {
+    "title": "Food Web",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Food Web is a key concept linking ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Lưới Thức Ăn",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Lưới Thức Ăn là khái niệm then chốt nối ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/food-web/",
+    "vi": "/vi/concepts/food-web/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 110,
+   "trending": false
+  },
+  {
+   "id": "concept-energy-pyramid",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Ecology"
+   ],
+   "en": {
+    "title": "Energy Pyramid",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Energy Pyramid is a key concept linking ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Tháp Năng Lượng",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tháp Năng Lượng là khái niệm then chốt nối ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/energy-pyramid/",
+    "vi": "/vi/concepts/energy-pyramid/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 111,
+   "trending": false
+  },
+  {
+   "id": "concept-feedback-loop",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Ecology",
+    "Methods"
+   ],
+   "en": {
+    "title": "Feedback Loop",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Feedback Loop is a key concept linking ecology, methods to the Big History story."
+   },
+   "vi": {
+    "title": "Vòng Phản Hồi",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Vòng Phản Hồi là khái niệm then chốt nối ecology, methods với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/feedback-loop/",
+    "vi": "/vi/concepts/feedback-loop/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 112,
+   "trending": false
+  },
+  {
+   "id": "concept-genetics",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Genetics"
+   ],
+   "en": {
+    "title": "Genetics",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Genetics is a key concept linking genetics to the Big History story."
+   },
+   "vi": {
+    "title": "Di Truyền Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Di Truyền Học là khái niệm then chốt nối genetics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/genetics/",
+    "vi": "/vi/concepts/genetics/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 113,
+   "trending": false
+  },
+  {
+   "id": "concept-mutation",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Genetics",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Mutation",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Mutation is a key concept linking genetics, evolution to the Big History story."
+   },
+   "vi": {
+    "title": "Đột Biến",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Đột Biến là khái niệm then chốt nối genetics, evolution với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/mutation/",
+    "vi": "/vi/concepts/mutation/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 114,
+   "trending": false
+  },
+  {
+   "id": "concept-mitosis",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell"
+   ],
+   "en": {
+    "title": "Mitosis",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Mitosis is a key concept linking cell to the Big History story."
+   },
+   "vi": {
+    "title": "Nguyên Phân",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Nguyên Phân là khái niệm then chốt nối cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/mitosis/",
+    "vi": "/vi/concepts/mitosis/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 115,
+   "trending": false
+  },
+  {
+   "id": "concept-meiosis",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Cell",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Meiosis",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Meiosis is a key concept linking cell, genetics to the Big History story."
+   },
+   "vi": {
+    "title": "Giảm Phân",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Giảm Phân là khái niệm then chốt nối cell, genetics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/meiosis/",
+    "vi": "/vi/concepts/meiosis/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 116,
+   "trending": false
+  },
+  {
+   "id": "concept-anatomy",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Anatomy"
+   ],
+   "en": {
+    "title": "Anatomy",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Anatomy is a key concept linking anatomy to the Big History story."
+   },
+   "vi": {
+    "title": "Giải Phẫu Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Giải Phẫu Học là khái niệm then chốt nối anatomy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/anatomy/",
+    "vi": "/vi/concepts/anatomy/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 117,
+   "trending": false
+  },
+  {
+   "id": "concept-physiology",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Physiology"
+   ],
+   "en": {
+    "title": "Physiology",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Physiology is a key concept linking physiology to the Big History story."
+   },
+   "vi": {
+    "title": "Sinh Lý Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Sinh Lý Học là khái niệm then chốt nối physiology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/physiology/",
+    "vi": "/vi/concepts/physiology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 118,
+   "trending": false
+  },
+  {
+   "id": "concept-homeostasis",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Physiology",
+    "Health"
+   ],
+   "en": {
+    "title": "Homeostasis",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Homeostasis is a key concept linking physiology, health to the Big History story."
+   },
+   "vi": {
+    "title": "Cân Bằng Nội Môi",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Cân Bằng Nội Môi là khái niệm then chốt nối physiology, health với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/homeostasis/",
+    "vi": "/vi/concepts/homeostasis/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 119,
+   "trending": false
+  },
+  {
+   "id": "concept-immune-system",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Anatomy"
+   ],
+   "en": {
+    "title": "Immune System",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Immune System is a key concept linking health, anatomy to the Big History story."
+   },
+   "vi": {
+    "title": "Hệ Miễn Dịch",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Hệ Miễn Dịch là khái niệm then chốt nối health, anatomy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/immune-system/",
+    "vi": "/vi/concepts/immune-system/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 120,
+   "trending": false
+  },
+  {
+   "id": "concept-cancer",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Cell"
+   ],
+   "en": {
+    "title": "Cancer",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Cancer is a key concept linking health, cell to the Big History story."
+   },
+   "vi": {
+    "title": "Ung Thư",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Ung Thư là khái niệm then chốt nối health, cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/cancer/",
+    "vi": "/vi/concepts/cancer/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 121,
+   "trending": false
+  },
+  {
+   "id": "concept-aging",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Evolution"
+   ],
+   "en": {
+    "title": "Aging",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Aging is a key concept linking health, evolution to the Big History story."
+   },
+   "vi": {
+    "title": "Lão Hóa",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Lão Hóa là khái niệm then chốt nối health, evolution với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/aging/",
+    "vi": "/vi/concepts/aging/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 122,
+   "trending": false
+  },
+  {
+   "id": "concept-brain",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Neuroscience",
+    "Anatomy"
+   ],
+   "en": {
+    "title": "Brain",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Brain is a key concept linking neuroscience, anatomy to the Big History story."
+   },
+   "vi": {
+    "title": "Bộ Não",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Bộ Não là khái niệm then chốt nối neuroscience, anatomy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/brain/",
+    "vi": "/vi/concepts/brain/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 123,
+   "trending": false
+  },
+  {
+   "id": "concept-neuron",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Neuroscience"
+   ],
+   "en": {
+    "title": "Neuron",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Neuron is a key concept linking neuroscience to the Big History story."
+   },
+   "vi": {
+    "title": "Tế Bào Thần Kinh",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tế Bào Thần Kinh là khái niệm then chốt nối neuroscience với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/neuron/",
+    "vi": "/vi/concepts/neuron/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 124,
+   "trending": false
+  },
+  {
+   "id": "concept-consciousness",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "arts-culture",
+   "category_label": {
+    "en": "Arts & Culture",
+    "vi": "Nghệ Thuật & Văn Hóa"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Neuroscience",
+    "Philosophy"
+   ],
+   "en": {
+    "title": "Consciousness",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Consciousness is a key concept linking neuroscience, philosophy to the Big History story."
+   },
+   "vi": {
+    "title": "Ý Thức",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Ý Thức là khái niệm then chốt nối neuroscience, philosophy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/consciousness/",
+    "vi": "/vi/concepts/consciousness/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 125,
+   "trending": false
+  },
+  {
+   "id": "concept-psychology",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Psychology"
+   ],
+   "en": {
+    "title": "Psychology",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Psychology is a key concept linking psychology to the Big History story."
+   },
+   "vi": {
+    "title": "Tâm Lý Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tâm Lý Học là khái niệm then chốt nối psychology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/psychology/",
+    "vi": "/vi/concepts/psychology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 126,
+   "trending": false
+  },
+  {
+   "id": "concept-habit",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Habits",
+    "Psychology"
+   ],
+   "en": {
+    "title": "Habit",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Habit is a key concept linking habits, psychology to the Big History story."
+   },
+   "vi": {
+    "title": "Thói Quen",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Thói Quen là khái niệm then chốt nối habits, psychology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/habit/",
+    "vi": "/vi/concepts/habit/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 127,
+   "trending": false
+  },
+  {
+   "id": "concept-collective-learning",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "History",
+    "Society"
+   ],
+   "en": {
+    "title": "Collective Learning",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Collective Learning is a key concept linking history, society to the Big History story."
+   },
+   "vi": {
+    "title": "Học Tập Thể",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Học Tập Thể là khái niệm then chốt nối history, society với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/collective-learning/",
+    "vi": "/vi/concepts/collective-learning/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 128,
+   "trending": true
+  },
+  {
+   "id": "concept-agriculture",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "History",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Agriculture",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Agriculture is a key concept linking history, ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Nông Nghiệp",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Nông Nghiệp là khái niệm then chốt nối history, ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/agriculture/",
+    "vi": "/vi/concepts/agriculture/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 129,
+   "trending": false
+  },
+  {
+   "id": "concept-civilization",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "History",
+    "Society"
+   ],
+   "en": {
+    "title": "Civilization",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Civilization is a key concept linking history, society to the Big History story."
+   },
+   "vi": {
+    "title": "Văn Minh",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Văn Minh là khái niệm then chốt nối history, society với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/civilization/",
+    "vi": "/vi/concepts/civilization/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 130,
+   "trending": false
+  },
+  {
+   "id": "concept-institutions",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Economics",
+    "History"
+   ],
+   "en": {
+    "title": "Institutions",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Institutions is a key concept linking economics, history to the Big History story."
+   },
+   "vi": {
+    "title": "Thể Chế",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Thể Chế là khái niệm then chốt nối economics, history với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/institutions/",
+    "vi": "/vi/concepts/institutions/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 131,
+   "trending": false
+  },
+  {
+   "id": "concept-money",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Economics",
+    "History"
+   ],
+   "en": {
+    "title": "Money",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Money is a key concept linking economics, history to the Big History story."
+   },
+   "vi": {
+    "title": "Tiền Bạc",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tiền Bạc là khái niệm then chốt nối economics, history với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/money/",
+    "vi": "/vi/concepts/money/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 132,
+   "trending": false
+  },
+  {
+   "id": "concept-empire",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "History"
+   ],
+   "en": {
+    "title": "Empire",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Empire is a key concept linking history to the Big History story."
+   },
+   "vi": {
+    "title": "Đế Chế",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Đế Chế là khái niệm then chốt nối history với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/empire/",
+    "vi": "/vi/concepts/empire/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 133,
+   "trending": false
+  },
+  {
+   "id": "concept-science",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "modern",
+   "threshold_label": {
+    "en": "Modern Revolution",
+    "vi": "Cách Mạng Hiện Đại"
+   },
+   "fields": [
+    "Research",
+    "Methods"
+   ],
+   "en": {
+    "title": "Science",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Science is a key concept linking research, methods to the Big History story."
+   },
+   "vi": {
+    "title": "Khoa Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Khoa Học là khái niệm then chốt nối research, methods với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/science/",
+    "vi": "/vi/concepts/science/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 134,
+   "trending": false
+  },
+  {
+   "id": "concept-scientific-method",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "modern",
+   "threshold_label": {
+    "en": "Modern Revolution",
+    "vi": "Cách Mạng Hiện Đại"
+   },
+   "fields": [
+    "Methods",
+    "Research"
+   ],
+   "en": {
+    "title": "Scientific Method",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Scientific Method is a key concept linking methods, research to the Big History story."
+   },
+   "vi": {
+    "title": "Phương Pháp Khoa Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Phương Pháp Khoa Học là khái niệm then chốt nối methods, research với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/scientific-method/",
+    "vi": "/vi/concepts/scientific-method/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 135,
+   "trending": false
+  },
+  {
+   "id": "concept-technology",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "modern",
+   "threshold_label": {
+    "en": "Modern Revolution",
+    "vi": "Cách Mạng Hiện Đại"
+   },
+   "fields": [
+    "Technology",
+    "AI"
+   ],
+   "en": {
+    "title": "Technology",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Technology is a key concept linking technology, ai to the Big History story."
+   },
+   "vi": {
+    "title": "Công Nghệ",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Công Nghệ là khái niệm then chốt nối technology, ai với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/technology/",
+    "vi": "/vi/concepts/technology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 136,
+   "trending": false
+  },
+  {
+   "id": "concept-artificial-intelligence",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "AI",
+    "Technology"
+   ],
+   "en": {
+    "title": "Artificial Intelligence",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Artificial Intelligence is a key concept linking ai, technology to the Big History story."
+   },
+   "vi": {
+    "title": "Trí Tuệ Nhân Tạo",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Trí Tuệ Nhân Tạo là khái niệm then chốt nối ai, technology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/artificial-intelligence/",
+    "vi": "/vi/concepts/artificial-intelligence/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 137,
+   "trending": true
+  },
+  {
+   "id": "concept-automation",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Technology",
+    "Economics"
+   ],
+   "en": {
+    "title": "Automation",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Automation is a key concept linking technology, economics to the Big History story."
+   },
+   "vi": {
+    "title": "Tự Động Hóa",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tự Động Hóa là khái niệm then chốt nối technology, economics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/automation/",
+    "vi": "/vi/concepts/automation/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 138,
+   "trending": false
+  },
+  {
+   "id": "concept-future",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Future"
+   ],
+   "en": {
+    "title": "The Future",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "The Future is a key concept linking future to the Big History story."
+   },
+   "vi": {
+    "title": "Tương Lai",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Tương Lai là khái niệm then chốt nối future với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/future/",
+    "vi": "/vi/concepts/future/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 139,
+   "trending": false
+  },
+  {
+   "id": "concept-universe",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "Physics",
+    "Philosophy"
+   ],
+   "en": {
+    "title": "Universe",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Universe is a key concept linking physics, philosophy to the Big History story."
+   },
+   "vi": {
+    "title": "Vũ Trụ",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Vũ Trụ là khái niệm then chốt nối physics, philosophy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/universe/",
+    "vi": "/vi/concepts/universe/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 140,
+   "trending": false
+  },
+  {
+   "id": "concept-big-bang",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "Physics",
+    "History"
+   ],
+   "en": {
+    "title": "Big Bang",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Big Bang is a key concept linking physics, history to the Big History story."
+   },
+   "vi": {
+    "title": "Vụ Nổ Lớn",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Vụ Nổ Lớn là khái niệm then chốt nối physics, history với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/big-bang/",
+    "vi": "/vi/concepts/big-bang/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 141,
+   "trending": false
+  },
+  {
+   "id": "concept-stars",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "stars",
+   "threshold_label": {
+    "en": "Stars & Elements",
+    "vi": "Sao & Nguyên Tố"
+   },
+   "fields": [
+    "Physics"
+   ],
+   "en": {
+    "title": "Stars",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Stars is a key concept linking physics to the Big History story."
+   },
+   "vi": {
+    "title": "Các Ngôi Sao",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Các Ngôi Sao là khái niệm then chốt nối physics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/stars/",
+    "vi": "/vi/concepts/stars/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 142,
+   "trending": false
+  },
+  {
+   "id": "concept-elements",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "stars",
+   "threshold_label": {
+    "en": "Stars & Elements",
+    "vi": "Sao & Nguyên Tố"
+   },
+   "fields": [
+    "Physics",
+    "Cell"
+   ],
+   "en": {
+    "title": "Chemical Elements",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Chemical Elements is a key concept linking physics, cell to the Big History story."
+   },
+   "vi": {
+    "title": "Nguyên Tố Hóa Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Nguyên Tố Hóa Học là khái niệm then chốt nối physics, cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/elements/",
+    "vi": "/vi/concepts/elements/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 143,
+   "trending": false
+  },
+  {
+   "id": "concept-earth",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "earth",
+   "threshold_label": {
+    "en": "Earth & Solar System",
+    "vi": "Trái Đất & Hệ Mặt Trời"
+   },
+   "fields": [
+    "Ecology",
+    "Geography"
+   ],
+   "en": {
+    "title": "Earth",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Earth is a key concept linking ecology, geography to the Big History story."
+   },
+   "vi": {
+    "title": "Trái Đất",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Trái Đất là khái niệm then chốt nối ecology, geography với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/earth/",
+    "vi": "/vi/concepts/earth/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 144,
+   "trending": false
+  },
+  {
+   "id": "concept-climate",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "earth",
+   "threshold_label": {
+    "en": "Earth & Solar System",
+    "vi": "Trái Đất & Hệ Mặt Trời"
+   },
+   "fields": [
+    "Ecology",
+    "Geography"
+   ],
+   "en": {
+    "title": "Climate",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Climate is a key concept linking ecology, geography to the Big History story."
+   },
+   "vi": {
+    "title": "Khí Hậu",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Khí Hậu là khái niệm then chốt nối ecology, geography với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/climate/",
+    "vi": "/vi/concepts/climate/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 145,
+   "trending": false
+  },
+  {
+   "id": "concept-geography",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "earth",
+   "threshold_label": {
+    "en": "Earth & Solar System",
+    "vi": "Trái Đất & Hệ Mặt Trời"
+   },
+   "fields": [
+    "Geography"
+   ],
+   "en": {
+    "title": "Geography",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Geography is a key concept linking geography to the Big History story."
+   },
+   "vi": {
+    "title": "Địa Lý",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Địa Lý là khái niệm then chốt nối geography với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/geography/",
+    "vi": "/vi/concepts/geography/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 146,
+   "trending": false
+  },
+  {
+   "id": "concept-philosophy",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "arts-culture",
+   "category_label": {
+    "en": "Arts & Culture",
+    "vi": "Nghệ Thuật & Văn Hóa"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Philosophy"
+   ],
+   "en": {
+    "title": "Philosophy",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Philosophy is a key concept linking philosophy to the Big History story."
+   },
+   "vi": {
+    "title": "Triết Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Triết Học là khái niệm then chốt nối philosophy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/philosophy/",
+    "vi": "/vi/concepts/philosophy/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 147,
+   "trending": false
+  },
+  {
+   "id": "concept-ethics",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "arts-culture",
+   "category_label": {
+    "en": "Arts & Culture",
+    "vi": "Nghệ Thuật & Văn Hóa"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Ethics",
+    "Philosophy"
+   ],
+   "en": {
+    "title": "Ethics",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Ethics is a key concept linking ethics, philosophy to the Big History story."
+   },
+   "vi": {
+    "title": "Đạo Đức Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Đạo Đức Học là khái niệm then chốt nối ethics, philosophy với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/ethics/",
+    "vi": "/vi/concepts/ethics/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 148,
+   "trending": false
+  },
+  {
+   "id": "concept-meaning",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "arts-culture",
+   "category_label": {
+    "en": "Arts & Culture",
+    "vi": "Nghệ Thuật & Văn Hóa"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Philosophy",
+    "Future"
+   ],
+   "en": {
+    "title": "Meaning",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Meaning is a key concept linking philosophy, future to the Big History story."
+   },
+   "vi": {
+    "title": "Ý Nghĩa",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Ý Nghĩa là khái niệm then chốt nối philosophy, future với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/meaning/",
+    "vi": "/vi/concepts/meaning/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 149,
+   "trending": false
+  },
+  {
+   "id": "concept-systems-biology",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Methods",
+    "Cell"
+   ],
+   "en": {
+    "title": "Systems Biology",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Systems Biology is a key concept linking methods, cell to the Big History story."
+   },
+   "vi": {
+    "title": "Sinh Học Hệ Thống",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Sinh Học Hệ Thống là khái niệm then chốt nối methods, cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/systems-biology/",
+    "vi": "/vi/concepts/systems-biology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 150,
+   "trending": false
+  },
+  {
+   "id": "concept-proteomics",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Methods",
+    "Genetics"
+   ],
+   "en": {
+    "title": "Proteomics",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Proteomics is a key concept linking methods, genetics to the Big History story."
+   },
+   "vi": {
+    "title": "Hệ Protein Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Hệ Protein Học là khái niệm then chốt nối methods, genetics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/proteomics/",
+    "vi": "/vi/concepts/proteomics/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 151,
+   "trending": false
+  },
+  {
+   "id": "concept-tissue-engineering",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Cell"
+   ],
+   "en": {
+    "title": "Tissue Engineering",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Tissue Engineering is a key concept linking health, cell to the Big History story."
+   },
+   "vi": {
+    "title": "Kỹ Thuật Mô",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Kỹ Thuật Mô là khái niệm then chốt nối health, cell với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/tissue-engineering/",
+    "vi": "/vi/concepts/tissue-engineering/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 152,
+   "trending": false
+  },
+  {
+   "id": "concept-radiobiology",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Health",
+    "Methods"
+   ],
+   "en": {
+    "title": "Radiobiology",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Radiobiology is a key concept linking health, methods to the Big History story."
+   },
+   "vi": {
+    "title": "Sinh Học Phóng Xạ",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Sinh Học Phóng Xạ là khái niệm then chốt nối health, methods với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/radiobiology/",
+    "vi": "/vi/concepts/radiobiology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 153,
+   "trending": false
+  },
+  {
+   "id": "concept-sensory-systems",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Anatomy",
+    "Physiology"
+   ],
+   "en": {
+    "title": "Sensory Systems",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Sensory Systems is a key concept linking anatomy, physiology to the Big History story."
+   },
+   "vi": {
+    "title": "Hệ Giác Quan",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Hệ Giác Quan là khái niệm then chốt nối anatomy, physiology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/sensory-systems/",
+    "vi": "/vi/concepts/sensory-systems/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 154,
+   "trending": false
+  },
+  {
+   "id": "concept-plant-ecology",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Botany",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Plant Ecology",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Plant Ecology is a key concept linking botany, ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Sinh Thái Thực Vật",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Sinh Thái Thực Vật là khái niệm then chốt nối botany, ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/plant-ecology/",
+    "vi": "/vi/concepts/plant-ecology/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 155,
+   "trending": false
+  },
+  {
+   "id": "concept-population",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Ecology",
+    "Society"
+   ],
+   "en": {
+    "title": "Population",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Population is a key concept linking ecology, society to the Big History story."
+   },
+   "vi": {
+    "title": "Quần Thể & Dân Số",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Quần Thể & Dân Số là khái niệm then chốt nối ecology, society với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/population/",
+    "vi": "/vi/concepts/population/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 156,
+   "trending": false
+  },
+  {
+   "id": "concept-complexity",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "History",
+    "Methods"
+   ],
+   "en": {
+    "title": "Complexity",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Complexity is a key concept linking history, methods to the Big History story."
+   },
+   "vi": {
+    "title": "Độ Phức Tạp",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Độ Phức Tạp là khái niệm then chốt nối history, methods với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/complexity/",
+    "vi": "/vi/concepts/complexity/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 157,
+   "trending": true
+  },
+  {
+   "id": "concept-energy",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "Physics",
+    "Ecology"
+   ],
+   "en": {
+    "title": "Energy",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Energy is a key concept linking physics, ecology to the Big History story."
+   },
+   "vi": {
+    "title": "Năng Lượng",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Năng Lượng là khái niệm then chốt nối physics, ecology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/energy/",
+    "vi": "/vi/concepts/energy/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 158,
+   "trending": false
+  },
+  {
+   "id": "concept-information",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Genetics",
+    "AI"
+   ],
+   "en": {
+    "title": "Information",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Information is a key concept linking genetics, ai to the Big History story."
+   },
+   "vi": {
+    "title": "Thông Tin",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Thông Tin là khái niệm then chốt nối genetics, ai với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/information/",
+    "vi": "/vi/concepts/information/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 159,
+   "trending": false
+  },
+  {
+   "id": "concept-language",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "History",
+    "Psychology"
+   ],
+   "en": {
+    "title": "Language",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Language is a key concept linking history, psychology to the Big History story."
+   },
+   "vi": {
+    "title": "Ngôn Ngữ",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Ngôn Ngữ là khái niệm then chốt nối history, psychology với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/language/",
+    "vi": "/vi/concepts/language/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 160,
+   "trending": false
+  },
+  {
+   "id": "concept-culture",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "History",
+    "Society"
+   ],
+   "en": {
+    "title": "Culture",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Culture is a key concept linking history, society to the Big History story."
+   },
+   "vi": {
+    "title": "Văn Hóa",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Văn Hóa là khái niệm then chốt nối history, society với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/culture/",
+    "vi": "/vi/concepts/culture/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 161,
+   "trending": false
+  },
+  {
+   "id": "concept-economics",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Economics"
+   ],
+   "en": {
+    "title": "Economics",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Economics is a key concept linking economics to the Big History story."
+   },
+   "vi": {
+    "title": "Kinh Tế Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Kinh Tế Học là khái niệm then chốt nối economics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/economics/",
+    "vi": "/vi/concepts/economics/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 162,
+   "trending": false
+  },
+  {
+   "id": "concept-inequality",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "modern",
+   "threshold_label": {
+    "en": "Modern Revolution",
+    "vi": "Cách Mạng Hiện Đại"
+   },
+   "fields": [
+    "Economics",
+    "Society"
+   ],
+   "en": {
+    "title": "Inequality",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Inequality is a key concept linking economics, society to the Big History story."
+   },
+   "vi": {
+    "title": "Bất Bình Đẳng",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Bất Bình Đẳng là khái niệm then chốt nối economics, society với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/inequality/",
+    "vi": "/vi/concepts/inequality/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 163,
+   "trending": false
+  },
+  {
+   "id": "concept-robots",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Technology",
+    "AI"
+   ],
+   "en": {
+    "title": "Robots",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Robots is a key concept linking technology, ai to the Big History story."
+   },
+   "vi": {
+    "title": "Robot",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Robot là khái niệm then chốt nối technology, ai với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/robots/",
+    "vi": "/vi/concepts/robots/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 164,
+   "trending": false
+  },
+  {
+   "id": "concept-esotericism",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Philosophy",
+    "History"
+   ],
+   "en": {
+    "title": "Esotericism",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Esotericism is a key concept linking philosophy, history to the Big History story."
+   },
+   "vi": {
+    "title": "Huyền Học",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Huyền Học là khái niệm then chốt nối philosophy, history với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/esotericism/",
+    "vi": "/vi/concepts/esotericism/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 165,
+   "trending": false
+  },
+  {
+   "id": "concept-tao",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "Philosophy",
+    "Physics"
+   ],
+   "en": {
+    "title": "Tao",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Tao is a key concept linking philosophy, physics to the Big History story."
+   },
+   "vi": {
+    "title": "Đạo",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Đạo là khái niệm then chốt nối philosophy, physics với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/tao/",
+    "vi": "/vi/concepts/tao/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 166,
+   "trending": false
+  },
+  {
+   "id": "concept-careers",
+   "type": "concept",
+   "icon": "💡",
+   "color": "#0e7490",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Research",
+    "Catalog"
+   ],
+   "en": {
+    "title": "Life-Science Careers",
+    "author": "Bio World Concept Encyclopedia",
+    "summary": "Life-Science Careers is a key concept linking research, catalog to the Big History story."
+   },
+   "vi": {
+    "title": "Nghề Khoa Học Sự Sống",
+    "author": "Bách Khoa Khái Niệm Bio World",
+    "summary": "Nghề Khoa Học Sự Sống là khái niệm then chốt nối research, catalog với câu chuyện Lịch Sử Vĩ Đại."
+   },
+   "url": {
+    "en": "/concepts/careers/",
+    "vi": "/vi/concepts/careers/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 167,
+   "trending": false
+  },
+  {
+   "id": "threshold-universe",
+   "type": "threshold",
+   "icon": "🌌",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "universe",
+   "threshold_label": {
+    "en": "Universe",
+    "vi": "Vũ Trụ"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "1. Universe",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 1 · 13.8 billion years ago. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "1. Vũ Trụ",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 1 · 13,8 tỉ năm trước. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/universe/",
+    "vi": "/vi/journey/universe/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 1,
+   "trending": false
+  },
+  {
+   "id": "threshold-stars",
+   "type": "threshold",
+   "icon": "⭐",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "stars",
+   "threshold_label": {
+    "en": "Stars & Elements",
+    "vi": "Sao & Nguyên Tố"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "2. Stars & Elements",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 2 · 13.6–4.6 billion years ago. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "2. Sao & Nguyên Tố",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 2 · 13,6–4,6 tỉ năm trước. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/stars/",
+    "vi": "/vi/journey/stars/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 2,
+   "trending": false
+  },
+  {
+   "id": "threshold-earth",
+   "type": "threshold",
+   "icon": "🌍",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "earth",
+   "threshold_label": {
+    "en": "Earth & Solar System",
+    "vi": "Trái Đất & Hệ Mặt Trời"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "3. Earth & Solar System",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 3 · 4.6 billion years ago. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "3. Trái Đất & Hệ Mặt Trời",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 3 · 4,6 tỉ năm trước. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/earth/",
+    "vi": "/vi/journey/earth/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 3,
+   "trending": false
+  },
+  {
+   "id": "threshold-life",
+   "type": "threshold",
+   "icon": "🧬",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "life",
+   "threshold_label": {
+    "en": "Life",
+    "vi": "Sự Sống"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "4. Life",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 4 · 3.8 billion years ago → today. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "4. Sự Sống",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 4 · 3,8 tỉ năm trước → nay. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/life/",
+    "vi": "/vi/journey/life/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 4,
+   "trending": true
+  },
+  {
+   "id": "threshold-humans",
+   "type": "threshold",
+   "icon": "🧠",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "5. Humans",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 5 · 300,000 years ago → today. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "5. Con Người",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 5 · 300.000 năm trước → nay. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/humans/",
+    "vi": "/vi/journey/humans/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 5,
+   "trending": true
+  },
+  {
+   "id": "threshold-agriculture",
+   "type": "threshold",
+   "icon": "🌾",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "agriculture",
+   "threshold_label": {
+    "en": "Agriculture & Civilization",
+    "vi": "Nông Nghiệp & Văn Minh"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "6. Agriculture & Civilization",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 6 · 12,000 years ago → today. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "6. Nông Nghiệp & Văn Minh",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 6 · 12.000 năm trước → nay. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/agriculture/",
+    "vi": "/vi/journey/agriculture/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 6,
+   "trending": false
+  },
+  {
+   "id": "threshold-modern",
+   "type": "threshold",
+   "icon": "🏭",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "modern",
+   "threshold_label": {
+    "en": "Modern Revolution",
+    "vi": "Cách Mạng Hiện Đại"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "7. Modern Revolution",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 7 · 500 years ago → today. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "7. Cách Mạng Hiện Đại",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 7 · 500 năm trước → nay. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/modern/",
+    "vi": "/vi/journey/modern/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 7,
+   "trending": false
+  },
+  {
+   "id": "threshold-future",
+   "type": "threshold",
+   "icon": "🚀",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "future",
+   "threshold_label": {
+    "en": "Future",
+    "vi": "Tương Lai"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "8. Future",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 8 · Today → tomorrow. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "8. Tương Lai",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 8 · Hôm nay → ngày mai. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/future/",
+    "vi": "/vi/journey/future/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 8,
+   "trending": true
+  }
+ ]
+}

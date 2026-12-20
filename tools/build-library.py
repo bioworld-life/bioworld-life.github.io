@@ -104,3 +104,6 @@ for u in oldurls:
     if u not in urls: urls.append(u)
 open(os.path.join(ROOT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 print('built',len(BOOKS),'books x2 + library x2, sitemap',len(urls))
+
+# Britannica-style encyclopedia + concepts (data-driven)
+import runpy as _runpy;_runpy.run_path(os.path.join(ROOT,"tools/build-encyclopedia.py"))
