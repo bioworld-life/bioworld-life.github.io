@@ -4,6 +4,7 @@ Data-driven: data/library.json -> data/articles.json + data/concepts.json,
 home/browse/category/concept/graph pages EN+VI. Internal pages only."""
 import json,html,os,re,datetime,glob
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import sys as _sys;_sys.path.insert(0,os.path.join(ROOT,'tools'));import cjk_guard;cjk_guard.check(ROOT)
 D=json.load(open(os.path.join(ROOT,'data/library.json')));BOOKS=D['books'];TH=D['thresholds'];THM={t['id']:t for t in TH}
 def e(x):return html.escape(str(x or ''))
 CATS=[

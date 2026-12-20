@@ -10,6 +10,7 @@ import json, os, re, html
 from datetime import datetime, timezone
 from email.utils import format_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+import sys as _sys;_sys.path.insert(0,os.path.join(ROOT,'tools'));import cjk_guard;cjk_guard.check(ROOT)
 BASE = "https:" + "//bioworld-life.github.io"
 BANNED = re.compile(r"audiophile|karaoke|myvietnam|\bcd\b|lossless|flac", re.I)
 def load(p):
