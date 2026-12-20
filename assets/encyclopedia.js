@@ -1,6 +1,7 @@
 (function(){
 const lang=document.documentElement.lang==='vi'?'vi':'en';
 const root=lang==='vi'?'/vi/':'/';
+document.querySelectorAll('.topnav a').forEach(a=>{const t=a.textContent.trim();if(t==='Tiếng Việt'||t==='English'){const p=location.pathname;a.href=t==='Tiếng Việt'?(p.startsWith('/vi/')?p:'/vi'+p):(p.startsWith('/vi/')?(p.slice(3)||'/'):p)}});
 const fold=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let data=null;
 async function load(){if(data)return data;const r=await fetch('/data/articles.json');data=await r.json();return data}
