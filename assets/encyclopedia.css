@@ -20,3 +20,9 @@
  .wrap{padding:18px 14px 48px}
  h2{font-size:25px;margin:30px 0 12px}
 }
+/* Desktop nav wrap (Henry Dec 19): no clipping at any width */
+.topbar-in{max-width:1440px;flex-wrap:wrap;row-gap:4px;padding:10px 18px}
+.brand{flex:0 0 auto}
+.topnav{flex:1 1 auto;flex-wrap:wrap;justify-content:flex-end;overflow:visible;row-gap:2px}
+.topnav a{padding:6px 8px;font-size:13px}
+@media(max-width:1100px){.topnav{justify-content:flex-start}.brand{margin-right:auto}}
