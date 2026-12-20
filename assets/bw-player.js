@@ -29,7 +29,15 @@ function render(){const tr=P.tracks.filter(t=>t.lang===LANG);
   shelf('trend',T.trending,A.filter(a=>a.trending).slice(0,16))+
   `<section><h2>${T.playlists}</h2><div class="rail">${pls}</div></section>`+
   shelf('articles-audio','🎙️ '+(LANG==='vi'?'Âm thanh bài viết':'Article Audio')+' ('+tr.filter(t=>t.kind==='article').length+')',tr.filter(t=>t.kind==='article'),trackCard)+
-  shelf('lessons','🎧 '+(LANG==='vi'?'Bài học âm thanh':'Audio Lessons'),tr.filter(t=>t.kind!=='article'),trackCard)+
+  shelf('books-audio','📚 '+(LANG==='vi'?'Sách nói':'Audio Books')+' ('+tr.filter(t=>t.kind==='book').length+')',tr.filter(t=>t.kind==='book'),trackCard)+
+  `<section><h2>🔒 ${LANG==='vi'?'Thư viện riêng':'Private Library'}</h2><div class="rail">
+   <article class="card"><div class="cover">📕</div><h3>${LANG==='vi'?'Bộ ba Harari':'Harari Trilogy'}</h3>
+   <p>Sapiens · Homo Deus · ${LANG==='vi'?'21 Bài Học':'21 Lessons'} — ${P.private?P.private.harari_chapters_rendered:0}/52 ${LANG==='vi'?'chương':'chapters'}</p>
+   <div class="row"><a class="btn" href="${LANG==='vi'?'/vi/harari/':'/harari/'}">${T.open}</a></div></article>
+   <article class="card"><div class="cover">🎓</div><h3>${LANG==='vi'?'Giáo trình mở đang chờ':'Open Textbooks Queued'}</h3>
+   <p>${(P.queued_books||[]).length} — Astronomy · Chemistry · Physics · Biology · Sociology</p>
+   <div class="row"><a class="btn" href="${LANG==='vi'?'/vi/books/':'/books/'}">${T.open}</a></div></article></div></section>`+
+  shelf('lessons','🎧 '+(LANG==='vi'?'Bài học âm thanh':'Audio Lessons'),tr.filter(t=>!t.kind),trackCard)+
   `<section><h2>${T.masters}</h2><div class="rail">${masters}</div></section>`+
   shelf('sci',T.science,A.filter(a=>a.category==='science-tech').slice(0,16))+
   shelf('mys',T.mysteries,A.filter(a=>['universe','life'].includes(a.threshold)).slice(0,16))+

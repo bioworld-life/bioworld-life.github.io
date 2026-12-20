@@ -6,7 +6,7 @@ audiophile/music/CD/karaoke content. Reads data/articles.json,
 data/concepts.json, data/library.json and assets/audio/*.mp3.
 Run hourly by cron; player app also fetches live JSON at runtime.
 """
-import json, os, re, html
+import json, os, re, html, urllib.request
 from datetime import datetime, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -55,7 +55,107 @@ def tracks():
                   "desc":a[lang].get("summary",""),"url":info["url"],
                   "bytes":info.get("bytes",0),"duration":info.get("duration",0),
                   "page":BASE+a["url"][lang]})
+    arts={a["id"]:a for a in load("data/articles.json")["articles"]}
+    out+=book_tracks({t["id"] for t in out},arts)
     return out
+
+# --- Audiobook auto-wiring (Henry Dec 20) ---
+# Public/CC audio is auto-discovered hourly from archive.org items +
+# local Drive manifests, deduped by track id. Private/commercial audio
+# (Harari trilogy, commercial companions) is NEVER put in public
+# tracks/feeds; only counts + a noindex private-shelf link are emitted.
+ARCHIVE_ITEMS=[("bio-world-companion-audiobooks","book"),
+ ("introduction-to-human-geography-chapter-1-en-vi","book"),
+ ("bioworld-article-audio","article")]
+def archive_files(ident):
+    try:
+        req=urllib.request.Request("https://archive.org/metadata/"+ident,
+            headers={"User-Agent":"bioworld-player-builder"})
+        with urllib.request.urlopen(req,timeout=25) as r:
+            d=json.load(r)
+        return [f for f in d.get("files",[]) if f["name"].lower().endswith(".mp3")]
+    except Exception:
+        return []
+def humanize(stem):
+    stem=re.sub(r"^\d+-","",stem); stem=stem.replace("-final","")
+    return " ".join(w if w.isupper() else w.capitalize() for w in stem.split("-"))
+def book_tracks(existing_ids, arts):
+    out=[]
+    for ident,kind in ARCHIVE_ITEMS:
+        for f in archive_files(ident):
+            name=f["name"]; stem=name[:-4]
+            m=re.search(r"-(en|vi)$",stem.replace("-final",""))
+            if not m: continue
+            lang=m.group(1); base=stem.replace("-final","")[:-(len(lang)+1)]
+            if kind=="article":
+                a=arts.get(base)
+                if not a: continue
+                tid=f"article-{base}-{lang}"
+                if tid in existing_ids: continue
+                out.append({"id":tid,"kind":"article","article":base,"chapter":"article",
+                  "lang":lang,"threshold":a.get("threshold",""),
+                  "title":a[lang]["title"],"desc":a[lang].get("summary",""),
+                  "url":f"https://archive.org/download/{ident}/{name}",
+                  "bytes":int(f.get("size",0)),"duration":float(f.get("length",0) or 0),
+                  "page":BASE+a["url"][lang]})
+            else:
+                tid=f"book-{base}-{lang}"
+                if tid in existing_ids: continue
+                title=humanize(base)
+                if "human-geography" in base or "dia-ly-nhan-van" in base:
+                    ch=re.search(r"(?:ch|chuong-)(\d+)",base)
+                    n=ch.group(1) if ch else ""
+                    title=(f"Introduction to Human Geography — Chapter {n}" if lang=="en"
+                           else f"Địa Lý Nhân Văn — Chương {n}")
+                out.append({"id":tid,"kind":"book","chapter":"book","lang":lang,
+                  "threshold":"","title":title,
+                  "desc":"Open textbook audiobook." if lang=="en" else "Sách nói giáo trình mở.",
+                  "url":f"https://archive.org/download/{ident}/{name}",
+                  "bytes":int(f.get("size",0)),"duration":float(f.get("length",0) or 0),
+                  "page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={tid}"})
+            existing_ids.add(out[-1]["id"])
+    # Open Culture 9: VI abridged in Drive (direct stream), auto-parsed
+    # from the lane manifest so new EN/VI uploads wire themselves in.
+    oc_titles={"Animals":("Animals and Ethics 101","Động Vật và Đạo Đức"),
+      "Create":("Create or Perish","Sáng Tạo Hay Lụi Tàn"),
+      "Sound":("Sound Reasoning","Lập Luận Vững Chắc"),
+      "Music":("Understanding Basic Music Theory","Lý Thuyết Âm Nhạc Căn Bản"),
+      "Business Ethics":("Business Ethics","Đạo Đức Kinh Doanh"),
+      "Marketing":("Core Concepts of Marketing","Khái Niệm Cốt Lõi Marketing"),
+      "Fundamentals":("Business Fundamentals","Nền Tảng Kinh Doanh"),
+      "Ed Psychology":("Educational Psychology","Tâm Lý Học Giáo Dục"),
+      "Sociology":("Introduction to Sociology","Nhập Môn Xã Hội Học")}
+    man=os.path.expanduser("~/workspace/openculture-textbooks/conversion/MANIFEST.md")
+    if os.path.exists(man):
+        text=open(man,encoding="utf-8",errors="ignore").read()
+        for key,(en_t,vi_t) in oc_titles.items():
+            slug=re.sub(r"[^a-z0-9]+","-",en_t.lower()).strip("-")
+            tid=f"book-openculture-{slug}-vi"
+            if tid in existing_ids: continue
+            m=re.search(re.escape(key)+r" acct\d [^;\n]*?mp3 ([\d,]+) B \(([A-Za-z0-9_-]{20,})\)",text)
+            if not m and key=="Animals":
+                m=re.search(r"Animals VI Drive verified exact size ([\d,]+) bytes \(([A-Za-z0-9_-]{20,})\)",text)
+            if not m and key=="Create":
+                m=re.search(r"Create or Perish VI abridged DONE.*?exact size ([\d,]+) bytes \(file ([A-Za-z0-9_-]{20,})\)",text,re.S)
+            if not m: continue
+            out.append({"id":tid,"kind":"book","chapter":"book","lang":"vi","threshold":"",
+              "title":vi_t+" (bản rút gọn)","desc":"Sách nói giáo trình mở.",
+              "url":"https://drive.google.com/uc?export=download&id="+m.group(2),
+              "bytes":int(m.group(1).replace(",","")),"duration":0,
+              "page":f"{BASE}/vi/player/#track={tid}"})
+            existing_ids.add(tid)
+    return out
+def private_counts():
+    # Counts only — no private URLs in public data.
+    harari=37
+    mf=os.path.expanduser("~/workspace/harari-vi/MANIFEST.md")
+    if os.path.exists(mf):
+        hits=re.findall(r"audio rendered (\d+)/52",open(mf,encoding="utf-8",errors="ignore").read())
+        if hits: harari=int(hits[-1])
+    return {"harari_chapters_rendered":min(harari,52),"harari_total":52,
+      "commercial_companions":27,
+      "private_page":"/harari/","private_page_vi":"/vi/harari/"}
+
 def rss(title,desc,link,items,lang="en",feed_name=None):
     # Stable dates (Dec 20 fix): preserve each existing item's pubDate by guid,
     # so hourly rebuilds do not re-publish every item as new or churn commits.
@@ -91,6 +191,12 @@ def main():
         assert not BANNED.search(t["title"]+t["url"]), t
     data={"generated":datetime.now(timezone.utc).isoformat(),"scope":"BioWorld/Big History only — no audiophile, music, CD or karaoke",
       "tracks":tr,"playlists":[{"id":i,"title":t,"chapters":c} for i,t,c in PLAYLISTS],
+      "private":private_counts(),
+      "queued_books":[b["slug"] for b in load("data/library.json")["books"]
+        if b["slug"] in ("astronomy-2e","chemistry-2e","chemistry-atoms-first-2e",
+        "organic-chemistry","college-physics-2e","college-physics-ap-courses-2e",
+        "physics-high-school","university-physics-volume-1","university-physics-volume-2",
+        "university-physics-volume-3","biology-2e","introduction-to-sociology-3e")],
       "ecosystem":[{"id":"library","en":"📚 Library","vi":"📚 Thư Viện Sách","url":"/books/","url_vi":"/vi/books/"},
         {"id":"concepts","en":"💡 Concepts","vi":"💡 Khái Niệm","url":"/concepts/","url_vi":"/vi/concepts/"},
         {"id":"graph","en":"🕸️ Knowledge Graph","vi":"🕸️ Đồ Thị Tri Thức","url":"/graph/","url_vi":"/vi/graph/"},
@@ -133,6 +239,10 @@ def main():
                 info=reg.get(a["id"],{}).get(lang)
                 if info: it["enclosure"]={"url":info["url"],"bytes":info.get("bytes",0)}
                 items.append(it)
+            if typ=="book":
+                items+=[{"title":t["title"],"link":t["page"],"guid":"bw-"+t["id"],
+                  "desc":t["desc"],"enclosure":{"url":t["url"],"bytes":t["bytes"]}}
+                  for t in tr if t["lang"]==lang and t.get("kind")=="book"]
             fn=f"{'articles' if typ is None else typ+'s'}-{lang}.xml"
             write(fn,rss(f"Bio World — {name_en}" if lang=="en" else f"Bio World — {name_vi}",
               "BioWorld/Big History encyclopedia updates only." if lang=="en" else "Cập nhật bách khoa BioWorld/Lịch Sử Vĩ Đại.",
