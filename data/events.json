@@ -2,99 +2,843 @@
  "events": [
   {
    "date": "01-01",
-   "en": "Universe",
-   "vi": "Vũ Trụ",
-   "text_en": "A new year begins — start at the Big Bang, 13.8 billion years ago.",
-   "text_vi": "Năm mới bắt đầu — khởi đầu từ Vụ Nổ Lớn, 13,8 tỉ năm trước.",
-   "threshold": "universe"
+   "year": 1804,
+   "id": "history-01-01-1804",
+   "en": "Haiti Declares Independence",
+   "vi": "Haiti tuyên bố độc lập",
+   "text_en": "Haiti declared independence from France, becoming the first independent Black republic in the modern world after a successful revolt by enslaved people.",
+   "text_vi": "Haiti tuyên bố độc lập khỏi Pháp, trở thành nước cộng hòa da đen độc lập đầu tiên trong thế giới hiện đại sau cuộc nổi dậy thành công của người bị nô lệ hóa.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-01-01-1804/",
+    "vi": "/vi/timeline/history-01-01-1804/"
+   }
+  },
+  {
+   "date": "01-10",
+   "year": 1946,
+   "id": "history-01-10-1946",
+   "en": "First UN General Assembly Meets",
+   "vi": "Đại hội đồng Liên Hợp Quốc họp lần đầu",
+   "text_en": "The United Nations General Assembly held its first meeting in London, beginning a new experiment in global diplomacy after World War II.",
+   "text_vi": "Đại hội đồng Liên Hợp Quốc họp lần đầu tại London, bắt đầu thử nghiệm mới về ngoại giao toàn cầu sau Thế chiến II.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-01-10-1946/",
+    "vi": "/vi/timeline/history-01-10-1946/"
+   }
+  },
+  {
+   "date": "01-15",
+   "year": 1929,
+   "id": "history-01-15-1929",
+   "en": "Martin Luther King Jr. Is Born",
+   "vi": "Martin Luther King Jr. chào đời",
+   "text_en": "Martin Luther King Jr. was born in Atlanta, Georgia; he later became a central leader of the United States civil rights movement.",
+   "text_vi": "Martin Luther King Jr. sinh tại Atlanta, Georgia; sau này ông trở thành lãnh đạo trung tâm của phong trào dân quyền Hoa Kỳ.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-01-15-1929/",
+    "vi": "/vi/timeline/history-01-15-1929/"
+   }
+  },
+  {
+   "date": "01-15",
+   "year": 2001,
+   "id": "history-01-15-2001",
+   "en": "Wikipedia Launches",
+   "vi": "Wikipedia ra mắt",
+   "text_en": "Wikipedia launched as a free online encyclopedia written and edited collaboratively, reshaping how many people find and contest knowledge.",
+   "text_vi": "Wikipedia ra mắt như bách khoa toàn thư trực tuyến miễn phí do cộng đồng viết và biên tập, định hình lại cách nhiều người tìm và tranh luận kiến thức.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-01-15-2001/",
+    "vi": "/vi/timeline/history-01-15-2001/"
+   }
+  },
+  {
+   "date": "01-28",
+   "year": 1986,
+   "id": "history-01-28-1986",
+   "en": "Space Shuttle Challenger Disaster",
+   "vi": "Thảm họa tàu con thoi Challenger",
+   "text_en": "The Space Shuttle Challenger broke apart shortly after launch, killing seven crew members and forcing reforms in NASA safety and decision-making.",
+   "text_vi": "Tàu con thoi Challenger vỡ ra ít lâu sau khi phóng, làm bảy thành viên phi hành đoàn thiệt mạng và buộc NASA cải cách an toàn cùng ra quyết định.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-01-28-1986/",
+    "vi": "/vi/timeline/history-01-28-1986/"
+   }
+  },
+  {
+   "date": "02-01",
+   "year": 1960,
+   "id": "history-02-01-1960",
+   "en": "Greensboro Sit-Ins Begin",
+   "vi": "Phong trào ngồi biểu tình Greensboro bắt đầu",
+   "text_en": "Four Black students sat at a whites-only lunch counter in Greensboro, North Carolina, sparking sit-ins against segregation across the United States.",
+   "text_vi": "Bốn sinh viên da đen ngồi tại quầy ăn chỉ dành cho người da trắng ở Greensboro, North Carolina, khơi dậy các cuộc ngồi biểu tình chống phân biệt chủng tộc khắp Hoa Kỳ.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-02-01-1960/",
+    "vi": "/vi/timeline/history-02-01-1960/"
+   }
+  },
+  {
+   "date": "02-11",
+   "year": 1990,
+   "id": "history-02-11-1990",
+   "en": "Nelson Mandela Is Released",
+   "vi": "Nelson Mandela được thả",
+   "text_en": "Nelson Mandela walked free after 27 years in prison, a turning point toward ending apartheid and holding democratic elections in South Africa.",
+   "text_vi": "Nelson Mandela được tự do sau 27 năm tù, bước ngoặt hướng tới chấm dứt apartheid và bầu cử dân chủ ở Nam Phi.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-02-11-1990/",
+    "vi": "/vi/timeline/history-02-11-1990/"
+   }
   },
   {
    "date": "02-12",
-   "en": "Darwin Day",
-   "vi": "Ngày Darwin",
-   "text_en": "Charles Darwin was born in 1809; evolution unifies biology.",
-   "text_vi": "Charles Darwin sinh năm 1809; tiến hóa thống nhất sinh học.",
-   "threshold": "life"
+   "year": 1809,
+   "id": "history-02-12-1809",
+   "en": "Charles Darwin Is Born",
+   "vi": "Charles Darwin chào đời",
+   "text_en": "Charles Darwin was born in Shrewsbury, England; his later work explained evolution by natural selection.",
+   "text_vi": "Charles Darwin sinh tại Shrewsbury, Anh; công trình sau này của ông giải thích tiến hóa bằng chọn lọc tự nhiên.",
+   "threshold": "life",
+   "url": {
+    "en": "/timeline/history-02-12-1809/",
+    "vi": "/vi/timeline/history-02-12-1809/"
+   }
   },
   {
-   "date": "03-20",
-   "en": "Equinox",
-   "vi": "Xuân Phân",
-   "text_en": "Earth’s tilt makes the seasons; ecology follows light.",
-   "text_vi": "Độ nghiêng Trái Đất tạo mùa; sinh thái theo ánh sáng.",
-   "threshold": "earth"
+   "date": "02-14",
+   "year": 1876,
+   "id": "history-02-14-1876",
+   "en": "Bell Files Telephone Patent",
+   "vi": "Bell nộp bằng sáng chế điện thoại",
+   "text_en": "Alexander Graham Bell filed a patent application for the telephone in the United States, amid competing claims about electrical voice transmission.",
+   "text_vi": "Alexander Graham Bell nộp đơn bằng sáng chế điện thoại tại Hoa Kỳ, giữa các tuyên bố cạnh tranh về truyền giọng nói bằng điện.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-02-14-1876/",
+    "vi": "/vi/timeline/history-02-14-1876/"
+   }
+  },
+  {
+   "date": "02-28",
+   "year": 1953,
+   "id": "history-02-28-1953",
+   "en": "DNA Double-Helix Model Completed",
+   "vi": "Mô hình xoắn kép DNA hoàn thành",
+   "text_en": "James Watson and Francis Crick completed their double-helix model of DNA, building on evidence including Rosalind Franklin’s diffraction work.",
+   "text_vi": "James Watson và Francis Crick hoàn thành mô hình xoắn kép DNA, dựa trên bằng chứng gồm công trình nhiễu xạ của Rosalind Franklin.",
+   "threshold": "life",
+   "url": {
+    "en": "/timeline/history-02-28-1953/",
+    "vi": "/vi/timeline/history-02-28-1953/"
+   }
+  },
+  {
+   "date": "03-07",
+   "year": 1965,
+   "id": "history-03-07-1965",
+   "en": "Bloody Sunday in Selma",
+   "vi": "Chủ nhật Đẫm máu ở Selma",
+   "text_en": "Civil rights marchers were violently attacked by police on the Edmund Pettus Bridge in Selma, Alabama, intensifying pressure for voting-rights legislation.",
+   "text_vi": "Người biểu tình dân quyền bị cảnh sát tấn công bạo lực trên cầu Edmund Pettus ở Selma, Alabama, tăng áp lực cho luật quyền bầu cử.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-03-07-1965/",
+    "vi": "/vi/timeline/history-03-07-1965/"
+   }
+  },
+  {
+   "date": "03-12",
+   "year": 1930,
+   "id": "history-03-12-1930",
+   "en": "Gandhi Begins Salt March",
+   "vi": "Gandhi bắt đầu Hành trình Muối",
+   "text_en": "Mohandas Gandhi began a march to the sea to protest the British salt monopoly, turning an everyday necessity into a symbol of colonial injustice.",
+   "text_vi": "Mohandas Gandhi bắt đầu cuộc đi bộ ra biển phản đối độc quyền muối của Anh, biến nhu yếu phẩm hằng ngày thành biểu tượng bất công thuộc địa.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-03-12-1930/",
+    "vi": "/vi/timeline/history-03-12-1930/"
+   }
+  },
+  {
+   "date": "03-14",
+   "year": 1879,
+   "id": "history-03-14-1879",
+   "en": "Albert Einstein Is Born",
+   "vi": "Albert Einstein chào đời",
+   "text_en": "Albert Einstein was born in Ulm, Germany; his theories of relativity transformed ideas of space, time, gravity, and energy.",
+   "text_vi": "Albert Einstein sinh tại Ulm, Đức; thuyết tương đối của ông biến đổi ý niệm về không gian, thời gian, trọng lực và năng lượng.",
+   "threshold": "universe",
+   "url": {
+    "en": "/timeline/history-03-14-1879/",
+    "vi": "/vi/timeline/history-03-14-1879/"
+   }
+  },
+  {
+   "date": "03-21",
+   "year": 1990,
+   "id": "history-03-21-1990",
+   "en": "Namibia Becomes Independent",
+   "vi": "Namibia độc lập",
+   "text_en": "Namibia became independent from South African administration after a long liberation struggle and United Nations-supervised elections.",
+   "text_vi": "Namibia độc lập khỏi chính quyền Nam Phi sau đấu tranh giải phóng dài và bầu cử do Liên Hợp Quốc giám sát.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-03-21-1990/",
+    "vi": "/vi/timeline/history-03-21-1990/"
+   }
+  },
+  {
+   "date": "03-25",
+   "year": 1911,
+   "id": "history-03-25-1911",
+   "en": "Triangle Shirtwaist Factory Fire",
+   "vi": "Cháy nhà máy Triangle Shirtwaist",
+   "text_en": "A fire at New York’s Triangle Shirtwaist Factory killed 146 workers, mostly young immigrant women, and spurred workplace safety reforms.",
+   "text_vi": "Hỏa hoạn tại nhà máy Triangle Shirtwaist ở New York làm 146 công nhân thiệt mạng, chủ yếu phụ nữ nhập cư trẻ, thúc đẩy cải cách an toàn lao động.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-03-25-1911/",
+    "vi": "/vi/timeline/history-03-25-1911/"
+   }
+  },
+  {
+   "date": "04-12",
+   "year": 1961,
+   "id": "history-04-12-1961",
+   "en": "Yuri Gagarin Orbits Earth",
+   "vi": "Yuri Gagarin bay quanh Trái Đất",
+   "text_en": "Soviet cosmonaut Yuri Gagarin became the first human in space, completing an orbit of Earth aboard Vostok 1.",
+   "text_vi": "Phi hành gia Liên Xô Yuri Gagarin trở thành người đầu tiên vào vũ trụ, hoàn thành một vòng quanh Trái Đất trên Vostok 1.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-04-12-1961/",
+    "vi": "/vi/timeline/history-04-12-1961/"
+   }
+  },
+  {
+   "date": "04-15",
+   "year": 1912,
+   "id": "history-04-15-1912",
+   "en": "Titanic Sinks",
+   "vi": "Titanic chìm",
+   "text_en": "The RMS Titanic sank after striking an iceberg on its maiden voyage, killing more than 1,500 people and changing maritime safety rules.",
+   "text_vi": "RMS Titanic chìm sau khi đâm băng trôi trong chuyến đi đầu tiên, làm hơn 1.500 người thiệt mạng và thay đổi quy định an toàn hàng hải.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-04-15-1912/",
+    "vi": "/vi/timeline/history-04-15-1912/"
+   }
   },
   {
    "date": "04-22",
-   "en": "Earth Day",
-   "vi": "Ngày Trái Đất",
-   "text_en": "Planetary stewardship: ecosystems, climate and collective learning.",
-   "text_vi": "Chăm sóc hành tinh: hệ sinh thái, khí hậu và học tập thể.",
-   "threshold": "earth"
+   "year": 1970,
+   "id": "history-04-22-1970",
+   "en": "First Earth Day",
+   "vi": "Ngày Trái Đất đầu tiên",
+   "text_en": "The first Earth Day mobilized millions in the United States around pollution, conservation, and environmental law.",
+   "text_vi": "Ngày Trái Đất đầu tiên huy động hàng triệu người ở Hoa Kỳ quanh ô nhiễm, bảo tồn và luật môi trường.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-04-22-1970/",
+    "vi": "/vi/timeline/history-04-22-1970/"
+   }
   },
   {
-   "date": "05-22",
-   "en": "Biodiversity Day",
-   "vi": "Ngày Đa Dạng Sinh Học",
-   "text_en": "Life’s variety is evolution’s living archive.",
-   "text_vi": "Đa dạng sự sống là kho lưu trữ sống của tiến hóa.",
-   "threshold": "life"
+   "date": "04-25",
+   "year": 1945,
+   "id": "history-04-25-1945",
+   "en": "UN Conference Opens in San Francisco",
+   "vi": "Hội nghị Liên Hợp Quốc khai mạc tại San Francisco",
+   "text_en": "Delegates opened the San Francisco Conference to draft the United Nations Charter as World War II neared its end.",
+   "text_vi": "Các đại biểu khai mạc Hội nghị San Francisco để soạn Hiến chương Liên Hợp Quốc khi Thế chiến II gần kết thúc.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-04-25-1945/",
+    "vi": "/vi/timeline/history-04-25-1945/"
+   }
   },
   {
-   "date": "06-21",
-   "en": "Solstice",
-   "vi": "Hạ Chí",
-   "text_en": "Solar energy drives photosynthesis and food webs.",
-   "text_vi": "Năng lượng mặt trời nuôi quang hợp và lưới thức ăn.",
-   "threshold": "life"
+   "date": "04-27",
+   "year": 1994,
+   "id": "history-04-27-1994",
+   "en": "South Africa’s First Democratic Election",
+   "vi": "Bầu cử dân chủ đầu tiên của Nam Phi",
+   "text_en": "South Africans of all races voted in the country’s first democratic election, ending apartheid-era political exclusion.",
+   "text_vi": "Người Nam Phi mọi chủng tộc bỏ phiếu trong cuộc bầu cử dân chủ đầu tiên của đất nước, chấm dứt loại trừ chính trị thời apartheid.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-04-27-1994/",
+    "vi": "/vi/timeline/history-04-27-1994/"
+   }
+  },
+  {
+   "date": "05-01",
+   "year": 2004,
+   "id": "history-05-01-2004",
+   "en": "EU Enlarges by Ten Countries",
+   "vi": "EU mở rộng thêm mười nước",
+   "text_en": "Ten countries joined the European Union in its largest enlargement, extending the bloc across much of Central and Eastern Europe and the Mediterranean.",
+   "text_vi": "Mười quốc gia gia nhập Liên minh châu Âu trong đợt mở rộng lớn nhất, mở rộng khối khắp phần lớn Trung và Đông Âu cùng Địa Trung Hải.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-05-01-2004/",
+    "vi": "/vi/timeline/history-05-01-2004/"
+   }
+  },
+  {
+   "date": "05-05",
+   "year": 1961,
+   "id": "history-05-05-1961",
+   "en": "Alan Shepard’s Spaceflight",
+   "vi": "Chuyến bay vũ trụ của Alan Shepard",
+   "text_en": "Alan Shepard became the first American in space on a suborbital Mercury flight, weeks after Yuri Gagarin’s orbit.",
+   "text_vi": "Alan Shepard trở thành người Mỹ đầu tiên vào vũ trụ trong chuyến bay Mercury dưới quỹ đạo, vài tuần sau vòng quỹ đạo của Yuri Gagarin.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-05-05-1961/",
+    "vi": "/vi/timeline/history-05-05-1961/"
+   }
+  },
+  {
+   "date": "05-08",
+   "year": 1945,
+   "id": "history-05-08-1945",
+   "en": "Victory in Europe Day",
+   "vi": "Ngày Chiến thắng ở châu Âu",
+   "text_en": "Nazi Germany’s surrender took effect, marking the end of World War II in Europe.",
+   "text_vi": "Sự đầu hàng của Đức Quốc xã có hiệu lực, đánh dấu kết thúc Thế chiến II ở châu Âu.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-05-08-1945/",
+    "vi": "/vi/timeline/history-05-08-1945/"
+   }
+  },
+  {
+   "date": "05-17",
+   "year": 1954,
+   "id": "history-05-17-1954",
+   "en": "Brown v. Board of Education Decided",
+   "vi": "Phán quyết Brown kiện Hội đồng Giáo dục",
+   "text_en": "The United States Supreme Court ruled segregated public schools unconstitutional, a landmark in civil-rights law.",
+   "text_vi": "Tòa án Tối cao Hoa Kỳ phán quyết trường công phân biệt chủng tộc là vi hiến, cột mốc trong luật dân quyền.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-05-17-1954/",
+    "vi": "/vi/timeline/history-05-17-1954/"
+   }
+  },
+  {
+   "date": "05-20",
+   "year": 1927,
+   "id": "history-05-20-1927",
+   "en": "Lindbergh Takes Off Across the Atlantic",
+   "vi": "Lindbergh cất cánh vượt Đại Tây Dương",
+   "text_en": "Charles Lindbergh took off from New York on the first solo nonstop transatlantic flight, landing in Paris the next day.",
+   "text_vi": "Charles Lindbergh cất cánh từ New York trong chuyến bay một mình không dừng đầu tiên vượt Đại Tây Dương, hạ cánh Paris hôm sau.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-05-20-1927/",
+    "vi": "/vi/timeline/history-05-20-1927/"
+   }
+  },
+  {
+   "date": "06-06",
+   "year": 1944,
+   "id": "history-06-06-1944",
+   "en": "D-Day Landings in Normandy",
+   "vi": "Đổ bộ D-Day ở Normandy",
+   "text_en": "Allied forces landed in Normandy, France, beginning the liberation of Western Europe from Nazi occupation.",
+   "text_vi": "Quân Đồng minh đổ bộ Normandy, Pháp, bắt đầu giải phóng Tây Âu khỏi chiếm đóng Quốc xã.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-06-06-1944/",
+    "vi": "/vi/timeline/history-06-06-1944/"
+   }
+  },
+  {
+   "date": "06-16",
+   "year": 1963,
+   "id": "history-06-16-1963",
+   "en": "Valentina Tereshkova Orbits Earth",
+   "vi": "Valentina Tereshkova bay quanh Trái Đất",
+   "text_en": "Soviet cosmonaut Valentina Tereshkova became the first woman in space aboard Vostok 6.",
+   "text_vi": "Phi hành gia Liên Xô Valentina Tereshkova trở thành phụ nữ đầu tiên vào vũ trụ trên Vostok 6.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-06-16-1963/",
+    "vi": "/vi/timeline/history-06-16-1963/"
+   }
+  },
+  {
+   "date": "06-18",
+   "year": 1815,
+   "id": "history-06-18-1815",
+   "en": "Battle of Waterloo",
+   "vi": "Trận Waterloo",
+   "text_en": "Napoleon’s French army was defeated at Waterloo by British-led and Prussian forces, ending his return to power.",
+   "text_vi": "Quân Pháp của Napoleon bị lực lượng do Anh lãnh đạo và Phổ đánh bại tại Waterloo, chấm dứt sự trở lại quyền lực của ông.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-06-18-1815/",
+    "vi": "/vi/timeline/history-06-18-1815/"
+   }
+  },
+  {
+   "date": "06-26",
+   "year": 2015,
+   "id": "history-06-26-2015",
+   "en": "Obergefell Decision in the United States",
+   "vi": "Phán quyết Obergefell tại Hoa Kỳ",
+   "text_en": "The United States Supreme Court held that same-sex couples have a constitutional right to marry nationwide.",
+   "text_vi": "Tòa án Tối cao Hoa Kỳ phán quyết các cặp đồng giới có quyền hiến định kết hôn trên toàn quốc.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-06-26-2015/",
+    "vi": "/vi/timeline/history-06-26-2015/"
+   }
+  },
+  {
+   "date": "06-28",
+   "year": 1969,
+   "id": "history-06-28-1969",
+   "en": "Stonewall Uprising Begins",
+   "vi": "Cuộc nổi dậy Stonewall bắt đầu",
+   "text_en": "A police raid on the Stonewall Inn in New York sparked protests that became a landmark in LGBTQ rights movements.",
+   "text_vi": "Cuộc bố ráp của cảnh sát tại Stonewall Inn ở New York khơi dậy biểu tình trở thành cột mốc trong phong trào quyền LGBTQ.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-06-28-1969/",
+    "vi": "/vi/timeline/history-06-28-1969/"
+   }
+  },
+  {
+   "date": "07-01",
+   "year": 1997,
+   "id": "history-07-01-1997",
+   "en": "Hong Kong Handover",
+   "vi": "Trao trả Hồng Kông",
+   "text_en": "Hong Kong was transferred from British to Chinese sovereignty under the formula of one country, two systems.",
+   "text_vi": "Hồng Kông được chuyển từ chủ quyền Anh sang Trung Quốc theo công thức một quốc gia, hai chế độ.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-07-01-1997/",
+    "vi": "/vi/timeline/history-07-01-1997/"
+   }
+  },
+  {
+   "date": "07-04",
+   "year": 1776,
+   "id": "history-07-04-1776",
+   "en": "United States Declaration of Independence Adopted",
+   "vi": "Tuyên ngôn Độc lập Hoa Kỳ được thông qua",
+   "text_en": "The Continental Congress adopted the Declaration of Independence, announcing separation from Britain and ideals of equality and self-government.",
+   "text_vi": "Quốc hội Lục địa thông qua Tuyên ngôn Độc lập, tuyên bố tách khỏi Anh và lý tưởng bình đẳng cùng tự quản.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-07-04-1776/",
+    "vi": "/vi/timeline/history-07-04-1776/"
+   }
+  },
+  {
+   "date": "07-14",
+   "year": 1789,
+   "id": "history-07-14-1789",
+   "en": "Storming of the Bastille",
+   "vi": "Tấn chiếm ngục Bastille",
+   "text_en": "Parisians stormed the Bastille fortress-prison, an early symbolic act of the French Revolution.",
+   "text_vi": "Người Paris tấn chiếm pháo đài-nhà tù Bastille, hành động biểu tượng đầu tiên của Cách mạng Pháp.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-07-14-1789/",
+    "vi": "/vi/timeline/history-07-14-1789/"
+   }
+  },
+  {
+   "date": "07-16",
+   "year": 1945,
+   "id": "history-07-16-1945",
+   "en": "Trinity Nuclear Test",
+   "vi": "Thử nghiệm hạt nhân Trinity",
+   "text_en": "The first atomic bomb was detonated in New Mexico, opening the nuclear age weeks before Hiroshima and Nagasaki.",
+   "text_vi": "Bom nguyên tử đầu tiên được kích nổ ở New Mexico, mở ra thời đại hạt nhân vài tuần trước Hiroshima và Nagasaki.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-07-16-1945/",
+    "vi": "/vi/timeline/history-07-16-1945/"
+   }
   },
   {
    "date": "07-20",
-   "en": "Moon Landing",
-   "vi": "Đặt Chân Lên Mặt Trăng",
-   "text_en": "Apollo 11 landed in 1969 — collective learning leaves Earth.",
-   "text_vi": "Apollo 11 hạ cánh năm 1969 — học tập thể rời Trái Đất.",
-   "threshold": "modern"
+   "year": 1969,
+   "id": "history-07-20-1969",
+   "en": "Apollo 11 Lands on the Moon",
+   "vi": "Apollo 11 hạ cánh xuống Mặt Trăng",
+   "text_en": "Apollo 11 astronauts Neil Armstrong and Buzz Aldrin landed on the Moon while Michael Collins remained in lunar orbit.",
+   "text_vi": "Phi hành gia Apollo 11 Neil Armstrong và Buzz Aldrin hạ cánh xuống Mặt Trăng trong khi Michael Collins ở quỹ đạo Mặt Trăng.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-07-20-1969/",
+    "vi": "/vi/timeline/history-07-20-1969/"
+   }
   },
   {
-   "date": "08-12",
-   "en": "Youth Day",
-   "vi": "Ngày Thanh Niên",
-   "text_en": "Young learners inherit the future threshold.",
-   "text_vi": "Người trẻ thừa hưởng ngưỡng tương lai.",
-   "threshold": "future"
+   "date": "08-06",
+   "year": 1945,
+   "id": "history-08-06-1945",
+   "en": "Atomic Bombing of Hiroshima",
+   "vi": "Ném bom nguyên tử xuống Hiroshima",
+   "text_en": "The United States dropped an atomic bomb on Hiroshima, killing tens of thousands immediately and many more from injuries and radiation.",
+   "text_vi": "Hoa Kỳ ném bom nguyên tử xuống Hiroshima, giết hàng chục nghìn người ngay lập tức và nhiều người nữa do thương tích cùng bức xạ.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-08-06-1945/",
+    "vi": "/vi/timeline/history-08-06-1945/"
+   }
   },
   {
-   "date": "09-21",
-   "en": "Peace Day",
-   "vi": "Ngày Hòa Bình",
-   "text_en": "Institutions and empathy shape civilization.",
-   "text_vi": "Thể chế và đồng cảm định hình văn minh.",
-   "threshold": "agriculture"
+   "date": "08-15",
+   "year": 1947,
+   "id": "history-08-15-1947",
+   "en": "India Becomes Independent",
+   "vi": "Ấn Độ độc lập",
+   "text_en": "India became independent from Britain amid the partition that also created Pakistan, accompanied by mass migration and violence.",
+   "text_vi": "Ấn Độ độc lập khỏi Anh giữa cuộc phân chia cũng tạo ra Pakistan, kèm di cư hàng loạt và bạo lực.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-08-15-1947/",
+    "vi": "/vi/timeline/history-08-15-1947/"
+   }
+  },
+  {
+   "date": "08-23",
+   "year": 1991,
+   "id": "history-08-23-1991",
+   "en": "Web Opened to the Public",
+   "vi": "Web mở cho công chúng",
+   "text_en": "Tim Berners-Lee publicly invited users to access the World Wide Web, helping turn an academic system into a global medium.",
+   "text_vi": "Tim Berners-Lee công khai mời người dùng truy cập World Wide Web, giúp biến hệ thống học thuật thành phương tiện toàn cầu.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-08-23-1991/",
+    "vi": "/vi/timeline/history-08-23-1991/"
+   }
+  },
+  {
+   "date": "08-26",
+   "year": 1920,
+   "id": "history-08-26-1920",
+   "en": "Nineteenth Amendment Certified",
+   "vi": "Tu chính án thứ mười chín được chứng nhận",
+   "text_en": "The Nineteenth Amendment was certified, prohibiting denial of United States voting rights on account of sex.",
+   "text_vi": "Tu chính án thứ mười chín được chứng nhận, cấm từ chối quyền bầu cử Hoa Kỳ vì giới tính.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-08-26-1920/",
+    "vi": "/vi/timeline/history-08-26-1920/"
+   }
+  },
+  {
+   "date": "08-28",
+   "year": 1963,
+   "id": "history-08-28-1963",
+   "en": "March on Washington",
+   "vi": "Cuộc tuần hành tại Washington",
+   "text_en": "About a quarter-million people marched in Washington, D.C., for jobs and freedom; Martin Luther King Jr. delivered his I Have a Dream speech.",
+   "text_vi": "Khoảng một phần tư triệu người tuần hành tại Washington, D.C., vì việc làm và tự do; Martin Luther King Jr. đọc bài diễn văn Tôi có một giấc mơ.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-08-28-1963/",
+    "vi": "/vi/timeline/history-08-28-1963/"
+   }
+  },
+  {
+   "date": "09-01",
+   "year": 1939,
+   "id": "history-09-01-1939",
+   "en": "Germany Invades Poland",
+   "vi": "Đức xâm lược Ba Lan",
+   "text_en": "Nazi Germany invaded Poland, beginning World War II in Europe and prompting Britain and France to declare war.",
+   "text_vi": "Đức Quốc xã xâm lược Ba Lan, bắt đầu Thế chiến II ở châu Âu và khiến Anh cùng Pháp tuyên chiến.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-09-01-1939/",
+    "vi": "/vi/timeline/history-09-01-1939/"
+   }
+  },
+  {
+   "date": "09-02",
+   "year": 1945,
+   "id": "history-09-02-1945",
+   "en": "Japan Signs Surrender",
+   "vi": "Nhật Bản ký đầu hàng",
+   "text_en": "Japan formally signed surrender documents aboard USS Missouri, ending World War II.",
+   "text_vi": "Nhật Bản chính thức ký văn kiện đầu hàng trên tàu USS Missouri, kết thúc Thế chiến II.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-09-02-1945/",
+    "vi": "/vi/timeline/history-09-02-1945/"
+   }
+  },
+  {
+   "date": "09-11",
+   "year": 2001,
+   "id": "history-09-11-2001",
+   "en": "September 11 Attacks",
+   "vi": "Các vụ tấn công 11 tháng 9",
+   "text_en": "Hijackers crashed airliners into the World Trade Center and the Pentagon, and another crashed in Pennsylvania, killing nearly three thousand people.",
+   "text_vi": "Không tặc đâm máy bay vào Trung tâm Thương mại Thế giới và Lầu Năm Góc, một chiếc khác rơi ở Pennsylvania, giết gần ba nghìn người.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-09-11-2001/",
+    "vi": "/vi/timeline/history-09-11-2001/"
+   }
+  },
+  {
+   "date": "09-17",
+   "year": 1978,
+   "id": "history-09-17-1978",
+   "en": "Camp David Accords Signed",
+   "vi": "Hiệp định Camp David được ký",
+   "text_en": "Egypt and Israel signed the Camp David Accords, leading to a peace treaty the following year.",
+   "text_vi": "Ai Cập và Israel ký Hiệp định Camp David, dẫn tới hiệp ước hòa bình năm sau.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-09-17-1978/",
+    "vi": "/vi/timeline/history-09-17-1978/"
+   }
+  },
+  {
+   "date": "09-28",
+   "year": 1928,
+   "id": "history-09-28-1928",
+   "en": "Fleming Observes Penicillin Effect",
+   "vi": "Fleming quan sát tác dụng penicillin",
+   "text_en": "Alexander Fleming noticed that Penicillium mold inhibited bacteria in a culture dish, an observation later developed into penicillin medicine.",
+   "text_vi": "Alexander Fleming nhận thấy nấm Penicillium ức chế vi khuẩn trong đĩa nuôi cấy, quan sát sau này phát triển thành thuốc penicillin.",
+   "threshold": "life",
+   "url": {
+    "en": "/timeline/history-09-28-1928/",
+    "vi": "/vi/timeline/history-09-28-1928/"
+   }
   },
   {
    "date": "10-04",
-   "en": "Space Week",
-   "vi": "Tuần Lễ Vũ Trụ",
-   "text_en": "Sputnik launched in 1957; the Modern Revolution accelerates.",
-   "text_vi": "Sputnik phóng năm 1957; Cách Mạng Hiện Đại tăng tốc.",
-   "threshold": "modern"
+   "year": 1957,
+   "id": "history-10-04-1957",
+   "en": "Sputnik 1 Launched",
+   "vi": "Sputnik 1 được phóng",
+   "text_en": "The Soviet Union launched Sputnik 1, the first artificial satellite, beginning the space age and intensifying Cold War competition.",
+   "text_vi": "Liên Xô phóng Sputnik 1, vệ tinh nhân tạo đầu tiên, bắt đầu thời đại vũ trụ và tăng cạnh tranh Chiến tranh Lạnh.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-10-04-1957/",
+    "vi": "/vi/timeline/history-10-04-1957/"
+   }
   },
   {
-   "date": "11-24",
-   "en": "Origin of Species",
-   "vi": "Nguồn Gốc Các Loài",
-   "text_en": "Darwin published in 1859.",
-   "text_vi": "Darwin xuất bản năm 1859.",
-   "threshold": "life"
+   "date": "10-12",
+   "year": 1492,
+   "id": "history-10-12-1492",
+   "en": "Columbus Reaches the Bahamas",
+   "vi": "Columbus đến Bahamas",
+   "text_en": "Christopher Columbus’s expedition reached an island in the Bahamas, initiating sustained European colonization of the Americas and catastrophic consequences for Indigenous peoples.",
+   "text_vi": "Đoàn thám hiểm của Christopher Columbus đến một đảo ở Bahamas, khởi đầu thuộc địa hóa châu Mỹ bền vững của châu Âu và hậu quả thảm khốc cho người bản địa.",
+   "threshold": "agriculture",
+   "url": {
+    "en": "/timeline/history-10-12-1492/",
+    "vi": "/vi/timeline/history-10-12-1492/"
+   }
   },
   {
-   "date": "12-19",
-   "en": "Bio World",
-   "vi": "Bio World",
-   "text_en": "Henry’s bilingual Big History encyclopedia grows.",
-   "text_vi": "Bách khoa Lịch Sử Vĩ Đại song ngữ của Henry lớn lên.",
-   "threshold": "future"
+   "date": "10-22",
+   "year": 1962,
+   "id": "history-10-22-1962",
+   "en": "Kennedy Addresses Cuban Missile Crisis",
+   "vi": "Kennedy phát biểu về Khủng hoảng tên lửa Cuba",
+   "text_en": "President John F. Kennedy publicly announced Soviet nuclear missiles in Cuba and a naval quarantine, bringing the Cold War to a dangerous peak.",
+   "text_vi": "Tổng thống John F. Kennedy công khai tuyên bố tên lửa hạt nhân Liên Xô ở Cuba và phong tỏa hải quân, đưa Chiến tranh Lạnh tới đỉnh nguy hiểm.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-10-22-1962/",
+    "vi": "/vi/timeline/history-10-22-1962/"
+   }
+  },
+  {
+   "date": "10-24",
+   "year": 1945,
+   "id": "history-10-24-1945",
+   "en": "UN Charter Enters Into Force",
+   "vi": "Hiến chương Liên Hợp Quốc có hiệu lực",
+   "text_en": "The United Nations Charter entered into force after ratification by the required signatories, formally creating the UN.",
+   "text_vi": "Hiến chương Liên Hợp Quốc có hiệu lực sau khi các bên ký kết cần thiết phê chuẩn, chính thức thành lập Liên Hợp Quốc.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-10-24-1945/",
+    "vi": "/vi/timeline/history-10-24-1945/"
+   }
+  },
+  {
+   "date": "10-29",
+   "year": 1929,
+   "id": "history-10-29-1929",
+   "en": "Black Tuesday Stock Market Crash",
+   "vi": "Sụp đổ thị trường chứng khoán Thứ Ba Đen",
+   "text_en": "United States stock prices collapsed on Black Tuesday, deepening the financial crisis that became the Great Depression.",
+   "text_vi": "Giá cổ phiếu Hoa Kỳ sụp đổ vào Thứ Ba Đen, làm sâu sắc khủng hoảng tài chính trở thành Đại suy thoái.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-10-29-1929/",
+    "vi": "/vi/timeline/history-10-29-1929/"
+   }
+  },
+  {
+   "date": "11-04",
+   "year": 1922,
+   "id": "history-11-04-1922",
+   "en": "Tutankhamun Tomb Entrance Found",
+   "vi": "Tìm thấy lối vào mộ Tutankhamun",
+   "text_en": "Howard Carter’s team found the entrance to Tutankhamun’s tomb in Egypt’s Valley of the Kings.",
+   "text_vi": "Nhóm của Howard Carter tìm thấy lối vào mộ Tutankhamun ở Thung lũng các vị vua, Ai Cập.",
+   "threshold": "agriculture",
+   "url": {
+    "en": "/timeline/history-11-04-1922/",
+    "vi": "/vi/timeline/history-11-04-1922/"
+   }
+  },
+  {
+   "date": "11-09",
+   "year": 1989,
+   "id": "history-11-09-1989",
+   "en": "Berlin Wall Falls",
+   "vi": "Bức tường Berlin sụp đổ",
+   "text_en": "East Germany opened border crossings and crowds dismantled parts of the Berlin Wall, symbolizing the Cold War’s end in Europe.",
+   "text_vi": "Đông Đức mở các cửa khẩu biên giới và đám đông tháo dỡ một phần Bức tường Berlin, tượng trưng kết thúc Chiến tranh Lạnh ở châu Âu.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-11-09-1989/",
+    "vi": "/vi/timeline/history-11-09-1989/"
+   }
+  },
+  {
+   "date": "11-11",
+   "year": 1918,
+   "id": "history-11-11-1918",
+   "en": "World War I Armistice",
+   "vi": "Đình chiến Thế chiến I",
+   "text_en": "An armistice ended fighting on the Western Front, closing the main combat of World War I.",
+   "text_vi": "Thỏa thuận đình chiến chấm dứt giao tranh Mặt trận phía Tây, khép lại chiến đấu chính của Thế chiến I.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-11-11-1918/",
+    "vi": "/vi/timeline/history-11-11-1918/"
+   }
+  },
+  {
+   "date": "11-19",
+   "year": 1863,
+   "id": "history-11-19-1863",
+   "en": "Gettysburg Address",
+   "vi": "Diễn văn Gettysburg",
+   "text_en": "Abraham Lincoln delivered the Gettysburg Address, redefining the Civil War as a test of government of, by, and for the people.",
+   "text_vi": "Abraham Lincoln đọc Diễn văn Gettysburg, định nghĩa lại Nội chiến như thử thách của chính quyền của dân, do dân và vì dân.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-11-19-1863/",
+    "vi": "/vi/timeline/history-11-19-1863/"
+   }
+  },
+  {
+   "date": "11-22",
+   "year": 1963,
+   "id": "history-11-22-1963",
+   "en": "President Kennedy Assassinated",
+   "vi": "Tổng thống Kennedy bị ám sát",
+   "text_en": "President John F. Kennedy was assassinated in Dallas, Texas, shocking the United States and the world.",
+   "text_vi": "Tổng thống John F. Kennedy bị ám sát tại Dallas, Texas, gây chấn động Hoa Kỳ và thế giới.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-11-22-1963/",
+    "vi": "/vi/timeline/history-11-22-1963/"
+   }
+  },
+  {
+   "date": "12-01",
+   "year": 1955,
+   "id": "history-12-01-1955",
+   "en": "Rosa Parks Arrested in Montgomery",
+   "vi": "Rosa Parks bị bắt ở Montgomery",
+   "text_en": "Rosa Parks was arrested for refusing to give up her bus seat under segregation, helping spark the Montgomery bus boycott.",
+   "text_vi": "Rosa Parks bị bắt vì từ chối nhường ghế xe buýt theo phân biệt chủng tộc, giúp khơi dậy tẩy chay xe buýt Montgomery.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-12-01-1955/",
+    "vi": "/vi/timeline/history-12-01-1955/"
+   }
+  },
+  {
+   "date": "12-07",
+   "year": 1941,
+   "id": "history-12-07-1941",
+   "en": "Attack on Pearl Harbor",
+   "vi": "Tấn công Trân Châu Cảng",
+   "text_en": "Japanese forces attacked the United States naval base at Pearl Harbor, Hawaii, bringing the United States into World War II.",
+   "text_vi": "Lực lượng Nhật Bản tấn công căn cứ hải quân Hoa Kỳ tại Trân Châu Cảng, Hawaii, đưa Hoa Kỳ vào Thế chiến II.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-12-07-1941/",
+    "vi": "/vi/timeline/history-12-07-1941/"
+   }
+  },
+  {
+   "date": "12-10",
+   "year": 1948,
+   "id": "history-12-10-1948",
+   "en": "Universal Declaration of Human Rights Adopted",
+   "vi": "Tuyên ngôn Quốc tế Nhân quyền được thông qua",
+   "text_en": "The UN General Assembly adopted the Universal Declaration of Human Rights, setting a common standard of dignity and freedoms.",
+   "text_vi": "Đại hội đồng Liên Hợp Quốc thông qua Tuyên ngôn Quốc tế Nhân quyền, đặt chuẩn chung về phẩm giá và tự do.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-12-10-1948/",
+    "vi": "/vi/timeline/history-12-10-1948/"
+   }
+  },
+  {
+   "date": "12-17",
+   "year": 1903,
+   "id": "history-12-17-1903",
+   "en": "First Powered Airplane Flight",
+   "vi": "Chuyến bay máy bay có động lực đầu tiên",
+   "text_en": "Orville and Wilbur Wright achieved the first sustained powered, controlled airplane flights at Kitty Hawk, North Carolina.",
+   "text_vi": "Orville và Wilbur Wright thực hiện các chuyến bay máy bay có động lực, điều khiển và bền vững đầu tiên tại Kitty Hawk, North Carolina.",
+   "threshold": "modern",
+   "url": {
+    "en": "/timeline/history-12-17-1903/",
+    "vi": "/vi/timeline/history-12-17-1903/"
+   }
+  },
+  {
+   "date": "12-24",
+   "year": 1968,
+   "id": "history-12-24-1968",
+   "en": "Apollo 8 Earthrise Photograph",
+   "vi": "Ảnh Trái Đất mọc của Apollo 8",
+   "text_en": "Apollo 8 astronauts photographed Earth rising above the Moon’s horizon, an image that reshaped planetary awareness.",
+   "text_vi": "Phi hành gia Apollo 8 chụp Trái Đất mọc trên đường chân trời Mặt Trăng, hình ảnh định hình lại nhận thức hành tinh.",
+   "threshold": "earth",
+   "url": {
+    "en": "/timeline/history-12-24-1968/",
+    "vi": "/vi/timeline/history-12-24-1968/"
+   }
   }
  ]
 }

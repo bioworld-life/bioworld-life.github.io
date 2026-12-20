@@ -2,7 +2,7 @@
 """Britannica-style dynamic encyclopedia + concept graph for Bio World.
 Data-driven: data/library.json -> data/articles.json + data/concepts.json,
 home/browse/category/concept/graph pages EN+VI. Internal pages only."""
-import json,html,os,re,datetime
+import json,html,os,re,datetime,glob
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D=json.load(open(os.path.join(ROOT,'data/library.json')));BOOKS=D['books'];TH=D['thresholds'];THM={t['id']:t for t in TH}
 def e(x):return html.escape(str(x or ''))
@@ -86,6 +86,35 @@ for slug,en,vi,fields,th,diag in CONCEPTS:
  'books':[b['slug'] for b in bs],'related':[]})
 for c in concepts:
  c['related']=[x['slug'] for x in concepts if x['slug']!=c['slug'] and (set(x['fields'])&set(c['fields']) or x['threshold']==c['threshold'])][:6]
+# Deep enrichment overlay (68 concepts EN+VI), preserving stable slugs/URLs/books/diagrams
+ALIAS={'cellular-respiration':'respiration','ai':'artificial-intelligence','chemical-elements':'elements','robot':'robots','life-science-careers':'careers'}
+deep={}
+for fn in sorted(glob.glob(os.path.join(ROOT,'data/enrichment/concepts-*.json'))):
+ for dc in json.load(open(fn))['concepts']:deep[ALIAS.get(dc['slug'],dc['slug'])]=dc
+assert len(deep)==68 and set(deep)=={c['slug'] for c in concepts}, (len(deep),set(deep)^{c['slug'] for c in concepts})
+for c in concepts:
+ dc=deep[c['slug']];c['sources']=dc.get('sources',[]);c['diagram_spec']=dc.get('diagram')
+ c['related']=[ALIAS.get(r,r) for r in dc.get('related',[]) if ALIAS.get(r,r) in deep and ALIAS.get(r,r)!=c['slug']][:8] or c['related']
+ for lang in ('en','vi'):
+  x=dict(dc[lang]);x['audio_script']=x.pop('audio_script',x.pop('audio_script_90s',''));c[lang].update(x)
+# Category/event/educator enrichment: 128 items
+ENR=json.load(open(os.path.join(ROOT,'data/enrichment/categories-events-educators.json')))
+THNUM={1:'universe',2:'stars',3:'earth',4:'earth',5:'life',6:'humans',7:'agriculture',8:'modern'}
+CATMAP={'biographies':'biographies','pro_con':'procon','money':'money','geography':'geography-travel','arts_culture':'arts-culture','videos':'videos','today_in_history':'history-society','educator_lesson_plans':'games-quizzes'}
+def enrich_items():
+ out=[]
+ for cat,items in ENR['categories'].items():
+  for x in items:out.append((cat,x))
+ for cat in ('videos','today_in_history','educator_lesson_plans'):
+  for x in ENR[cat]:out.append((cat,x))
+ return out
+ENRICH=enrich_items();assert len(ENRICH)==128
+def enrich_url(cat,x,lang):
+ base='/vi/' if lang=='vi' else '/';slug=x.get('slug') or x['id']
+ if cat=='today_in_history':return base+'timeline/'+slug+'/'
+ if cat=='educator_lesson_plans':return base+'educators/'+slug+'/'
+ return base+'articles/'+slug+'/'
+
 articles=[]
 for i,b in enumerate(BOOKS):
  cat=cat_of(b)
@@ -109,6 +138,15 @@ for t in TH:
  'en':{'title':f"{t['n']}. {t['en']}",'author':'Big History · Henry Phạm Đức Hải','summary':f"Threshold {t['n']} · {t['time']}. Books, audio, video and learning path in one place."},
  'vi':{'title':f"{t['n']}. {t['vi']}",'author':'Lịch Sử Vĩ Đại · Henry Phạm Đức Hải','summary':f"Ngưỡng {t['n']} · {t['time_vi']}. Sách, âm thanh, video và lộ trình học trong một nơi."},
  'url':{'en':f"/journey/{t['id']}/",'vi':f"/vi/journey/{t['id']}/"},'updated':'2026-12-19','path_order':t['n'],'trending':t['id'] in ('life','humans','future')})
+for i,(cat,x) in enumerate(ENRICH):
+ cm=CATMAP[cat];th=THNUM.get(x.get('threshold'), 'modern')
+ if cat in ('pro_con','money') and x.get('threshold')==8:th='future'
+ articles.append({'id':x['id'],'type':cat,'icon':CATM[cm][1],'color':'#14532d','category':cm,
+ 'category_label':{'en':CATM[cm][2],'vi':CATM[cm][3]},'threshold':th,
+ 'threshold_label':{'en':THM[th]['en'],'vi':THM[th]['vi']},'fields':x.get('related_concepts',[])+x.get('related_books',[]),
+ 'en':{'title':x['en']['title'],'author':'Bio World Encyclopedia','summary':x['en']['summary']},
+ 'vi':{'title':x['vi']['title'],'author':'Bách Khoa Bio World','summary':x['vi']['summary']},
+ 'url':{'en':enrich_url(cat,x,'en'),'vi':enrich_url(cat,x,'vi')},'updated':'2026-12-19','path_order':200+i,'trending':i<5})
 json.dump({'generated':datetime.date.today().isoformat(),'categories':[{'id':c[0],'icon':c[1],'en':c[2],'vi':c[3]} for c in CATS],'thresholds':TH,'articles':articles},open(os.path.join(ROOT,'data/articles.json'),'w'),ensure_ascii=False,indent=1)
 json.dump({'concepts':concepts,'edges':[{'from':c['slug'],'to':r} for c in concepts for r in c['related']]},open(os.path.join(ROOT,'data/concepts.json'),'w'),ensure_ascii=False,indent=1)
 CSS=open(os.path.join(ROOT,'tools/build-library.py')).read().split('CSS="""')[1].split('"""')[0]
@@ -117,8 +155,13 @@ def topbar(lang):
  links=''.join(f'<a href="{root}category/{c[0]}/">{c[1]} {e(c[3] if lang=="vi" else c[2])}</a>' for c in CATS)
  return f'<nav class="topbar"><div class="topbar-in"><a class="brand" href="{root}">Bio<span>World</span></a><div class="topnav"><a href="{root}browse/">🔎 {"Duyệt" if lang=="vi" else "Browse"}</a><a href="{root}concepts/">💡 {"Khái Niệm" if lang=="vi" else "Concepts"}</a><a href="{root}graph/">🕸️ {"Đồ Thị" if lang=="vi" else "Graph"}</a>{links}<a href="{"../" if lang=="vi" else "vi/"}">{"English" if lang=="vi" else "Tiếng Việt"}</a></div></div></nav>'
 def page(lang,title,body,desc=''):
- return f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} — Bio World</title><meta name="description" content="{e(desc)}"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/encyclopedia.css"><style>{CSS}</style></head><body>{topbar(lang)}{body}<script src="/assets/encyclopedia.js" defer></script></body></html>'''
+ return f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} — Bio World</title><meta name="description" content="{e(desc)}"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/encyclopedia.css"><link rel="stylesheet" href="/assets/player.css"><style>{CSS}</style></head><body>{topbar(lang)}{body}<script src="/assets/player.js" defer></script><script src="/assets/encyclopedia.js" defer></script></body></html>'''
 def write(path,s):os.makedirs(os.path.dirname(path),exist_ok=True);open(path,'w').write(s)
+def player_block(lang,book_id,title,threshold,transcript='',pdf_url=''):
+ chap=THM[threshold]['chapter'].replace('.html','')
+ cfg={'bookId':book_id,'title':title,'rights_allow':bool(pdf_url),'privateMode':False,'defaultLanguage':lang,'autoAdvance':False,
+ 'languages':{l:{'label':'English' if l=='en' else 'Tiếng Việt','chapters':[{'id':'lesson','title':('Big History lesson' if l=='en' else 'Bài học Lịch Sử Vĩ Đại'),'audioUrl':f'/assets/audio/{chap}-{l}.mp3','pdfUrl':pdf_url,'pdfPage':1,'transcriptCues':[]}]} for l in ('en','vi')}}
+ return f'<div class="bw-player" data-player="{e(json.dumps(cfg,ensure_ascii=False))}"></div>'+(f'<details><summary>{"Bản ghi bài học 90 giây" if lang=="vi" else "90-second lesson transcript"}</summary><p>{e(transcript)}</p></details>' if transcript else '')
 def searchbox(lang):
  return f'''<form class="searchbox" id="ency-form" role="search"><input id="ency-search" autocomplete="off" placeholder="{"Tìm khái niệm, sách, tác giả, ngưỡng…" if lang=="vi" else "Search concepts, books, authors, thresholds…"}" aria-label="Search"><button type="submit">🔎</button><div class="suggest" id="suggest" hidden></div></form>'''
 def home_block(lang):
@@ -134,7 +177,8 @@ def home_block(lang):
 for lang,path in [('en','index.html'),('vi','vi/index.html')]:
  s=open(os.path.join(ROOT,path)).read()
  if '/assets/encyclopedia.css' not in s:s=s.replace('</style>','</style><link rel="stylesheet" href="/assets/encyclopedia.css">',1)
- if '/assets/encyclopedia.js' not in s:s=s.replace('</body>','<script src="/assets/encyclopedia.js" defer></script></body>')
+ if '/assets/player.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="/assets/player.css"></head>',1)
+ if '/assets/encyclopedia.js' not in s:s=s.replace('</body>','<script src="/assets/player.js" defer></script><script src="/assets/encyclopedia.js" defer></script></body>')
  s=re.sub(r'<nav class="topbar">.*?</nav>','',s,flags=re.S)
  s=s.replace('<main class="wrap">',topbar(lang)+'<main class="wrap">',1)
  end=s.find('<section id="big-history">')
@@ -172,19 +216,19 @@ for lang in ('en','vi'):
   body=f'''<main class="wrap"><p><a href="../">← {"Khái niệm" if lang=="vi" else "Concepts"}</a></p><div class="article-layout"><aside class="panel toc"><b>{"Mục lục" if lang=="vi" else "Contents"}</b><a href="#definition">{"Định nghĩa" if lang=="vi" else "Definition"}</a><a href="#explanation">{"Giải thích" if lang=="vi" else "Explanation"}</a><a href="#media">{"Sơ đồ & âm thanh" if lang=="vi" else "Diagram & audio"}</a><a href="#books">{"Sách liên quan" if lang=="vi" else "Related books"}</a><a href="#quiz">{"Trắc nghiệm" if lang=="vi" else "Quiz"}</a><a href="#sources">{"Nguồn" if lang=="vi" else "Sources"}</a></aside><article>
   <p class="eyebrow">{THM[c['threshold']]['icon']} {e(THM[c['threshold']][lang])}</p><h1 style="font-size:clamp(36px,6vw,64px);margin:8px 0">{e(x['title'])}</h1>
   <section class="panel" id="definition"><h2>{"Định nghĩa" if lang=="vi" else "Definition"}</h2><p>{e(x['definition'])}</p></section>
-  <section class="panel" id="explanation"><h2>{"Giải thích" if lang=="vi" else "Explanation"}</h2><p>{e(x['explanation'])}</p><p><b>{"Ví dụ:" if lang=="vi" else "Example:"}</b> {e(x['example'])}</p></section>
-  <section class="panel" id="media"><h2>{"Sơ đồ & âm thanh" if lang=="vi" else "Diagram & audio"}</h2><img loading="lazy" style="width:100%;border-radius:16px" src="/assets/diagrams-{lang}/{c['diagram']}-{lang}.svg" alt="{e(x['title'])}"><audio controls preload="none" src="{audio}"></audio><p class="credit">{"Âm thanh chương Lịch Sử Vĩ Đại · Henry Phạm Đức Hải · " if lang=="vi" else "Big History chapter audio · Henry Phạm Đức Hải · "}<a href="{root}big-history/{chap}">{"bản ghi/chương" if lang=="vi" else "transcript/chapter"}</a></p></section>
+  <section class="panel" id="explanation"><h2>{"Giải thích" if lang=="vi" else "Explanation"}</h2><p>{e(x['explanation'])}</p><p><b>{"Ví dụ:" if lang=="vi" else "Example:"}</b> {e(x['example'])}</p><h3>{"Cơ chế" if lang=="vi" else "Mechanism"}</h3><p>{e(x.get('mechanism',''))}</p><h3>{"Hiểu lầm thường gặp" if lang=="vi" else "Common misconception"}</h3><p>{e(x.get('misconception',''))}</p></section>
+  <section class="panel" id="media"><h2>{"Sơ đồ & âm thanh" if lang=="vi" else "Diagram & audio"}</h2><img loading="lazy" style="width:100%;border-radius:16px" src="/assets/diagrams-{lang}/{c['diagram']}-{lang}.svg" alt="{e(x['title'])}">{player_block(lang,'concept-'+c['slug'],x['title'],c['threshold'],x.get('audio_script',''))}<p class="credit">{"Âm thanh chương Lịch Sử Vĩ Đại · Henry Phạm Đức Hải · " if lang=="vi" else "Big History chapter audio · Henry Phạm Đức Hải · "}<a href="{root}big-history/{chap}">{"bản ghi/chương" if lang=="vi" else "transcript/chapter"}</a></p></section>
   <section class="panel" id="books"><h2>{"Sách & khái niệm liên quan" if lang=="vi" else "Related books & concepts"}</h2><ul>{''.join(f'<li><a href="{root}books/{b["slug"]}/">{e(b[lang]["title"])}</a></li>' for b in bs)}</ul><p>{' · '.join(f'<a href="../{r["slug"]}/">{e(r[lang]["title"])}</a>' for r in rel)}</p><p><a href="{root}journey/{c['threshold']}/">{"Ngưỡng & lộ trình học →" if lang=="vi" else "Threshold & learning path →"}</a> · <a href="{root}graph/?node={c['slug']}">{"Mở trong đồ thị →" if lang=="vi" else "Open in graph →"}</a></p></section>
-  <section class="panel" id="quiz"><h2>{"Trắc nghiệm" if lang=="vi" else "Quiz"}</h2><details><summary>{"Khái niệm này thuộc ngưỡng nào, vì sao?" if lang=="vi" else "Which threshold does this concept belong to, and why?"}</summary><p>{e(THM[c['threshold']][lang])} — {e(x['explanation'])}</p></details><p><a href="{root}#askq">{"Hỏi Bio World →" if lang=="vi" else "Ask Bio World →"}</a></p></section>
-  <section class="panel" id="sources"><h2>{"Nguồn & trích dẫn" if lang=="vi" else "Sources & citation"}</h2><p class="cite">Bio World. “{e(x['title'])}.” Concept Encyclopedia, updated 2026-12-19. {"Sách nguồn ghi công trên từng trang sách; phương tiện riêng không công khai." if lang=="vi" else "Source books credited on each book page; private media is not public."}</p></section>
+  <section class="panel" id="quiz"><h2>{"Trắc nghiệm" if lang=="vi" else "Quiz"}</h2><details><summary>{e(x.get('quiz',{}).get('question',''))}</summary><p>{e(x.get('quiz',{}).get('answer',''))}</p></details><p><a href="{root}#askq">{"Hỏi Bio World →" if lang=="vi" else "Ask Bio World →"}</a></p></section>
+  <section class="panel" id="sources"><h2>{"Nguồn & trích dẫn" if lang=="vi" else "Sources & citation"}</h2><ul>{''.join('<li>'+e(src.get('title',''))+(' — '+e(src.get('publisher') or src.get('author_or_publisher') or '') if src.get('publisher') or src.get('author_or_publisher') else '')+(' · '+e(src.get('license','')) if src.get('license') else '')+(' · '+e(src.get('chapter','')) if src.get('chapter') else '')+'</li>' for src in c.get('sources',[]))}</ul><p class="cite">Bio World. “{e(x['title'])}.” Concept Encyclopedia, updated 2026-12-19. {"Sách nguồn ghi công trên từng trang sách; phương tiện riêng không công khai." if lang=="vi" else "Source books credited on each book page; private media is not public."}</p></section>
   </article></div></main>'''
   write(os.path.join(ROOT,base+f'concepts/{c["slug"]}/index.html'),page(lang,x['title'],body,x['definition']))
  # Graph page: clickable nodes, lazy media panel
- nodes=json.dumps([{'slug':c['slug'],'title':c[lang]['title'],'threshold':c['threshold'],'related':c['related'],'books':c['books']} for c in concepts],ensure_ascii=False)
+ nodes=json.dumps([{'slug':c['slug'],'title':c[lang]['title'],'threshold':c['threshold'],'related':c['related'],'books':c['books'],'definition':c[lang]['definition'],'audio':'/assets/audio/'+THM[c['threshold']]['chapter'].replace('.html','')+'-'+lang+'.mp3'} for c in concepts],ensure_ascii=False)
  body=f'''<main class="wrap"><h1>🕸️ {"Đồ Thị Khái Niệm & Ngưỡng" if lang=="vi" else "Concept & Threshold Graph"}</h1><p>{"Bấm một nút để mở âm thanh/video, sách liên quan và trắc nghiệm. Phương tiện chỉ tải khi bấm." if lang=="vi" else "Click a node for audio/video, related books and quiz. Media loads only on click."}</p><div class="controls" id="graph-nodes"></div><section class="panel" id="node-panel"></section></main>
  <script>const N={nodes};const box=document.getElementById('graph-nodes'),panel=document.getElementById('node-panel');
  function openNode(slug){{const n=N.find(x=>x.slug===slug)||N[0];localStorage.setItem('bioworld-node',n.slug);
- panel.innerHTML=`<h2>💡 ${{n.title}}</h2><p>{'Ngưỡng' if lang=='vi' else 'Threshold'}: ${{n.threshold}}</p><audio controls preload="none" src="/assets/audio/chapter-3-life-{lang}.mp3"></audio><div class="video-grid"><iframe class="video" loading="lazy" src="https://www.youtube-nocookie.com/embed/yqc9zX04DXs" title="Big History" allowfullscreen></iframe></div><p class="credit">TED / Big History Project · Henry Phạm Đức Hải audio · {'bản ghi ở chương' if lang=='vi' else 'transcript in chapter'}</p><p><a href="{root}concepts/${{n.slug}}/"> {'Mở bài khái niệm →' if lang=='vi' else 'Open concept article →'}</a></p><h3>{'Liên quan' if lang=='vi' else 'Related'}</h3><p>${{n.related.map(r=>`<button class="chip" onclick="openNode('${{r}}')">${{r}}</button>`).join(' ')}}</p><details><summary>{'Trắc nghiệm nhanh' if lang=='vi' else 'Quick quiz'}</summary><p>{'Nối khái niệm này với một sách và một ngưỡng.' if lang=='vi' else 'Connect this concept to one book and one threshold.'}</p></details>`}}
+ panel.innerHTML=`<h2>💡 ${{n.title}}</h2><p>{'Ngưỡng' if lang=='vi' else 'Threshold'}: ${{n.threshold}}</p><p>${{n.definition}}</p><audio controls preload="none" src="${{n.audio}}"></audio><div class="video-grid"><iframe class="video" loading="lazy" src="https://www.youtube-nocookie.com/embed/yqc9zX04DXs" title="Big History" allowfullscreen></iframe></div><p class="credit">TED / Big History Project · Henry Phạm Đức Hải audio · {'bản ghi ở chương' if lang=='vi' else 'transcript in chapter'}</p><p><a href="{root}concepts/${{n.slug}}/"> {'Mở bài khái niệm →' if lang=='vi' else 'Open concept article →'}</a></p><h3>{'Liên quan' if lang=='vi' else 'Related'}</h3><p>${{n.related.map(r=>`<button class="chip" onclick="openNode('${{r}}')">${{r}}</button>`).join(' ')}}</p><details><summary>{'Trắc nghiệm nhanh' if lang=='vi' else 'Quick quiz'}</summary><p>{'Nối khái niệm này với một sách và một ngưỡng.' if lang=='vi' else 'Connect this concept to one book and one threshold.'}</p></details>`}}
  box.innerHTML=N.map(n=>`<button class="chip" onclick="openNode('${{n.slug}}')">${{n.title}}</button>`).join('');
  openNode(new URLSearchParams(location.search).get('node')||localStorage.getItem('bioworld-node')||'evolution');</script>'''
  write(os.path.join(ROOT,base+'graph/index.html'),page(lang,'Graph',body))
@@ -193,11 +237,15 @@ for lang in ('en','vi'):
  root='/vi/' if lang=='vi' else '/';base='vi/' if lang=='vi' else ''
  for b in BOOKS:
   p=os.path.join(ROOT,base+f'books/{b["slug"]}/index.html');s=open(p).read()
-  if 'ency-article-tools' in s:continue
+  s=re.sub(r'<section class="panel" id="ency-article-tools">.*?</section>','',s,flags=re.S)
   rel=[c for c in concepts if b['slug'] in c['books']][:8]
-  tools=f'''<section class="panel" id="ency-article-tools"><h2>{"Mục lục & khái niệm" if lang=="vi" else "Contents & key concepts"}</h2><p>{' · '.join(f'<a href="{root}concepts/{c["slug"]}/">{e(c[lang]["title"])}</a>' for c in rel)}</p><p class="cite">{"Trích dẫn:" if lang=="vi" else "Cite:"} Bio World. “{e(b[lang]['title'])}.” Updated 2026-12-19. {"Nguồn/ghi công và giấy phép ở trên; âm thanh riêng không công khai." if lang=="vi" else "Source credit and license above; private audio is not public."}</p></section>'''
+  pdf=b.get('pdf_url','') if str(b.get('pdf_url','')).lower().endswith('.pdf') else ''
+  tools=f'''<section class="panel" id="ency-article-tools"><h2>{"Nghe & đọc tại chỗ" if lang=="vi" else "Listen & read inline"}</h2>{player_block(lang,'book-'+b['slug'],b[lang]['title'],b['threshold'],'',pdf)}<p class="credit">{"Âm thanh công khai là bài học ngưỡng Lịch Sử Vĩ Đại; audiobook/sách riêng chỉ hiện khi có liên kết riêng được cấp. PDF chỉ nhúng khi có URL PDF thật và quyền cho phép." if lang=="vi" else "Public audio is the Big History threshold lesson; private book audio appears only with an authorized private link. PDF embeds only with a real PDF URL and rights."}</p><h2>{"Mục lục & khái niệm" if lang=="vi" else "Contents & key concepts"}</h2><p>{' · '.join(f'<a href="{root}concepts/{c["slug"]}/">{e(c[lang]["title"])}</a>' for c in rel)}</p><p class="cite">{"Trích dẫn:" if lang=="vi" else "Cite:"} Bio World. “{e(b[lang]['title'])}.” Updated 2026-12-19. {"Nguồn/ghi công và giấy phép ở trên; âm thanh riêng không công khai." if lang=="vi" else "Source credit and license above; private audio is not public."}</p></section>'''
   s=s.replace('<nav class="nav">',tools+'<nav class="nav">',1)
   if '/assets/encyclopedia.css' not in s:s=s.replace('</style>','</style><link rel="stylesheet" href="/assets/encyclopedia.css">',1)
+  if '/assets/player.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="/assets/player.css"></head>',1)
+  if '/assets/player.js' not in s:s=s.replace('</body>','<script src="/assets/player.js" defer></script><script src="/assets/encyclopedia.js" defer></script></body>',1)
+  s=re.sub(r'<nav class="topbar">.*?</nav>','',s,flags=re.S)
   s=s.replace('<main class="wrap">',topbar(lang)+'<main class="wrap">',1)
   open(p,'w').write(s)
 # Canadian Encyclopedia patterns: Today in History, events, educators
@@ -222,12 +270,44 @@ for lang in ('en','vi'):
  edu=f'''<main class="wrap"><h1>🍎 {"Tài Nguyên Giáo Viên" if lang=="vi" else "Educator Resources"}</h1>{searchbox(lang)}<section class="panel"><h2>{"Kế hoạch bài học" if lang=="vi" else "Lesson plans"}</h2><ol><li>{"Chọn một ngưỡng và một khái niệm." if lang=="vi" else "Choose one threshold and one concept."}</li><li>{"Đọc bài, nghe âm thanh, xem sơ đồ." if lang=="vi" else "Read the article, listen, view the diagram."}</li><li>{"Làm trắc nghiệm và nối với đời sống." if lang=="vi" else "Take the quiz and connect it to daily life."}</li></ol></section><section class="panel"><h2>{"Lộ trình theo lớp" if lang=="vi" else "Classroom paths"}</h2><p>{' · '.join(f'<a href="{root}journey/{t["id"]}/">{t["icon"]} {e(t[lang])}</a>' for t in TH)}</p></section><section class="panel"><h2>{"Thảo luận & đánh giá" if lang=="vi" else "Discussion & assessment"}</h2><ul><li>{"Bằng chứng nào mạnh nhất?" if lang=="vi" else "What is the strongest evidence?"}</li><li>{"Điều gì thay đổi ở ngưỡng này?" if lang=="vi" else "What changed at this threshold?"}</li></ul><p><a href="{root}category/games-quizzes/">🎮 {"Trắc nghiệm →" if lang=="vi" else "Quizzes →"}</a> · <a href="{root}graph/">🕸️ {"Đồ thị lớp học →" if lang=="vi" else "Classroom graph →"}</a></p></section></main>'''
  write(os.path.join(ROOT,base+'educators/index.html'),page(lang,'Educators',edu))
 
+# Enrichment article/event/lesson pages (128), timeline + educators from dataset
+json.dump({'events':[{'date':x['date'],'year':x['year'],'id':x['id'],'en':x['en']['title'],'vi':x['vi']['title'],'text_en':x['en']['summary'],'text_vi':x['vi']['summary'],'threshold':THNUM.get(x['threshold'],'modern'),'url':{'en':enrich_url('today_in_history',x,'en'),'vi':enrich_url('today_in_history',x,'vi')}} for x in ENR['today_in_history']]},open(os.path.join(ROOT,'data/events.json'),'w'),ensure_ascii=False,indent=1)
+for lang in ('en','vi'):
+ root='/vi/' if lang=='vi' else '/';base='vi/' if lang=='vi' else ''
+ for cat,x in ENRICH:
+  th=THNUM.get(x.get('threshold'),'modern')
+  if cat in ('pro_con','money') and x.get('threshold')==8:th='future'
+  y=x[lang]
+  extra=''
+  if cat=='pro_con':
+   args=x.get(lang+'_arguments',{})
+   extra='<section class="panel"><h2>'+('Lập luận hai chiều' if lang=='vi' else 'Arguments both ways')+'</h2>'+''.join(f'<h3>{e(k)}</h3><ul>'+''.join(f'<li>{e(v)}</li>' for v in vals)+'</ul>' for k,vals in args.items() if isinstance(vals,list))+'</section>'
+  if cat=='videos':
+   extra=f'<section class="panel"><h2>Video</h2><p>{e(x.get("source_credit",""))}</p><p class="credit">{e(x.get("rights_status",""))}</p><p><b>{e(x.get("search_query",""))}</b></p>'+(f'<iframe class="video" loading="lazy" src="{e(x["embed_url"])}" allowfullscreen></iframe>' if x.get('embed_url') else '<p>'+('Nhúng video sẽ bật khi quyền nhúng được xác minh.' if lang=='vi' else 'Embed activates when rights are verified.')+'</p>')+'</section>'
+  if cat=='educator_lesson_plans':
+   extra='<section class="panel"><h2>'+('Kế hoạch bài học' if lang=='vi' else 'Lesson plan')+'</h2><p>'+e(x.get('grade_band',''))+' · '+str(x.get('duration_minutes',''))+' min</p>'+''.join(f'<h3>{e(k)}</h3><ul>'+''.join(f'<li>{e(v)}</li>' for v in y.get(k,[]))+'</ul>' for k in ('objectives','activities','assessment'))+'</section>'
+  if cat=='today_in_history':extra=f'<section class="panel"><span class="eyebrow">{e(x["date"])} · {x["year"]}</span></section>'
+  rel=' · '.join(e(v) for v in x.get('related_concepts',[])+x.get('related_books',[]))
+  body=f'''<main class="wrap"><p><a href="{root}browse/">← Browse</a></p><p class="eyebrow">{CATM[CATMAP[cat]][1]} {e(CATM[CATMAP[cat]][3 if lang=='vi' else 2])} · {THM[th]['icon']} {e(THM[th][lang])}</p><h1 style="font-size:clamp(34px,6vw,58px)">{e(y['title'])}</h1>
+  <section class="panel"><p>{e(y['summary'])}</p></section>{extra}
+  <section class="panel"><h2>{"Nghe bài học" if lang=="vi" else "Listen"}</h2>{player_block(lang,x['id'],y['title'],th,y.get('audio_script',''))}</section>
+  <section class="panel"><h2>{"Trắc nghiệm" if lang=="vi" else "Quiz"}</h2><details><summary>{e(y.get('quiz',{}).get('question',''))}</summary><p>{e(y.get('quiz',{}).get('answer',''))}</p></details></section>
+  <section class="panel"><h2>{"Liên quan" if lang=="vi" else "Related"}</h2><p>{rel}</p><p><a href="{root}journey/{th}/">{THM[th]['icon']} {e(THM[th][lang])} →</a> · <a href="{root}graph/">Graph</a></p><p class="cite">Bio World Encyclopedia · 2026-12-19</p></section></main>'''
+  path=enrich_url(cat,x,lang).strip('/');write(os.path.join(ROOT,path,'index.html'),page(lang,y['title'],body,y['summary']))
+ ev=sorted(ENR['today_in_history'],key=lambda x:(x['month'],x['day'],x['year']))
+ items=''.join(f'<section class="panel"><span class="eyebrow">{e(x["date"])} · {x["year"]}</span><h2><a href="{enrich_url("today_in_history",x,lang)}">{e(x[lang]["title"])}</a></h2><p>{e(x[lang]["summary"])}</p></section>' for x in ev)
+ write(os.path.join(ROOT,base+'timeline/index.html'),page(lang,'Timeline',f'<main class="wrap"><h1>⏳ {"Hôm Nay Trong Lịch Sử" if lang=="vi" else "Today in History"} · {len(ev)}</h1>{searchbox(lang)}<div class="toolbar"><input type="date" id="history-date"><span class="resultmeta" id="history-meta"></span></div>{items}</main>'))
+ lessons=ENR['educator_lesson_plans']
+ cards=''.join(f'<a class="card" href="{x["slug"]}/"><div class="cover" style="background:linear-gradient(150deg,#14532d,#07130c)"><span class="ic">🍎</span><b>{e(x[lang]["title"])}</b></div><p>{e(x[lang]["summary"])}</p><p class="meta">{e(x.get("grade_band",""))} · {x.get("duration_minutes","")} min</p></a>' for x in lessons)
+ write(os.path.join(ROOT,base+'educators/index.html'),page(lang,'Educators',f'<main class="wrap"><h1>🍎 {"Tài Nguyên Giáo Viên" if lang=="vi" else "Educator Resources"} · {len(lessons)}</h1>{searchbox(lang)}<div class="grid">{cards}</div></main>'))
+
 # Sitemap additions
 urls=[]
 for lang,base in [('en',''),('vi','vi/')]:
  urls += [f'https://bioworld-life.github.io/{base}browse/',f'https://bioworld-life.github.io/{base}concepts/',f'https://bioworld-life.github.io/{base}graph/']
  urls += [f'https://bioworld-life.github.io/{base}category/{c[0]}/' for c in CATS]+[f'https://bioworld-life.github.io/{base}timeline/',f'https://bioworld-life.github.io/{base}educators/']
  urls += [f'https://bioworld-life.github.io/{base}concepts/{c["slug"]}/' for c in concepts]
+ urls += ['https://bioworld-life.github.io'+enrich_url(cat,x,lang) for cat,x in ENRICH]
 s=open(os.path.join(ROOT,'sitemap.xml')).read();old=re.findall(r'<loc>(.*?)</loc>',s)
 allurls=old+[u for u in urls if u not in old]
 open(os.path.join(ROOT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in allurls)+'\n</urlset>\n')

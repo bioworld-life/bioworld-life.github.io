@@ -1,0 +1,1269 @@
+{
+  "collection": "Bio World concept enrichment 01",
+  "version": 1,
+  "concept_count": 17,
+  "notes": {
+    "en": "Each concept carries separate English and Vietnamese text. Explanations are written for curious general readers and connect molecular biology to ecosystems and deep time.",
+    "vi": "Mỗi khái niệm có phần tiếng Anh và tiếng Việt riêng. Phần giải thích dành cho độc giả phổ thông ham hiểu biết, nối sinh học phân tử với hệ sinh thái và thời gian sâu."
+  },
+  "concepts": [
+    {
+      "slug": "cell",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "dna",
+        "protein",
+        "mitosis",
+        "cellular-respiration"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Cell Structure and Function"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Cell Structure and Function"
+        }
+      ],
+      "en": {
+        "title": "Cell",
+        "definition": "The smallest unit of life that can carry out the basic processes of living, bounded by a membrane and containing hereditary material.",
+        "explanation": "Every known living thing is made of one or more cells, from a single bacterium drifting in pond water to the trillions of specialised cells in a human body. A cell is not a bag of chemicals but an organised system: a membrane controls what enters and leaves, internal structures carry out particular jobs, and hereditary instructions coordinate growth and repair. Some cells capture light, some contract, some send electrical signals, and some defend the body, yet all share the same deep plan. They take in matter and energy, build molecules, remove waste, respond to signals, and reproduce. The cell theory, built from centuries of microscopy, says that new cells arise from existing cells. That simple statement links every organism alive today into one unbroken chain reaching back to early life on Earth, making the cell both a unit of structure and a unit of history.",
+        "mechanism": "The membrane uses selective transport to maintain an internal chemistry different from the surroundings. Inside, proteins catalyse reactions, ribosomes build new proteins from instructions, and energy carriers power movement, synthesis, and signalling. Feedback keeps conditions within workable limits.",
+        "example": "A red blood cell carries oxygen using haemoglobin, while a leaf cell captures sunlight in chloroplasts; both are cells, but their structures match different tasks.",
+        "misconception": "Cells are not tiny versions of whole animals with intentions. Their apparent purpose emerges from chemistry, structure, and regulation acting together.",
+        "quiz": {
+          "question": "Which statement best fits cell theory?",
+          "options": [
+            "New cells arise from existing cells.",
+            "Cells appear whenever nutrients are present.",
+            "Only animals are made of cells."
+          ],
+          "answer_index": 0,
+          "answer": "New cells arise from existing cells."
+        },
+        "diagram": {
+          "prompt": "Draw a labelled cross-section of a typical animal cell and a plant cell side by side, showing membrane, cytoplasm, nucleus, mitochondria, ribosomes, and, in the plant cell, chloroplast and cell wall.",
+          "spec": "Two circular cells on a clean background, leader lines to labels, shared structures in the same colour, plant-only structures in green, no decorative background."
+        },
+        "audio_script_90s": "Look at your hand. It feels solid, yet it is built from enormous numbers of cells, each one a living unit with a boundary, an interior, and a job to do. A cell is where life becomes organised. Its membrane decides what may enter and what must leave. Inside, proteins do the work: they build, break down, transport, signal, and defend. Hereditary instructions help coordinate those activities so the cell can grow, repair itself, and, when appropriate, divide. A bacterium is a single cell that must do everything alone. Your body divides the labour. Muscle cells contract, nerve cells signal, skin cells protect, and blood cells carry oxygen. Different shapes, same deep plan. The most remarkable part is continuity. Cells do not appear from nothing in ordinary life; they come from earlier cells. That means every cell in your body belongs to a lineage that stretches back, division after division, to the earliest life on Earth. When you study a cell, you are studying both a machine of chemistry and a chapter of history, written in membranes, proteins, and inherited instructions."
+      },
+      "vi": {
+        "title": "Tế bào",
+        "definition": "Đơn vị sống nhỏ nhất có thể thực hiện các quá trình cơ bản của sự sống, được bao bởi màng và chứa vật chất di truyền.",
+        "explanation": "Mọi sinh vật đều gồm một hoặc nhiều tế bào, từ vi khuẩn đơn độc trong nước ao đến hàng nghìn tỉ tế bào chuyên hóa trong cơ thể người. Tế bào không phải túi hóa chất mà là hệ thống có tổ chức: màng kiểm soát chất vào ra, cấu trúc bên trong đảm nhận việc riêng, và chỉ dẫn di truyền điều phối tăng trưởng cùng sửa chữa. Có tế bào thu ánh sáng, co lại, truyền tín hiệu điện hoặc bảo vệ cơ thể, nhưng tất cả chung một nguyên lý: lấy vật chất và năng lượng, xây phân tử, thải cặn, đáp ứng tín hiệu và sinh sản. Thuyết tế bào khẳng định tế bào mới sinh từ tế bào đã có. Điều đó nối mọi sinh vật hôm nay thành chuỗi không đứt đoạn kéo về sự sống sơ khai, khiến tế bào vừa là đơn vị cấu trúc vừa là đơn vị lịch sử.",
+        "mechanism": "Màng tế bào vận chuyển chọn lọc để duy trì môi trường hóa học bên trong khác với bên ngoài. Bên trong, protein xúc tác các phản ứng, ribôxôm xây dựng protein mới theo chỉ dẫn, và các chất mang năng lượng cung cấp sức cho vận động, tổng hợp và truyền tín hiệu. Phản hồi giúp điều kiện luôn nằm trong giới hạn hoạt động được.",
+        "example": "Tế bào hồng cầu chở oxy nhờ huyết sắc tố, còn tế bào lá thu nhận ánh sáng mặt trời trong lục lạp; cả hai đều là tế bào nhưng cấu trúc phù hợp với nhiệm vụ khác nhau.",
+        "misconception": "Tế bào không phải là động vật thu nhỏ có ý định riêng. Mục đích bề ngoài của chúng nảy sinh từ hóa học, cấu trúc và sự điều hòa phối hợp với nhau.",
+        "quiz": {
+          "question": "Câu nào phù hợp nhất với thuyết tế bào?",
+          "options": [
+            "Tế bào mới sinh ra từ tế bào đã có.",
+            "Tế bào xuất hiện mỗi khi có chất dinh dưỡng.",
+            "Chỉ động vật mới gồm tế bào."
+          ],
+          "answer_index": 0,
+          "answer": "Tế bào mới sinh ra từ tế bào đã có."
+        },
+        "diagram": {
+          "prompt": "Vẽ mặt cắt có ghi chú của một tế bào động vật điển hình và một tế bào thực vật đặt cạnh nhau, thể hiện màng, tế bào chất, nhân, ti thể, ribôxôm, và ở tế bào thực vật có thêm lục lạp cùng thành tế bào.",
+          "spec": "Hai tế bào hình tròn trên nền sạch, đường dẫn tới nhãn, cấu trúc chung cùng một màu, cấu trúc riêng của thực vật màu xanh lá, không có nền trang trí."
+        },
+        "audio_script_90s": "Hãy nhìn bàn tay của bạn. Nó có cảm giác đặc chắc, nhưng được xây dựng từ vô số tế bào, mỗi tế bào là một đơn vị sống có ranh giới, có phần bên trong và có công việc phải làm. Tế bào là nơi sự sống trở nên có tổ chức. Màng của nó quyết định chất nào được vào và chất nào phải ra. Bên trong, các protein thực hiện công việc: chúng xây dựng, phân hủy, vận chuyển, truyền tín hiệu và bảo vệ. Chỉ dẫn di truyền giúp điều phối những hoạt động ấy để tế bào có thể lớn lên, tự sửa chữa và, khi thích hợp, phân chia. Một vi khuẩn là một tế bào duy nhất phải tự làm mọi việc. Cơ thể bạn phân chia lao động. Tế bào cơ co lại, tế bào thần kinh truyền tín hiệu, tế bào da bảo vệ, và tế bào máu chở oxy. Hình dạng khác nhau, nhưng nguyên lý sâu xa vẫn giống nhau. Điều kỳ diệu nhất là tính liên tục. Trong đời sống thường ngày, tế bào không xuất hiện từ hư vô; chúng đến từ tế bào trước đó. Điều đó có nghĩa là mọi tế bào trong cơ thể bạn thuộc về một dòng dõi kéo dài, qua từng lần phân chia, tới sự sống sớm nhất trên Trái Đất. Khi nghiên cứu một tế bào, bạn đang nghiên cứu cả một cỗ máy hóa học lẫn một chương lịch sử, được viết bằng màng, protein và chỉ dẫn thừa kế."
+      }
+    },
+    {
+      "slug": "dna",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "gene",
+        "genetics",
+        "mutation",
+        "protein"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "DNA Structure and Function"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "DNA Structure and Replication"
+        }
+      ],
+      "en": {
+        "title": "DNA",
+        "definition": "The molecule that stores hereditary information as a sequence of four chemical bases arranged along two complementary strands.",
+        "explanation": "DNA is life's archive, a long molecule whose sequence of bases records instructions inherited from ancestors. Its two strands wind around each other, and the pairing rules between bases let each strand serve as a template for copying the other. That is the chemical secret behind reliable inheritance: information can be duplicated before a cell divides, so daughter cells receive a near-complete set of instructions. Yet DNA does nothing by itself. Proteins read selected parts, copy them into temporary messages, repair damage, and regulate when particular instructions are used. Different cells in one body carry almost the same DNA but activate different portions, which is why a neuron and a liver cell behave so differently. Changes in the sequence, accumulated over generations, also provide raw material for evolution. DNA therefore joins three great themes: memory, control, and change across deep time.",
+        "mechanism": "Adenine pairs with thymine and cytosine with guanine. During replication, enzymes unwind the strands, build complementary copies, and proofread errors. During gene expression, a segment is transcribed into RNA and then translated into protein.",
+        "example": "Forensic scientists compare variable regions of DNA to identify individuals, while farmers use DNA markers to select crop varieties with disease resistance.",
+        "misconception": "DNA is not a complete blueprint that fixes every trait. Environment, development, chance, and interactions among many genes shape the final organism.",
+        "quiz": {
+          "question": "Why does complementary base pairing matter for inheritance?",
+          "options": [
+            "Each strand can act as a template for a new copy.",
+            "It makes DNA impossible to damage.",
+            "It removes the need for proteins."
+          ],
+          "answer_index": 0,
+          "answer": "Each strand can act as a template for a new copy."
+        },
+        "diagram": {
+          "prompt": "Draw a short segment of the DNA double helix unwinding into two strands, with new complementary bases being added to each template strand.",
+          "spec": "Vertical helix opening into a replication fork, four base colours with a legend, arrows showing copying direction, labels for template and new strand."
+        },
+        "audio_script_90s": "Inside almost every cell is an archive older than any library: DNA. It is a long molecule made of four kinds of chemical letters, arranged in sequences that carry hereditary information. The molecule has two strands, twisted around each other, and the letters pair in a strict way. That pairing is the key to copying. When a cell prepares to divide, the strands separate, and each one becomes a template for building a new partner. Errors are checked and usually repaired, so the archive passes on with remarkable fidelity. But DNA is not a boss giving orders on its own. Proteins read it, copy selected passages into temporary messages, and decide which instructions are active in a particular cell at a particular time. That is why a nerve cell and a liver cell can share nearly the same DNA yet live very different lives. Over generations, small changes in the sequence accumulate. Most are harmless, some are harmful, and a few open new possibilities. DNA is therefore memory, regulation, and the raw material of evolution, all written in one elegant molecule."
+      },
+      "vi": {
+        "title": "DNA",
+        "definition": "Phân tử lưu trữ thông tin di truyền dưới dạng trình tự bốn loại bazơ hóa học xếp dọc theo hai mạch bổ sung cho nhau.",
+        "explanation": "DNA là kho lưu trữ của sự sống: trình tự bazơ của nó ghi chỉ dẫn thừa kế từ tổ tiên. Hai mạch xoắn quanh nhau và quy tắc bắt cặp cho phép mỗi mạch làm khuôn sao chép mạch còn lại. Nhờ vậy thông tin được nhân đôi trước khi tế bào chia, để tế bào con nhận gần trọn bộ chỉ dẫn. Nhưng DNA không tự hành động. Protein đọc phần được chọn, sao thành thông điệp tạm thời, sửa hư hại và điều hòa thời điểm sử dụng từng chỉ dẫn. Các tế bào trong một cơ thể mang DNA gần giống nhau nhưng kích hoạt phần khác nhau, nên tế bào thần kinh và tế bào gan hoạt động rất khác. Thay đổi trình tự tích lũy qua thế hệ cũng cung cấp nguyên liệu cho tiến hóa. DNA vì thế nối ba chủ đề lớn: ký ức, kiểm soát và thay đổi qua thời gian sâu.",
+        "mechanism": "Adenine bắt cặp với thymine và cytosine bắt cặp với guanine. Trong quá trình nhân đôi, các enzym tháo xoắn hai mạch, xây dựng bản sao bổ sung và kiểm tra lỗi. Trong biểu hiện gen, một đoạn được phiên mã thành RNA rồi dịch mã thành protein.",
+        "example": "Các nhà khoa học pháp y so sánh những vùng DNA biến thiên để nhận dạng cá thể, còn nông dân dùng dấu chuẩn DNA để chọn giống cây trồng kháng bệnh.",
+        "misconception": "DNA không phải là bản thiết kế hoàn chỉnh quyết định mọi đặc điểm. Môi trường, quá trình phát triển, sự ngẫu nhiên và tương tác giữa nhiều gen cùng tạo nên sinh vật cuối cùng.",
+        "quiz": {
+          "question": "Vì sao bắt cặp bazơ bổ sung quan trọng đối với thừa kế?",
+          "options": [
+            "Mỗi mạch có thể làm khuôn cho một bản sao mới.",
+            "Nó khiến DNA không thể bị hư hại.",
+            "Nó loại bỏ nhu cầu về protein."
+          ],
+          "answer_index": 0,
+          "answer": "Mỗi mạch có thể làm khuôn cho một bản sao mới."
+        },
+        "diagram": {
+          "prompt": "Vẽ một đoạn ngắn của chuỗi xoắn kép DNA đang tháo ra thành hai mạch, với các bazơ bổ sung mới được thêm vào mỗi mạch khuôn.",
+          "spec": "Chuỗi xoắn dọc mở thành chạc nhân đôi, bốn màu bazơ kèm chú thích, mũi tên chỉ hướng sao chép, nhãn cho mạch khuôn và mạch mới."
+        },
+        "audio_script_90s": "Bên trong gần như mọi tế bào có một kho lưu trữ cổ hơn bất kỳ thư viện nào: DNA. Đó là một phân tử dài gồm bốn loại chữ cái hóa học, xếp thành những trình tự mang thông tin di truyền. Phân tử có hai mạch xoắn quanh nhau, và các chữ cái bắt cặp theo quy tắc chặt chẽ. Sự bắt cặp ấy là chìa khóa của việc sao chép. Khi tế bào chuẩn bị phân chia, hai mạch tách ra, và mỗi mạch trở thành khuôn để xây dựng một mạch đối tác mới. Lỗi được kiểm tra và thường được sửa chữa, nên kho lưu trữ được truyền đi với độ chính xác đáng kinh ngạc. Nhưng DNA không phải là ông chủ tự ra lệnh. Các protein đọc nó, sao chép những đoạn được chọn thành thông điệp tạm thời, và quyết định chỉ dẫn nào hoạt động trong một tế bào nhất định vào một thời điểm nhất định. Đó là lý do tế bào thần kinh và tế bào gan có thể chia sẻ DNA gần như giống nhau nhưng sống những cuộc đời rất khác. Qua nhiều thế hệ, những thay đổi nhỏ trong trình tự tích lũy lại. Phần lớn vô hại, một số gây hại, và một ít mở ra khả năng mới. Vì vậy DNA là ký ức, là điều hòa, và là nguyên liệu của tiến hóa, tất cả được viết trong một phân tử thanh nhã."
+      }
+    },
+    {
+      "slug": "gene",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "dna",
+        "protein",
+        "genetics",
+        "mutation"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Genes and Proteins"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Molecular Biology"
+        }
+      ],
+      "en": {
+        "title": "Gene",
+        "definition": "A functional segment of DNA that contributes to a trait, often by specifying a protein or a functional RNA molecule.",
+        "explanation": "A gene is best understood as a usable instruction within the much larger DNA archive. Many genes specify proteins, the workers that build structures, catalyse reactions, carry signals, and defend the cell. Others produce RNA molecules that regulate activity or form part of the protein-building machinery. Genes are not isolated beads acting alone. Their effects depend on when they are switched on, in which cells, at what level, and in combination with many other genes. A single gene can influence several traits, and a single trait such as height or disease risk usually reflects hundreds of genes plus environment. Variants of a gene, called alleles, explain much of the difference among individuals. When a variant changes a protein's shape or amount, the consequences can range from invisible to life-changing. Studying genes therefore means studying a network of instructions, not a list of destiny written in advance.",
+        "mechanism": "Regulatory proteins and chemical marks control whether a gene is transcribed. The resulting RNA may be processed in different ways, then translated into protein or used directly as a functional molecule.",
+        "example": "Variants in genes affecting haemoglobin can alter red blood cells, showing how one instruction change can affect oxygen transport, health, and survival.",
+        "misconception": "There is rarely a single gene for a complex behaviour or talent. Most traits emerge from many genes interacting with development and environment.",
+        "quiz": {
+          "question": "What is an allele?",
+          "options": [
+            "A variant form of a gene.",
+            "A type of cell membrane.",
+            "A protein that copies DNA."
+          ],
+          "answer_index": 0,
+          "answer": "A variant form of a gene."
+        },
+        "diagram": {
+          "prompt": "Draw a stretch of DNA with one gene highlighted, showing its regulatory region, coding region, RNA copy, and the protein produced from it.",
+          "spec": "Horizontal DNA line, highlighted gene segment, arrow to RNA, arrow to folded protein, labels for regulation, transcription, and translation."
+        },
+        "audio_script_90s": "If DNA is an archive, a gene is one usable instruction inside it. Many genes specify proteins, and proteins do most of the work of life: they build, cut, carry, signal, and protect. Other genes produce RNA molecules that regulate the system or help build proteins themselves. But genes do not act like independent switches for whole traits. A gene may be active only in one tissue, only at one stage of development, or only when the environment sends the right signal. Its effect also depends on hundreds of other genes. That is why height, temperament, and disease risk cannot be reduced to a single instruction. Individuals differ because they carry different variants of genes, called alleles. A variant may change a protein slightly, change how much of it is made, or make no noticeable difference at all. Occasionally the effect is profound, as when haemoglobin changes shape and red blood cells are altered. A gene is therefore not destiny. It is a meaningful instruction inside a living network, powerful precisely because the network reads, regulates, and combines it with so much else."
+      },
+      "vi": {
+        "title": "Gen",
+        "definition": "Một đoạn DNA có chức năng góp phần tạo nên một đặc điểm, thường bằng cách quy định một protein hoặc một phân tử RNA có chức năng.",
+        "explanation": "Gen là một chỉ dẫn có thể sử dụng trong kho DNA lớn hơn nhiều. Nhiều gen quy định protein, lực lượng xây cấu trúc, xúc tác phản ứng, truyền tín hiệu và bảo vệ tế bào. Gen khác tạo RNA điều hòa hoạt động hoặc góp phần vào bộ máy xây protein. Gen không hành động độc lập: tác dụng phụ thuộc thời điểm được bật, trong tế bào nào, ở mức nào và kết hợp với gen khác ra sao. Một gen có thể ảnh hưởng nhiều đặc điểm, còn chiều cao hay nguy cơ bệnh thường phản ánh hàng trăm gen cộng môi trường. Biến thể của gen, gọi là alen, giải thích phần lớn khác biệt giữa cá thể. Khi biến thể đổi hình dạng hoặc lượng protein, hậu quả có thể vô hình hoặc thay đổi cả đời sống. Nghiên cứu gen là nghiên cứu mạng lưới chỉ dẫn, không phải định mệnh viết sẵn.",
+        "mechanism": "Protein điều hòa và dấu hóa học kiểm soát việc một gen có được phiên mã hay không. RNA tạo thành có thể được xử lý theo nhiều cách, rồi dịch mã thành protein hoặc dùng trực tiếp như một phân tử có chức năng.",
+        "example": "Biến thể ở các gen ảnh hưởng tới huyết sắc tố có thể làm thay đổi tế bào hồng cầu, cho thấy một thay đổi chỉ dẫn có thể tác động tới vận chuyển oxy, sức khỏe và sự sống còn.",
+        "misconception": "Hiếm khi có một gen duy nhất cho một hành vi hay tài năng phức tạp. Phần lớn đặc điểm nảy sinh từ nhiều gen tương tác với quá trình phát triển và môi trường.",
+        "quiz": {
+          "question": "Alen là gì?",
+          "options": [
+            "Một dạng biến thể của một gen.",
+            "Một loại màng tế bào.",
+            "Một protein sao chép DNA."
+          ],
+          "answer_index": 0,
+          "answer": "Một dạng biến thể của một gen."
+        },
+        "diagram": {
+          "prompt": "Vẽ một đoạn DNA với một gen được làm nổi bật, thể hiện vùng điều hòa, vùng mã hóa, bản sao RNA và protein được tạo ra từ đó.",
+          "spec": "Đường DNA nằm ngang, đoạn gen được làm nổi bật, mũi tên tới RNA, mũi tên tới protein đã gấp, nhãn cho điều hòa, phiên mã và dịch mã."
+        },
+        "audio_script_90s": "Nếu DNA là một kho lưu trữ, thì gen là một chỉ dẫn có thể sử dụng bên trong kho ấy. Nhiều gen quy định protein, và protein thực hiện phần lớn công việc của sự sống: chúng xây dựng, cắt, vận chuyển, truyền tín hiệu và bảo vệ. Những gen khác tạo ra phân tử RNA điều hòa hệ thống hoặc giúp xây dựng chính protein. Nhưng gen không hành động như những công tắc độc lập cho toàn bộ đặc điểm. Một gen có thể chỉ hoạt động trong một mô, chỉ ở một giai đoạn phát triển, hoặc chỉ khi môi trường gửi đúng tín hiệu. Tác dụng của nó cũng phụ thuộc vào hàng trăm gen khác. Đó là lý do chiều cao, khí chất và nguy cơ bệnh không thể rút gọn thành một chỉ dẫn duy nhất. Các cá thể khác nhau vì chúng mang những biến thể khác nhau của gen, gọi là alen. Một biến thể có thể làm protein thay đổi nhẹ, thay đổi lượng protein được tạo ra, hoặc không gây khác biệt đáng chú ý nào. Thỉnh thoảng tác dụng rất sâu sắc, như khi huyết sắc tố đổi hình dạng và tế bào hồng cầu bị biến đổi. Vì vậy gen không phải là định mệnh. Nó là một chỉ dẫn có ý nghĩa bên trong một mạng lưới sống, mạnh mẽ chính vì mạng lưới đọc, điều hòa và kết hợp nó với rất nhiều yếu tố khác."
+      }
+    },
+    {
+      "slug": "protein",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "gene",
+        "cell",
+        "mutation",
+        "dna"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Biological Macromolecules"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "Proteins"
+        }
+      ],
+      "en": {
+        "title": "Protein",
+        "definition": "A molecule built from amino acids folded into a specific shape, performing structural, catalytic, transport, signalling, or defensive work in cells.",
+        "explanation": "Proteins are the main workers of the cell, and their power comes from shape. A protein begins as a chain of amino acids whose order is specified by a gene. The chain folds, twists, and sometimes joins with other chains, creating surfaces that can bind particular molecules with remarkable precision. Enzymes use such surfaces to speed reactions that would otherwise be far too slow for life. Other proteins form fibres and scaffolds, carry oxygen, open channels in membranes, receive signals, or mark invaders for destruction. Because shape and function are linked, a small change in amino acid sequence can improve performance, do nothing, or cause disease. Cells therefore invest heavily in folding helpers, quality control, and recycling damaged proteins. The diversity of proteins explains much of the diversity of life: similar ingredients, arranged and folded in different ways, produce the machinery of bacteria, trees, fungi, and human beings alike.",
+        "mechanism": "Ribosomes link amino acids in the order given by messenger RNA. Chemical interactions fold the chain into a three-dimensional shape, and modifications or partner molecules can switch its activity on or off.",
+        "example": "Haemoglobin binds oxygen in the lungs and releases it in tissues, while digestive enzymes break food molecules into pieces small enough to absorb.",
+        "misconception": "Eating protein does not insert ready-made proteins into muscles. Digestion breaks food proteins into amino acids, which cells then rebuild into their own proteins.",
+        "quiz": {
+          "question": "Why does a protein's shape matter so much?",
+          "options": [
+            "Shape determines what it can bind and do.",
+            "Shape stores the cell's DNA.",
+            "Shape prevents all chemical reactions."
+          ],
+          "answer_index": 0,
+          "answer": "Shape determines what it can bind and do."
+        },
+        "diagram": {
+          "prompt": "Draw an amino acid chain emerging from a ribosome and folding into a compact enzyme with a pocket that fits one substrate molecule.",
+          "spec": "Ribosome at left, growing chain in the middle, folded protein at right, substrate shown entering the pocket, labels for sequence, folding, and active site."
+        },
+        "audio_script_90s": "If genes are instructions, proteins are the workers who carry them out. A protein starts as a chain of amino acids, linked in an order specified by a gene. Then the chain folds. It twists, loops, and settles into a shape with pockets, surfaces, and moving parts. That shape decides what the protein can do. An enzyme's pocket fits particular molecules and speeds a reaction that life cannot wait for. Haemoglobin binds oxygen where it is plentiful and releases it where tissues need it. Other proteins form fibres, open channels, receive signals, or help the immune system recognise invaders. Because shape matters, a tiny change in the amino acid sequence can be harmless, useful, or the cause of disease. Cells know this risk, so they employ folding helpers, inspect new proteins, and recycle damaged ones. The wonder is the economy: the same basic ingredients, arranged in different orders and folded in different ways, build the machinery of bacteria, oak trees, mushrooms, and you. Protein shape is where information becomes action."
+      },
+      "vi": {
+        "title": "Protein",
+        "definition": "Phân tử gồm các axit amin gấp thành hình dạng đặc thù, thực hiện công việc cấu trúc, xúc tác, vận chuyển, truyền tín hiệu hoặc bảo vệ trong tế bào.",
+        "explanation": "Protein là lực lượng lao động chính của tế bào, và sức mạnh của chúng đến từ hình dạng. Protein bắt đầu là chuỗi axit amin do gen quy định thứ tự. Chuỗi gấp, xoắn và đôi khi kết hợp với chuỗi khác, tạo bề mặt gắn phân tử nhất định với độ chính xác cao. Enzym dùng bề mặt ấy tăng tốc phản ứng vốn quá chậm cho sự sống. Protein khác tạo sợi, chở oxy, mở kênh màng, nhận tín hiệu hoặc đánh dấu kẻ xâm nhập. Vì hình dạng gắn với chức năng, thay đổi nhỏ trong trình tự axit amin có thể cải thiện hiệu năng, không gây tác dụng, hoặc gây bệnh. Tế bào vì thế đầu tư vào hỗ trợ gấp, kiểm soát chất lượng và tái chế protein hư hại. Nguyên liệu tương tự, sắp xếp và gấp khác nhau, tạo bộ máy của vi khuẩn, cây cối, nấm và con người.",
+        "mechanism": "Ribôxôm nối các axit amin theo thứ tự do RNA thông tin cung cấp. Tương tác hóa học gấp chuỗi thành hình dạng ba chiều, và các biến đổi hoặc phân tử đối tác có thể bật hoặc tắt hoạt động của nó.",
+        "example": "Huyết sắc tố gắn oxy ở phổi và giải phóng ở mô, còn enzym tiêu hóa phá vỡ phân tử thức ăn thành mảnh đủ nhỏ để hấp thụ.",
+        "misconception": "Ăn protein không đưa protein làm sẵn vào cơ bắp. Tiêu hóa phá vỡ protein thức ăn thành axit amin, rồi tế bào xây dựng lại thành protein của chính mình.",
+        "quiz": {
+          "question": "Vì sao hình dạng của protein quan trọng đến vậy?",
+          "options": [
+            "Hình dạng quyết định nó có thể gắn với gì và làm gì.",
+            "Hình dạng lưu trữ DNA của tế bào.",
+            "Hình dạng ngăn mọi phản ứng hóa học."
+          ],
+          "answer_index": 0,
+          "answer": "Hình dạng quyết định nó có thể gắn với gì và làm gì."
+        },
+        "diagram": {
+          "prompt": "Vẽ một chuỗi axit amin đi ra từ ribôxôm và gấp thành một enzym gọn với một túi vừa khít một phân tử cơ chất.",
+          "spec": "Ribôxôm ở bên trái, chuỗi đang dài ra ở giữa, protein đã gấp ở bên phải, cơ chất đang đi vào túi, nhãn cho trình tự, sự gấp và trung tâm hoạt động."
+        },
+        "audio_script_90s": "Nếu gen là chỉ dẫn, thì protein là những người thợ thực hiện chỉ dẫn ấy. Protein bắt đầu là một chuỗi axit amin, được nối theo thứ tự do gen quy định. Rồi chuỗi gấp lại. Nó xoắn, tạo vòng và ổn định thành một hình dạng có túi, bề mặt và bộ phận chuyển động. Hình dạng ấy quyết định protein có thể làm gì. Túi của một enzym vừa với những phân tử nhất định và tăng tốc một phản ứng mà sự sống không thể chờ đợi. Huyết sắc tố gắn oxy ở nơi oxy dồi dào và giải phóng ở nơi mô cần đến. Protein khác tạo sợi, mở kênh, nhận tín hiệu hoặc giúp hệ miễn dịch nhận ra kẻ xâm nhập. Vì hình dạng quan trọng, một thay đổi rất nhỏ trong trình tự axit amin có thể vô hại, hữu ích, hoặc là nguyên nhân gây bệnh. Tế bào hiểu rủi ro này, nên chúng dùng yếu tố hỗ trợ gấp, kiểm tra protein mới và tái chế protein hư hại. Điều kỳ diệu là tính tiết kiệm: cùng những nguyên liệu cơ bản, sắp xếp theo thứ tự khác nhau và gấp theo cách khác nhau, xây dựng bộ máy của vi khuẩn, cây sồi, nấm và chính bạn. Hình dạng protein là nơi thông tin trở thành hành động."
+      }
+    },
+    {
+      "slug": "photosynthesis",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "cellular-respiration",
+        "ecosystem",
+        "energy-pyramid",
+        "cell"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Photosynthesis"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Photosynthesis"
+        }
+      ],
+      "en": {
+        "title": "Photosynthesis",
+        "definition": "The process by which plants, algae, and some bacteria use light energy to build sugars from carbon dioxide and water, releasing oxygen.",
+        "explanation": "Photosynthesis is the great energy capture system of the living world. In leaves, algae, and cyanobacteria, pigments absorb sunlight and use its energy to split water, release oxygen, and build sugars from carbon dioxide. Those sugars store chemical energy that can later power growth, reproduction, and repair, or feed animals that eat the producer. Almost all food webs ultimately run on this captured light, and the oxygen in the atmosphere is largely a legacy of photosynthetic organisms over billions of years. The process has two linked stages: light reactions that make energy carriers, and carbon-fixing reactions that assemble sugar. Plants must balance capturing light with conserving water, because the pores that admit carbon dioxide also let water escape. Different adaptations, from desert succulents to rainforest trees, reflect that trade-off. Photosynthesis thus connects astronomy to ecology: starlight becomes leaf, wood, food, breath, and eventually the bodies of nearly every living thing.",
+        "mechanism": "Chlorophyll absorbs light and drives electron flow in chloroplast membranes, producing energy carriers. Those carriers power the Calvin cycle, which fixes carbon dioxide into sugar precursors while oxygen from split water is released.",
+        "example": "A tomato plant uses sunlight, air, and water to build fruit sugars; a person eating the tomato later releases that stored energy through respiration.",
+        "misconception": "Plants do not get most of their mass from soil. The carbon that forms wood and leaves comes mainly from carbon dioxide in the air.",
+        "quiz": {
+          "question": "Where does most of a tree's dry mass come from?",
+          "options": [
+            "Carbon dioxide from the air.",
+            "Minerals absorbed from soil.",
+            "Sunlight converted directly into wood."
+          ],
+          "answer_index": 0,
+          "answer": "Carbon dioxide from the air."
+        },
+        "diagram": {
+          "prompt": "Draw a leaf cross-section with sunlight entering, carbon dioxide entering through a pore, water arriving from roots, and sugar and oxygen leaving the chloroplast.",
+          "spec": "Leaf in profile, sun rays from upper left, labelled arrows for inputs and outputs, enlarged chloroplast inset, roots below with water arrow."
+        },
+        "audio_script_90s": "Every bite of food you eat begins, almost always, with captured sunlight. Photosynthesis is how plants, algae, and some bacteria turn light into stored chemical energy. Inside a leaf, green pigments absorb sunlight. That energy splits water, releasing the oxygen we breathe, and drives the assembly of sugars from carbon dioxide taken from the air. This is why a tree's mass is so surprising: most of its dry weight is carbon that arrived as an invisible gas, not material scooped from the soil. The sugar a plant makes can become leaf, root, seed, or fruit. When an animal eats the plant, it gains that stored energy. When another animal eats the first, the energy moves again, losing some as heat at every step. Photosynthesis also changed the planet. Over billions of years, photosynthetic organisms filled the atmosphere with oxygen, making large, active animals possible. So a leaf is not just green decoration. It is a solar collector, a carbon trap, an oxygen source, and the foundation of nearly every food web on Earth. Starlight becomes life there, quietly, every day."
+      },
+      "vi": {
+        "title": "Quang hợp",
+        "definition": "Quá trình thực vật, tảo và một số vi khuẩn dùng năng lượng ánh sáng để xây dựng đường từ khí cacbon đioxit và nước, đồng thời giải phóng oxy.",
+        "explanation": "Quang hợp là hệ thống thu năng lượng vĩ đại của thế giới sống. Trong lá, tảo và vi khuẩn lam, sắc tố hấp thụ ánh sáng, tách nước, giải phóng oxy và xây đường từ khí cacbon đioxit. Đường lưu năng lượng hóa học cho tăng trưởng, sinh sản, sửa chữa, hoặc nuôi động vật ăn sinh vật sản xuất. Hầu như mọi lưới thức ăn đều chạy nhờ ánh sáng thu được này, và oxy khí quyển phần lớn là di sản của sinh vật quang hợp qua hàng tỉ năm. Quá trình gồm phản ứng sáng tạo chất mang năng lượng và phản ứng cố định cacbon lắp ráp đường. Thực vật phải cân bằng thu sáng với giữ nước, vì lỗ khí nhận cacbon đioxit cũng để nước thoát. Thích nghi từ cây mọng nước sa mạc đến cây rừng mưa phản ánh đánh đổi ấy. Quang hợp nối thiên văn với sinh thái: ánh sáng sao thành lá, gỗ, thức ăn và hơi thở.",
+        "mechanism": "Diệp lục hấp thụ ánh sáng và thúc đẩy dòng electron trong màng lục lạp, tạo ra chất mang năng lượng. Những chất mang ấy cung cấp sức cho chu trình Calvin, cố định cacbon đioxit thành tiền chất đường, trong khi oxy từ nước bị tách được giải phóng.",
+        "example": "Cây cà chua dùng ánh sáng mặt trời, không khí và nước để tạo đường trong quả; người ăn cà chua sau đó giải phóng năng lượng lưu trữ ấy qua hô hấp.",
+        "misconception": "Thực vật không lấy phần lớn khối lượng từ đất. Cacbon tạo thành gỗ và lá chủ yếu đến từ khí cacbon đioxit trong không khí.",
+        "quiz": {
+          "question": "Phần lớn khối lượng khô của một cây đến từ đâu?",
+          "options": [
+            "Khí cacbon đioxit trong không khí.",
+            "Khoáng chất hấp thụ từ đất.",
+            "Ánh sáng mặt trời biến trực tiếp thành gỗ."
+          ],
+          "answer_index": 0,
+          "answer": "Khí cacbon đioxit trong không khí."
+        },
+        "diagram": {
+          "prompt": "Vẽ mặt cắt lá với ánh sáng mặt trời đi vào, khí cacbon đioxit vào qua lỗ khí, nước đến từ rễ, và đường cùng oxy rời khỏi lục lạp.",
+          "spec": "Lá nhìn nghiêng, tia nắng từ phía trên bên trái, mũi tên có nhãn cho đầu vào và đầu ra, hình lục lạp phóng to, rễ ở dưới với mũi tên nước."
+        },
+        "audio_script_90s": "Mỗi miếng thức ăn bạn ăn, gần như luôn luôn, bắt đầu từ ánh sáng mặt trời được thu nhận. Quang hợp là cách thực vật, tảo và một số vi khuẩn biến ánh sáng thành năng lượng hóa học lưu trữ. Bên trong lá, sắc tố xanh hấp thụ ánh sáng mặt trời. Năng lượng ấy tách nước, giải phóng oxy chúng ta hít thở, và thúc đẩy việc lắp ráp đường từ khí cacbon đioxit lấy trong không khí. Đó là lý do khối lượng của cây gây ngạc nhiên: phần lớn trọng lượng khô của nó là cacbon đến dưới dạng khí vô hình, không phải vật chất xúc từ đất lên. Đường cây tạo ra có thể trở thành lá, rễ, hạt hoặc quả. Khi động vật ăn thực vật, nó nhận năng lượng lưu trữ ấy. Khi động vật khác ăn con đầu tiên, năng lượng lại di chuyển, mất một phần thành nhiệt ở mỗi bước. Quang hợp cũng thay đổi hành tinh. Qua hàng tỉ năm, sinh vật quang hợp lấp đầy khí quyển bằng oxy, khiến động vật lớn và hoạt động mạnh trở nên khả thi. Vì vậy lá không chỉ là vật trang trí xanh. Nó là bộ thu năng lượng mặt trời, bẫy cacbon, nguồn oxy và nền tảng của gần như mọi lưới thức ăn trên Trái Đất. Ánh sáng sao trở thành sự sống ở đó, lặng lẽ, mỗi ngày."
+      }
+    },
+    {
+      "slug": "cellular-respiration",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "photosynthesis",
+        "cell",
+        "protein",
+        "ecosystem"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Cellular Respiration"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "Cellular Respiration"
+        }
+      ],
+      "en": {
+        "title": "Cellular Respiration",
+        "definition": "The set of reactions by which cells release energy from food molecules and transfer it to ATP, the cell's main energy carrier.",
+        "explanation": "Cellular respiration is how cells cash in stored food energy. Sugars and other fuel molecules are broken down in controlled steps, and much of the released energy is transferred to ATP, a carrier that powers movement, synthesis, transport, and signalling. In organisms that use oxygen, the process is highly efficient: glucose is fully oxidised to carbon dioxide and water, yielding far more ATP than fermentation alone. Most of this work happens in mitochondria, whose folded inner membranes create the gradients that drive ATP production. Respiration is often confused with breathing, but breathing is only the delivery system that brings oxygen in and removes carbon dioxide; respiration itself is chemistry inside cells. Plants respire too, day and night, even while photosynthesising. The pairing of photosynthesis and respiration forms a planetary cycle: light energy is stored in sugars, then released to do the work of life, with carbon moving between air, organisms, soil, and oceans.",
+        "mechanism": "Glycolysis splits glucose in the cytoplasm. Further oxidation in mitochondria feeds electrons to a transport chain, pumping protons across a membrane; their return flow drives ATP synthesis, with oxygen as the final electron acceptor.",
+        "example": "During a sprint, muscle cells consume ATP rapidly and increase respiration; when oxygen delivery lags, fermentation helps briefly and lactate accumulates.",
+        "misconception": "Respiration is not the same as breathing, and plants do not only photosynthesise. Plant cells also respire to release energy from sugars.",
+        "quiz": {
+          "question": "What is the main usable energy carrier produced by cellular respiration?",
+          "options": [
+            "ATP",
+            "DNA",
+            "Chlorophyll"
+          ],
+          "answer_index": 0,
+          "answer": "ATP"
+        },
+        "diagram": {
+          "prompt": "Draw a mitochondrion with a folded inner membrane, glucose and oxygen entering, carbon dioxide and water leaving, and ATP being produced along the membrane.",
+          "spec": "Oval mitochondrion, folded inner membrane in a contrasting colour, labelled input and output arrows, small ATP symbols leaving the structure."
+        },
+        "audio_script_90s": "Breathing brings oxygen into your body, but the real energy transaction happens inside cells. That transaction is cellular respiration. Food molecules, especially sugars, store chemical energy captured originally from sunlight or from other organisms. Respiration releases that energy in controlled steps and transfers much of it to ATP, the cell's spendable energy carrier. ATP then powers muscle contraction, nerve signals, building new molecules, and pumping substances across membranes. In cells that use oxygen, the process is remarkably efficient. Glucose is broken down completely to carbon dioxide and water, and mitochondria harvest far more ATP than fermentation could provide alone. Plants do this too. A leaf photosynthesises in daylight, storing energy, but its cells respire day and night to spend that energy on living. So photosynthesis and respiration form a great planetary partnership. One stores light in sugar and releases oxygen. The other releases the sugar's energy and returns carbon dioxide. Between them, carbon cycles through air, ocean, soil, and bodies, and the energy of ancient sunlight becomes the movement, warmth, and thought of living things."
+      },
+      "vi": {
+        "title": "Hô hấp tế bào",
+        "definition": "Tập hợp phản ứng qua đó tế bào giải phóng năng lượng từ phân tử thức ăn và chuyển vào ATP, chất mang năng lượng chính của tế bào.",
+        "explanation": "Hô hấp tế bào là cách tế bào rút năng lượng thức ăn đã lưu trữ. Đường và nhiên liệu khác bị phá vỡ từng bước có kiểm soát, phần lớn năng lượng chuyển vào ATP, chất mang cung cấp sức cho vận động, tổng hợp, vận chuyển và tín hiệu. Ở sinh vật dùng oxy, glucôzơ bị oxy hóa hoàn toàn thành cacbon đioxit và nước, tạo nhiều ATP hơn hẳn lên men. Phần lớn việc này diễn ra trong ti thể, nơi màng trong gấp nếp tạo chênh lệch thúc đẩy sản xuất ATP. Hô hấp khác thở: thở chỉ đưa oxy vào và loại cacbon đioxit, còn hô hấp là hóa học trong tế bào. Thực vật cũng hô hấp ngày đêm, ngay cả khi quang hợp. Cặp quang hợp và hô hấp tạo chu trình hành tinh: ánh sáng lưu trong đường, rồi giải phóng cho công việc của sự sống, cacbon di chuyển giữa không khí, sinh vật, đất và đại dương.",
+        "mechanism": "Đường phân tách glucôzơ trong tế bào chất. Oxy hóa tiếp trong ti thể đưa electron vào chuỗi vận chuyển, bơm proton qua màng; dòng trở lại của chúng thúc đẩy tổng hợp ATP, với oxy là chất nhận electron cuối cùng.",
+        "example": "Khi chạy nước rút, tế bào cơ tiêu thụ ATP nhanh và tăng hô hấp; khi oxy cung cấp không kịp, lên men hỗ trợ trong thời gian ngắn và lactate tích lũy.",
+        "misconception": "Hô hấp không giống như thở, và thực vật không chỉ quang hợp. Tế bào thực vật cũng hô hấp để giải phóng năng lượng từ đường.",
+        "quiz": {
+          "question": "Chất mang năng lượng sử dụng được chính do hô hấp tế bào tạo ra là gì?",
+          "options": [
+            "ATP",
+            "DNA",
+            "Diệp lục"
+          ],
+          "answer_index": 0,
+          "answer": "ATP"
+        },
+        "diagram": {
+          "prompt": "Vẽ một ti thể với màng trong gấp nếp, glucôzơ và oxy đi vào, cacbon đioxit và nước đi ra, và ATP được tạo dọc theo màng.",
+          "spec": "Ti thể hình bầu dục, màng trong gấp nếp màu tương phản, mũi tên đầu vào và đầu ra có nhãn, ký hiệu ATP nhỏ rời khỏi cấu trúc."
+        },
+        "audio_script_90s": "Thở đưa oxy vào cơ thể bạn, nhưng giao dịch năng lượng thật sự diễn ra bên trong tế bào. Giao dịch ấy là hô hấp tế bào. Phân tử thức ăn, đặc biệt là đường, lưu trữ năng lượng hóa học vốn được thu nhận từ ánh sáng mặt trời hoặc từ sinh vật khác. Hô hấp giải phóng năng lượng ấy theo từng bước có kiểm soát và chuyển phần lớn vào ATP, chất mang năng lượng có thể chi tiêu của tế bào. ATP sau đó cung cấp sức cho co cơ, tín hiệu thần kinh, xây dựng phân tử mới và bơm chất qua màng. Trong tế bào dùng oxy, quá trình hiệu quả đáng kể. Glucôzơ bị phá vỡ hoàn toàn thành cacbon đioxit và nước, và ti thể thu hoạch nhiều ATP hơn hẳn khả năng của lên men đơn thuần. Thực vật cũng làm điều này. Lá quang hợp vào ban ngày, lưu trữ năng lượng, nhưng tế bào của nó hô hấp cả ngày lẫn đêm để chi năng lượng ấy cho sự sống. Vì vậy quang hợp và hô hấp tạo thành một quan hệ đối tác hành tinh vĩ đại. Một quá trình lưu trữ ánh sáng trong đường và giải phóng oxy. Quá trình kia giải phóng năng lượng của đường và trả lại cacbon đioxit. Giữa chúng, cacbon tuần hoàn qua không khí, đại dương, đất và cơ thể, còn năng lượng của ánh sáng mặt trời cổ xưa trở thành vận động, hơi ấm và tư duy của sinh vật."
+      }
+    },
+    {
+      "slug": "evolution",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "natural-selection",
+        "mutation",
+        "species",
+        "genetics"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Evolution and the Origin of Species"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Evolution and Its Processes"
+        }
+      ],
+      "en": {
+        "title": "Evolution",
+        "definition": "Change in the inherited characteristics of populations over generations, producing the diversity of life from common ancestors.",
+        "explanation": "Evolution is the central explanation for both the unity and the diversity of life. Populations change over generations as inherited variants become more or less common through selection, chance, migration, and mutation. Over long spans, lineages diverge, new species form, and adaptations accumulate that fit organisms to their environments in intricate ways. The evidence is woven through fossils, comparative anatomy, embryos, biogeography, and DNA sequences, all pointing to common ancestry. Humans share genes, cell structures, and developmental pathways with other animals because we descend from shared ancestors, not because life was assembled separately piece by piece. Evolution has no foresight and no ladder of progress toward humanity; bacteria, fungi, plants, and animals are all modern outcomes of branching history. Understanding evolution matters practically as well, from antibiotic resistance and crop breeding to predicting how species respond to a warming climate. It is the story of life editing itself, generation after generation, under changing conditions on a changing planet.",
+        "mechanism": "Heritable variation arises through mutation and recombination. Selection, genetic drift, gene flow, and non-random mating change variant frequencies, while isolation allows populations to diverge into distinct lineages.",
+        "example": "Fossil whales with legs, together with DNA evidence, show how land mammals gradually became fully aquatic over millions of years.",
+        "misconception": "Evolution does not say individuals transform during their lifetimes or that humans descended from modern chimpanzees. Populations evolve, and humans and chimpanzees share an ancestor.",
+        "quiz": {
+          "question": "What evolves, in the biological sense?",
+          "options": [
+            "Populations over generations.",
+            "Individuals during their lifetimes.",
+            "Traits acquired by exercise alone."
+          ],
+          "answer_index": 0,
+          "answer": "Populations over generations."
+        },
+        "diagram": {
+          "prompt": "Draw a branching tree of life from a common ancestor to bacteria, fungi, plants, and animals, with humans shown as one small twig among many.",
+          "spec": "Branching tree with time arrow upward, labelled major groups, no ladder arrangement, human branch the same size as neighbouring branches."
+        },
+        "audio_script_90s": "Evolution is the story that connects a bacterium, an oak tree, a whale, and you. It says that populations change over generations. Inherited variants appear, and some become more common because they help organisms survive and reproduce, some spread by chance, and some arrive through migration. Over immense spans of time, lineages split, adaptations accumulate, and new species emerge. The evidence is everywhere once you know how to look. Fossils show forms intermediate between groups. Anatomy reveals the same bones rearranged for flying, swimming, and grasping. DNA sequences record kinship with extraordinary precision. None of this is a ladder climbing toward humanity. Bacteria are not failed attempts at becoming us; they are successful modern lineages with their own long history. Humans are one twig on a vast branching tree. Evolution also matters now. It explains antibiotic resistance, guides crop breeding, and helps predict how species may respond as the climate warms. Life is not static. It edits itself, generation after generation, under changing conditions, and that editing has produced the astonishing diversity we inherit."
+      },
+      "vi": {
+        "title": "Tiến hóa",
+        "definition": "Sự thay đổi đặc điểm thừa kế của quần thể qua nhiều thế hệ, tạo nên sự đa dạng của sự sống từ tổ tiên chung.",
+        "explanation": "Tiến hóa giải thích cả tính thống nhất lẫn đa dạng của sự sống. Quần thể thay đổi qua thế hệ khi biến thể thừa kế phổ biến hơn hoặc ít hơn do chọn lọc, ngẫu nhiên, di cư và đột biến. Qua thời gian dài, dòng dõi phân kỳ, loài mới hình thành và thích nghi tích lũy phù hợp môi trường. Bằng chứng đan xen trong hóa thạch, giải phẫu so sánh, phôi, địa lý sinh vật và DNA, tất cả chỉ về tổ tiên chung. Con người chia sẻ gen, cấu trúc tế bào và con đường phát triển với động vật khác vì cùng xuất phát từ tổ tiên chung. Tiến hóa không có tầm nhìn xa, không có thang hướng tới nhân loại; vi khuẩn, nấm, thực vật và động vật đều là kết quả hiện đại của lịch sử phân nhánh. Hiểu tiến hóa giúp xử lý kháng kháng sinh, chọn giống và dự đoán đáp ứng khí hậu ấm lên.",
+        "mechanism": "Biến dị thừa kế nảy sinh qua đột biến và tái tổ hợp. Chọn lọc, trôi dạt di truyền, dòng gen và giao phối không ngẫu nhiên làm thay đổi tần số biến thể, trong khi cách ly cho phép quần thể phân kỳ thành dòng dõi riêng biệt.",
+        "example": "Hóa thạch cá voi có chân, cùng bằng chứng DNA, cho thấy động vật có vú trên cạn dần trở thành hoàn toàn sống dưới nước qua hàng triệu năm.",
+        "misconception": "Tiến hóa không nói cá thể biến đổi trong đời sống của mình hay con người xuất phát từ tinh tinh hiện đại. Quần thể tiến hóa, và con người cùng tinh tinh chia sẻ một tổ tiên.",
+        "quiz": {
+          "question": "Trong sinh học, điều gì tiến hóa?",
+          "options": [
+            "Quần thể qua nhiều thế hệ.",
+            "Cá thể trong đời sống của mình.",
+            "Đặc điểm chỉ do luyện tập mà có."
+          ],
+          "answer_index": 0,
+          "answer": "Quần thể qua nhiều thế hệ."
+        },
+        "diagram": {
+          "prompt": "Vẽ cây sự sống phân nhánh từ một tổ tiên chung tới vi khuẩn, nấm, thực vật và động vật, với con người là một cành nhỏ trong nhiều cành.",
+          "spec": "Cây phân nhánh với mũi tên thời gian hướng lên, các nhóm chính có nhãn, không sắp xếp dạng thang, cành con người cùng kích thước với cành lân cận."
+        },
+        "audio_script_90s": "Tiến hóa là câu chuyện nối một vi khuẩn, một cây sồi, một con cá voi và chính bạn. Nó nói rằng quần thể thay đổi qua nhiều thế hệ. Biến thể thừa kế xuất hiện, và một số trở nên phổ biến hơn vì giúp sinh vật sống sót và sinh sản, một số lan truyền do ngẫu nhiên, và một số đến qua di cư. Qua những khoảng thời gian mênh mông, dòng dõi tách ra, thích nghi tích lũy, và loài mới xuất hiện. Bằng chứng ở khắp nơi khi bạn biết cách nhìn. Hóa thạch cho thấy những dạng trung gian giữa các nhóm. Giải phẫu tiết lộ cùng những xương được sắp xếp lại để bay, bơi và cầm nắm. Trình tự DNA ghi lại quan hệ họ hàng với độ chính xác phi thường. Tất cả không phải là chiếc thang leo tới nhân loại. Vi khuẩn không phải là nỗ lực thất bại để trở thành chúng ta; chúng là dòng dõi hiện đại thành công với lịch sử dài của riêng mình. Con người là một cành nhỏ trên cây phân nhánh rộng lớn. Tiến hóa cũng quan trọng ngay lúc này. Nó giải thích kháng kháng sinh, hướng dẫn chọn giống cây trồng, và giúp dự đoán loài có thể đáp ứng thế nào khi khí hậu ấm lên. Sự sống không tĩnh tại. Nó tự biên tập, thế hệ này qua thế hệ khác, dưới điều kiện thay đổi, và sự biên tập ấy đã tạo nên đa dạng đáng kinh ngạc mà chúng ta thừa kế."
+      }
+    },
+    {
+      "slug": "natural-selection",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "evolution",
+        "mutation",
+        "species",
+        "genetics"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Evolution and the Origin of Species"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "Natural Selection"
+        }
+      ],
+      "en": {
+        "title": "Natural Selection",
+        "definition": "The process by which heritable traits that improve survival or reproduction in a given environment become more common in a population.",
+        "explanation": "Natural selection is evolution's most famous mechanism, and it rests on three simple facts: organisms vary, some variation is inherited, and more offspring are produced than can survive and reproduce. In a given environment, individuals whose heritable traits help them obtain food, avoid predators, resist disease, or attract mates tend to leave more descendants. Over generations, those traits become more common, and populations can become exquisitely fitted to local conditions, from camouflage to digestive enzymes. Selection is not a conscious force and it does not aim at perfection. It works with whatever variation exists, under constraints of history and trade-offs, so adaptations are often compromises rather than ideal designs. When environments change, yesterday's advantage can become today's burden, which is why rapid climate change threatens species that cannot adapt or move quickly enough. The same logic explains antibiotic resistance in bacteria within a single hospital ward and the shaping of finch beaks across islands over centuries.",
+        "mechanism": "Variation and inheritance supply differences; differential survival and reproduction filter them. Beneficial alleles rise in frequency, harmful ones fall, and the population's average traits shift over generations.",
+        "example": "Bacteria resistant to an antibiotic survive treatment and reproduce, so later infections in the same population are harder to cure.",
+        "misconception": "Survival of the fittest does not mean strongest or most aggressive. Fitness means reproductive success in a particular environment, and cooperation can be favoured.",
+        "quiz": {
+          "question": "Which three ingredients does natural selection require?",
+          "options": [
+            "Variation, inheritance, and differential reproduction.",
+            "Mutation, migration, and extinction.",
+            "Strength, speed, and intelligence."
+          ],
+          "answer_index": 0,
+          "answer": "Variation, inheritance, and differential reproduction."
+        },
+        "diagram": {
+          "prompt": "Draw three generations of beetles on dark soil, showing pale beetles being eaten more often and dark beetles becoming common over time.",
+          "spec": "Three horizontal panels labelled by generation, same soil colour, beetle counts changing visibly, predator shown once without gore."
+        },
+        "audio_script_90s": "Natural selection begins with ordinary facts. Organisms differ from one another. Some of those differences are inherited. And more offspring are born than the environment can support. Put those together and a powerful filter appears. Individuals whose inherited traits help them find food, escape predators, resist disease, or attract mates tend to leave more descendants. Generation by generation, helpful traits become more common. That is how camouflage, keen senses, and efficient digestion can be built by small steps, without any designer planning the outcome. But selection is not a pursuit of perfection. It works only with the variation available, and every adaptation carries trade-offs. Thick armour may slow an animal down. Bright colours may attract mates and predators at once. When the environment changes, an old advantage can become a burden. We see selection operating quickly in antibiotic resistance, and slowly in the beaks of island finches. It is not survival of the strongest. It is the differential success of inherited variants in a particular place and time, and over deep time that simple filter sculpts the living world."
+      },
+      "vi": {
+        "title": "Chọn lọc tự nhiên",
+        "definition": "Quá trình qua đó đặc điểm thừa kế giúp cải thiện sống sót hoặc sinh sản trong một môi trường nhất định trở nên phổ biến hơn trong quần thể.",
+        "explanation": "Chọn lọc tự nhiên dựa trên ba sự thật: sinh vật biến thiên, một số biến thiên được thừa kế, và số con sinh ra nhiều hơn số sống sót, sinh sản. Trong môi trường nhất định, cá thể có đặc điểm thừa kế giúp kiếm ăn, tránh săn mồi, chống bệnh hoặc thu hút bạn tình thường để lại nhiều hậu duệ hơn. Qua thế hệ, đặc điểm ấy phổ biến hơn và quần thể phù hợp tinh vi với điều kiện địa phương. Chọn lọc không có ý thức, không nhằm hoàn hảo. Nó dùng biến thiên hiện có dưới ràng buộc lịch sử và đánh đổi, nên thích nghi thường là thỏa hiệp. Khi môi trường đổi, lợi thế cũ thành gánh nặng, khiến biến đổi khí hậu nhanh đe dọa loài không thích nghi kịp. Cùng logic giải thích kháng kháng sinh trong bệnh viện và hình thành mỏ chim sẻ trên đảo qua nhiều thế kỷ.",
+        "mechanism": "Biến thiên và thừa kế cung cấp khác biệt; sống sót và sinh sản khác nhau lọc chúng. Alen có lợi tăng tần số, alen có hại giảm, và đặc điểm trung bình của quần thể dịch chuyển qua nhiều thế hệ.",
+        "example": "Vi khuẩn kháng kháng sinh sống sót qua điều trị và sinh sản, nên nhiễm trùng sau này trong cùng quần thể khó chữa hơn.",
+        "misconception": "Sống sót của kẻ thích hợp nhất không có nghĩa là mạnh nhất hay hung hăng nhất. Độ thích hợp nghĩa là thành công sinh sản trong một môi trường nhất định, và hợp tác có thể được ưu ái.",
+        "quiz": {
+          "question": "Chọn lọc tự nhiên cần ba yếu tố nào?",
+          "options": [
+            "Biến thiên, thừa kế và sinh sản khác nhau.",
+            "Đột biến, di cư và tuyệt chủng.",
+            "Sức mạnh, tốc độ và trí tuệ."
+          ],
+          "answer_index": 0,
+          "answer": "Biến thiên, thừa kế và sinh sản khác nhau."
+        },
+        "diagram": {
+          "prompt": "Vẽ ba thế hệ bọ cánh cứng trên đất tối màu, thể hiện bọ màu nhạt bị ăn thường xuyên hơn và bọ màu tối trở nên phổ biến theo thời gian.",
+          "spec": "Ba khung ngang ghi thế hệ, cùng màu đất, số bọ thay đổi rõ ràng, kẻ săn mồi xuất hiện một lần không gây ghê sợ."
+        },
+        "audio_script_90s": "Chọn lọc tự nhiên bắt đầu từ những sự thật thông thường. Sinh vật khác nhau. Một số khác biệt ấy được thừa kế. Và số con sinh ra nhiều hơn khả năng môi trường nuôi dưỡng. Ghép những điều đó lại, một bộ lọc mạnh mẽ xuất hiện. Cá thể có đặc điểm thừa kế giúp kiếm thức ăn, thoát kẻ săn mồi, chống bệnh hoặc thu hút bạn tình thường để lại nhiều hậu duệ hơn. Thế hệ này qua thế hệ khác, đặc điểm hữu ích trở nên phổ biến hơn. Đó là cách ngụy trang, giác quan nhạy bén và tiêu hóa hiệu quả có thể được xây dựng bằng những bước nhỏ, không cần nhà thiết kế nào hoạch định kết quả. Nhưng chọn lọc không phải là theo đuổi sự hoàn hảo. Nó chỉ làm việc với biến thiên hiện có, và mọi thích nghi đều mang đánh đổi. Giáp dày có thể làm động vật chậm lại. Màu sắc rực rỡ có thể thu hút bạn tình và kẻ săn mồi cùng lúc. Khi môi trường thay đổi, lợi thế cũ có thể thành gánh nặng. Chúng ta thấy chọn lọc vận hành nhanh trong kháng kháng sinh, và chậm trong mỏ chim sẻ trên đảo. Đó không phải là sống sót của kẻ mạnh nhất. Đó là thành công khác nhau của biến thể thừa kế tại một nơi và thời điểm nhất định, và qua thời gian sâu, bộ lọc đơn giản ấy điêu khắc thế giới sống."
+      }
+    },
+    {
+      "slug": "species",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "evolution",
+        "natural-selection",
+        "ecosystem",
+        "genetics"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Speciation"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Evolution and Its Processes"
+        }
+      ],
+      "en": {
+        "title": "Species",
+        "definition": "A population or group of populations whose members can interbreed and produce fertile offspring, and are reproductively isolated from other such groups.",
+        "explanation": "A species is a real branch on the tree of life, but its edges can be fuzzy. For many animals and plants, biologists use reproductive isolation: members of one species can breed with each other and produce fertile offspring, while barriers of geography, timing, behaviour, or genetics limit mixing with others. When populations are separated long enough, differences accumulate until they no longer merge even if they meet again, and one lineage has become two. Bacteria complicate the picture because they reproduce without sex and exchange genes across lineages, so other criteria based on genetic similarity are used. Fossils add another challenge, since breeding cannot be observed directly. These difficulties do not make species imaginary; they reflect evolution in progress, caught at different stages of divergence. Naming and counting species matters for conservation, because protecting a species means protecting a unique evolutionary history and a set of relationships with other organisms that cannot simply be replaced.",
+        "mechanism": "Isolation reduces gene flow between populations. Mutation, selection, and drift then accumulate differences until reproductive barriers make the split effectively permanent.",
+        "example": "Two frog populations separated by a mountain range may evolve different mating calls, so that when they meet again they no longer recognise each other as mates.",
+        "misconception": "Species are not fixed, eternal types. They arise, change, split, and go extinct; classification captures a moment in an ongoing process.",
+        "quiz": {
+          "question": "What usually drives one lineage to split into two species?",
+          "options": [
+            "Reduced gene flow plus accumulating differences.",
+            "Individuals choosing a new name.",
+            "A single generation of bad weather."
+          ],
+          "answer_index": 0,
+          "answer": "Reduced gene flow plus accumulating differences."
+        },
+        "diagram": {
+          "prompt": "Draw one ancestral bird population splitting around a new mountain range into two populations that gradually develop different colours and songs.",
+          "spec": "Single population at left, barrier in the middle, two distinct populations at right, time arrow below, gradual colour change shown in steps."
+        },
+        "audio_script_90s": "What is a species? It sounds like a simple labelling question, but it opens a window onto evolution in action. For many animals and plants, a species is a group whose members can breed together and produce fertile offspring, while barriers keep them from merging with other groups. Those barriers might be a mountain range, different breeding seasons, distinct songs, or genetic incompatibilities. Imagine one population split by a rising mountain. On each side, mutations accumulate, selection favours different traits, and songs drift apart. After enough time, the two populations meet again and no longer recognise each other as mates. One lineage has become two. Bacteria and fossils make the definition harder, because sex and breeding cannot always be observed, but the underlying reality remains: species are branches of the tree of life at different stages of separation. That is why losing a species matters so much. It is not just losing a name in a catalogue. It is losing a unique evolutionary history and a web of relationships that took immense time to build and cannot be rebuilt on demand."
+      },
+      "vi": {
+        "title": "Loài",
+        "definition": "Một quần thể hoặc nhóm quần thể mà các thành viên có thể giao phối với nhau và sinh con hữu thụ, đồng thời cách ly sinh sản với các nhóm khác như vậy.",
+        "explanation": "Loài là nhánh thật trên cây sự sống, nhưng ranh giới có thể mờ. Với nhiều động vật và thực vật, tiêu chí là cách ly sinh sản: thành viên giao phối với nhau, sinh con hữu thụ, trong khi rào cản địa lý, thời gian, hành vi hoặc di truyền hạn chế trộn lẫn với nhóm khác. Khi quần thể tách đủ lâu, khác biệt tích lũy đến mức không còn hợp nhất khi gặp lại, một dòng dõi thành hai. Vi khuẩn phức tạp hơn vì sinh sản không giao phối và trao đổi gen giữa dòng dõi, nên cần tiêu chí tương đồng di truyền. Hóa thạch cũng khó vì không quan sát được giao phối. Khó khăn ấy không khiến loài thành tưởng tượng; chúng phản ánh tiến hóa đang diễn ra ở giai đoạn phân kỳ khác nhau. Bảo vệ loài là bảo vệ lịch sử tiến hóa độc nhất và quan hệ không thể thay thế.",
+        "mechanism": "Cách ly làm giảm dòng gen giữa các quần thể. Đột biến, chọn lọc và trôi dạt sau đó tích lũy khác biệt cho đến khi rào cản sinh sản khiến sự tách ra gần như vĩnh viễn.",
+        "example": "Hai quần thể ếch bị dãy núi tách ra có thể tiến hóa tiếng kêu giao phối khác nhau, nên khi gặp lại chúng không còn nhận ra nhau là bạn tình.",
+        "misconception": "Loài không phải là kiểu cố định, vĩnh cửu. Chúng xuất hiện, thay đổi, tách ra và tuyệt chủng; phân loại ghi lại một khoảnh khắc trong quá trình đang tiếp diễn.",
+        "quiz": {
+          "question": "Điều gì thường thúc đẩy một dòng dõi tách thành hai loài?",
+          "options": [
+            "Dòng gen giảm cộng với khác biệt tích lũy.",
+            "Cá thể chọn một tên mới.",
+            "Một thế hệ thời tiết xấu duy nhất."
+          ],
+          "answer_index": 0,
+          "answer": "Dòng gen giảm cộng với khác biệt tích lũy."
+        },
+        "diagram": {
+          "prompt": "Vẽ một quần thể chim tổ tiên tách ra quanh dãy núi mới thành hai quần thể dần phát triển màu sắc và tiếng hót khác nhau.",
+          "spec": "Một quần thể ở bên trái, rào cản ở giữa, hai quần thể riêng biệt ở bên phải, mũi tên thời gian ở dưới, thay đổi màu sắc dần theo từng bước."
+        },
+        "audio_script_90s": "Loài là gì? Nghe như câu hỏi dán nhãn đơn giản, nhưng nó mở ra cửa sổ nhìn vào tiến hóa đang diễn ra. Đối với nhiều động vật và thực vật, loài là nhóm mà thành viên có thể giao phối với nhau và sinh con hữu thụ, trong khi rào cản ngăn chúng hợp nhất với nhóm khác. Rào cản ấy có thể là dãy núi, mùa sinh sản khác nhau, tiếng hót riêng biệt hoặc không tương thích di truyền. Hãy tưởng tượng một quần thể bị dãy núi đang nâng lên chia cắt. Ở mỗi phía, đột biến tích lũy, chọn lọc ưu ái đặc điểm khác nhau, và tiếng hót dần xa nhau. Sau đủ thời gian, hai quần thể gặp lại và không còn nhận ra nhau là bạn tình. Một dòng dõi đã thành hai. Vi khuẩn và hóa thạch khiến định nghĩa khó hơn, vì không phải lúc nào cũng quan sát được giao phối, nhưng thực tại nền tảng vẫn còn: loài là nhánh của cây sự sống ở các giai đoạn tách ra khác nhau. Đó là lý do mất một loài quan trọng đến vậy. Đó không chỉ là mất một cái tên trong danh mục. Đó là mất một lịch sử tiến hóa độc nhất và một mạng lưới quan hệ cần thời gian mênh mông để xây dựng, không thể xây lại theo yêu cầu."
+      }
+    },
+    {
+      "slug": "ecosystem",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "food-web",
+        "energy-pyramid",
+        "photosynthesis",
+        "feedback-loop"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Ecosystems"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Ecosystem Ecology"
+        }
+      ],
+      "en": {
+        "title": "Ecosystem",
+        "definition": "A community of living organisms interacting with each other and with the physical environment of a particular place.",
+        "explanation": "An ecosystem is life plus place, understood as a working system. Producers capture energy, consumers eat and are eaten, decomposers recycle dead matter, and all of them interact with light, water, temperature, soil, and air. A pond, a forest, a coral reef, and a city park are all ecosystems, differing in scale and complexity but not in kind. Energy flows through the system and is eventually lost as heat, while matter cycles again and again: carbon, nitrogen, and phosphorus move between organisms and environment through feeding, waste, death, and decay. Relationships matter as much as species lists. Pollinators enable plant reproduction, predators limit herbivores, and microbes make nutrients available in soil. Remove a keystone species and effects can cascade far beyond its own numbers. Human activity now alters ecosystems globally through land use, pollution, introduced species, and climate change, so understanding ecosystems is also understanding the life-support system on which every human community depends.",
+        "mechanism": "Energy enters mainly through photosynthesis and flows through feeding levels, losing heat at each transfer. Matter cycles through producers, consumers, decomposers, soil, water, and air, regulated by feedbacks.",
+        "example": "In a wetland, reeds slow floodwater, microbes process nutrients, insects feed birds, and the whole system filters water for downstream communities.",
+        "misconception": "An ecosystem is not a balanced machine that always returns to one perfect state. It is dynamic, and disturbance can shift it into a different regime.",
+        "quiz": {
+          "question": "How do energy and matter behave differently in an ecosystem?",
+          "options": [
+            "Energy flows through and is lost as heat; matter cycles.",
+            "Both energy and matter cycle forever.",
+            "Energy cycles; matter is lost as heat."
+          ],
+          "answer_index": 0,
+          "answer": "Energy flows through and is lost as heat; matter cycles."
+        },
+        "diagram": {
+          "prompt": "Draw a pond ecosystem with sun, plants, insects, fish, birds, decomposers in sediment, and arrows showing energy flow and nutrient cycling.",
+          "spec": "Cross-section from sky to sediment, labelled organisms, solid arrows for energy flow, dashed arrows for matter cycling, legend explaining both."
+        },
+        "audio_script_90s": "An ecosystem is not just a list of species. It is life and place working together as a system. In a pond, plants capture sunlight, insects graze, fish hunt, birds feed at the surface, and microbes in the sediment recycle what dies. Light, water, temperature, and chemistry set the stage, and every organism changes the stage for others. Two great movements run through every ecosystem. Energy flows: it enters mainly through photosynthesis, passes from organism to organism through feeding, and leaves as heat. Matter cycles: carbon, nitrogen, and other elements move between air, water, soil, and bodies, used again and again. Because relationships matter, removing one keystone species can ripple through the whole system, changing plant growth, riverbanks, and even the shape of the land. Human beings are inside this story, not outside it. Farms, cities, fisheries, and climate all depend on ecosystem services we rarely notice until they fail. To understand an ecosystem is to understand the living machinery that keeps water clean, soil fertile, and the planet habitable."
+      },
+      "vi": {
+        "title": "Hệ sinh thái",
+        "definition": "Một cộng đồng sinh vật sống tương tác với nhau và với môi trường vật lý của một nơi nhất định.",
+        "explanation": "Hệ sinh thái là sự sống cộng nơi chốn, hiểu như hệ thống vận hành. Sinh vật sản xuất thu năng lượng, sinh vật tiêu thụ ăn và bị ăn, sinh vật phân hủy tái chế vật chất chết, tất cả tương tác với ánh sáng, nước, nhiệt độ, đất và không khí. Ao, rừng, rạn san hô và công viên đều là hệ sinh thái, khác quy mô chứ không khác bản chất. Năng lượng chảy qua và mất thành nhiệt, còn vật chất tuần hoàn: cacbon, nitơ và phốt pho di chuyển giữa sinh vật và môi trường qua ăn uống, thải, chết và phân hủy. Quan hệ quan trọng ngang danh sách loài: thụ phấn giúp thực vật sinh sản, săn mồi giới hạn ăn cỏ, vi sinh vật giải phóng dinh dưỡng trong đất. Mất loài then chốt có thể gây lan sóng xa. Con người nay biến đổi hệ sinh thái toàn cầu qua đất đai, ô nhiễm, loài du nhập và khí hậu.",
+        "mechanism": "Năng lượng đi vào chủ yếu qua quang hợp và chảy qua các bậc dinh dưỡng, mất nhiệt ở mỗi lần chuyển. Vật chất tuần hoàn qua sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân hủy, đất, nước và không khí, được điều hòa bởi phản hồi.",
+        "example": "Trong vùng đất ngập nước, lau sậy làm chậm nước lũ, vi sinh vật xử lý chất dinh dưỡng, côn trùng nuôi chim, và toàn hệ thống lọc nước cho cộng đồng hạ lưu.",
+        "misconception": "Hệ sinh thái không phải là cỗ máy cân bằng luôn trở về một trạng thái hoàn hảo duy nhất. Nó năng động, và xáo trộn có thể đẩy nó sang một chế độ khác.",
+        "quiz": {
+          "question": "Năng lượng và vật chất hành xử khác nhau thế nào trong hệ sinh thái?",
+          "options": [
+            "Năng lượng chảy qua và mất đi thành nhiệt; vật chất tuần hoàn.",
+            "Cả năng lượng và vật chất tuần hoàn mãi mãi.",
+            "Năng lượng tuần hoàn; vật chất mất đi thành nhiệt."
+          ],
+          "answer_index": 0,
+          "answer": "Năng lượng chảy qua và mất đi thành nhiệt; vật chất tuần hoàn."
+        },
+        "diagram": {
+          "prompt": "Vẽ hệ sinh thái ao với mặt trời, thực vật, côn trùng, cá, chim, sinh vật phân hủy trong trầm tích, và mũi tên thể hiện dòng năng lượng cùng tuần hoàn chất dinh dưỡng.",
+          "spec": "Mặt cắt từ bầu trời tới trầm tích, sinh vật có nhãn, mũi tên liền cho dòng năng lượng, mũi tên đứt cho tuần hoàn vật chất, chú thích giải thích cả hai."
+        },
+        "audio_script_90s": "Hệ sinh thái không chỉ là danh sách loài. Nó là sự sống và nơi chốn cùng làm việc như một hệ thống. Trong ao, thực vật thu nhận ánh sáng mặt trời, côn trùng gặm, cá săn mồi, chim kiếm ăn trên mặt nước, và vi sinh vật trong trầm tích tái chế những gì chết đi. Ánh sáng, nước, nhiệt độ và hóa học dựng nên sân khấu, và mỗi sinh vật thay đổi sân khấu cho sinh vật khác. Hai chuyển động lớn chạy qua mọi hệ sinh thái. Năng lượng chảy: nó đi vào chủ yếu qua quang hợp, truyền từ sinh vật này sang sinh vật khác qua ăn uống, và rời đi dưới dạng nhiệt. Vật chất tuần hoàn: cacbon, nitơ và các nguyên tố khác di chuyển giữa không khí, nước, đất và cơ thể, được dùng lặp đi lặp lại. Vì quan hệ quan trọng, loại bỏ một loài then chốt có thể lan sóng khắp hệ thống, thay đổi tăng trưởng thực vật, bờ sông và cả hình dạng đất đai. Con người ở bên trong câu chuyện này, không ở bên ngoài. Nông trại, thành phố, nghề cá và khí hậu đều phụ thuộc vào dịch vụ hệ sinh thái mà chúng ta hiếm khi nhận ra cho đến khi chúng thất bại. Hiểu hệ sinh thái là hiểu bộ máy sống giữ nước sạch, đất màu mỡ và hành tinh có thể cư trú."
+      }
+    },
+    {
+      "slug": "food-web",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "ecosystem",
+        "energy-pyramid",
+        "photosynthesis",
+        "species"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Ecosystems"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "Food Chains and Food Webs"
+        }
+      ],
+      "en": {
+        "title": "Food Web",
+        "definition": "The network of feeding relationships in an ecosystem, showing how energy and matter pass among many interconnected species.",
+        "explanation": "A food chain is a single line: grass is eaten by a grasshopper, which is eaten by a bird. Real ecosystems are far richer, because most species eat several foods and are eaten by several predators. A food web maps that network of feeding relationships, revealing how energy captured by producers spreads through herbivores, carnivores, scavengers, parasites, and decomposers. The web explains why changes ripple. Remove a predator and herbivores may multiply, overgraze plants, and alter soil and streams. Add an invasive species and native prey may collapse, starving predators that depended on them. Webs also show resilience: when one food source fails, generalist feeders can switch to another, buffering the system. Humans sit inside food webs as consumers of plants, animals, and fungi, while also reshaping webs through farming, fishing, and habitat change. Reading a food web is reading the economy of an ecosystem, who pays energy to whom, and what happens when the payments stop.",
+        "mechanism": "Arrows point from food to feeder, tracing energy transfer. Each link loses energy as heat and waste, so webs are anchored by abundant producers and decomposers recycle what remains.",
+        "example": "In a kelp forest, sea otters eat sea urchins, protecting kelp; without otters, urchins multiply and graze the kelp forest down to bare rock.",
+        "misconception": "Food webs are not tidy chains with one predator at the top. Most species have multiple roles, and decomposers are essential, not an afterthought.",
+        "quiz": {
+          "question": "In a food web diagram, what does an arrow usually show?",
+          "options": [
+            "Energy moving from food to the organism that eats it.",
+            "The direction an animal migrates.",
+            "Which species is largest."
+          ],
+          "answer_index": 0,
+          "answer": "Energy moving from food to the organism that eats it."
+        },
+        "diagram": {
+          "prompt": "Draw a coastal food web with kelp, sea urchins, sea otters, small fish, seals, and decomposers, connected by arrows pointing from food to feeder.",
+          "spec": "Circular layout with kelp at the base, clear directional arrows, each species as a labelled icon, decomposers shown receiving from all levels."
+        },
+        "audio_script_90s": "A food chain is a tidy line, but nature rarely works in single lines. A food web shows the real pattern: many species eating, and being eaten by, many others. Grass feeds insects, rodents, and deer. Those animals feed foxes, hawks, and snakes. Scavengers clean up what remains, and decomposers return nutrients to the soil so plants can grow again. Energy enters the web through producers and moves along every feeding link, losing some as heat at each step. Because the links are connected, change ripples. Remove sea otters from a kelp forest and sea urchins multiply, grazing the kelp down to bare rock; fish lose shelter and the whole community changes. Add an invasive predator and native prey may vanish, starving the animals that depended on them. Yet webs also provide resilience. A generalist feeder can switch foods when one source fails. We humans are part of these webs too, eating plants, animals, and fungi, while reshaping them through farming and fishing. A food web is the economy of an ecosystem drawn as arrows, and every arrow is a relationship that matters."
+      },
+      "vi": {
+        "title": "Lưới thức ăn",
+        "definition": "Mạng lưới quan hệ ăn uống trong hệ sinh thái, thể hiện năng lượng và vật chất truyền giữa nhiều loài liên kết với nhau.",
+        "explanation": "Chuỗi thức ăn là một đường: cỏ bị châu chấu ăn, châu chấu bị chim ăn. Hệ sinh thái thật phong phú hơn vì phần lớn loài ăn nhiều thức ăn và bị nhiều kẻ săn mồi ăn. Lưới thức ăn vẽ mạng quan hệ ấy, cho thấy năng lượng từ sinh vật sản xuất lan qua ăn cỏ, ăn thịt, ăn xác, ký sinh và phân hủy. Lưới giải thích lan sóng: mất săn mồi, ăn cỏ nhân lên, gặm quá mức và đổi đất cùng suối; thêm loài xâm lấn, con mồi bản địa sụp đổ, kẻ săn mồi phụ thuộc bị đói. Lưới cũng tạo chống chịu khi loài ăn tạp đổi nguồn thức ăn. Con người nằm trong lưới với vai trò tiêu thụ thực vật, động vật và nấm, đồng thời định hình lại lưới qua nông nghiệp, đánh bắt và thay đổi môi trường sống. Đọc lưới là đọc kinh tế hệ sinh thái.",
+        "mechanism": "Mũi tên chỉ từ thức ăn tới sinh vật ăn, truy vết chuyển năng lượng. Mỗi mắt xích mất năng lượng thành nhiệt và chất thải, nên lưới được neo bởi sinh vật sản xuất dồi dào và sinh vật phân hủy tái chế phần còn lại.",
+        "example": "Trong rừng tảo bẹ, rái cá biển ăn nhím biển, bảo vệ tảo bẹ; không có rái cá, nhím biển nhân lên và gặm rừng tảo bẹ xuống đá trơ.",
+        "misconception": "Lưới thức ăn không phải chuỗi gọn gàng với một kẻ săn mồi ở đỉnh. Phần lớn loài có nhiều vai trò, và sinh vật phân hủy thiết yếu, không phải phần phụ thêm sau.",
+        "quiz": {
+          "question": "Trong sơ đồ lưới thức ăn, mũi tên thường thể hiện điều gì?",
+          "options": [
+            "Năng lượng di chuyển từ thức ăn tới sinh vật ăn nó.",
+            "Hướng động vật di cư.",
+            "Loài nào lớn nhất."
+          ],
+          "answer_index": 0,
+          "answer": "Năng lượng di chuyển từ thức ăn tới sinh vật ăn nó."
+        },
+        "diagram": {
+          "prompt": "Vẽ lưới thức ăn ven biển với tảo bẹ, nhím biển, rái cá biển, cá nhỏ, hải cẩu và sinh vật phân hủy, nối bằng mũi tên chỉ từ thức ăn tới sinh vật ăn.",
+          "spec": "Bố cục tròn với tảo bẹ ở đáy, mũi tên hướng rõ ràng, mỗi loài là biểu tượng có nhãn, sinh vật phân hủy nhận từ mọi bậc."
+        },
+        "audio_script_90s": "Chuỗi thức ăn là đường gọn gàng, nhưng thiên nhiên hiếm khi vận hành theo đường đơn. Lưới thức ăn thể hiện mô hình thật: nhiều loài ăn, và bị ăn bởi, nhiều loài khác. Cỏ nuôi côn trùng, loài gặm nhấm và hươu. Những động vật ấy nuôi cáo, diều hâu và rắn. Động vật ăn xác dọn phần còn lại, và sinh vật phân hủy trả chất dinh dưỡng về đất để thực vật lại lớn lên. Năng lượng đi vào lưới qua sinh vật sản xuất và di chuyển dọc mỗi mắt xích ăn uống, mất một phần thành nhiệt ở mỗi bước. Vì các mắt xích liên kết, thay đổi lan sóng. Loại bỏ rái cá biển khỏi rừng tảo bẹ và nhím biển nhân lên, gặm tảo bẹ xuống đá trơ; cá mất nơi trú ẩn và toàn cộng đồng thay đổi. Thêm kẻ săn mồi xâm lấn và con mồi bản địa có thể biến mất, khiến động vật phụ thuộc vào chúng bị đói. Nhưng lưới cũng tạo khả năng chống chịu. Loài ăn tạp có thể đổi thức ăn khi một nguồn thất bại. Con người chúng ta cũng là phần của lưới này, ăn thực vật, động vật và nấm, đồng thời định hình lại chúng qua nông nghiệp và đánh bắt. Lưới thức ăn là nền kinh tế của hệ sinh thái vẽ bằng mũi tên, và mỗi mũi tên là một quan hệ quan trọng."
+      }
+    },
+    {
+      "slug": "energy-pyramid",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "food-web",
+        "ecosystem",
+        "photosynthesis",
+        "cellular-respiration"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Ecosystems"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Ecosystem Ecology"
+        }
+      ],
+      "en": {
+        "title": "Energy Pyramid",
+        "definition": "A diagram showing how much energy is available at each feeding level of an ecosystem, with far less at higher levels than at the base.",
+        "explanation": "An energy pyramid visualises a hard physical limit on life. Producers capture a portion of sunlight and store it in their tissues. When herbivores eat them, only a fraction of that energy becomes herbivore body; much is lost as heat, movement, waste, and uneaten parts. The same loss repeats at every feeding level, so top predators are supported by an enormous base of producers and prey. A rough rule is that about ten percent of energy passes to the next level, though real values vary widely. This explains why food chains are short, why large predators are rare, and why eating lower on the food web generally requires far less land and energy than producing meat. Pyramids of numbers or biomass can occasionally look inverted, especially in oceans with fast-growing plankton, but energy pyramids never invert, because thermodynamics forbids creating energy from nothing. The pyramid is thus a bridge between physics and ecology, showing why abundance must taper as energy climbs.",
+        "mechanism": "At each transfer, organisms spend energy on respiration, movement, and heat, and some matter is never eaten or digested. Only stored tissue energy is available to the next level.",
+        "example": "Producing a kilogram of beef requires far more plant energy than eating a kilogram of grain directly, because cattle lose most feed energy before it becomes meat.",
+        "misconception": "The ten percent figure is not an exact law. Transfer efficiency varies by species and ecosystem; the constant truth is substantial loss at every level.",
+        "quiz": {
+          "question": "Why are top predators usually rare in an ecosystem?",
+          "options": [
+            "Only a fraction of energy reaches each higher feeding level.",
+            "Predators refuse to reproduce quickly.",
+            "Producers stop growing when predators appear."
+          ],
+          "answer_index": 0,
+          "answer": "Only a fraction of energy reaches each higher feeding level."
+        },
+        "diagram": {
+          "prompt": "Draw a four-level energy pyramid with producers at the wide base, herbivores, small carnivores, and top predators at the narrow top, labelled with relative energy values.",
+          "spec": "Stacked horizontal bars forming a pyramid, widths proportional to energy, heat-loss arrows leaving each level, values shown as percentages."
+        },
+        "audio_script_90s": "Why are there so many grass plants, fewer grasshoppers, fewer birds, and very few hawks? The energy pyramid answers with physics. Producers capture sunlight and store a portion in their tissues. When a herbivore eats them, only a fraction becomes herbivore body. The rest is spent on movement, lost as heat, passed as waste, or never eaten at all. The same loss happens again when a predator eats the herbivore, and again at the next level. A rough rule says about ten percent of energy passes upward each time, though real ecosystems vary. After several steps, so little remains that top predators must range over huge areas supported by an enormous base of plants and prey. This is why food chains are short, why large predators are rare, and why eating plants directly generally uses far less land than feeding plants to animals first. The pyramid can never flip upside down, because energy cannot be created from nothing. It is a simple diagram with a profound message: abundance must taper as energy climbs through the living world."
+      },
+      "vi": {
+        "title": "Tháp năng lượng",
+        "definition": "Sơ đồ thể hiện lượng năng lượng sẵn có ở mỗi bậc dinh dưỡng của hệ sinh thái, với lượng ở bậc cao ít hơn nhiều so với đáy.",
+        "explanation": "Tháp năng lượng cho thấy giới hạn vật lý của sự sống. Sinh vật sản xuất thu một phần ánh sáng và lưu trong mô. Khi ăn cỏ ăn chúng, chỉ một phần năng lượng thành cơ thể ăn cỏ; phần lớn mất thành nhiệt, vận động, thải và phần không ăn. Mất mát lặp lại mỗi bậc, nên săn mồi đỉnh cần đáy khổng lồ gồm sản xuất và con mồi. Quy tắc thô khoảng mười phần trăm truyền lên bậc sau, dù giá trị thật biến thiên. Điều này giải thích chuỗi thức ăn ngắn, săn mồi lớn hiếm, và ăn bậc thấp cần ít đất, năng lượng hơn sản xuất thịt. Tháp số lượng hay sinh khối đôi khi ngược ở đại dương, nhưng tháp năng lượng không bao giờ ngược vì nhiệt động lực học cấm tạo năng lượng từ hư vô. Tháp nối vật lý với sinh thái: dồi dào thu hẹp khi năng lượng leo lên.",
+        "mechanism": "Ở mỗi lần chuyển, sinh vật chi năng lượng cho hô hấp, vận động và nhiệt, và một số vật chất không bao giờ được ăn hoặc tiêu hóa. Chỉ năng lượng lưu trong mô mới sẵn có cho bậc tiếp theo.",
+        "example": "Sản xuất một kilôgam thịt bò cần nhiều năng lượng thực vật hơn hẳn ăn trực tiếp một kilôgam ngũ cốc, vì gia súc mất phần lớn năng lượng thức ăn trước khi thành thịt.",
+        "misconception": "Con số mười phần trăm không phải định luật chính xác. Hiệu quả chuyển biến thiên theo loài và hệ sinh thái; sự thật không đổi là mất mát đáng kể ở mỗi bậc.",
+        "quiz": {
+          "question": "Vì sao kẻ săn mồi đỉnh thường hiếm trong hệ sinh thái?",
+          "options": [
+            "Chỉ một phần năng lượng tới được mỗi bậc dinh dưỡng cao hơn.",
+            "Kẻ săn mồi từ chối sinh sản nhanh.",
+            "Sinh vật sản xuất ngừng lớn khi kẻ săn mồi xuất hiện."
+          ],
+          "answer_index": 0,
+          "answer": "Chỉ một phần năng lượng tới được mỗi bậc dinh dưỡng cao hơn."
+        },
+        "diagram": {
+          "prompt": "Vẽ tháp năng lượng bốn bậc với sinh vật sản xuất ở đáy rộng, động vật ăn cỏ, động vật ăn thịt nhỏ và kẻ săn mồi đỉnh ở ngọn hẹp, ghi giá trị năng lượng tương đối.",
+          "spec": "Thanh ngang xếp chồng tạo thành tháp, chiều rộng tỉ lệ với năng lượng, mũi tên mất nhiệt rời mỗi bậc, giá trị thể hiện bằng phần trăm."
+        },
+        "audio_script_90s": "Vì sao có rất nhiều cây cỏ, ít châu chấu hơn, ít chim hơn và rất ít diều hâu? Tháp năng lượng trả lời bằng vật lý. Sinh vật sản xuất thu nhận ánh sáng mặt trời và lưu trữ một phần trong mô. Khi động vật ăn cỏ ăn chúng, chỉ một phần trở thành cơ thể động vật ăn cỏ. Phần còn lại chi cho vận động, mất thành nhiệt, thải ra hoặc không bao giờ được ăn. Sự mất mát tương tự lại xảy ra khi kẻ săn mồi ăn động vật ăn cỏ, và lại ở bậc tiếp theo. Quy tắc thô nói khoảng mười phần trăm năng lượng truyền lên mỗi lần, dù hệ sinh thái thật biến thiên. Sau vài bước, còn lại ít đến mức kẻ săn mồi đỉnh phải di chuyển trên vùng rộng lớn được nâng đỡ bởi đáy khổng lồ gồm thực vật và con mồi. Đó là lý do chuỗi thức ăn ngắn, kẻ săn mồi lớn hiếm, và ăn thực vật trực tiếp thường dùng ít đất hơn nhiều so với cho động vật ăn thực vật trước. Tháp không bao giờ lật ngược, vì năng lượng không thể tạo từ hư vô. Đó là sơ đồ đơn giản với thông điệp sâu sắc: sự dồi dào phải thu hẹp khi năng lượng leo qua thế giới sống."
+      }
+    },
+    {
+      "slug": "feedback-loop",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "ecosystem",
+        "cell",
+        "evolution",
+        "photosynthesis"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Homeostasis and Osmoregulation"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Ecosystem Ecology"
+        }
+      ],
+      "en": {
+        "title": "Feedback Loop",
+        "definition": "A process in which the output of a system influences its own future behaviour, either stabilising it or amplifying change.",
+        "explanation": "A feedback loop occurs when a system's output circles back to affect its input. Negative feedback stabilises: a thermostat switches heating off as a room warms, and the human body sweats, shivers, and adjusts blood flow to hold temperature within limits. Negative feedback underlies homeostasis, population regulation, and much of gene control, keeping living systems workable despite constant disturbance. Positive feedback amplifies: melting ice exposes dark water that absorbs more sunlight and melts more ice, while a blood clot recruits more clotting factors to seal a wound quickly. Positive loops are powerful and often dangerous if unchecked, but life also uses them deliberately in childbirth, nerve signals, and fruit ripening. Ecosystems and climate are webs of both kinds of loop interacting at many scales, which is why small changes can sometimes be absorbed quietly and sometimes trigger abrupt shifts. Recognising feedback is recognising that causes in living systems rarely travel in straight lines.",
+        "mechanism": "A sensor detects change, a control process compares it with a set range, and effectors respond. In negative feedback the response opposes the change; in positive feedback it reinforces the change.",
+        "example": "When blood glucose rises after a meal, insulin promotes uptake and storage, bringing glucose back down: a stabilising negative feedback loop.",
+        "misconception": "Negative feedback does not mean bad feedback, and positive does not mean good. The terms describe direction: opposing change or amplifying it.",
+        "quiz": {
+          "question": "Which example shows positive feedback?",
+          "options": [
+            "Melting ice exposes dark water that absorbs more heat and melts more ice.",
+            "Sweating cools the body back toward its normal temperature.",
+            "Insulin lowers high blood glucose."
+          ],
+          "answer_index": 0,
+          "answer": "Melting ice exposes dark water that absorbs more heat and melts more ice."
+        },
+        "diagram": {
+          "prompt": "Draw two circular diagrams side by side: body temperature control as negative feedback, and ice melting as positive feedback, with arrows forming complete loops.",
+          "spec": "Two circles of labelled boxes with curved arrows, minus sign on the stabilising loop, plus sign on the amplifying loop, matching colour scheme."
+        },
+        "audio_script_90s": "In living systems, causes rarely travel in straight lines. They loop back. A feedback loop happens when a system's output influences its own future behaviour. Negative feedback stabilises. When your body overheats, you sweat and blood flows to the skin, bringing temperature back down. When blood glucose rises after a meal, insulin helps cells take it up and store it. These loops keep the internal world steady while the outside world changes. Positive feedback does the opposite: it amplifies. Melting Arctic ice exposes dark ocean water, which absorbs more sunlight, which melts more ice. That loop accelerates warming. Yet positive feedback is not always destructive. A blood clot recruits more clotting factors to seal a wound, and ripening fruit releases a gas that speeds ripening in its neighbours. Ecosystems and climate are woven from both kinds of loop at once, which is why change can be absorbed quietly for years and then suddenly tip into a new state. If you want to understand life, or a warming planet, follow the loops, not just the arrows."
+      },
+      "vi": {
+        "title": "Vòng phản hồi",
+        "definition": "Quá trình trong đó đầu ra của một hệ thống ảnh hưởng tới hành vi tương lai của chính nó, hoặc ổn định hệ thống hoặc khuếch đại thay đổi.",
+        "explanation": "Vòng phản hồi xảy ra khi đầu ra của hệ thống quay lại ảnh hưởng đầu vào. Phản hồi âm ổn định: bộ điều nhiệt tắt sưởi khi phòng ấm, cơ thể đổ mồ hôi, run và chỉnh dòng máu giữ nhiệt độ trong giới hạn. Phản hồi âm nâng đỡ cân bằng nội môi, điều hòa quần thể và kiểm soát gen. Phản hồi dương khuếch đại: băng tan lộ nước tối hấp thụ thêm nắng và tan thêm băng; cục máu đông huy động thêm yếu tố đông máu bịt vết thương. Vòng dương mạnh, nguy hiểm nếu không kiểm soát, nhưng sự sống dùng chúng trong sinh nở, tín hiệu thần kinh và chín quả. Hệ sinh thái và khí hậu là mạng cả hai vòng ở nhiều quy mô, nên thay đổi nhỏ đôi khi được hấp thụ lặng lẽ, đôi khi gây chuyển dịch đột ngột. Nguyên nhân trong hệ sống hiếm khi đi đường thẳng.",
+        "mechanism": "Cảm biến phát hiện thay đổi, quá trình kiểm soát so sánh với khoảng đặt sẵn, và cơ quan đáp ứng phản ứng. Trong phản hồi âm, đáp ứng chống lại thay đổi; trong phản hồi dương, nó tăng cường thay đổi.",
+        "example": "Khi glucôzơ máu tăng sau bữa ăn, insulin thúc đẩy hấp thụ và lưu trữ, đưa glucôzơ xuống trở lại: một vòng phản hồi âm ổn định.",
+        "misconception": "Phản hồi âm không có nghĩa là phản hồi xấu, và dương không có nghĩa là tốt. Thuật ngữ mô tả hướng: chống lại thay đổi hoặc khuếch đại nó.",
+        "quiz": {
+          "question": "Ví dụ nào thể hiện phản hồi dương?",
+          "options": [
+            "Băng tan để lộ nước tối hấp thụ nhiều nhiệt hơn và làm tan thêm băng.",
+            "Đổ mồ hôi làm mát cơ thể trở về nhiệt độ bình thường.",
+            "Insulin hạ glucôzơ máu cao."
+          ],
+          "answer_index": 0,
+          "answer": "Băng tan để lộ nước tối hấp thụ nhiều nhiệt hơn và làm tan thêm băng."
+        },
+        "diagram": {
+          "prompt": "Vẽ hai sơ đồ tròn cạnh nhau: kiểm soát nhiệt độ cơ thể như phản hồi âm, và băng tan như phản hồi dương, với mũi tên tạo thành vòng hoàn chỉnh.",
+          "spec": "Hai vòng hộp có nhãn với mũi tên cong, dấu trừ trên vòng ổn định, dấu cộng trên vòng khuếch đại, cùng hệ màu."
+        },
+        "audio_script_90s": "Trong hệ thống sống, nguyên nhân hiếm khi đi theo đường thẳng. Chúng quay vòng lại. Vòng phản hồi xảy ra khi đầu ra của hệ thống ảnh hưởng hành vi tương lai của chính nó. Phản hồi âm ổn định. Khi cơ thể quá nóng, bạn đổ mồ hôi và máu chảy tới da, đưa nhiệt độ xuống trở lại. Khi glucôzơ máu tăng sau bữa ăn, insulin giúp tế bào hấp thụ và lưu trữ nó. Những vòng này giữ thế giới bên trong ổn định trong khi thế giới bên ngoài thay đổi. Phản hồi dương làm ngược lại: nó khuếch đại. Băng Bắc Cực tan để lộ nước biển tối, hấp thụ nhiều ánh sáng mặt trời hơn, làm tan thêm băng. Vòng ấy tăng tốc ấm lên. Nhưng phản hồi dương không phải lúc nào cũng phá hoại. Cục máu đông huy động thêm yếu tố đông máu để bịt vết thương, và quả chín giải phóng khí tăng tốc chín ở quả lân cận. Hệ sinh thái và khí hậu được dệt từ cả hai loại vòng cùng lúc, đó là lý do thay đổi có thể được hấp thụ lặng lẽ nhiều năm rồi đột nhiên nghiêng sang trạng thái mới. Nếu muốn hiểu sự sống, hoặc một hành tinh đang ấm lên, hãy theo dõi các vòng, không chỉ các mũi tên."
+      }
+    },
+    {
+      "slug": "genetics",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "gene",
+        "dna",
+        "mutation",
+        "meiosis"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Mendel's Experiments and Heredity"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Patterns of Inheritance"
+        }
+      ],
+      "en": {
+        "title": "Genetics",
+        "definition": "The study of genes, heredity, and variation: how traits are passed from parents to offspring and why individuals differ.",
+        "explanation": "Genetics asks how likeness and difference travel through generations. Its foundations were laid by Gregor Mendel's pea experiments, which revealed that traits are inherited as discrete units rather than blended like paint. We now know those units are genes carried on chromosomes, and that offspring receive a shuffled combination from each parent through meiosis and fertilisation. Some variants are dominant, masking others in their effect; some are recessive, appearing only when inherited from both parents; many traits reflect numerous genes of small effect plus environment. Genetics explains family resemblances, inherited disease, blood groups, and the variation on which natural selection acts. Modern tools let scientists read whole genomes, trace ancestry, diagnose disorders, breed resilient crops, and even edit genes, raising ethical questions about privacy, equity, and consent. Yet the core insight remains beautifully simple: inheritance is particulate, variation is real, and every child is a new combination of old instructions, similar to ancestors but never identical.",
+        "mechanism": "During meiosis, chromosome pairs separate and exchange segments, producing gametes with shuffled gene combinations. Fertilisation combines two gametes, and allele interactions shape the offspring's traits.",
+        "example": "A child may inherit a recessive variant from each healthy carrier parent and develop cystic fibrosis, while siblings who inherit one or none remain unaffected.",
+        "misconception": "Dominant does not mean stronger, better, or more common. It only describes whether one copy of a variant is enough to show its effect.",
+        "quiz": {
+          "question": "What did Mendel's experiments show about inheritance?",
+          "options": [
+            "Traits are inherited as discrete units, not blended.",
+            "Offspring are exact copies of one parent.",
+            "Environment alone determines all traits."
+          ],
+          "answer_index": 0,
+          "answer": "Traits are inherited as discrete units, not blended."
+        },
+        "diagram": {
+          "prompt": "Draw a simple inheritance square for two carrier parents, showing the four possible allele combinations in offspring and which combination shows the recessive trait.",
+          "spec": "Two-by-two grid, parent alleles along top and side, each cell showing a genotype, the affected combination highlighted, plain-language legend below."
+        },
+        "audio_script_90s": "Why do children resemble their parents, yet never match them exactly? Genetics is the science of that question. It began in a monastery garden, where Gregor Mendel crossed pea plants and counted the offspring with extraordinary patience. He discovered that traits are inherited as discrete units, not blended like paint. We now call those units genes, carried on chromosomes. Each parent passes a shuffled selection to a child through meiosis and fertilisation, so every offspring is a new combination of old instructions. Some variants show their effect with a single copy; others appear only when inherited from both parents, which is how two healthy carriers can have a child with a recessive disorder. Many traits, from height to disease risk, reflect numerous genes interacting with environment, food, and chance. Today genetics can read whole genomes, trace ancestry, guide medicine, and breed crops for a changing climate, while raising hard questions about privacy and fairness. But Mendel's insight still shines: inheritance is particulate, variation is real, and likeness and difference travel together through every generation."
+      },
+      "vi": {
+        "title": "Di truyền học",
+        "definition": "Ngành nghiên cứu gen, thừa kế và biến dị: cách đặc điểm truyền từ cha mẹ sang con cái và vì sao cá thể khác nhau.",
+        "explanation": "Di truyền học hỏi giống nhau và khác biệt truyền qua thế hệ thế nào. Thí nghiệm đậu của Mendel cho thấy đặc điểm thừa kế như đơn vị rời rạc, không hòa trộn như sơn. Nay ta biết đơn vị ấy là gen trên nhiễm sắc thể, con cái nhận tổ hợp xáo trộn từ mỗi cha mẹ qua giảm phân và thụ tinh. Biến thể trội che lấp biến thể khác; biến thể lặn chỉ hiện khi thừa kế từ cả hai cha mẹ; nhiều đặc điểm gồm vô số gen nhỏ cộng môi trường. Di truyền học giải thích giống nhau gia đình, bệnh thừa kế, nhóm máu và biến dị cho chọn lọc tác động. Công cụ hiện đại đọc toàn hệ gen, truy tổ tiên, chẩn đoán bệnh, chọn giống chống chịu và chỉnh sửa gen, đặt câu hỏi riêng tư, công bằng, đồng thuận. Cốt lõi vẫn đơn giản: thừa kế rời rạc, biến dị thật, mỗi trẻ là tổ hợp mới.",
+        "mechanism": "Trong giảm phân, cặp nhiễm sắc thể tách ra và trao đổi đoạn, tạo giao tử với tổ hợp gen xáo trộn. Thụ tinh kết hợp hai giao tử, và tương tác alen định hình đặc điểm của con cái.",
+        "example": "Đứa trẻ có thể thừa kế biến thể lặn từ mỗi cha mẹ mang gen khỏe mạnh và mắc xơ nang, trong khi anh chị em thừa kế một hoặc không biến thể nào vẫn không bị ảnh hưởng.",
+        "misconception": "Trội không có nghĩa là mạnh hơn, tốt hơn hay phổ biến hơn. Nó chỉ mô tả một bản sao biến thể có đủ để thể hiện tác dụng hay không.",
+        "quiz": {
+          "question": "Thí nghiệm của Mendel cho thấy điều gì về thừa kế?",
+          "options": [
+            "Đặc điểm được thừa kế như đơn vị rời rạc, không hòa trộn.",
+            "Con cái là bản sao chính xác của một cha mẹ.",
+            "Chỉ môi trường quyết định mọi đặc điểm."
+          ],
+          "answer_index": 0,
+          "answer": "Đặc điểm được thừa kế như đơn vị rời rạc, không hòa trộn."
+        },
+        "diagram": {
+          "prompt": "Vẽ ô thừa kế đơn giản cho hai cha mẹ mang gen, thể hiện bốn tổ hợp alen có thể ở con cái và tổ hợp nào thể hiện đặc điểm lặn.",
+          "spec": "Lưới hai nhân hai, alen cha mẹ dọc phía trên và bên cạnh, mỗi ô thể hiện một kiểu gen, tổ hợp bị ảnh hưởng được làm nổi bật, chú thích dễ hiểu ở dưới."
+        },
+        "audio_script_90s": "Vì sao con cái giống cha mẹ, nhưng không bao giờ khớp hoàn toàn với họ? Di truyền học là khoa học của câu hỏi ấy. Nó bắt đầu trong vườn tu viện, nơi Gregor Mendel lai cây đậu và đếm con cái với sự kiên nhẫn phi thường. Ông phát hiện đặc điểm được thừa kế như đơn vị rời rạc, không hòa trộn như sơn. Nay chúng ta gọi những đơn vị ấy là gen, mang trên nhiễm sắc thể. Mỗi cha mẹ truyền một lựa chọn xáo trộn cho con qua giảm phân và thụ tinh, nên mỗi đứa con là tổ hợp mới của chỉ dẫn cũ. Một số biến thể thể hiện tác dụng với một bản sao duy nhất; biến thể khác chỉ xuất hiện khi thừa kế từ cả hai cha mẹ, đó là cách hai người mang gen khỏe mạnh có thể có con mắc rối loạn lặn. Nhiều đặc điểm, từ chiều cao đến nguy cơ bệnh, phản ánh vô số gen tương tác với môi trường, thức ăn và ngẫu nhiên. Ngày nay di truyền học có thể đọc toàn bộ hệ gen, truy vết tổ tiên, hướng dẫn y học và chọn giống cây trồng cho khí hậu thay đổi, đồng thời đặt câu hỏi khó về riêng tư và công bằng. Nhưng hiểu biết của Mendel vẫn tỏa sáng: thừa kế là rời rạc, biến dị là thật, và giống nhau cùng khác biệt di chuyển cùng nhau qua mỗi thế hệ."
+      }
+    },
+    {
+      "slug": "mutation",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "dna",
+        "gene",
+        "evolution",
+        "natural-selection"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "DNA Structure and Function"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "Mutations"
+        }
+      ],
+      "en": {
+        "title": "Mutation",
+        "definition": "A change in the DNA sequence of an organism, ranging from a single base substitution to large rearrangements of chromosomes.",
+        "explanation": "A mutation is a change in DNA sequence, and it is the ultimate source of new genetic variation. Mutations arise from copying errors during replication, from damage by radiation or chemicals, and from mobile genetic elements moving within the genome. Most mutations are neutral, many are harmful, and a small fraction are beneficial in a particular environment. Their effects depend on where they occur: a change in a protein-coding region may alter the protein, a change in a regulatory region may alter how much is made, and a change elsewhere may do nothing detectable. Mutations in body cells can contribute to cancer but are not passed to children; only mutations in reproductive cells enter the next generation. Over evolutionary time, beneficial mutations that spread through populations become adaptations, from lactose tolerance in some human groups to pesticide resistance in insects. Mutation is therefore neither simply damage nor progress: it is variation, blindly generated, on which selection and chance then act.",
+        "mechanism": "Replication errors, unrepaired DNA damage, and recombination mistakes alter base sequence or chromosome structure. Repair systems correct most damage; what remains becomes a heritable change if present in gametes.",
+        "example": "A single base change in the haemoglobin gene alters red blood cells, causing sickle cell disease when inherited twice but protecting against malaria when inherited once.",
+        "misconception": "Mutations do not occur because an organism needs them. They arise randomly with respect to usefulness; selection, not need, determines whether they spread.",
+        "quiz": {
+          "question": "Which mutations can be passed to offspring?",
+          "options": [
+            "Those in reproductive cells that form gametes.",
+            "Those in skin cells after sunburn.",
+            "Those in muscle cells after exercise."
+          ],
+          "answer_index": 0,
+          "answer": "Those in reproductive cells that form gametes."
+        },
+        "diagram": {
+          "prompt": "Draw three short DNA sequences showing a single base substitution, a deleted base shifting the reading frame, and an unchanged sequence for comparison.",
+          "spec": "Three horizontal base-letter rows aligned vertically, changed bases highlighted in red, arrows marking the alteration, labels for each mutation type."
+        },
+        "audio_script_90s": "Every genome carries small edits. A mutation is a change in DNA sequence: one letter swapped, a letter deleted, a whole segment copied or rearranged. Mutations happen when DNA is copied imperfectly, when radiation or chemicals damage it, or when mobile genetic elements jump to new locations. Cells repair most damage, but what slips through becomes variation. Most mutations are neutral, doing nothing noticeable. Many are harmful. A few, in the right environment, are useful, and those are the ones natural selection can spread through a population. A single letter change in the haemoglobin gene illustrates the complexity: inherited twice it causes sickle cell disease, inherited once it protects against malaria. Context decides whether a mutation is burden or advantage. Mutations in body cells may contribute to cancer but die with the individual; only mutations in reproductive cells reach children and future generations. So mutation is not progress and not simply damage. It is the blind generation of novelty, the raw material from which evolution, given time and selection, builds adaptation."
+      },
+      "vi": {
+        "title": "Đột biến",
+        "definition": "Sự thay đổi trình tự DNA của sinh vật, từ thay thế một bazơ duy nhất đến sắp xếp lại lớn của nhiễm sắc thể.",
+        "explanation": "Đột biến là thay đổi trình tự DNA và là nguồn gốc biến dị di truyền mới. Nó nảy sinh từ lỗi sao chép, hư hại do bức xạ hoặc hóa chất, và yếu tố di truyền di động nhảy trong hệ gen. Phần lớn đột biến trung tính, nhiều gây hại, một ít có lợi trong môi trường nhất định. Tác dụng phụ thuộc vị trí: đổi vùng mã hóa có thể đổi protein, đổi vùng điều hòa đổi lượng tạo ra, đổi nơi khác có thể vô hình. Đột biến tế bào cơ thể góp phần ung thư nhưng không truyền cho con; chỉ đột biến tế bào sinh sản vào thế hệ sau. Qua tiến hóa, đột biến có lợi lan qua quần thể thành thích nghi, từ dung nạp lactôzơ đến kháng thuốc trừ sâu. Đột biến không đơn giản là hư hại hay tiến bộ: nó là biến dị tạo mù quáng cho chọn lọc và ngẫu nhiên tác động.",
+        "mechanism": "Lỗi nhân đôi, hư hại DNA không được sửa và sai sót tái tổ hợp làm thay đổi trình tự bazơ hoặc cấu trúc nhiễm sắc thể. Hệ thống sửa chữa khắc phục phần lớn hư hại; phần còn lại trở thành thay đổi thừa kế nếu có trong giao tử.",
+        "example": "Thay đổi một bazơ duy nhất trong gen huyết sắc tố làm biến đổi tế bào hồng cầu, gây bệnh hồng cầu hình liềm khi thừa kế hai lần nhưng bảo vệ khỏi sốt rét khi thừa kế một lần.",
+        "misconception": "Đột biến không xảy ra vì sinh vật cần chúng. Chúng nảy sinh ngẫu nhiên đối với tính hữu ích; chọn lọc, không phải nhu cầu, quyết định chúng có lan truyền hay không.",
+        "quiz": {
+          "question": "Đột biến nào có thể truyền cho con cái?",
+          "options": [
+            "Đột biến trong tế bào sinh sản tạo giao tử.",
+            "Đột biến trong tế bào da sau cháy nắng.",
+            "Đột biến trong tế bào cơ sau luyện tập."
+          ],
+          "answer_index": 0,
+          "answer": "Đột biến trong tế bào sinh sản tạo giao tử."
+        },
+        "diagram": {
+          "prompt": "Vẽ ba trình tự DNA ngắn thể hiện thay thế một bazơ, một bazơ bị xóa làm dịch khung đọc, và trình tự không đổi để so sánh.",
+          "spec": "Ba hàng chữ bazơ ngang xếp thẳng dọc, bazơ thay đổi làm nổi bật màu đỏ, mũi tên đánh dấu biến đổi, nhãn cho mỗi loại đột biến."
+        },
+        "audio_script_90s": "Mỗi hệ gen mang những chỉnh sửa nhỏ. Đột biến là thay đổi trình tự DNA: một chữ bị đổi, một chữ bị xóa, cả đoạn bị sao chép hoặc sắp xếp lại. Đột biến xảy ra khi DNA được sao chép không hoàn hảo, khi bức xạ hoặc hóa chất làm hư hại nó, hoặc khi yếu tố di truyền di động nhảy tới vị trí mới. Tế bào sửa chữa phần lớn hư hại, nhưng phần lọt qua trở thành biến dị. Phần lớn đột biến trung tính, không gây điều gì đáng chú ý. Nhiều đột biến gây hại. Một ít, trong môi trường thích hợp, hữu ích, và đó là những đột biến chọn lọc tự nhiên có thể lan qua quần thể. Thay đổi một chữ duy nhất trong gen huyết sắc tố minh họa sự phức tạp: thừa kế hai lần gây bệnh hồng cầu hình liềm, thừa kế một lần bảo vệ khỏi sốt rét. Bối cảnh quyết định đột biến là gánh nặng hay lợi thế. Đột biến trong tế bào cơ thể có thể góp phần gây ung thư nhưng chết cùng cá thể; chỉ đột biến trong tế bào sinh sản mới tới con cái và thế hệ tương lai. Vì vậy đột biến không phải tiến bộ và không đơn giản là hư hại. Nó là sự tạo ra cái mới một cách mù quáng, nguyên liệu mà từ đó tiến hóa, với thời gian và chọn lọc, xây dựng thích nghi."
+      }
+    },
+    {
+      "slug": "mitosis",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "cell",
+        "dna",
+        "meiosis",
+        "genetics"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Cell Reproduction"
+        },
+        {
+          "title": "Concepts of Biology",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Cellular Reproduction"
+        }
+      ],
+      "en": {
+        "title": "Mitosis",
+        "definition": "The division of a cell's nucleus that produces two genetically identical daughter nuclei, followed usually by division of the cytoplasm.",
+        "explanation": "Mitosis is how bodies grow, wounds heal, and worn cells are replaced. Before dividing, a cell copies its DNA so each chromosome consists of two identical sister chromatids. During mitosis, those chromatids are separated with mechanical precision and delivered to opposite ends of the cell, forming two nuclei with the same chromosome number and, barring rare errors, the same genetic instructions as the parent. The cytoplasm then divides, producing two daughter cells. A fertilised egg uses repeated mitosis to become an embryo of trillions of cells, all carrying essentially the same genome, while skin, gut, and bone marrow keep dividing throughout life to replace losses. Control is critical: checkpoints verify that DNA is copied and chromosomes are aligned before division proceeds. When control fails and cells divide without restraint, cancer can result. Mitosis thus embodies both continuity and risk: faithful copying sustains the body, while errors in copying or control reveal how tightly growth must be governed.",
+        "mechanism": "Chromosomes condense, align at the cell equator, and sister chromatids are pulled apart by spindle fibres to opposite poles. New nuclear membranes form, and cytokinesis splits the cytoplasm.",
+        "example": "Cells at the edge of a cut divide by mitosis to close the wound, replacing damaged skin with new cells carrying the same genetic instructions.",
+        "misconception": "Mitosis does not produce genetic variety for offspring. That is the role of meiosis; mitosis normally makes identical copies for growth and repair.",
+        "quiz": {
+          "question": "What is the usual result of mitosis?",
+          "options": [
+            "Two genetically identical daughter cells.",
+            "Four genetically varied gametes.",
+            "One cell with half the chromosomes."
+          ],
+          "answer_index": 0,
+          "answer": "Two genetically identical daughter cells."
+        },
+        "diagram": {
+          "prompt": "Draw four stages of mitosis in a row: chromosomes condensing, aligning in the middle, chromatids separating to opposite poles, and two daughter cells forming.",
+          "spec": "Four circular cells in sequence with arrows between them, chromosomes in a consistent colour, spindle fibres shown in the middle stages, stage labels below."
+        },
+        "audio_script_90s": "Your body is constantly rebuilding itself, and mitosis is the copying process that makes it possible. Before a cell divides, it duplicates its DNA, so every chromosome exists as two identical sister copies joined together. Then the cell builds a spindle, a set of fibres that attach to the chromosomes and pull the sisters apart to opposite ends. Two new nuclei form, each with a complete set of instructions, and the cell splits into two daughters. This is how a single fertilised egg becomes a body of trillions of cells. It is also how a cut closes, how the gut lining renews itself, and how bone marrow replaces blood cells every day. Precision matters. Checkpoints inspect whether DNA is fully copied and chromosomes are properly aligned before division proceeds. When those controls fail and cells divide without restraint, cancer can follow. Mitosis is therefore both maintenance and risk: faithful copying sustains you, cell by cell, while reminding us how carefully growth must be governed in a living body."
+      },
+      "vi": {
+        "title": "Nguyên phân",
+        "definition": "Sự phân chia nhân tế bào tạo ra hai nhân con giống hệt về di truyền, thường tiếp theo là phân chia tế bào chất.",
+        "explanation": "Nguyên phân là cách cơ thể lớn lên, vết thương lành và tế bào hao mòn được thay. Trước khi chia, tế bào sao chép DNA để mỗi nhiễm sắc thể gồm hai nhiễm sắc tử chị em giống hệt. Trong nguyên phân, chúng tách với độ chính xác cơ học về hai đầu đối diện, tạo hai nhân cùng số nhiễm sắc thể và gần như cùng chỉ dẫn di truyền. Tế bào chất chia, tạo hai tế bào con. Trứng thụ tinh dùng nguyên phân lặp lại thành phôi hàng nghìn tỉ tế bào cùng hệ gen, trong khi da, ruột và tủy xương chia suốt đời thay mất mát. Điểm kiểm tra xác minh DNA đã sao chép và nhiễm sắc thể xếp hàng trước khi chia tiếp. Khi kiểm soát thất bại, tế bào chia không kiềm chế và ung thư có thể xảy ra. Nguyên phân thể hiện liên tục lẫn rủi ro của tăng trưởng.",
+        "mechanism": "Nhiễm sắc thể ngưng tụ, xếp hàng ở mặt phẳng xích đạo tế bào, và nhiễm sắc tử chị em bị sợi thoi kéo về hai cực đối diện. Màng nhân mới hình thành, và phân chia tế bào chất tách tế bào chất.",
+        "example": "Tế bào ở mép vết cắt phân chia bằng nguyên phân để đóng vết thương, thay da hư hại bằng tế bào mới mang cùng chỉ dẫn di truyền.",
+        "misconception": "Nguyên phân không tạo biến dị di truyền cho con cái. Đó là vai trò của giảm phân; nguyên phân thường tạo bản sao giống hệt cho tăng trưởng và sửa chữa.",
+        "quiz": {
+          "question": "Kết quả thường gặp của nguyên phân là gì?",
+          "options": [
+            "Hai tế bào con giống hệt về di truyền.",
+            "Bốn giao tử biến dị về di truyền.",
+            "Một tế bào với nửa số nhiễm sắc thể."
+          ],
+          "answer_index": 0,
+          "answer": "Hai tế bào con giống hệt về di truyền."
+        },
+        "diagram": {
+          "prompt": "Vẽ bốn giai đoạn nguyên phân theo hàng: nhiễm sắc thể ngưng tụ, xếp hàng ở giữa, nhiễm sắc tử tách về hai cực đối diện, và hai tế bào con hình thành.",
+          "spec": "Bốn tế bào tròn theo trình tự với mũi tên giữa chúng, nhiễm sắc thể cùng một màu, sợi thoi thể hiện ở giai đoạn giữa, nhãn giai đoạn ở dưới."
+        },
+        "audio_script_90s": "Cơ thể bạn liên tục tự xây dựng lại, và nguyên phân là quá trình sao chép khiến điều đó khả thi. Trước khi tế bào phân chia, nó nhân đôi DNA, nên mỗi nhiễm sắc thể tồn tại như hai bản sao chị em giống hệt nối với nhau. Rồi tế bào xây dựng thoi phân bào, tập hợp sợi gắn vào nhiễm sắc thể và kéo hai chị em tách về hai đầu đối diện. Hai nhân mới hình thành, mỗi nhân có trọn bộ chỉ dẫn, và tế bào tách thành hai tế bào con. Đây là cách một trứng đã thụ tinh duy nhất trở thành cơ thể hàng nghìn tỉ tế bào. Đây cũng là cách vết cắt đóng lại, niêm mạc ruột tự đổi mới, và tủy xương thay thế tế bào máu mỗi ngày. Độ chính xác quan trọng. Điểm kiểm tra xem DNA đã sao chép đầy đủ và nhiễm sắc thể đã xếp hàng đúng chưa trước khi phân chia tiếp diễn. Khi kiểm soát ấy thất bại và tế bào phân chia không kiềm chế, ung thư có thể theo sau. Vì vậy nguyên phân vừa là bảo trì vừa là rủi ro: sao chép trung thực duy trì bạn, từng tế bào một, đồng thời nhắc chúng ta tăng trưởng trong cơ thể sống phải được quản lý cẩn thận thế nào."
+      }
+    },
+    {
+      "slug": "meiosis",
+      "threshold": {
+        "number": 5,
+        "en": "Life on Earth",
+        "vi": "Sự sống trên Trái Đất"
+      },
+      "related": [
+        "mitosis",
+        "genetics",
+        "evolution",
+        "mutation"
+      ],
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "license": "CC BY 4.0",
+          "chapter": "Cell Reproduction"
+        },
+        {
+          "title": "CK-12 Biology",
+          "publisher": "CK-12 Foundation",
+          "license": "CC BY-NC 3.0",
+          "chapter": "Meiosis"
+        }
+      ],
+      "en": {
+        "title": "Meiosis",
+        "definition": "The specialised cell division that halves chromosome number to produce gametes, shuffling genetic variation in the process.",
+        "explanation": "Meiosis is the division that makes sexual reproduction possible. Body cells carry two sets of chromosomes, one from each parent. If gametes also carried two sets, chromosome number would double every generation, so meiosis halves the number, producing sperm or egg cells with a single set. Fertilisation then restores the double set in the offspring. Meiosis does more than halve: paired chromosomes exchange segments in crossing over, and their independent assortment shuffles maternal and paternal chromosomes into new combinations. Each gamete is therefore genetically unique, which is why siblings differ and why populations maintain the variation natural selection acts upon. The process involves two successive divisions after one round of DNA copying, yielding four haploid cells. Errors in chromosome separation can produce gametes with extra or missing chromosomes, sometimes causing developmental disorders. Meiosis links the intimate scale of a single cell to the grand scale of evolution, generating fresh combinations of inherited instructions in every generation of sexually reproducing life.",
+        "mechanism": "Homologous chromosomes pair, exchange segments, then separate in the first division. Sister chromatids separate in the second division, producing four haploid gametes with shuffled gene combinations.",
+        "example": "Human meiosis produces eggs and sperm with twenty-three chromosomes each; fertilisation combines them into a cell with forty-six.",
+        "misconception": "Meiosis does not make identical copies for growth. It halves chromosome number and creates variation; mitosis handles growth and repair.",
+        "quiz": {
+          "question": "Why must meiosis halve the chromosome number?",
+          "options": [
+            "So fertilisation restores, rather than doubles, the number.",
+            "So gametes can photosynthesise.",
+            "So offspring are identical to parents."
+          ],
+          "answer_index": 0,
+          "answer": "So fertilisation restores, rather than doubles, the number."
+        },
+        "diagram": {
+          "prompt": "Draw meiosis as one cell with two chromosome pairs dividing twice into four gametes, showing crossing over in the first stage and different colour combinations in the final cells.",
+          "spec": "Branching layout from one cell to two to four, maternal chromosomes in one colour and paternal in another, exchanged segments visible, labels for each division."
+        },
+        "audio_script_90s": "Sexual reproduction poses an arithmetic problem. Body cells carry two sets of chromosomes, one from each parent. If eggs and sperm also carried two sets, the number would double every generation, and life would quickly collapse under its own instructions. Meiosis solves the problem by halving. It is a specialised division that produces gametes with a single chromosome set, so fertilisation restores the double set in the child. But meiosis does far more than count. Paired chromosomes embrace and exchange segments, mixing maternal and paternal instructions. Then the pairs assort independently, shuffling whole chromosomes into new combinations. Two divisions follow one round of copying, yielding four haploid cells, each genetically unique. That uniqueness is why siblings differ, why populations stay variable, and why natural selection always has fresh material to work with. Errors can occur, giving gametes extra or missing chromosomes, with serious developmental consequences. Still, the achievement is extraordinary: meiosis connects one cell's division to the diversity of whole species, generating new combinations of ancient instructions in every generation."
+      },
+      "vi": {
+        "title": "Giảm phân",
+        "definition": "Sự phân chia tế bào chuyên biệt làm giảm một nửa số nhiễm sắc thể để tạo giao tử, đồng thời xáo trộn biến dị di truyền trong quá trình.",
+        "explanation": "Giảm phân khiến sinh sản hữu tính khả thi. Tế bào cơ thể mang hai bộ nhiễm sắc thể, một từ mỗi cha mẹ. Nếu giao tử cũng mang hai bộ, số nhiễm sắc thể gấp đôi mỗi thế hệ, nên giảm phân giảm một nửa, tạo trứng hoặc tinh trùng một bộ. Thụ tinh khôi phục bộ đôi ở con. Giảm phân còn trao đổi đoạn giữa nhiễm sắc thể bắt cặp và phân ly độc lập xáo trộn nhiễm sắc thể mẹ, cha thành tổ hợp mới. Mỗi giao tử vì thế độc nhất di truyền, giải thích anh chị em khác nhau và quần thể giữ biến dị cho chọn lọc. Quá trình gồm hai lần chia sau một vòng sao chép DNA, tạo bốn tế bào đơn bội. Lỗi tách nhiễm sắc thể gây giao tử thừa hoặc thiếu, đôi khi rối loạn phát triển. Giảm phân nối một tế bào với tiến hóa toàn loài.",
+        "mechanism": "Nhiễm sắc thể tương đồng bắt cặp, trao đổi đoạn, rồi tách ra trong lần phân chia đầu. Nhiễm sắc tử chị em tách ra trong lần phân chia thứ hai, tạo bốn giao tử đơn bội với tổ hợp gen xáo trộn.",
+        "example": "Giảm phân ở người tạo trứng và tinh trùng mỗi loại có hai mươi ba nhiễm sắc thể; thụ tinh kết hợp chúng thành tế bào có bốn mươi sáu.",
+        "misconception": "Giảm phân không tạo bản sao giống hệt cho tăng trưởng. Nó giảm một nửa số nhiễm sắc thể và tạo biến dị; nguyên phân đảm nhận tăng trưởng và sửa chữa.",
+        "quiz": {
+          "question": "Vì sao giảm phân phải giảm một nửa số nhiễm sắc thể?",
+          "options": [
+            "Để thụ tinh khôi phục, thay vì tăng gấp đôi, con số.",
+            "Để giao tử có thể quang hợp.",
+            "Để con cái giống hệt cha mẹ."
+          ],
+          "answer_index": 0,
+          "answer": "Để thụ tinh khôi phục, thay vì tăng gấp đôi, con số."
+        },
+        "diagram": {
+          "prompt": "Vẽ giảm phân như một tế bào với hai cặp nhiễm sắc thể phân chia hai lần thành bốn giao tử, thể hiện trao đổi chéo ở giai đoạn đầu và tổ hợp màu khác nhau ở tế bào cuối.",
+          "spec": "Bố cục phân nhánh từ một tế bào thành hai rồi bốn, nhiễm sắc thể mẹ một màu và cha màu khác, đoạn trao đổi nhìn thấy được, nhãn cho mỗi lần phân chia."
+        },
+        "audio_script_90s": "Sinh sản hữu tính đặt ra bài toán số học. Tế bào cơ thể mang hai bộ nhiễm sắc thể, một từ mỗi cha mẹ. Nếu trứng và tinh trùng cũng mang hai bộ, con số sẽ tăng gấp đôi mỗi thế hệ, và sự sống nhanh chóng sụp đổ dưới chỉ dẫn của chính mình. Giảm phân giải quyết bài toán bằng cách giảm một nửa. Đó là sự phân chia chuyên biệt tạo giao tử với một bộ nhiễm sắc thể duy nhất, để thụ tinh khôi phục bộ đôi ở đứa trẻ. Nhưng giảm phân làm nhiều hơn đếm. Nhiễm sắc thể bắt cặp ôm nhau và trao đổi đoạn, trộn chỉ dẫn mẹ và cha. Rồi các cặp phân ly độc lập, xáo trộn toàn bộ nhiễm sắc thể thành tổ hợp mới. Hai lần phân chia theo sau một vòng sao chép, tạo bốn tế bào đơn bội, mỗi tế bào độc nhất về di truyền. Tính độc nhất ấy là lý do anh chị em khác nhau, quần thể giữ được biến dị, và chọn lọc tự nhiên luôn có nguyên liệu mới để làm việc. Lỗi có thể xảy ra, cho giao tử thừa hoặc thiếu nhiễm sắc thể, với hậu quả phát triển nghiêm trọng. Dù vậy, thành tựu thật phi thường: giảm phân nối sự phân chia của một tế bào với đa dạng của toàn loài, tạo tổ hợp mới của chỉ dẫn cổ xưa trong mỗi thế hệ."
+      }
+    }
+  ]
+}

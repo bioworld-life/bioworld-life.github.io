@@ -39,5 +39,23 @@ async function dailyInit(){
  const rec=document.getElementById('recent');if(rec)rec.innerHTML=[...d.articles].sort((a,b)=>(b.updated||'').localeCompare(a.updated||'')).slice(0,6).map(card).join('');
 }
 async function todayInit(){const t=document.getElementById('today-title');if(!t)return;const d=await (await fetch('/data/events.json')).json();const now=new Date(),key=String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');const ev=d.events.find(x=>x.date===key)||d.events[now.getDate()%d.events.length];t.textContent=ev[lang];document.getElementById('today-text').textContent=lang==='vi'?ev.text_vi:ev.text_en}
-document.addEventListener('DOMContentLoaded',()=>{searchInit();browseInit();dailyInit();todayInit()});
+function playerInit(){document.querySelectorAll('[data-player]').forEach(el=>{try{window.BioWorldPlayerReader&&BioWorldPlayerReader.init(el,JSON.parse(el.dataset.player))}catch(e){el.textContent=e.message}})}
+async function askInit(){const btn=document.getElementById('askbtn'),q=document.getElementById('askq'),box=document.getElementById('answer');if(!btn||!q||!box)return;const d=await load();btn.onclick=()=>{const hits=d.articles.map(a=>[score(a,q.value),a]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,5);box.style.display='block';box.innerHTML='<b>'+(lang==='vi'?'Bài liên quan nhất:':'Best matches:')+'</b><br>'+(hits.map(x=>`• <a href="${x[1].url[lang]}">${x[1][lang].title}</a> — ${x[1][lang].summary}`).join('<br>')||(lang==='vi'?'Chưa thấy bài khớp.':'No match yet.'))}}
+async function historyInit(){const inp=document.getElementById('history-date');if(!inp)return;const d=await (await fetch('/data/events.json')).json();inp.onchange=()=>{const key=inp.value.slice(5),ev=d.events.find(x=>x.date===key);document.getElementById('history-meta').innerHTML=ev?`<a href="${ev.url[lang]}">${ev.year} · ${ev[lang]}</a>`:(lang==='vi'?'Không có sự kiện ngày này trong 60 mục.':'No event for this date in the 60 entries.')}}
+
+function navInit(){
+ const bar=document.querySelector('.topbar'),inner=document.querySelector('.topbar-in'),nav=document.querySelector('.topnav');
+ if(!bar||!inner||!nav||inner.querySelector('.nav-burger'))return;
+ const quick=document.createElement('div');quick.className='nav-quick';
+ quick.innerHTML=`<a href="${root}browse/" aria-label="${lang==='vi'?'Tìm kiếm':'Search'}">🔎</a><a href="${root}player/" aria-label="${lang==='vi'?'Trình phát':'Player'}">🎧</a><a href="${lang==='vi'?'/':'/vi/'}" aria-label="Language">${lang==='vi'?'EN':'VI'}</a>`;
+ const btn=document.createElement('button');btn.className='nav-burger';btn.type='button';btn.textContent='☰';
+ btn.setAttribute('aria-label',lang==='vi'?'Mở menu':'Open menu');btn.setAttribute('aria-expanded','false');
+ inner.insertBefore(quick,nav);inner.insertBefore(btn,nav);
+ const set=open=>{bar.classList.toggle('open',open);btn.textContent=open?'✕':'☰';btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?(lang==='vi'?'Đóng menu':'Close menu'):(lang==='vi'?'Mở menu':'Open menu'))};
+ btn.onclick=e=>{e.stopPropagation();set(!bar.classList.contains('open'))};
+ nav.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+ document.addEventListener('click',e=>{if(bar.classList.contains('open')&&!bar.contains(e.target))set(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+}
+document.addEventListener('DOMContentLoaded',()=>{navInit();searchInit();browseInit();dailyInit();todayInit();playerInit();askInit();historyInit()});
 })();

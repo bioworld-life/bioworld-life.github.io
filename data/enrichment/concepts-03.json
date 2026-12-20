@@ -1,0 +1,1810 @@
+{
+  "collection": "concepts-03",
+  "version": 1,
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "notes": {
+    "en": "Deep concept enrichment. Each explanation is written for a curious general reader and checked to contain between one hundred twenty and one hundred eighty words.",
+    "vi": "Nội dung mở rộng sâu về các khái niệm. Mỗi phần giải thích được viết cho độc giả phổ thông ham hiểu biết và được kiểm tra để có từ một trăm hai mươi đến một trăm tám mươi từ."
+  },
+  "concepts": [
+    {
+      "slug": "science",
+      "title": {
+        "en": "Science",
+        "vi": "Khoa học"
+      },
+      "en": {
+        "title": "Science",
+        "definition": "Science is a systematic way of building reliable knowledge about the natural and social world through observation, measurement, reasoning, testing, and open criticism.",
+        "explanation": "Science is not merely a collection of facts, although facts matter. It is a disciplined social process for reducing error. Researchers begin with questions, compare rival explanations, gather evidence in ways others can inspect, and revise claims when better evidence appears. A strong scientific claim does more than sound plausible: it makes risky predictions, survives attempts to refute it, fits measurements from independent methods, and explains a wide range of observations with few arbitrary assumptions. Science also records uncertainty honestly, because knowing the limits of a measurement is part of knowing the result. Its authority does not come from titles, tradition, or majority opinion. It comes from transparent methods, repeatable findings, and the willingness of a community to change its mind. That is why science can be both conservative and revolutionary: it resists weak evidence, yet reorganizes itself when strong evidence demands a new picture of reality.",
+        "mechanism": "Questions become testable hypotheses; methods and data are exposed to peer scrutiny; independent teams repeat or challenge results; successful explanations are integrated into broader theories, while failed claims are corrected, narrowed, or abandoned.",
+        "example": "When astronomers found that distant galaxies were receding, the claim gained strength because spectra, distance estimates, background radiation, and later observations from different instruments all pointed toward an expanding universe.",
+        "misconception": "A common misconception is that science proves ideas once and for all. In practice, evidence can make a claim extremely reliable without making it immune to future refinement.",
+        "quiz": {
+          "question": "What gives a scientific claim its strongest authority?",
+          "options": [
+            "The seniority of the person proposing it",
+            "Repeatable evidence that survives criticism",
+            "Agreement with tradition",
+            "A large number of online supporters"
+          ],
+          "answer_index": 1,
+          "explanation": "Scientific authority rests on transparent methods, independent checking, and evidence that remains standing after serious attempts to challenge it."
+        },
+        "audio_script": "Science is a way of learning that expects to be corrected. It asks clear questions, tests rival explanations, shares methods and data, and changes when evidence improves. A claim becomes trustworthy not because an important person said it, but because independent investigators can check it and it continues to explain what we observe. Science therefore gives us both knowledge and humility: confidence where evidence is strong, and honest uncertainty where the story is still unfolding."
+      },
+      "vi": {
+        "title": "Khoa học",
+        "definition": "Khoa học là cách có hệ thống để xây dựng tri thức đáng tin cậy về thế giới tự nhiên và xã hội bằng quan sát, đo lường, suy luận, kiểm nghiệm và phê bình công khai.",
+        "explanation": "Khoa học không chỉ là tập hợp sự kiện, dù sự kiện rất quan trọng. Đó là quá trình xã hội có kỷ luật nhằm giảm sai lầm bằng câu hỏi rõ, bằng chứng kiểm tra được và phê bình công khai. Một nhận định mạnh phải đưa ra dự đoán táo bạo, vượt qua nỗ lực bác bỏ và phù hợp với phép đo từ nhiều phương pháp độc lập. Khoa học cũng ghi nhận sự không chắc chắn, vì hiểu giới hạn của phép đo là một phần của việc hiểu kết quả. Uy tín của nó không đến từ chức danh, truyền thống hay ý kiến số đông, mà từ phương pháp minh bạch và kết quả có thể lặp lại. Khi bằng chứng mạnh xuất hiện, cộng đồng sẵn sàng sắp xếp lại bức tranh về thực tại thay vì bảo vệ niềm tin cũ. Vì vậy khoa học vừa thận trọng trước bằng chứng yếu, vừa cách mạng khi bằng chứng buộc ta thay đổi.",
+        "mechanism": "Câu hỏi trở thành giả thuyết có thể kiểm nghiệm; phương pháp và dữ liệu được đưa ra để đồng nghiệp xem xét; các nhóm độc lập lặp lại hoặc thách thức kết quả; cách giải thích thành công được gắn vào lý thuyết rộng hơn, còn nhận định thất bại bị sửa, thu hẹp hoặc loại bỏ.",
+        "example": "Khi các nhà thiên văn phát hiện những thiên hà xa đang rời xa nhau, nhận định ấy mạnh lên vì phổ ánh sáng, ước lượng khoảng cách, bức xạ nền và các quan sát sau đó bằng nhiều thiết bị khác nhau đều hướng tới một vũ trụ đang giãn nở.",
+        "misconception": "Một hiểu lầm phổ biến là khoa học chứng minh mọi ý tưởng một lần cho mãi mãi. Trong thực tế, bằng chứng có thể làm một nhận định cực kỳ đáng tin cậy mà không khiến nó miễn nhiễm trước sự tinh chỉnh trong tương lai.",
+        "quiz": {
+          "question": "Điều gì tạo nên uy tín mạnh nhất cho một nhận định khoa học?",
+          "options": [
+            "Thâm niên của người đề xuất",
+            "Bằng chứng có thể lặp lại và vượt qua phê bình",
+            "Sự phù hợp với truyền thống",
+            "Số lượng lớn người ủng hộ trên mạng"
+          ],
+          "answer_index": 1,
+          "explanation": "Uy tín khoa học dựa trên phương pháp minh bạch, kiểm tra độc lập và bằng chứng vẫn đứng vững sau những nỗ lực thách thức nghiêm túc."
+        },
+        "audio_script": "Khoa học là cách học hỏi luôn sẵn sàng được sửa sai. Nó đặt câu hỏi rõ ràng, kiểm nghiệm các cách giải thích đối địch, chia sẻ phương pháp và dữ liệu, rồi thay đổi khi bằng chứng tốt hơn. Một nhận định trở nên đáng tin không phải vì người quan trọng đã nói ra, mà vì những nhà nghiên cứu độc lập có thể kiểm tra và nó vẫn giải thích được điều ta quan sát. Vì vậy khoa học cho ta cả tri thức lẫn sự khiêm tốn: tự tin nơi bằng chứng mạnh, và trung thực về điều chưa chắc chắn nơi câu chuyện còn đang mở ra."
+      },
+      "sources": [
+        {
+          "title": "Science and Technology Studies: An Introductory Reader",
+          "publisher": "Routledge",
+          "type": "book"
+        },
+        {
+          "title": "The Structure of Scientific Revolutions",
+          "author": "Thomas S. Kuhn",
+          "publisher": "University of Chicago Press",
+          "type": "book"
+        },
+        {
+          "title": "Understanding Science",
+          "publisher": "University of California Museum of Paleontology",
+          "type": "educational resource"
+        }
+      ],
+      "threshold": {
+        "number": 6,
+        "en": "Collective learning lets humans accumulate, test, and transmit knowledge across generations.",
+        "vi": "Học tập tập thể giúp con người tích lũy, kiểm nghiệm và truyền tri thức qua nhiều thế hệ."
+      },
+      "related": [
+        "scientific-method",
+        "technology",
+        "philosophy",
+        "future"
+      ],
+      "diagram": {
+        "type": "cycle",
+        "en": {
+          "title": "The self-correcting loop of science",
+          "nodes": [
+            "Question",
+            "Evidence",
+            "Criticism",
+            "Revision",
+            "Better question"
+          ],
+          "caption": "Knowledge improves when claims circulate through evidence and open criticism."
+        },
+        "vi": {
+          "title": "Vòng tự sửa sai của khoa học",
+          "nodes": [
+            "Câu hỏi",
+            "Bằng chứng",
+            "Phê bình",
+            "Sửa đổi",
+            "Câu hỏi tốt hơn"
+          ],
+          "caption": "Tri thức tiến bộ khi nhận định đi qua bằng chứng và phê bình công khai."
+        }
+      }
+    },
+    {
+      "slug": "scientific-method",
+      "title": {
+        "en": "Scientific Method",
+        "vi": "Phương pháp khoa học"
+      },
+      "en": {
+        "title": "Scientific Method",
+        "definition": "The scientific method is a family of procedures for turning questions into testable claims, gathering evidence fairly, and deciding how strongly the evidence supports each claim.",
+        "explanation": "The scientific method is often drawn as a straight staircase: observe, hypothesize, experiment, conclude. Real research is messier and more interesting. Scientists may begin with a surprising observation, a mathematical pattern, a failed instrument, or a theory that predicts something nobody has seen. They then design comparisons that could reveal whether an explanation is wrong. Controls, random assignment, blind analysis, calibration, and statistical models all serve one purpose: preventing hope, habit, and hidden bias from masquerading as evidence. Replication matters because a single result may reflect chance or a local flaw. Negative results matter too, since knowing what does not work narrows the search. The method is therefore not a ritual that guarantees truth. It is a set of safeguards that makes error easier to detect, disagreement more productive, and confidence better earned. Different fields adapt the safeguards to their objects, from particles to patients to past climates.",
+        "mechanism": "A claim is stated so that observations could count against it; variables are controlled or modeled; data are collected under declared rules; uncertainty is estimated; results are replicated and compared with rival explanations before confidence rises.",
+        "example": "To test whether a new fertilizer works, researchers assign plots randomly, keep soil and watering comparable, measure yields without knowing which plot received which treatment, and repeat the trial across seasons and farms.",
+        "misconception": "It is a misconception that every science must perform laboratory experiments. Astronomy, geology, and evolutionary biology often test claims through prediction, comparison, and evidence left by natural processes.",
+        "quiz": {
+          "question": "Why are controls important in an experiment?",
+          "options": [
+            "They make the preferred result more likely",
+            "They help separate the tested effect from other influences",
+            "They remove the need for replication",
+            "They guarantee that a hypothesis is true"
+          ],
+          "answer_index": 1,
+          "explanation": "Controls provide a fair comparison, making it harder for unrelated influences or bias to imitate the effect being tested."
+        },
+        "audio_script": "The scientific method is not a rigid staircase. It is a toolkit for keeping ourselves honest. We state claims that could fail, design fair comparisons, measure uncertainty, and invite other people to repeat the work. Controls, blinding, and replication do not guarantee truth, but they expose error. That is the quiet power of the method: it turns disagreement into better evidence."
+      },
+      "vi": {
+        "title": "Phương pháp khoa học",
+        "definition": "Phương pháp khoa học là một họ các quy trình biến câu hỏi thành nhận định có thể kiểm nghiệm, thu thập bằng chứng công bằng và quyết định bằng chứng ủng hộ mỗi nhận định mạnh đến đâu.",
+        "explanation": "Phương pháp khoa học thường được vẽ như cầu thang thẳng: quan sát, đặt giả thuyết, làm thí nghiệm, kết luận. Nghiên cứu thật rối hơn. Nhà khoa học có thể bắt đầu từ quan sát bất ngờ, mẫu hình toán học, thiết bị hỏng hoặc lý thuyết dự đoán điều chưa ai thấy. Sau đó họ thiết kế phép so sánh có thể cho thấy một cách giải thích là sai. Nhóm đối chứng, phân bổ ngẫu nhiên, phân tích mù, hiệu chuẩn và mô hình thống kê đều ngăn hy vọng, thói quen cùng thiên lệch ẩn núp giả dạng thành bằng chứng. Việc lặp lại quan trọng vì một kết quả đơn lẻ có thể phản ánh may rủi hoặc lỗi cục bộ. Kết quả âm cũng quan trọng, vì biết điều gì không hiệu quả giúp thu hẹp tìm kiếm. Phương pháp này không bảo đảm chân lý; nó giúp sai lầm dễ bị phát hiện và niềm tin được đặt đúng chỗ hơn.",
+        "mechanism": "Một nhận định được phát biểu sao cho quan sát có thể chống lại nó; các biến được kiểm soát hoặc mô hình hóa; dữ liệu được thu thập theo quy tắc đã công bố; độ không chắc chắn được ước lượng; kết quả được lặp lại và so sánh với các cách giải thích đối địch trước khi niềm tin tăng lên.",
+        "example": "Để kiểm tra một loại phân bón mới có hiệu quả không, nhà nghiên cứu phân bổ luống đất ngẫu nhiên, giữ đất và tưới nước tương đương, đo năng suất mà không biết luống nào nhận xử lý nào, rồi lặp lại thử nghiệm qua nhiều mùa và trang trại.",
+        "misconception": "Hiểu rằng mọi khoa học đều phải làm thí nghiệm trong phòng là một hiểu lầm. Thiên văn học, địa chất học và sinh học tiến hóa thường kiểm nghiệm nhận định bằng dự đoán, so sánh và bằng chứng do quá trình tự nhiên để lại.",
+        "quiz": {
+          "question": "Vì sao nhóm đối chứng quan trọng trong thí nghiệm?",
+          "options": [
+            "Nó làm kết quả mong muốn dễ xảy ra hơn",
+            "Nó giúp tách hiệu ứng được kiểm tra khỏi các ảnh hưởng khác",
+            "Nó loại bỏ nhu cầu lặp lại",
+            "Nó bảo đảm giả thuyết là đúng"
+          ],
+          "answer_index": 1,
+          "explanation": "Nhóm đối chứng tạo phép so sánh công bằng, khiến ảnh hưởng không liên quan hoặc thiên lệch khó giả dạng thành hiệu ứng đang được kiểm tra."
+        },
+        "audio_script": "Phương pháp khoa học không phải một cầu thang cứng nhắc. Đó là bộ công cụ giúp ta giữ sự trung thực với chính mình. Ta phát biểu nhận định có thể thất bại, thiết kế phép so sánh công bằng, đo độ không chắc chắn và mời người khác lặp lại công việc. Đối chứng, làm mù và lặp lại không bảo đảm chân lý, nhưng chúng phơi bày sai lầm. Đó là sức mạnh thầm lặng của phương pháp: biến bất đồng thành bằng chứng tốt hơn."
+      },
+      "sources": [
+        {
+          "title": "The Logic of Scientific Discovery",
+          "author": "Karl Popper",
+          "publisher": "Routledge",
+          "type": "book"
+        },
+        {
+          "title": "Understanding Science: How Science Really Works",
+          "publisher": "University of California Museum of Paleontology",
+          "type": "educational resource"
+        },
+        {
+          "title": "Experimental Design and Analysis",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        }
+      ],
+      "threshold": {
+        "number": 8,
+        "en": "Modern science accelerates the modern revolution by linking inquiry, instruments, and industry.",
+        "vi": "Khoa học hiện đại tăng tốc cuộc cách mạng hiện đại bằng cách nối nghiên cứu, thiết bị và công nghiệp."
+      },
+      "related": [
+        "science",
+        "technology",
+        "philosophy",
+        "ai"
+      ],
+      "diagram": {
+        "type": "flow",
+        "en": {
+          "title": "From question to confidence",
+          "nodes": [
+            "Testable claim",
+            "Fair comparison",
+            "Data",
+            "Uncertainty",
+            "Replication",
+            "Revised confidence"
+          ],
+          "caption": "Each step is a safeguard against fooling ourselves."
+        },
+        "vi": {
+          "title": "Từ câu hỏi đến niềm tin",
+          "nodes": [
+            "Nhận định có thể kiểm nghiệm",
+            "So sánh công bằng",
+            "Dữ liệu",
+            "Độ không chắc chắn",
+            "Lặp lại",
+            "Niềm tin đã sửa"
+          ],
+          "caption": "Mỗi bước là một biện pháp bảo vệ chống tự lừa dối."
+        }
+      }
+    },
+    {
+      "slug": "technology",
+      "title": {
+        "en": "Technology",
+        "vi": "Công nghệ"
+      },
+      "en": {
+        "title": "Technology",
+        "definition": "Technology is the organized use of knowledge, materials, energy, and skill to make tools and systems that extend human capacities and reshape how people live.",
+        "explanation": "Technology is older than writing, cities, and farming. A sharpened stone, a controlled fire, and a woven basket are technologies because they store practical knowledge outside the body and let a group do what unaided hands cannot. As societies grew, technologies began to combine: metallurgy improved tools, tools improved measurement, measurement improved engines, and engines transformed transport, war, medicine, and food production. Each advance creates new possibilities and new dependencies. A technology is therefore never only an object. It includes supply chains, maintenance skills, standards, laws, habits, and the environments that absorb its waste. Judging technology well means asking who benefits, who bears risk, what skills are gained or lost, and whether the system can be repaired or governed. The deepest pattern is cumulative: yesterday's breakthrough becomes today's platform, allowing combinations nobody originally planned. That cumulative power explains both human flourishing and the scale of modern ecological danger.",
+        "mechanism": "Knowledge is embodied in artifacts and procedures; successful designs are copied, standardized, and combined; infrastructure lowers the cost of use; feedback from users and failures drives redesign, while lock-in can preserve inferior systems.",
+        "example": "The printing press combined movable type, ink, paper, finance, and distribution networks. It lowered the cost of books, spread literacy and dissent, standardized languages, and changed religion, science, and politics.",
+        "misconception": "Technology is not synonymous with electronic gadgets, and newer is not automatically better. A durable hand tool, a seed variety, or a public-health routine can be profound technology.",
+        "quiz": {
+          "question": "Which statement best describes technology?",
+          "options": [
+            "Only machines powered by electricity",
+            "Knowledge embodied in tools, systems, and practices",
+            "Any product sold by a large company",
+            "A force that always improves society"
+          ],
+          "answer_index": 1,
+          "explanation": "Technology includes artifacts plus the skills, infrastructures, standards, and social arrangements that make them work."
+        },
+        "audio_script": "Technology began long before computers. Fire, stone tools, baskets, boats, and writing all extended what human bodies and memories could do. Every technology is also a system of materials, skills, rules, and waste. So the wise question is not simply whether a tool is new. We should ask what it makes possible, who benefits, who carries the risk, and whether we can repair and govern it."
+      },
+      "vi": {
+        "title": "Công nghệ",
+        "definition": "Công nghệ là việc sử dụng có tổ chức tri thức, vật liệu, năng lượng và kỹ năng để tạo công cụ cùng hệ thống mở rộng năng lực con người và định hình lại cách sống.",
+        "explanation": "Công nghệ già hơn chữ viết, thành phố và nông nghiệp. Viên đá mài sắc, ngọn lửa được kiểm soát và chiếc giỏ đan đều lưu tri thức thực tiễn bên ngoài cơ thể, giúp nhóm người làm điều bàn tay trần không làm được. Khi xã hội lớn lên, các công nghệ kết hợp: luyện kim cải tiến công cụ, công cụ cải tiến đo lường, đo lường cải tiến động cơ, rồi động cơ biến đổi vận tải, y học và sản xuất lương thực. Mỗi tiến bộ tạo khả năng mới cùng sự phụ thuộc mới. Công nghệ không chỉ là một vật; nó gồm chuỗi cung ứng, kỹ năng bảo trì, tiêu chuẩn, luật lệ, thói quen và môi trường hấp thụ chất thải. Đánh giá tốt phải hỏi ai hưởng lợi, ai chịu rủi ro, kỹ năng nào thêm hoặc mất, và hệ thống có sửa chữa, quản trị được không. Đột phá hôm qua trở thành nền tảng hôm nay, giải thích cả thịnh vượng lẫn nguy hiểm sinh thái hiện đại.",
+        "mechanism": "Tri thức được thể hiện trong vật phẩm và quy trình; thiết kế thành công được sao chép, chuẩn hóa và kết hợp; hạ tầng làm giảm chi phí sử dụng; phản hồi từ người dùng và thất bại thúc đẩy thiết kế lại, trong khi sự khóa chặt có thể giữ lại hệ thống kém hơn.",
+        "example": "Máy in kết hợp chữ rời, mực, giấy, tài chính và mạng phân phối. Nó giảm giá sách, lan truyền khả năng đọc viết và ý kiến phản biện, chuẩn hóa ngôn ngữ, đồng thời thay đổi tôn giáo, khoa học và chính trị.",
+        "misconception": "Công nghệ không đồng nghĩa với thiết bị điện tử, và mới hơn không tự động tốt hơn. Một công cụ cầm tay bền, một giống cây trồng hay một quy trình y tế công cộng đều có thể là công nghệ sâu sắc.",
+        "quiz": {
+          "question": "Nhận định nào mô tả đúng nhất về công nghệ?",
+          "options": [
+            "Chỉ máy móc chạy bằng điện",
+            "Tri thức thể hiện trong công cụ, hệ thống và thực hành",
+            "Bất kỳ sản phẩm nào do công ty lớn bán",
+            "Một lực luôn cải thiện xã hội"
+          ],
+          "answer_index": 1,
+          "explanation": "Công nghệ gồm vật phẩm cùng kỹ năng, hạ tầng, tiêu chuẩn và sắp xếp xã hội giúp chúng vận hành."
+        },
+        "audio_script": "Công nghệ bắt đầu rất lâu trước máy tính. Lửa, công cụ đá, giỏ, thuyền và chữ viết đều mở rộng điều cơ thể cùng trí nhớ con người có thể làm. Mỗi công nghệ cũng là một hệ thống vật liệu, kỹ năng, quy tắc và chất thải. Vì vậy câu hỏi khôn ngoan không chỉ là công cụ có mới không. Ta nên hỏi nó mở ra điều gì, ai hưởng lợi, ai chịu rủi ro, và ta có thể sửa chữa cùng quản trị nó không."
+      },
+      "sources": [
+        {
+          "title": "The Evolution of Technology",
+          "author": "George Basalla",
+          "publisher": "Cambridge University Press",
+          "type": "book"
+        },
+        {
+          "title": "What Technology Wants",
+          "author": "Kevin Kelly",
+          "publisher": "Viking",
+          "type": "book"
+        },
+        {
+          "title": "Technology and Culture",
+          "publisher": "Johns Hopkins University Press",
+          "type": "journal"
+        }
+      ],
+      "threshold": {
+        "number": 6,
+        "en": "Tools and collective learning allow knowledge to accumulate beyond one lifetime.",
+        "vi": "Công cụ và học tập tập thể cho phép tri thức tích lũy vượt qua một đời người."
+      },
+      "related": [
+        "science",
+        "ai",
+        "automation",
+        "future",
+        "ethics"
+      ],
+      "diagram": {
+        "type": "network",
+        "en": {
+          "title": "A technology is a system",
+          "nodes": [
+            "Knowledge",
+            "Materials",
+            "Energy",
+            "Skills",
+            "Rules",
+            "Users",
+            "Waste"
+          ],
+          "caption": "Removing one part can change the behavior of the whole system."
+        },
+        "vi": {
+          "title": "Công nghệ là một hệ thống",
+          "nodes": [
+            "Tri thức",
+            "Vật liệu",
+            "Năng lượng",
+            "Kỹ năng",
+            "Quy tắc",
+            "Người dùng",
+            "Chất thải"
+          ],
+          "caption": "Loại bỏ một phần có thể thay đổi hành vi của toàn hệ thống."
+        }
+      }
+    },
+    {
+      "slug": "ai",
+      "title": {
+        "en": "AI",
+        "vi": "Trí tuệ nhân tạo"
+      },
+      "en": {
+        "title": "AI",
+        "definition": "Artificial intelligence is the field of building computational systems that perceive, learn, reason, generate, or act in ways that perform tasks associated with human intelligence.",
+        "explanation": "Artificial intelligence is not one invention but a shifting frontier of methods. Early systems followed explicit rules written by programmers. Modern machine learning instead adjusts millions or billions of internal parameters so that patterns in data improve predictions. Language models learn statistical structure from text and can draft, summarize, translate, and code, while vision systems classify images and robots combine perception with action. These abilities are powerful yet uneven: a system may solve a hard examination question and fail a simple question about the physical world. It may also reproduce bias in training data, invent confident falsehoods, or optimize a stated goal in an unwanted way. Understanding artificial intelligence therefore requires asking what data shaped it, what objective it pursues, how it was evaluated, who can inspect it, and what happens when it errs. The central human question is not whether machines think exactly as we do. It is how to gain their speed and pattern-finding while preserving judgment, accountability, and human purposes.",
+        "mechanism": "Data and an objective shape a model; training adjusts parameters to reduce error; inference applies the learned pattern to new inputs; feedback, retrieval, tools, and human review can improve reliability, while distribution shift can degrade performance.",
+        "example": "A medical imaging system trained on many labeled scans may flag subtle patterns for a radiologist, but it still needs validation across hospitals, scanners, ages, and populations before its alerts deserve trust.",
+        "misconception": "Fluent language does not by itself prove understanding, consciousness, or truthfulness. A model can produce a polished answer that is unsupported or plainly false.",
+        "quiz": {
+          "question": "Why can a fluent artificial intelligence answer still be unreliable?",
+          "options": [
+            "Fluency guarantees factual accuracy",
+            "The system may generate plausible patterns without verified truth",
+            "Computers cannot process language",
+            "All training data are fictional"
+          ],
+          "answer_index": 1,
+          "explanation": "Many systems optimize prediction and plausibility, so their output must be checked against evidence, especially for consequential decisions."
+        },
+        "audio_script": "Artificial intelligence learns patterns from data and uses them to predict, generate, classify, or act. That gives it remarkable speed, but not automatic wisdom. It can inherit bias, invent false details, and fail when the world differs from its training examples. Use it as a powerful partner, not an unquestionable authority. Ask what data shaped it, how it was tested, and who remains responsible when it is wrong."
+      },
+      "vi": {
+        "title": "Trí tuệ nhân tạo",
+        "definition": "Trí tuệ nhân tạo là lĩnh vực xây dựng hệ thống tính toán biết cảm nhận, học, suy luận, tạo nội dung hoặc hành động để thực hiện những nhiệm vụ gắn với trí tuệ con người.",
+        "explanation": "Trí tuệ nhân tạo không phải một phát minh duy nhất mà là biên giới thay đổi của nhiều phương pháp. Học máy hiện đại điều chỉnh hàng triệu hoặc hàng tỷ thông số để mẫu hình trong dữ liệu cải thiện dự đoán. Mô hình ngôn ngữ có thể soạn thảo, tóm tắt, dịch thuật và viết mã; hệ thống thị giác phân loại hình ảnh; người máy kết hợp cảm nhận với hành động. Năng lực ấy mạnh nhưng không đều: hệ thống có thể giải câu hỏi thi khó mà thất bại trước câu hỏi đơn giản về thế giới vật chất. Nó cũng có thể tái tạo thiên lệch, bịa điều sai một cách tự tin hoặc tối ưu mục tiêu theo cách không mong muốn. Vì vậy phải hỏi dữ liệu nào định hình nó, nó được đánh giá ra sao, ai kiểm tra được nó và điều gì xảy ra khi nó sai. Phải dùng tốc độ máy mà vẫn giữ phán đoán cùng trách nhiệm.",
+        "mechanism": "Dữ liệu và một mục tiêu định hình mô hình; huấn luyện điều chỉnh thông số để giảm sai số; suy luận áp dụng mẫu hình đã học vào đầu vào mới; phản hồi, truy xuất, công cụ và rà soát của con người có thể tăng độ tin cậy, trong khi sự dịch chuyển phân phối có thể làm hiệu năng giảm.",
+        "example": "Một hệ thống hình ảnh y tế được huấn luyện trên nhiều ảnh quét đã gán nhãn có thể đánh dấu mẫu hình tinh tế cho bác sĩ chẩn đoán hình ảnh, nhưng vẫn cần kiểm chứng qua nhiều bệnh viện, máy quét, độ tuổi và nhóm dân cư trước khi cảnh báo của nó đáng tin.",
+        "misconception": "Ngôn ngữ trôi chảy tự nó không chứng minh sự hiểu biết, ý thức hay tính chân thật. Một mô hình có thể tạo câu trả lời bóng bẩy nhưng thiếu căn cứ hoặc sai rõ ràng.",
+        "quiz": {
+          "question": "Vì sao câu trả lời trôi chảy của trí tuệ nhân tạo vẫn có thể không đáng tin?",
+          "options": [
+            "Trôi chảy bảo đảm đúng sự kiện",
+            "Hệ thống có thể tạo mẫu hình hợp lý mà không có sự thật đã kiểm chứng",
+            "Máy tính không thể xử lý ngôn ngữ",
+            "Mọi dữ liệu huấn luyện đều hư cấu"
+          ],
+          "answer_index": 1,
+          "explanation": "Nhiều hệ thống tối ưu dự đoán và tính hợp lý, vì vậy đầu ra của chúng phải được kiểm tra bằng bằng chứng, nhất là với quyết định quan trọng."
+        },
+        "audio_script": "Trí tuệ nhân tạo học mẫu hình từ dữ liệu và dùng chúng để dự đoán, tạo nội dung, phân loại hoặc hành động. Điều đó cho nó tốc độ đáng kinh ngạc, nhưng không tự động cho sự khôn ngoan. Nó có thể thừa hưởng thiên lệch, bịa chi tiết sai và thất bại khi thế giới khác ví dụ huấn luyện. Hãy dùng nó như đối tác mạnh mẽ, không phải thẩm quyền không thể chất vấn. Hãy hỏi dữ liệu nào đã định hình nó, nó được kiểm tra ra sao, và ai chịu trách nhiệm khi nó sai."
+      },
+      "sources": [
+        {
+          "title": "Artificial Intelligence: A Modern Approach",
+          "authors": [
+            "Stuart Russell",
+            "Peter Norvig"
+          ],
+          "publisher": "Pearson",
+          "type": "textbook"
+        },
+        {
+          "title": "Deep Learning",
+          "authors": [
+            "Ian Goodfellow",
+            "Yoshua Bengio",
+            "Aaron Courville"
+          ],
+          "publisher": "MIT Press",
+          "type": "textbook"
+        },
+        {
+          "title": "AI Risk Management Framework",
+          "publisher": "National Institute of Standards and Technology",
+          "type": "framework"
+        }
+      ],
+      "threshold": {
+        "number": 8,
+        "en": "Computation extends the modern revolution by automating parts of perception, language, and decision-making.",
+        "vi": "Tính toán mở rộng cuộc cách mạng hiện đại bằng cách tự động hóa một phần cảm nhận, ngôn ngữ và ra quyết định."
+      },
+      "related": [
+        "technology",
+        "automation",
+        "science",
+        "ethics",
+        "future"
+      ],
+      "diagram": {
+        "type": "flow",
+        "en": {
+          "title": "How a learning system improves and fails",
+          "nodes": [
+            "Data",
+            "Objective",
+            "Training",
+            "Model",
+            "New situation",
+            "Evaluation",
+            "Human oversight"
+          ],
+          "caption": "Performance depends on the match between training conditions and real use."
+        },
+        "vi": {
+          "title": "Hệ thống học cải thiện và thất bại ra sao",
+          "nodes": [
+            "Dữ liệu",
+            "Mục tiêu",
+            "Huấn luyện",
+            "Mô hình",
+            "Tình huống mới",
+            "Đánh giá",
+            "Giám sát của con người"
+          ],
+          "caption": "Hiệu năng phụ thuộc vào mức phù hợp giữa điều kiện huấn luyện và sử dụng thật."
+        }
+      }
+    },
+    {
+      "slug": "automation",
+      "title": {
+        "en": "Automation",
+        "vi": "Tự động hóa"
+      },
+      "en": {
+        "title": "Automation",
+        "definition": "Automation is the use of machines, software, sensors, and feedback controls to perform tasks with reduced direct human intervention while still requiring human design and oversight.",
+        "explanation": "Automation begins whenever a process can sense its state, compare that state with a goal, and act to reduce the difference. A thermostat is simple automation; a factory cell, aircraft autopilot, warehouse network, or software workflow is automation layered upon automation. Its promise is consistency, speed, safety, and freedom from repetitive or dangerous work. Its danger is brittleness: systems optimized for normal conditions may fail strangely at the edge, while people who rarely practice manual control may lose the skill needed during an emergency. Automation also redistributes work rather than simply deleting it. Jobs change toward design, maintenance, exception handling, care, judgment, and responsibility for outcomes. Whether that transition is humane depends on education, bargaining power, ownership, and public policy, not on machinery alone. The mature question is therefore not whether humans or machines should do everything. It is which tasks should be delegated, which must remain understandable, and how people stay capable enough to intervene when the automated world surprises us.",
+        "mechanism": "Sensors measure a process; a controller compares measurement with a target; actuators change the process; logs and alarms reveal exceptions; humans set goals, maintain equipment, handle unusual cases, and revise the rules when conditions change.",
+        "example": "In a modern greenhouse, sensors track temperature, humidity, light, and soil moisture. Vents, shades, heaters, and irrigation adjust automatically, while growers inspect plants, calibrate instruments, and decide strategy for disease or market changes.",
+        "misconception": "Automation does not mean a system needs no people. It often hides human labor in design, data labeling, maintenance, cleaning, logistics, and emergency response.",
+        "quiz": {
+          "question": "What is the core loop in automation?",
+          "options": [
+            "Sense, compare, act, and check again",
+            "Advertise, sell, and expand",
+            "Memorize, recite, and forget",
+            "Remove every human decision permanently"
+          ],
+          "answer_index": 0,
+          "explanation": "Feedback control repeatedly senses a state, compares it with a goal, acts, and measures the result."
+        },
+        "audio_script": "Automation is a feedback loop: sense, compare, act, and check again. It can make work faster, safer, and more consistent. But automated systems can be brittle when conditions change, and people can lose manual skill if they never practice. Good automation does not erase human responsibility. It delegates routine action while keeping people able to understand, override, and improve the system."
+      },
+      "vi": {
+        "title": "Tự động hóa",
+        "definition": "Tự động hóa là việc dùng máy móc, phần mềm, cảm biến và điều khiển phản hồi để thực hiện nhiệm vụ với ít can thiệp trực tiếp của con người hơn, trong khi vẫn cần con người thiết kế và giám sát.",
+        "explanation": "Tự động hóa bắt đầu khi một quá trình cảm nhận trạng thái của mình, so sánh với mục tiêu và hành động để giảm chênh lệch. Lời hứa của nó là nhất quán, tốc độ, an toàn và giải phóng khỏi việc lặp lại hoặc nguy hiểm. Nguy cơ là tính dễ vỡ: hệ thống tối ưu cho điều kiện bình thường có thể thất bại kỳ lạ ở biên, còn người ít luyện điều khiển thủ công có thể mất kỹ năng lúc khẩn cấp. Tự động hóa cũng phân phối lại công việc hướng tới thiết kế, bảo trì, xử lý ngoại lệ, chăm sóc và phán đoán. Quá trình chuyển đổi có nhân văn hay không phụ thuộc giáo dục, sức thương lượng, quyền sở hữu và chính sách công. Cần biết nhiệm vụ nào giao phó được và con người can thiệp ra sao khi hệ thống gây bất ngờ.",
+        "mechanism": "Cảm biến đo một quá trình; bộ điều khiển so sánh phép đo với mục tiêu; cơ cấu chấp hành thay đổi quá trình; nhật ký và cảnh báo cho thấy ngoại lệ; con người đặt mục tiêu, bảo trì thiết bị, xử lý trường hợp bất thường và sửa quy tắc khi điều kiện thay đổi.",
+        "example": "Trong nhà kính hiện đại, cảm biến theo dõi nhiệt độ, độ ẩm, ánh sáng và độ ẩm đất. Cửa thông gió, màn che, máy sưởi và tưới tiêu tự điều chỉnh, trong khi người trồng kiểm tra cây, hiệu chuẩn thiết bị và quyết định chiến lược trước bệnh tật hay thay đổi thị trường.",
+        "misconception": "Tự động hóa không nghĩa là hệ thống không cần con người. Nó thường giấu lao động con người trong thiết kế, gán nhãn dữ liệu, bảo trì, vệ sinh, hậu cần và ứng phó khẩn cấp.",
+        "quiz": {
+          "question": "Vòng cốt lõi trong tự động hóa là gì?",
+          "options": [
+            "Cảm nhận, so sánh, hành động và kiểm tra lại",
+            "Quảng cáo, bán hàng và mở rộng",
+            "Ghi nhớ, đọc lại và quên",
+            "Loại bỏ vĩnh viễn mọi quyết định của con người"
+          ],
+          "answer_index": 0,
+          "explanation": "Điều khiển phản hồi liên tục cảm nhận trạng thái, so sánh với mục tiêu, hành động và đo kết quả."
+        },
+        "audio_script": "Tự động hóa là một vòng phản hồi: cảm nhận, so sánh, hành động và kiểm tra lại. Nó có thể làm công việc nhanh hơn, an toàn hơn và nhất quán hơn. Nhưng hệ thống tự động có thể dễ vỡ khi điều kiện thay đổi, và con người có thể mất kỹ năng thủ công nếu không bao giờ luyện tập. Tự động hóa tốt không xóa trách nhiệm của con người. Nó giao phó hành động thường lệ trong khi giữ cho con người khả năng hiểu, ghi đè và cải tiến hệ thống."
+      },
+      "sources": [
+        {
+          "title": "Automation and the Future of Work",
+          "author": "Aaron Benanav",
+          "publisher": "Verso",
+          "type": "book"
+        },
+        {
+          "title": "Modern Control Engineering",
+          "author": "Katsuhiko Ogata",
+          "publisher": "Pearson",
+          "type": "textbook"
+        },
+        {
+          "title": "The Second Machine Age",
+          "authors": [
+            "Erik Brynjolfsson",
+            "Andrew McAfee"
+          ],
+          "publisher": "W. W. Norton",
+          "type": "book"
+        }
+      ],
+      "threshold": {
+        "number": 8,
+        "en": "Industrial and digital automation multiply energy use, production, and the speed of change.",
+        "vi": "Tự động hóa công nghiệp và kỹ thuật số nhân lên việc dùng năng lượng, sản xuất và tốc độ thay đổi."
+      },
+      "related": [
+        "technology",
+        "ai",
+        "future",
+        "ethics",
+        "science"
+      ],
+      "diagram": {
+        "type": "cycle",
+        "en": {
+          "title": "Feedback control",
+          "nodes": [
+            "Goal",
+            "Sensor",
+            "Comparison",
+            "Action",
+            "Process",
+            "New measurement"
+          ],
+          "caption": "A human supervisor sets goals and handles exceptions outside the loop."
+        },
+        "vi": {
+          "title": "Điều khiển phản hồi",
+          "nodes": [
+            "Mục tiêu",
+            "Cảm biến",
+            "So sánh",
+            "Hành động",
+            "Quá trình",
+            "Phép đo mới"
+          ],
+          "caption": "Người giám sát đặt mục tiêu và xử lý ngoại lệ bên ngoài vòng lặp."
+        }
+      }
+    },
+    {
+      "slug": "future",
+      "title": {
+        "en": "Future",
+        "vi": "Tương lai"
+      },
+      "en": {
+        "title": "Future",
+        "definition": "The future is the set of possible states that may follow from present conditions, physical constraints, chance events, and choices made by living beings and institutions.",
+        "explanation": "The future is not a country waiting to be discovered, nor a single road already paved. It is a branching field of possibilities constrained by physics, ecology, resources, habits, and decisions. Some features are highly predictable: seasons will turn, populations will age, and carbon already emitted will influence climate for generations. Others depend on inventions, conflicts, values, and accidents that cannot be forecast precisely. Serious futures thinking therefore uses scenarios rather than pretending to possess prophecy. It asks which trends are robust, which assumptions are fragile, where thresholds could flip a system, and which actions keep good options open. The far future also changes moral perspective. Decisions about energy, artificial intelligence, biodiversity, and nuclear weapons can affect people who cannot vote today, including generations not yet born. To think about the future well is to combine evidence with imagination and responsibility. We cannot control what comes, but we can influence probabilities, prepare for surprises, and leave descendants more freedom rather than fewer choices.",
+        "mechanism": "Present stocks and flows create momentum; feedback can amplify or damp change; tipping points produce abrupt shifts; choices alter incentives and constraints; scenario planning tests decisions against several plausible paths instead of one fragile forecast.",
+        "example": "A coastal city planning for sea-level rise can combine tide records, land subsidence, storm models, and neighborhood values to compare defenses, wetland restoration, building rules, and phased retreat under multiple scenarios.",
+        "misconception": "A prediction is not the same as a scenario. A scenario explores a plausible path to improve decisions; it does not claim that events must unfold exactly that way.",
+        "quiz": {
+          "question": "Why do planners use several scenarios?",
+          "options": [
+            "To avoid making any decision",
+            "To test choices against different plausible futures",
+            "Because the future is already fully known",
+            "To replace evidence with imagination"
+          ],
+          "answer_index": 1,
+          "explanation": "Multiple scenarios reveal which decisions are robust, which are fragile, and where flexibility is valuable."
+        },
+        "audio_script": "The future is not a single road. It is a branching field shaped by physics, ecology, chance, and choice. Some trends are predictable, but inventions, conflicts, and values can redirect the path. Good futures thinking uses scenarios, watches for tipping points, and protects options for people who cannot speak today. We cannot command tomorrow, but we can change its probabilities."
+      },
+      "vi": {
+        "title": "Tương lai",
+        "definition": "Tương lai là tập hợp các trạng thái có thể tiếp nối từ điều kiện hiện tại, ràng buộc vật lý, biến cố ngẫu nhiên và lựa chọn của sinh vật cùng các thể chế.",
+        "explanation": "Tương lai không phải miền đất chờ khám phá, cũng không phải con đường duy nhất đã lát sẵn. Đó là trường khả năng phân nhánh bị ràng buộc bởi vật lý, sinh thái, tài nguyên, thói quen và quyết định. Mùa luân chuyển, dân số già đi, khí thải đã phát ảnh hưởng khí hậu nhiều thế hệ. Điều khác phụ thuộc phát minh, xung đột, giá trị và tai nạn không thể dự báo chính xác. Tư duy tương lai nghiêm túc vì vậy dùng kịch bản thay vì giả vờ có lời tiên tri. Nó hỏi xu hướng nào vững, giả định nào mong manh, ngưỡng nào có thể lật hệ thống và hành động nào giữ lựa chọn tốt còn mở. Quyết định về năng lượng, trí tuệ nhân tạo, đa dạng sinh học và vũ khí hạt nhân ảnh hưởng cả người chưa sinh. Ta không kiểm soát được điều sẽ đến, nhưng có thể đổi xác suất, chuẩn bị cho bất ngờ và để lại nhiều tự do hơn cho hậu duệ.",
+        "mechanism": "Các kho dự trữ và dòng chảy hiện tại tạo đà; phản hồi có thể khuếch đại hoặc làm giảm thay đổi; điểm tới hạn tạo chuyển biến đột ngột; lựa chọn làm thay đổi động lực và ràng buộc; hoạch định kịch bản kiểm tra quyết định trước nhiều con đường hợp lý thay vì một dự báo mong manh.",
+        "example": "Một thành phố ven biển hoạch định trước nước biển dâng có thể kết hợp hồ sơ thủy triều, lún đất, mô hình bão và giá trị của khu dân cư để so sánh đê chắn, phục hồi đất ngập nước, quy tắc xây dựng và rút lui theo giai đoạn trong nhiều kịch bản.",
+        "misconception": "Dự đoán không giống kịch bản. Kịch bản khám phá một con đường hợp lý để cải thiện quyết định; nó không khẳng định sự kiện buộc phải diễn ra đúng như vậy.",
+        "quiz": {
+          "question": "Vì sao người hoạch định dùng nhiều kịch bản?",
+          "options": [
+            "Để tránh đưa ra bất kỳ quyết định nào",
+            "Để kiểm tra lựa chọn trước nhiều tương lai hợp lý khác nhau",
+            "Vì tương lai đã được biết trọn vẹn",
+            "Để thay bằng chứng bằng trí tưởng tượng"
+          ],
+          "answer_index": 1,
+          "explanation": "Nhiều kịch bản cho thấy quyết định nào vững chắc, quyết định nào mong manh và nơi nào tính linh hoạt có giá trị."
+        },
+        "audio_script": "Tương lai không phải một con đường duy nhất. Đó là một trường phân nhánh được định hình bởi vật lý, sinh thái, ngẫu nhiên và lựa chọn. Một số xu hướng có thể dự đoán, nhưng phát minh, xung đột và giá trị có thể đổi hướng con đường. Tư duy tương lai tốt dùng kịch bản, theo dõi điểm tới hạn và bảo vệ lựa chọn cho những người hôm nay chưa thể lên tiếng. Ta không thể ra lệnh cho ngày mai, nhưng có thể thay đổi xác suất của nó."
+      },
+      "sources": [
+        {
+          "title": "The Precipice: Existential Risk and the Future of Humanity",
+          "author": "Toby Ord",
+          "publisher": "Hachette Books",
+          "type": "book"
+        },
+        {
+          "title": "Thinking in Systems",
+          "author": "Donella H. Meadows",
+          "publisher": "Chelsea Green Publishing",
+          "type": "book"
+        },
+        {
+          "title": "Scenario Planning: A Field Guide to the Future",
+          "author": "Woody Wade",
+          "publisher": "Wiley",
+          "type": "book"
+        }
+      ],
+      "threshold": {
+        "number": 8,
+        "en": "The modern revolution creates planetary-scale choices whose consequences extend far beyond the present.",
+        "vi": "Cuộc cách mạng hiện đại tạo ra lựa chọn quy mô hành tinh với hậu quả vượt xa hiện tại."
+      },
+      "related": [
+        "technology",
+        "ai",
+        "climate",
+        "ethics",
+        "meaning"
+      ],
+      "diagram": {
+        "type": "branching",
+        "en": {
+          "title": "A branching future",
+          "nodes": [
+            "Present conditions",
+            "Choices",
+            "Chance events",
+            "Several scenarios",
+            "Robust actions"
+          ],
+          "caption": "Planning improves when decisions are tested across more than one path."
+        },
+        "vi": {
+          "title": "Tương lai phân nhánh",
+          "nodes": [
+            "Điều kiện hiện tại",
+            "Lựa chọn",
+            "Biến cố ngẫu nhiên",
+            "Nhiều kịch bản",
+            "Hành động vững chắc"
+          ],
+          "caption": "Hoạch định tốt hơn khi quyết định được kiểm tra trên nhiều con đường."
+        }
+      }
+    },
+    {
+      "slug": "universe",
+      "title": {
+        "en": "Universe",
+        "vi": "Vũ trụ"
+      },
+      "en": {
+        "title": "Universe",
+        "definition": "The universe is all of space, time, matter, and energy, including regions beyond what telescopes can presently observe and the laws that govern their behavior.",
+        "explanation": "The universe is everything physical: space, time, matter, energy, and the relationships among them. The part we can observe is limited by the speed of light and by cosmic expansion, so our observable universe is a horizon, not necessarily the whole of reality. Within that horizon are hundreds of billions of galaxies, each containing vast numbers of stars, planets, gas, dust, black holes, and dark matter whose gravity shapes structure. Ordinary atoms make up only a small fraction of the total energy budget; dark energy appears to drive the accelerating expansion of space. The universe has a history. It began hot and dense, cooled as it expanded, formed nuclei and atoms, then stars and galaxies, and eventually planets where chemistry could become biology. Studying the universe therefore joins the largest scales with the smallest: particle physics informs the first seconds, while telescopes read light that left galaxies billions of years ago. We are local products of a cosmic process far older and larger than humanity.",
+        "mechanism": "Gravity gathers matter into structures while expansion stretches space; radiation cools as volume grows; nuclear and chemical processes create complexity; dark matter deepens gravitational wells and dark energy accelerates expansion on the largest scales.",
+        "example": "Light from a galaxy ten billion light-years away shows that galaxy as it was long before Earth existed, turning telescopes into time machines that sample different eras of cosmic history.",
+        "misconception": "The observable universe is not known to be the entire universe. It is the region from which light has had time to reach us since the early hot phase.",
+        "quiz": {
+          "question": "What limits the observable universe?",
+          "options": [
+            "The size of Earth",
+            "The finite speed of light and cosmic expansion",
+            "The number of telescopes built",
+            "The edge of the Milky Way"
+          ],
+          "answer_index": 1,
+          "explanation": "We can receive only signals that have had time to travel to us, and expansion affects which regions can ever send such signals."
+        },
+        "audio_script": "The universe is all of space, time, matter, and energy. Our telescopes reveal only the part whose light has reached us, yet that horizon already contains hundreds of billions of galaxies. The cosmos began hot and dense, cooled as it expanded, and gradually built atoms, stars, planets, and life. When we look outward, we also look backward into the history that made us possible."
+      },
+      "vi": {
+        "title": "Vũ trụ",
+        "definition": "Vũ trụ là toàn bộ không gian, thời gian, vật chất và năng lượng, gồm cả những vùng vượt ngoài điều kính thiên văn hiện có thể quan sát cùng các quy luật chi phối hành vi của chúng.",
+        "explanation": "Vũ trụ là mọi thứ vật chất: không gian, thời gian, vật chất, năng lượng và quan hệ giữa chúng. Phần ta quan sát được bị giới hạn bởi tốc độ ánh sáng cùng sự giãn nở, nên đó là một chân trời, không nhất thiết là toàn bộ thực tại. Trong chân trời ấy có hàng trăm tỷ thiên hà chứa vô số ngôi sao, hành tinh, khí, bụi, lỗ đen và vật chất tối. Vũ trụ có lịch sử: bắt đầu nóng và đặc, nguội khi giãn nở, tạo hạt nhân, nguyên tử, ngôi sao, thiên hà, rồi hành tinh nơi hóa học có thể thành sinh học. Nghiên cứu vũ trụ nối quy mô nhỏ nhất với lớn nhất, vì vật lý hạt giải thích những giây đầu, còn kính thiên văn đọc ánh sáng rời thiên hà hàng tỷ năm trước. Ta là sản phẩm của quá trình vũ trụ lớn hơn nhân loại rất nhiều.",
+        "mechanism": "Trọng lực gom vật chất thành cấu trúc trong khi giãn nở kéo căng không gian; bức xạ nguội khi thể tích tăng; quá trình hạt nhân và hóa học tạo độ phức tạp; vật chất tối làm sâu các giếng trọng lực và năng lượng tối tăng tốc giãn nở ở quy mô lớn nhất.",
+        "example": "Ánh sáng từ một thiên hà cách mười tỷ năm ánh sáng cho thấy thiên hà ấy như nó từng tồn tại rất lâu trước khi Trái Đất xuất hiện, biến kính thiên văn thành cỗ máy thời gian lấy mẫu nhiều thời đại của lịch sử vũ trụ.",
+        "misconception": "Vũ trụ quan sát được không được biết là toàn bộ vũ trụ. Đó là vùng mà ánh sáng đã có đủ thời gian đến với ta kể từ giai đoạn nóng ban đầu.",
+        "quiz": {
+          "question": "Điều gì giới hạn vũ trụ quan sát được?",
+          "options": [
+            "Kích thước của Trái Đất",
+            "Tốc độ hữu hạn của ánh sáng và sự giãn nở của vũ trụ",
+            "Số kính thiên văn đã chế tạo",
+            "Rìa của Dải Ngân Hà"
+          ],
+          "answer_index": 1,
+          "explanation": "Ta chỉ nhận được tín hiệu đã có đủ thời gian truyền tới, và giãn nở ảnh hưởng vùng nào có thể gửi tín hiệu như vậy."
+        },
+        "audio_script": "Vũ trụ là toàn bộ không gian, thời gian, vật chất và năng lượng. Kính thiên văn chỉ cho thấy phần ánh sáng đã đến với ta, nhưng chân trời ấy đã chứa hàng trăm tỷ thiên hà. Vũ trụ bắt đầu nóng và đặc, nguội đi khi giãn nở, rồi dần tạo nguyên tử, ngôi sao, hành tinh và sự sống. Khi nhìn ra ngoài, ta cũng nhìn ngược vào lịch sử đã làm cho sự tồn tại của mình trở nên khả thi."
+      },
+      "sources": [
+        {
+          "title": "Astronomy",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        },
+        {
+          "title": "Cosmology",
+          "author": "Steven Weinberg",
+          "publisher": "Oxford University Press",
+          "type": "book"
+        },
+        {
+          "title": "NASA Science: Universe",
+          "publisher": "National Aeronautics and Space Administration",
+          "type": "educational resource"
+        }
+      ],
+      "threshold": {
+        "number": 1,
+        "en": "The Big Bang begins space, time, matter, and energy as we understand them.",
+        "vi": "Vụ Nổ Lớn khởi đầu không gian, thời gian, vật chất và năng lượng như ta hiểu chúng."
+      },
+      "related": [
+        "big-bang",
+        "stars",
+        "chemical-elements",
+        "earth",
+        "future"
+      ],
+      "diagram": {
+        "type": "scale",
+        "en": {
+          "title": "Scales within the observable universe",
+          "nodes": [
+            "Particles",
+            "Atoms",
+            "Planets",
+            "Stars",
+            "Galaxies",
+            "Cosmic web"
+          ],
+          "caption": "Complexity appears at many scales, governed by the same physical laws."
+        },
+        "vi": {
+          "title": "Các quy mô trong vũ trụ quan sát được",
+          "nodes": [
+            "Hạt",
+            "Nguyên tử",
+            "Hành tinh",
+            "Ngôi sao",
+            "Thiên hà",
+            "Mạng vũ trụ"
+          ],
+          "caption": "Độ phức tạp xuất hiện ở nhiều quy mô, chịu cùng các quy luật vật lý."
+        }
+      }
+    },
+    {
+      "slug": "big-bang",
+      "title": {
+        "en": "Big Bang",
+        "vi": "Vụ Nổ Lớn"
+      },
+      "en": {
+        "title": "Big Bang",
+        "definition": "The Big Bang is the scientific model describing how the universe expanded and cooled from an extremely hot, dense early state about thirteen point eight billion years ago.",
+        "explanation": "The Big Bang model does not describe an explosion into pre-existing empty space. It describes space itself expanding, carrying matter and radiation with it, so distant galaxies recede and the early universe was hotter and denser everywhere. Evidence comes from several independent directions. Galaxies show a systematic redshift with distance. A faint microwave background fills the sky with the cooled glow of the early hot phase. The proportions of hydrogen, helium, and lithium match calculations from nuclear reactions in the first minutes. Structures observed today also fit growth from tiny early fluctuations measured in that background radiation. The model is powerful because it connects these facts quantitatively, yet it leaves deep questions open: what set the initial conditions, why matter survived over antimatter, and how quantum gravity behaved at the earliest moments. Those unknowns do not erase the evidence for expansion and cooling. They mark the boundary where a successful theory invites a deeper one.",
+        "mechanism": "Expansion stretches wavelengths and lowers temperature; particles combine into nuclei, then neutral atoms; gravity amplifies small density differences into galaxies; relic radiation and light-element abundances preserve measurable traces of the first minutes.",
+        "example": "The cosmic microwave background is now only a few degrees above absolute zero, but its pattern records a time when the universe was a hot plasma and photons could not yet travel freely.",
+        "misconception": "There was no known center where the Big Bang happened and no outside into which it exploded. Expansion occurred throughout space, so every region can see distant regions receding.",
+        "quiz": {
+          "question": "Which observation supports the Big Bang model?",
+          "options": [
+            "A faint microwave background across the sky",
+            "Earth occupying the center of expansion",
+            "Galaxies moving without pattern",
+            "Stars forming before atoms"
+          ],
+          "answer_index": 0,
+          "explanation": "The cosmic microwave background is the cooled relic radiation expected from an early hot, dense universe."
+        },
+        "audio_script": "The Big Bang was not an explosion into empty space. Space itself expanded and cooled. Galaxies recede, a faint microwave glow fills the sky, and the amounts of light elements match reactions from the first minutes. Together these clues reveal a universe with a hot beginning about thirteen point eight billion years ago, while still leaving the deepest first moments open to inquiry."
+      },
+      "vi": {
+        "title": "Vụ Nổ Lớn",
+        "definition": "Vụ Nổ Lớn là mô hình khoa học mô tả vũ trụ giãn nở và nguội đi từ trạng thái ban đầu cực nóng, cực đặc khoảng mười ba phẩy tám tỷ năm trước.",
+        "explanation": "Mô hình Vụ Nổ Lớn không mô tả vụ nổ vào không gian trống có sẵn. Nó mô tả chính không gian giãn nở, mang theo vật chất và bức xạ, nên thiên hà xa rời xa nhau và vũ trụ ban đầu nóng, đặc ở mọi nơi. Bằng chứng đến từ nhiều hướng độc lập. Thiên hà cho thấy dịch chuyển đỏ có hệ thống theo khoảng cách. Nền vi sóng mờ phủ khắp bầu trời là ánh sáng đã nguội của giai đoạn nóng ban đầu. Tỷ lệ hydro, heli và liti khớp tính toán phản ứng hạt nhân trong những phút đầu. Cấu trúc hôm nay cũng khớp tăng trưởng từ dao động nhỏ đo được trong bức xạ nền. Mô hình vẫn để lại câu hỏi sâu về điều kiện ban đầu, vật chất thắng phản vật chất và trọng lực lượng tử ở khoảnh khắc sớm nhất. Điều chưa biết ấy không xóa bằng chứng giãn nở; nó đánh dấu nơi lý thuyết thành công mời gọi lý thuyết sâu hơn.",
+        "mechanism": "Giãn nở kéo dài bước sóng và hạ nhiệt độ; hạt kết hợp thành hạt nhân, rồi nguyên tử trung hòa; trọng lực khuếch đại chênh lệch mật độ nhỏ thành thiên hà; bức xạ tàn dư và lượng nguyên tố nhẹ lưu giữ dấu vết đo được của những phút đầu tiên.",
+        "example": "Nền vi sóng vũ trụ nay chỉ cao hơn độ không tuyệt đối vài độ, nhưng mẫu hình của nó ghi lại thời kỳ vũ trụ là một khí ion hóa nóng và hạt ánh sáng chưa thể truyền đi tự do.",
+        "misconception": "Không có tâm đã biết nơi Vụ Nổ Lớn xảy ra và không có bên ngoài để nó nổ vào. Giãn nở diễn ra khắp không gian, vì vậy mỗi vùng đều có thể thấy các vùng xa rời xa.",
+        "quiz": {
+          "question": "Quan sát nào ủng hộ mô hình Vụ Nổ Lớn?",
+          "options": [
+            "Một nền vi sóng mờ khắp bầu trời",
+            "Trái Đất nằm ở tâm giãn nở",
+            "Thiên hà chuyển động không mẫu hình",
+            "Ngôi sao hình thành trước nguyên tử"
+          ],
+          "answer_index": 0,
+          "explanation": "Nền vi sóng vũ trụ là bức xạ tàn dư đã nguội được kỳ vọng từ một vũ trụ ban đầu nóng và đặc."
+        },
+        "audio_script": "Vụ Nổ Lớn không phải vụ nổ vào không gian trống. Chính không gian giãn nở và nguội đi. Các thiên hà rời xa, một ánh vi sóng mờ phủ khắp bầu trời, và lượng nguyên tố nhẹ phù hợp với phản ứng trong những phút đầu tiên. Cùng nhau, những manh mối này cho thấy vũ trụ có khởi đầu nóng khoảng mười ba phẩy tám tỷ năm trước, đồng thời vẫn để những khoảnh khắc đầu tiên sâu nhất mở cho tìm tòi."
+      },
+      "sources": [
+        {
+          "title": "The First Three Minutes",
+          "author": "Steven Weinberg",
+          "publisher": "Basic Books",
+          "type": "book"
+        },
+        {
+          "title": "Astronomy",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        },
+        {
+          "title": "Planck Mission Results",
+          "publisher": "European Space Agency",
+          "type": "research summary"
+        }
+      ],
+      "threshold": {
+        "number": 1,
+        "en": "Threshold one: a hot, dense beginning expands into space, time, matter, and energy.",
+        "vi": "Ngưỡng một: một khởi đầu nóng và đặc giãn nở thành không gian, thời gian, vật chất và năng lượng."
+      },
+      "related": [
+        "universe",
+        "stars",
+        "chemical-elements",
+        "science"
+      ],
+      "diagram": {
+        "type": "timeline",
+        "en": {
+          "title": "Cooling through cosmic time",
+          "nodes": [
+            "Hot dense state",
+            "First nuclei",
+            "First atoms",
+            "First stars",
+            "Galaxies",
+            "Planets"
+          ],
+          "caption": "Expansion lowers temperature and permits new forms of complexity."
+        },
+        "vi": {
+          "title": "Nguội đi qua thời gian vũ trụ",
+          "nodes": [
+            "Trạng thái nóng đặc",
+            "Hạt nhân đầu tiên",
+            "Nguyên tử đầu tiên",
+            "Ngôi sao đầu tiên",
+            "Thiên hà",
+            "Hành tinh"
+          ],
+          "caption": "Giãn nở hạ nhiệt độ và cho phép những hình thức phức tạp mới."
+        }
+      }
+    },
+    {
+      "slug": "stars",
+      "title": {
+        "en": "Stars",
+        "vi": "Các ngôi sao"
+      },
+      "en": {
+        "title": "Stars",
+        "definition": "Stars are massive, luminous spheres of plasma held together by gravity and powered mainly by nuclear fusion in their cores, producing light, heat, and heavier elements.",
+        "explanation": "Stars form when gravity pulls cold gas and dust into collapsing clouds. As the core compresses, temperature rises until hydrogen nuclei fuse into helium and release energy. That outward flow of radiation and pressure balances gravity for most of a star's life, creating a stable furnace. Mass decides destiny. Small red dwarfs burn slowly for trillions of years. Sun-like stars swell into red giants and leave white dwarfs. Massive stars race through heavier fuels, forge elements up to iron, then collapse and explode, scattering enriched material into space. Stars therefore do far more than shine. They manufacture much of the periodic table, heat planetary surfaces, drive winds and radiation that shape atmospheres, and provide clocks and beacons for navigation. Every carbon atom in a human body and most oxygen, calcium, and iron were made in stars or stellar explosions. To study stars is to study both cosmic engines and the ancestry of matter.",
+        "mechanism": "Gravity compresses gas until fusion begins; fusion releases energy that resists collapse; composition and mass set luminosity and lifespan; late-stage burning, winds, and supernovae return newly forged elements to interstellar space.",
+        "example": "The Sun fuses about six hundred million tons of hydrogen each second. Its stable output has allowed liquid water and photosynthesis to persist on Earth for billions of years.",
+        "misconception": "Stars do not burn like wood in oxygen. Their energy comes from nuclear fusion, where light nuclei combine and a small amount of mass becomes energy.",
+        "quiz": {
+          "question": "What mainly powers a mature star?",
+          "options": [
+            "Chemical burning with oxygen",
+            "Nuclear fusion in the core",
+            "Reflected light from planets",
+            "Friction from orbiting dust"
+          ],
+          "answer_index": 1,
+          "explanation": "Fusion converts light nuclei into heavier ones and releases energy that balances gravitational collapse."
+        },
+        "audio_script": "A star is gravity and fusion in balance. Gravity squeezes gas inward, while fusion in the core pushes energy outward as light and heat. Massive stars forge heavier elements and scatter them when they die. The carbon in your body and the iron in your blood carry that stellar ancestry. Stars are not distant decorations; they are the furnaces that made complex matter possible."
+      },
+      "vi": {
+        "title": "Các ngôi sao",
+        "definition": "Ngôi sao là những khối khí ion hóa lớn, phát sáng, được giữ bởi trọng lực và chủ yếu được cấp năng lượng bởi phản ứng tổng hợp hạt nhân trong lõi, tạo ánh sáng, nhiệt và nguyên tố nặng hơn.",
+        "explanation": "Ngôi sao hình thành khi trọng lực kéo khí lạnh và bụi thành đám mây sụp đổ. Lõi bị nén nóng đến lúc hạt nhân hydro tổng hợp thành heli và giải phóng năng lượng. Dòng bức xạ cùng áp suất hướng ra cân bằng trọng lực trong phần lớn đời sao. Khối lượng quyết định số phận: sao lùn đỏ cháy chậm hàng nghìn tỷ năm, sao giống Mặt Trời thành khổng lồ đỏ rồi lùn trắng, sao lớn rèn nguyên tố tới sắt rồi nổ tung, rải vật chất giàu nguyên tố vào không gian. Ngôi sao không chỉ phát sáng; chúng chế tạo phần lớn bảng tuần hoàn, sưởi hành tinh, tạo gió và bức xạ định hình khí quyển. Mọi nguyên tử cacbon trong cơ thể người cùng phần lớn oxy, canxi, sắt đều sinh ra trong sao hoặc vụ nổ sao. Nghiên cứu ngôi sao là nghiên cứu động cơ vũ trụ và nguồn gốc của vật chất.",
+        "mechanism": "Trọng lực nén khí đến khi tổng hợp hạt nhân bắt đầu; tổng hợp giải phóng năng lượng chống lại sụp đổ; thành phần và khối lượng quyết định độ sáng cùng tuổi thọ; giai đoạn cháy muộn, gió sao và siêu tân tinh trả nguyên tố mới rèn về không gian giữa các sao.",
+        "example": "Mặt Trời tổng hợp khoảng sáu trăm triệu tấn hydro mỗi giây. Sản lượng ổn định của nó đã cho phép nước lỏng và quang hợp tồn tại trên Trái Đất hàng tỷ năm.",
+        "misconception": "Ngôi sao không cháy như gỗ trong oxy. Năng lượng của chúng đến từ tổng hợp hạt nhân, nơi hạt nhân nhẹ kết hợp và một lượng nhỏ khối lượng trở thành năng lượng.",
+        "quiz": {
+          "question": "Điều gì chủ yếu cấp năng lượng cho một ngôi sao trưởng thành?",
+          "options": [
+            "Cháy hóa học với oxy",
+            "Tổng hợp hạt nhân trong lõi",
+            "Ánh sáng phản chiếu từ hành tinh",
+            "Ma sát từ bụi quay quanh"
+          ],
+          "answer_index": 1,
+          "explanation": "Tổng hợp hạt nhân biến hạt nhân nhẹ thành hạt nhân nặng hơn và giải phóng năng lượng cân bằng sụp đổ trọng lực."
+        },
+        "audio_script": "Ngôi sao là sự cân bằng giữa trọng lực và tổng hợp hạt nhân. Trọng lực ép khí vào trong, trong khi tổng hợp trong lõi đẩy năng lượng ra ngoài thành ánh sáng và nhiệt. Sao lớn rèn nguyên tố nặng hơn và rải chúng khi chết. Cacbon trong cơ thể bạn và sắt trong máu bạn mang nguồn gốc sao ấy. Ngôi sao không phải vật trang trí xa xôi; chúng là lò rèn làm cho vật chất phức tạp trở nên khả thi."
+      },
+      "sources": [
+        {
+          "title": "Astronomy",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        },
+        {
+          "title": "An Introduction to Modern Astrophysics",
+          "authors": [
+            "Bradley W. Carroll",
+            "Dale A. Ostlie"
+          ],
+          "publisher": "Cambridge University Press",
+          "type": "textbook"
+        },
+        {
+          "title": "NASA Science: Stars",
+          "publisher": "National Aeronautics and Space Administration",
+          "type": "educational resource"
+        }
+      ],
+      "threshold": {
+        "number": 2,
+        "en": "Threshold two: gravity ignites stars and creates new energy gradients.",
+        "vi": "Ngưỡng hai: trọng lực thắp sáng ngôi sao và tạo những chênh lệch năng lượng mới."
+      },
+      "related": [
+        "universe",
+        "big-bang",
+        "chemical-elements",
+        "earth"
+      ],
+      "diagram": {
+        "type": "balance",
+        "en": {
+          "title": "Inside a star",
+          "nodes": [
+            "Gravity inward",
+            "Fusion core",
+            "Radiation outward",
+            "Surface light",
+            "Element enrichment"
+          ],
+          "caption": "A star persists while inward gravity and outward energy flow remain in balance."
+        },
+        "vi": {
+          "title": "Bên trong ngôi sao",
+          "nodes": [
+            "Trọng lực hướng vào",
+            "Lõi tổng hợp",
+            "Bức xạ hướng ra",
+            "Ánh sáng bề mặt",
+            "Làm giàu nguyên tố"
+          ],
+          "caption": "Ngôi sao tồn tại khi trọng lực hướng vào và dòng năng lượng hướng ra còn cân bằng."
+        }
+      }
+    },
+    {
+      "slug": "chemical-elements",
+      "title": {
+        "en": "Chemical Elements",
+        "vi": "Các nguyên tố hóa học"
+      },
+      "en": {
+        "title": "Chemical Elements",
+        "definition": "Chemical elements are distinct kinds of atoms defined by the number of protons in the nucleus, each with characteristic chemical behavior arising from its electron structure.",
+        "explanation": "A chemical element is defined by its proton count. One proton makes hydrogen, six make carbon, eight make oxygen, and twenty-six make iron. Electrons arrange around the nucleus in patterns that govern bonding, so elements fall into families with recurring behavior, beautifully organized by the periodic table. The early universe produced mainly hydrogen, helium, and traces of lithium. Stars forged carbon, oxygen, silicon, iron, and many other elements through fusion. Exploding stars and colliding neutron stars created much of the heaviest material, including gold and uranium. On Earth, elements cycle through air, water, rock, and living bodies. Carbon's ability to form chains and rings, oxygen's appetite for electrons, and phosphorus in energy transfer make biochemistry possible. Yet elements are not indestructible building blocks in every context: nuclear reactions can transmute them, and isotopes of the same element differ in neutrons and stability. The periodic table is therefore both a map of matter and a record of cosmic history.",
+        "mechanism": "Proton number fixes identity; electron configuration shapes bonds and reactivity; stellar fusion builds lighter nuclei; neutron capture in extreme events builds many heavy nuclei; geological and biological cycles redistribute elements on planets.",
+        "example": "Carbon dioxide, diamond, graphite, and living tissue all contain carbon, but different bonding arrangements produce radically different properties, showing that structure matters as much as elemental identity.",
+        "misconception": "An element is not the same as a compound. Water is a compound of hydrogen and oxygen; it can be separated chemically, whereas an element cannot be broken into simpler substances by ordinary chemistry.",
+        "quiz": {
+          "question": "What defines a chemical element?",
+          "options": [
+            "The number of neutrons only",
+            "The number of protons in the nucleus",
+            "Its color at room temperature",
+            "The planet where it was found"
+          ],
+          "answer_index": 1,
+          "explanation": "Changing proton number changes the element; changing neutron number creates a different isotope of the same element."
+        },
+        "audio_script": "Each element is defined by the number of protons in its nucleus. Hydrogen has one, carbon six, oxygen eight, and iron twenty-six. Stars forged many of these atoms, and violent cosmic events made the heaviest ones. The periodic table is therefore more than a classroom chart. It is a family portrait of matter and a record of the universe learning chemical complexity."
+      },
+      "vi": {
+        "title": "Các nguyên tố hóa học",
+        "definition": "Nguyên tố hóa học là những loại nguyên tử khác nhau được xác định bởi số proton trong hạt nhân, mỗi loại có hành vi hóa học đặc trưng phát sinh từ cấu trúc electron của nó.",
+        "explanation": "Nguyên tố được xác định bởi số proton: một proton là hydro, sáu là cacbon, tám là oxy, hai mươi sáu là sắt. Electron sắp xếp quanh hạt nhân theo mẫu hình chi phối liên kết, nên nguyên tố rơi vào các họ có hành vi lặp lại trong bảng tuần hoàn. Vũ trụ ban đầu chủ yếu tạo hydro, heli và ít liti. Ngôi sao rèn cacbon, oxy, silic, sắt cùng nhiều nguyên tố khác bằng tổng hợp hạt nhân. Sao nổ và sao neutron va chạm tạo phần lớn vật chất nặng nhất, gồm vàng và urani. Trên Trái Đất, nguyên tố luân chuyển qua không khí, nước, đá và cơ thể sống. Cacbon tạo chuỗi cùng vòng, oxy ưa electron, phốt pho truyền năng lượng, làm hóa sinh khả thi. Nhưng phản ứng hạt nhân có thể biến đổi nguyên tố, và đồng vị khác nhau về neutron cùng độ bền. Bảng tuần hoàn vừa là bản đồ vật chất vừa là hồ sơ lịch sử vũ trụ.",
+        "mechanism": "Số proton cố định danh tính; cấu hình electron định hình liên kết và khả năng phản ứng; tổng hợp trong sao xây hạt nhân nhẹ hơn; bắt neutron trong sự kiện cực đoan xây nhiều hạt nhân nặng; chu trình địa chất và sinh học phân phối lại nguyên tố trên hành tinh.",
+        "example": "Khí cacbonic, kim cương, than chì và mô sống đều chứa cacbon, nhưng cách sắp xếp liên kết khác nhau tạo tính chất khác hẳn, cho thấy cấu trúc quan trọng không kém danh tính nguyên tố.",
+        "misconception": "Nguyên tố không giống hợp chất. Nước là hợp chất của hydro và oxy; nó có thể tách bằng hóa học, trong khi nguyên tố không thể bị phá thành chất đơn giản hơn bằng hóa học thông thường.",
+        "quiz": {
+          "question": "Điều gì xác định một nguyên tố hóa học?",
+          "options": [
+            "Chỉ số neutron",
+            "Số proton trong hạt nhân",
+            "Màu của nó ở nhiệt độ phòng",
+            "Hành tinh nơi nó được tìm thấy"
+          ],
+          "answer_index": 1,
+          "explanation": "Thay đổi số proton sẽ thay đổi nguyên tố; thay đổi số neutron tạo đồng vị khác của cùng nguyên tố."
+        },
+        "audio_script": "Mỗi nguyên tố được xác định bởi số proton trong hạt nhân. Hydro có một, cacbon sáu, oxy tám và sắt hai mươi sáu. Ngôi sao rèn nhiều nguyên tử này, và sự kiện vũ trụ dữ dội tạo những nguyên tố nặng nhất. Vì vậy bảng tuần hoàn không chỉ là bảng treo trong lớp học. Đó là chân dung gia đình của vật chất và hồ sơ vũ trụ học độ phức tạp hóa học."
+      },
+      "sources": [
+        {
+          "title": "Chemistry 2e",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        },
+        {
+          "title": "The Disappearing Spoon",
+          "author": "Sam Kean",
+          "publisher": "Little, Brown and Company",
+          "type": "book"
+        },
+        {
+          "title": "Periodic Table of Elements",
+          "publisher": "Royal Society of Chemistry",
+          "type": "reference"
+        }
+      ],
+      "threshold": {
+        "number": 3,
+        "en": "Threshold three: dying stars forge and scatter the chemical elements needed for planets and life.",
+        "vi": "Ngưỡng ba: ngôi sao chết rèn và rải các nguyên tố hóa học cần cho hành tinh cùng sự sống."
+      },
+      "related": [
+        "stars",
+        "big-bang",
+        "earth",
+        "systems-biology"
+      ],
+      "diagram": {
+        "type": "table",
+        "en": {
+          "title": "From protons to properties",
+          "nodes": [
+            "Proton count",
+            "Element identity",
+            "Electron pattern",
+            "Bonding behavior",
+            "Materials and life"
+          ],
+          "caption": "Atomic structure explains recurring chemical families."
+        },
+        "vi": {
+          "title": "Từ proton đến tính chất",
+          "nodes": [
+            "Số proton",
+            "Danh tính nguyên tố",
+            "Mẫu electron",
+            "Hành vi liên kết",
+            "Vật liệu và sự sống"
+          ],
+          "caption": "Cấu trúc nguyên tử giải thích các họ hóa học lặp lại."
+        }
+      }
+    },
+    {
+      "slug": "earth",
+      "title": {
+        "en": "Earth",
+        "vi": "Trái Đất"
+      },
+      "en": {
+        "title": "Earth",
+        "definition": "Earth is the rocky planet whose liquid water, atmosphere, internal heat, magnetic field, and living systems interact to sustain the only biosphere currently known.",
+        "explanation": "Earth formed about four point five billion years ago from gas and dust around the young Sun. Collisions heated the planet, heavy iron sank to form a core, and lighter rock rose to make mantle and crust. A giant impact likely produced the Moon, stabilizing axial tilt and driving tides. Over time, volcanic gases and delivered water helped form oceans and an atmosphere. Plate tectonics continually recycles crust, builds mountains, opens ocean basins, and regulates climate over geological ages by moving carbon between rocks, air, and sea. Life then transformed the planet in return: photosynthetic microbes oxygenated the atmosphere, forests altered rainfall, and shells became limestone. Earth is thus not a static stage for biology. It is a coupled system in which geology, climate, chemistry, and life co-evolve. That coupling explains both resilience and vulnerability. A change in greenhouse gases, ice, forests, or ocean circulation can propagate through the whole planetary system.",
+        "mechanism": "Internal heat drives mantle convection and plate motion; solar energy powers weather and photosynthesis; gravity retains atmosphere and oceans; carbon, water, and nutrient cycles link rocks, air, sea, and organisms across many timescales.",
+        "example": "The Himalayas rose as the Indian plate collided with Asia. Their uplift changed monsoon circulation, river sediment, erosion, and carbon burial, showing how solid Earth can redirect climate and ecosystems.",
+        "misconception": "Earth's seasons are not caused mainly by changing distance from the Sun. Axial tilt changes how directly sunlight strikes each hemisphere during the orbit.",
+        "quiz": {
+          "question": "Which process continually recycles Earth's crust?",
+          "options": [
+            "Plate tectonics",
+            "Photosynthesis alone",
+            "Ocean tides alone",
+            "The Moon's phases"
+          ],
+          "answer_index": 0,
+          "explanation": "Moving plates create and destroy crust, build mountains, trigger volcanoes and earthquakes, and participate in long-term carbon cycling."
+        },
+        "audio_script": "Earth is a living planet in the broadest sense: rock, ocean, air, and life continually change one another. Internal heat moves plates, sunlight drives weather and photosynthesis, and organisms transformed the atmosphere itself. Our home is resilient, but not invulnerable. When one part of the planetary system shifts, the effects can travel through climate, ecosystems, and human society."
+      },
+      "vi": {
+        "title": "Trái Đất",
+        "definition": "Trái Đất là hành tinh đá mà nước lỏng, khí quyển, nhiệt bên trong, từ trường và hệ sống tương tác để duy trì sinh quyển duy nhất hiện được biết.",
+        "explanation": "Trái Đất hình thành khoảng bốn phẩy năm tỷ năm trước từ khí và bụi quanh Mặt Trời trẻ. Va chạm làm nóng hành tinh, sắt nặng chìm tạo lõi, đá nhẹ nổi lên tạo lớp phủ cùng vỏ. Va chạm khổng lồ có lẽ tạo Mặt Trăng, ổn định độ nghiêng trục và gây thủy triều. Khí núi lửa cùng nước mang tới giúp tạo đại dương và khí quyển. Kiến tạo mảng tái chế vỏ, xây núi, mở bồn đại dương và điều tiết khí hậu dài hạn bằng chuyển cacbon giữa đá, không khí, biển. Sự sống biến đổi hành tinh trở lại: vi sinh vật quang hợp làm giàu oxy, rừng đổi mưa, vỏ sò thành đá vôi. Trái Đất không phải sân khấu tĩnh; địa chất, khí hậu, hóa học và sự sống cùng tiến hóa trong một hệ ghép nối. Sự ghép nối ấy tạo cả khả năng phục hồi lẫn dễ tổn thương trước thay đổi khí nhà kính, băng, rừng hay tuần hoàn đại dương.",
+        "mechanism": "Nhiệt bên trong thúc đẩy đối lưu lớp phủ và chuyển động mảng; năng lượng Mặt Trời cấp cho thời tiết cùng quang hợp; trọng lực giữ khí quyển và đại dương; chu trình cacbon, nước và dinh dưỡng nối đá, không khí, biển cùng sinh vật qua nhiều thang thời gian.",
+        "example": "Dãy Himalaya nâng lên khi mảng Ấn Độ va chạm với châu Á. Sự nâng lên của nó thay đổi tuần hoàn gió mùa, trầm tích sông, xói mòn và chôn vùi cacbon, cho thấy Trái Đất rắn có thể chuyển hướng khí hậu cùng hệ sinh thái.",
+        "misconception": "Mùa trên Trái Đất không chủ yếu do khoảng cách tới Mặt Trời thay đổi. Độ nghiêng trục thay đổi mức trực tiếp ánh nắng chiếu vào mỗi bán cầu trong quỹ đạo.",
+        "quiz": {
+          "question": "Quá trình nào liên tục tái chế vỏ Trái Đất?",
+          "options": [
+            "Kiến tạo mảng",
+            "Chỉ quang hợp",
+            "Chỉ thủy triều đại dương",
+            "Các pha của Mặt Trăng"
+          ],
+          "answer_index": 0,
+          "explanation": "Mảng chuyển động tạo và phá vỏ, xây núi, gây núi lửa cùng động đất, và tham gia chu trình cacbon dài hạn."
+        },
+        "audio_script": "Trái Đất là hành tinh sống theo nghĩa rộng nhất: đá, đại dương, không khí và sự sống liên tục thay đổi lẫn nhau. Nhiệt bên trong chuyển động các mảng, ánh nắng thúc đẩy thời tiết cùng quang hợp, và sinh vật biến đổi chính khí quyển. Ngôi nhà của ta có khả năng phục hồi, nhưng không bất khả tổn thương. Khi một phần của hệ hành tinh dịch chuyển, hiệu ứng có thể lan qua khí hậu, hệ sinh thái và xã hội con người."
+      },
+      "sources": [
+        {
+          "title": "Earth Science",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        },
+        {
+          "title": "The Story of Earth",
+          "author": "Robert M. Hazen",
+          "publisher": "Viking",
+          "type": "book"
+        },
+        {
+          "title": "NASA Science: Earth",
+          "publisher": "National Aeronautics and Space Administration",
+          "type": "educational resource"
+        }
+      ],
+      "threshold": {
+        "number": 4,
+        "en": "Threshold four: Earth and the Solar System form from enriched stellar material.",
+        "vi": "Ngưỡng bốn: Trái Đất và Hệ Mặt Trời hình thành từ vật chất sao đã giàu nguyên tố."
+      },
+      "related": [
+        "chemical-elements",
+        "climate",
+        "geography",
+        "systems-biology",
+        "future"
+      ],
+      "diagram": {
+        "type": "layers",
+        "en": {
+          "title": "Coupled Earth systems",
+          "nodes": [
+            "Core and mantle",
+            "Crust and plates",
+            "Oceans",
+            "Atmosphere",
+            "Biosphere",
+            "Human society"
+          ],
+          "caption": "Energy and matter move between layers, linking geology to life."
+        },
+        "vi": {
+          "title": "Các hệ Trái Đất ghép nối",
+          "nodes": [
+            "Lõi và lớp phủ",
+            "Vỏ và mảng",
+            "Đại dương",
+            "Khí quyển",
+            "Sinh quyển",
+            "Xã hội con người"
+          ],
+          "caption": "Năng lượng và vật chất chuyển giữa các lớp, nối địa chất với sự sống."
+        }
+      }
+    },
+    {
+      "slug": "climate",
+      "title": {
+        "en": "Climate",
+        "vi": "Khí hậu"
+      },
+      "en": {
+        "title": "Climate",
+        "definition": "Climate is the long-term pattern of weather and related conditions in a region or on a planet, described by averages, variability, extremes, and the processes that produce them.",
+        "explanation": "Climate is what a place tends to do over decades; weather is what it does on a particular day. Climate emerges from energy arriving from the Sun, energy radiated back to space, greenhouse gases that slow heat loss, oceans that store and move warmth, ice that reflects sunlight, land surfaces, clouds, and living systems. Small changes in energy balance can shift rainfall belts, melt ice, raise seas, intensify heat, and alter ecosystems. Earth has experienced natural climate changes from orbital cycles, volcanoes, continental drift, and changes in greenhouse gases. The present warming is different in speed and cause: human burning of coal, oil, and gas has increased carbon dioxide and other greenhouse gases rapidly, and multiple lines of evidence attribute most observed warming since the mid-twentieth century to human influence. Climate science therefore joins physics with risk management. It cannot predict the weather on a distant date, but it can estimate changing probabilities of heat, flood, drought, fire weather, and sea-level rise.",
+        "mechanism": "Solar input and outgoing infrared radiation set energy balance; greenhouse gases absorb and re-emit infrared; oceans delay and redistribute warming; feedbacks involving ice, water vapor, clouds, forests, and permafrost amplify or damp change.",
+        "example": "A city may still experience a cold week during long-term warming. The climate signal appears in decades of records showing hotter nights, more intense rainfall, shifting seasons, and higher baseline sea level.",
+        "misconception": "A single cold day does not disprove climate change, just as a single hot day does not prove it. Climate claims rest on long records, physical mechanisms, and patterns across many regions.",
+        "quiz": {
+          "question": "How does climate differ from weather?",
+          "options": [
+            "Climate is only temperature",
+            "Climate describes long-term patterns and variability",
+            "Weather occurs only in winter",
+            "Climate changes every hour"
+          ],
+          "answer_index": 1,
+          "explanation": "Weather is short-term atmospheric state; climate is the statistical pattern of weather and related conditions over long periods."
+        },
+        "audio_script": "Climate is the long-term pattern; weather is the daily performance. Sunlight, greenhouse gases, oceans, ice, land, and life set the energy balance. Human fossil fuel use has strengthened the greenhouse effect quickly, shifting heat, rain, seas, and ecosystems. We cannot name the weather on a distant day, but we can measure changing risks and choose how much further change to cause."
+      },
+      "vi": {
+        "title": "Khí hậu",
+        "definition": "Khí hậu là mẫu hình dài hạn của thời tiết và điều kiện liên quan trong một vùng hoặc trên một hành tinh, được mô tả bằng trung bình, biến động, cực trị và quá trình tạo ra chúng.",
+        "explanation": "Khí hậu là điều một nơi có xu hướng làm trong nhiều thập kỷ; thời tiết là điều nó làm trong một ngày. Khí hậu sinh từ năng lượng Mặt Trời, bức xạ trở lại không gian, khí nhà kính làm chậm mất nhiệt, đại dương lưu và chuyển hơi ấm, băng phản chiếu ánh nắng, đất, mây cùng hệ sống. Thay đổi nhỏ trong cân bằng năng lượng có thể dịch vành đai mưa, tan băng, nâng biển, tăng nhiệt và đổi hệ sinh thái. Trái Đất từng đổi khí hậu do quỹ đạo, núi lửa, trôi dạt lục địa và khí nhà kính. Ấm lên hiện nay khác về tốc độ cùng nguyên nhân: đốt than, dầu, khí tăng nhanh khí cacbonic và khí nhà kính khác, nhiều dòng bằng chứng quy phần lớn ấm lên từ giữa thế kỷ hai mươi cho con người. Khoa học khí hậu không dự đoán thời tiết một ngày xa, nhưng ước lượng xác suất nóng, lũ, hạn, cháy và nước biển dâng.",
+        "mechanism": "Năng lượng Mặt Trời vào và bức xạ hồng ngoại ra đặt cân bằng năng lượng; khí nhà kính hấp thụ và phát lại hồng ngoại; đại dương làm chậm cùng phân phối lại sự ấm lên; phản hồi liên quan băng, hơi nước, mây, rừng và đất đóng băng vĩnh cửu khuếch đại hoặc giảm thay đổi.",
+        "example": "Một thành phố vẫn có thể trải qua tuần lạnh trong quá trình ấm lên dài hạn. Tín hiệu khí hậu xuất hiện trong hồ sơ nhiều thập kỷ cho thấy đêm nóng hơn, mưa dữ dội hơn, mùa dịch chuyển và mực biển nền cao hơn.",
+        "misconception": "Một ngày lạnh đơn lẻ không bác bỏ biến đổi khí hậu, cũng như một ngày nóng đơn lẻ không chứng minh nó. Nhận định khí hậu dựa trên hồ sơ dài, cơ chế vật lý và mẫu hình qua nhiều vùng.",
+        "quiz": {
+          "question": "Khí hậu khác thời tiết ra sao?",
+          "options": [
+            "Khí hậu chỉ là nhiệt độ",
+            "Khí hậu mô tả mẫu hình dài hạn và biến động",
+            "Thời tiết chỉ xảy ra vào mùa đông",
+            "Khí hậu thay đổi mỗi giờ"
+          ],
+          "answer_index": 1,
+          "explanation": "Thời tiết là trạng thái khí quyển ngắn hạn; khí hậu là mẫu hình thống kê của thời tiết và điều kiện liên quan trong thời gian dài."
+        },
+        "audio_script": "Khí hậu là mẫu hình dài hạn; thời tiết là màn trình diễn hằng ngày. Ánh nắng, khí nhà kính, đại dương, băng, đất và sự sống đặt cân bằng năng lượng. Việc con người dùng nhiên liệu hóa thạch đã tăng nhanh hiệu ứng nhà kính, dịch chuyển nhiệt, mưa, biển và hệ sinh thái. Ta không thể gọi tên thời tiết vào một ngày xa, nhưng có thể đo rủi ro thay đổi và chọn mức thay đổi tiếp theo sẽ gây ra."
+      },
+      "sources": [
+        {
+          "title": "Climate Change 2021: The Physical Science Basis",
+          "publisher": "Intergovernmental Panel on Climate Change",
+          "type": "assessment report"
+        },
+        {
+          "title": "Global Climate Change: Vital Signs of the Planet",
+          "publisher": "National Aeronautics and Space Administration",
+          "type": "educational resource"
+        },
+        {
+          "title": "The Earth System",
+          "authors": [
+            "Lee R. Kump",
+            "James F. Kasting",
+            "Robert G. Crane"
+          ],
+          "publisher": "Pearson",
+          "type": "textbook"
+        }
+      ],
+      "threshold": {
+        "number": 4,
+        "en": "Planetary climate emerges with Earth, then becomes a human-shaped risk in the modern revolution.",
+        "vi": "Khí hậu hành tinh xuất hiện cùng Trái Đất, rồi trở thành rủi ro do con người định hình trong cuộc cách mạng hiện đại."
+      },
+      "related": [
+        "earth",
+        "geography",
+        "future",
+        "ethics",
+        "systems-biology"
+      ],
+      "diagram": {
+        "type": "balance",
+        "en": {
+          "title": "Planetary energy balance",
+          "nodes": [
+            "Sunlight in",
+            "Reflection",
+            "Greenhouse gases",
+            "Heat stored in oceans",
+            "Infrared out",
+            "Feedbacks"
+          ],
+          "caption": "Warming occurs when incoming energy exceeds outgoing energy over time."
+        },
+        "vi": {
+          "title": "Cân bằng năng lượng hành tinh",
+          "nodes": [
+            "Ánh nắng vào",
+            "Phản chiếu",
+            "Khí nhà kính",
+            "Nhiệt lưu trong đại dương",
+            "Hồng ngoại ra",
+            "Phản hồi"
+          ],
+          "caption": "Ấm lên xảy ra khi năng lượng vào vượt năng lượng ra theo thời gian."
+        }
+      }
+    },
+    {
+      "slug": "geography",
+      "title": {
+        "en": "Geography",
+        "vi": "Địa lý"
+      },
+      "en": {
+        "title": "Geography",
+        "definition": "Geography is the study of places, landscapes, spatial patterns, and relationships between people and environments across local, regional, and planetary scales.",
+        "explanation": "Geography asks where things are, why they are there, and how location changes what is possible. A river port, mountain pass, desert oasis, and coastal megacity each grow from interactions among landforms, climate, resources, trade, technology, and political power. Physical geography studies mountains, rivers, coasts, soils, weather, and ecosystems. Human geography studies cities, migration, agriculture, language, borders, inequality, and culture. Modern geographic tools include satellite imagery, field surveys, census data, and layered digital maps that reveal patterns invisible from ground level. Yet maps are never neutral copies of reality. Projection, scale, symbols, boundaries, and missing data shape what viewers notice and what they ignore. Good geography therefore combines measurement with interpretation. It shows that distance is not only kilometers: a road, visa rule, language, price, or war can make a nearby place effectively far. Place matters because every human story unfolds somewhere, under particular skies, soils, neighbors, and histories.",
+        "mechanism": "Physical processes create landforms and resource patterns; people adapt, trade, migrate, and build institutions; transport and communication change effective distance; feedback between settlement and environment reshapes both landscape and livelihood.",
+        "example": "The Mekong Delta's flat land, monsoon rain, river sediment, and canal networks support rice farming and dense settlement, while sea-level rise and upstream dams now threaten the same geographic advantages.",
+        "misconception": "Geography is not merely memorizing capitals and rivers. Its deeper work is explaining spatial patterns and the relationships that produce them.",
+        "quiz": {
+          "question": "Which question is most geographic?",
+          "options": [
+            "Where is this pattern, and why does location matter?",
+            "What is the chemical symbol for gold?",
+            "Who wrote this poem?",
+            "How many protons are in oxygen?"
+          ],
+          "answer_index": 0,
+          "explanation": "Geography centers on place, spatial pattern, scale, and relationships between people and environments."
+        },
+        "audio_script": "Geography is the story of place. Mountains, rivers, climate, and coasts shape where people farm, trade, migrate, and build cities. People then reshape those landscapes in return. A map can reveal patterns, but it also reflects choices about scale, symbols, and boundaries. To think geographically is to ask where, why there, and how location changes possibility."
+      },
+      "vi": {
+        "title": "Địa lý",
+        "definition": "Địa lý là ngành nghiên cứu nơi chốn, cảnh quan, mẫu hình không gian và quan hệ giữa con người với môi trường ở quy mô địa phương, khu vực và hành tinh.",
+        "explanation": "Địa lý hỏi sự vật ở đâu, vì sao ở đó và vị trí đổi điều khả thi ra sao. Cảng sông, đèo núi, ốc đảo và siêu đô thị ven biển đều lớn lên từ tương tác giữa địa hình, khí hậu, tài nguyên, thương mại, công nghệ cùng quyền lực. Địa lý tự nhiên nghiên cứu núi, sông, bờ biển, đất, thời tiết, hệ sinh thái; địa lý nhân văn nghiên cứu thành phố, di cư, nông nghiệp, ngôn ngữ, biên giới, bất bình đẳng và văn hóa. Bản đồ nhiều lớp cho thấy mẫu hình không thấy từ mặt đất. Nhưng bản đồ không trung lập: phép chiếu, tỷ lệ, ký hiệu, ranh giới và dữ liệu thiếu định hình điều ta chú ý. Khoảng cách cũng không chỉ là cây số; đường, thị thực, ngôn ngữ, giá cả hay chiến tranh khiến nơi gần thành xa. Mọi câu chuyện con người đều diễn ra ở đâu đó, dưới bầu trời, đất đai, hàng xóm và lịch sử cụ thể.",
+        "mechanism": "Quá trình tự nhiên tạo địa hình và mẫu tài nguyên; con người thích nghi, buôn bán, di cư và xây thể chế; vận tải cùng truyền thông thay đổi khoảng cách hiệu dụng; phản hồi giữa định cư và môi trường định hình lại cả cảnh quan lẫn sinh kế.",
+        "example": "Đất phẳng, mưa gió mùa, trầm tích sông và mạng kênh rạch của Đồng bằng sông Cửu Long hỗ trợ trồng lúa cùng định cư đông đúc, trong khi nước biển dâng và đập thượng nguồn nay đe dọa chính những lợi thế địa lý ấy.",
+        "misconception": "Địa lý không chỉ là ghi nhớ thủ đô và sông ngòi. Công việc sâu hơn của nó là giải thích mẫu hình không gian cùng quan hệ tạo ra chúng.",
+        "quiz": {
+          "question": "Câu hỏi nào mang tính địa lý nhất?",
+          "options": [
+            "Mẫu hình này ở đâu, và vì sao vị trí quan trọng?",
+            "Ký hiệu hóa học của vàng là gì?",
+            "Ai viết bài thơ này?",
+            "Oxy có bao nhiêu proton?"
+          ],
+          "answer_index": 0,
+          "explanation": "Địa lý tập trung vào nơi chốn, mẫu hình không gian, quy mô và quan hệ giữa con người với môi trường."
+        },
+        "audio_script": "Địa lý là câu chuyện của nơi chốn. Núi, sông, khí hậu và bờ biển định hình nơi con người trồng trọt, buôn bán, di cư và xây thành phố. Con người sau đó định hình lại những cảnh quan ấy. Bản đồ có thể cho thấy mẫu hình, nhưng cũng phản ánh lựa chọn về tỷ lệ, ký hiệu và ranh giới. Tư duy địa lý là hỏi ở đâu, vì sao ở đó, và vị trí thay đổi khả năng ra sao."
+      },
+      "sources": [
+        {
+          "title": "Geography: Realms, Regions, and Concepts",
+          "authors": [
+            "H. J. de Blij",
+            "Peter O. Muller",
+            "Jan Nijman"
+          ],
+          "publisher": "Wiley",
+          "type": "textbook"
+        },
+        {
+          "title": "The Power of Maps",
+          "author": "Denis Wood",
+          "publisher": "Guilford Press",
+          "type": "book"
+        },
+        {
+          "title": "National Geographic Education: Geography",
+          "publisher": "National Geographic Society",
+          "type": "educational resource"
+        }
+      ],
+      "threshold": {
+        "number": 4,
+        "en": "Earth's varied surface creates places to which life and later human societies must adapt.",
+        "vi": "Bề mặt đa dạng của Trái Đất tạo những nơi chốn mà sự sống và xã hội con người sau này phải thích nghi."
+      },
+      "related": [
+        "earth",
+        "climate",
+        "future",
+        "meaning"
+      ],
+      "diagram": {
+        "type": "layers",
+        "en": {
+          "title": "Layers of a place",
+          "nodes": [
+            "Landform",
+            "Climate",
+            "Water",
+            "Ecosystem",
+            "Settlement",
+            "Trade and power",
+            "Memory"
+          ],
+          "caption": "A place is the interaction of physical setting and human history."
+        },
+        "vi": {
+          "title": "Các lớp của một nơi chốn",
+          "nodes": [
+            "Địa hình",
+            "Khí hậu",
+            "Nước",
+            "Hệ sinh thái",
+            "Định cư",
+            "Thương mại và quyền lực",
+            "Ký ức"
+          ],
+          "caption": "Nơi chốn là tương tác giữa bối cảnh tự nhiên và lịch sử con người."
+        }
+      }
+    },
+    {
+      "slug": "philosophy",
+      "title": {
+        "en": "Philosophy",
+        "vi": "Triết học"
+      },
+      "en": {
+        "title": "Philosophy",
+        "definition": "Philosophy is disciplined inquiry into fundamental questions about reality, knowledge, reasoning, value, mind, language, and how human beings should live.",
+        "explanation": "Philosophy begins when familiar words stop being obvious. What is real? How do we know? What makes an argument valid, an action right, a life meaningful, or a person the same through time? Philosophers clarify concepts, expose hidden assumptions, construct arguments, test them with counterexamples, and follow implications even when conclusions are uncomfortable. Some questions later become sciences: motion, heredity, and the structure of matter moved from speculation to measurement. Other questions remain philosophical because evidence alone cannot settle them, although evidence can inform them. No experiment by itself tells us whether equality matters more than liberty, or what we owe future generations. Philosophy also examines science, politics, art, religion, and everyday speech from the inside, asking whether our categories fit the world and our values cohere with our practices. Its value is not always a final answer. Often it is a better question, a distinction that prevents confusion, or the courage to notice that a confident slogan rests on an unexamined premise.",
+        "mechanism": "Concepts are defined and distinguished; arguments are reconstructed with premises and inferences; counterexamples test boundaries; thought experiments isolate principles; rival views are compared for coherence, explanatory power, and consequences in practice.",
+        "example": "Asking whether a self-driving car should prioritize passengers or pedestrians is not only an engineering problem. It forces clarification of responsibility, rights, risk, fairness, and the moral status of automated decisions.",
+        "misconception": "Philosophy is not merely personal opinion expressed in difficult language. Good philosophy gives reasons, answers objections, and can show that some opinions are confused or unsupported.",
+        "quiz": {
+          "question": "What does philosophy most characteristically do?",
+          "options": [
+            "Measures every question in a laboratory",
+            "Clarifies concepts and tests arguments about fundamental questions",
+            "Collects opinions without evaluating them",
+            "Replaces evidence with tradition"
+          ],
+          "answer_index": 1,
+          "explanation": "Philosophy examines assumptions, meanings, reasons, and values, especially where measurement alone cannot settle the issue."
+        },
+        "audio_script": "Philosophy asks what our familiar words really mean. What is knowledge, justice, freedom, or a good life? It builds arguments, searches for counterexamples, and exposes hidden assumptions. Science can tell us what happens, but philosophy helps decide what matters and how we should act. Its gift is often not a final answer, but a clearer question."
+      },
+      "vi": {
+        "title": "Triết học",
+        "definition": "Triết học là tìm tòi có kỷ luật về những câu hỏi nền tảng liên quan thực tại, tri thức, suy luận, giá trị, tâm trí, ngôn ngữ và cách con người nên sống.",
+        "explanation": "Triết học bắt đầu khi từ quen thuộc không còn hiển nhiên. Điều gì là thật? Ta biết bằng cách nào? Điều gì làm lập luận hợp lệ, hành động đúng, đời sống có ý nghĩa, hay con người vẫn là chính mình qua thời gian? Triết gia làm rõ khái niệm, phơi bày giả định ẩn, xây lập luận, kiểm tra bằng phản ví dụ và theo đuổi hệ quả dù kết luận khó chịu. Một số câu hỏi thành khoa học khi chuyển động, di truyền, cấu trúc vật chất chuyển từ suy đoán sang đo lường. Câu hỏi khác vẫn thuộc triết học vì bằng chứng đơn thuần không giải quyết được bình đẳng so với tự do, hay ta nợ hậu thế điều gì. Triết học cũng hỏi phạm trù có khớp thế giới, giá trị có nhất quán với thực hành không. Giá trị của nó thường là câu hỏi tốt hơn, phân biệt ngăn nhầm lẫn, hoặc can đảm thấy khẩu hiệu dựa trên tiền đề chưa xét.",
+        "mechanism": "Khái niệm được định nghĩa và phân biệt; lập luận được tái cấu trúc với tiền đề cùng suy luận; phản ví dụ kiểm tra ranh giới; thí nghiệm tư duy cô lập nguyên tắc; quan điểm đối địch được so sánh về nhất quán, sức giải thích và hệ quả trong thực hành.",
+        "example": "Hỏi xe tự lái nên ưu tiên hành khách hay người đi bộ không chỉ là vấn đề kỹ thuật. Nó buộc làm rõ trách nhiệm, quyền, rủi ro, công bằng và địa vị đạo đức của quyết định tự động.",
+        "misconception": "Triết học không chỉ là ý kiến cá nhân diễn đạt bằng ngôn ngữ khó. Triết học tốt đưa lý do, trả lời phản đối và có thể cho thấy một số ý kiến nhầm lẫn hoặc thiếu căn cứ.",
+        "quiz": {
+          "question": "Triết học đặc trưng nhất ở việc làm gì?",
+          "options": [
+            "Đo mọi câu hỏi trong phòng thí nghiệm",
+            "Làm rõ khái niệm và kiểm tra lập luận về câu hỏi nền tảng",
+            "Thu thập ý kiến mà không đánh giá",
+            "Thay bằng chứng bằng truyền thống"
+          ],
+          "answer_index": 1,
+          "explanation": "Triết học xem xét giả định, ý nghĩa, lý do và giá trị, nhất là nơi đo lường đơn thuần không thể giải quyết vấn đề."
+        },
+        "audio_script": "Triết học hỏi những từ quen thuộc của ta thật sự nghĩa là gì. Tri thức, công lý, tự do hay đời sống tốt là gì? Nó xây lập luận, tìm phản ví dụ và phơi bày giả định ẩn. Khoa học có thể cho ta biết điều gì xảy ra, nhưng triết học giúp quyết định điều gì quan trọng và ta nên hành động ra sao. Món quà của nó thường không phải đáp án cuối cùng, mà là câu hỏi rõ hơn."
+      },
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy",
+          "publisher": "Stanford University",
+          "type": "reference"
+        },
+        {
+          "title": "Think: A Compelling Introduction to Philosophy",
+          "author": "Simon Blackburn",
+          "publisher": "Oxford University Press",
+          "type": "book"
+        },
+        {
+          "title": "The Problems of Philosophy",
+          "author": "Bertrand Russell",
+          "publisher": "Oxford University Press",
+          "type": "book"
+        }
+      ],
+      "threshold": {
+        "number": 6,
+        "en": "Collective learning and language let humans question reality, knowledge, and values across generations.",
+        "vi": "Học tập tập thể và ngôn ngữ giúp con người chất vấn thực tại, tri thức và giá trị qua nhiều thế hệ."
+      },
+      "related": [
+        "science",
+        "ethics",
+        "meaning",
+        "ai",
+        "future"
+      ],
+      "diagram": {
+        "type": "flow",
+        "en": {
+          "title": "Philosophical inquiry",
+          "nodes": [
+            "Question",
+            "Clarify concepts",
+            "Build argument",
+            "Counterexample",
+            "Revise view"
+          ],
+          "caption": "Progress often appears as a sharper distinction or a better question."
+        },
+        "vi": {
+          "title": "Tìm tòi triết học",
+          "nodes": [
+            "Câu hỏi",
+            "Làm rõ khái niệm",
+            "Xây lập luận",
+            "Phản ví dụ",
+            "Sửa quan điểm"
+          ],
+          "caption": "Tiến bộ thường xuất hiện như một phân biệt sắc hơn hoặc câu hỏi tốt hơn."
+        }
+      }
+    },
+    {
+      "slug": "ethics",
+      "title": {
+        "en": "Ethics",
+        "vi": "Đạo đức học"
+      },
+      "en": {
+        "title": "Ethics",
+        "definition": "Ethics is the study and practice of deciding what is right, fair, responsible, and worthy of care, especially when interests conflict and consequences affect others.",
+        "explanation": "Ethics concerns the claims other beings make on us. A decision can be legal, profitable, popular, or technically brilliant and still be wrong. Ethical reasoning asks who is affected, what harms and benefits follow, which rights cannot be traded away, what duties arise from roles and promises, and what kind of character repeated choices create. Different traditions emphasize consequences, rules, virtues, relationships, or liberation from suffering. They disagree, but they share a refusal to treat power or convenience as sufficient justification. Modern ethics must also handle scale. A consumer choice, data system, medical policy, or carbon emission can affect millions of strangers and future generations through chains no single person fully sees. Responsibility then includes designing institutions, not only behaving kindly in private. Ethics is therefore both intimate and structural: honesty in a family, fairness in a workplace, restraint in war, care for animals, and stewardship of a planet. Its central discipline is to widen the circle of consideration before acting.",
+        "mechanism": "Stakeholders and consequences are identified; rights, duties, virtues, and relationships are weighed; principles are tested against hard cases; institutions create incentives and accountability; reflection after action revises norms and repairs harm where possible.",
+        "example": "A hospital allocating scarce intensive-care beds needs transparent criteria based on medical need and likelihood of benefit, not wealth or social status, plus review procedures that patients and families can trust.",
+        "misconception": "Ethics is not simply following rules or obeying the law. Laws can be unjust, rules can conflict, and ethical judgment is needed when no rule covers a new situation.",
+        "quiz": {
+          "question": "Which question is central to ethics?",
+          "options": [
+            "What is fastest regardless of harm?",
+            "Who is affected, and what do we owe them?",
+            "What will make the decision popular?",
+            "How can responsibility be hidden?"
+          ],
+          "answer_index": 1,
+          "explanation": "Ethics examines effects on others, rights, duties, fairness, character, and responsibility, not convenience alone."
+        },
+        "audio_script": "Ethics asks who is affected and what we owe them. A choice can be legal or profitable and still be wrong. We must weigh harm, rights, duties, fairness, and the character our habits create. In a connected world, responsibility also means designing fair institutions. Ethics widens the circle of care before we act, including strangers, animals, and generations yet to come."
+      },
+      "vi": {
+        "title": "Đạo đức học",
+        "definition": "Đạo đức học là ngành nghiên cứu và thực hành quyết định điều đúng, công bằng, có trách nhiệm và đáng chăm sóc, nhất là khi lợi ích xung đột và hậu quả ảnh hưởng người khác.",
+        "explanation": "Đạo đức liên quan đòi hỏi sinh thể khác đặt lên ta. Quyết định có thể hợp pháp, có lợi, phổ biến hoặc xuất sắc kỹ thuật mà vẫn sai. Suy luận đạo đức hỏi ai bị ảnh hưởng, tổn hại cùng lợi ích nào tiếp nối, quyền nào không thể đánh đổi, nghĩa vụ nào sinh từ vai trò và lời hứa, lựa chọn lặp lại tạo phẩm chất gì. Các truyền thống khác nhau nhưng cùng từ chối xem quyền lực hay tiện lợi là lý do đủ. Đạo đức hiện đại còn phải xử lý quy mô: lựa chọn tiêu dùng, hệ thống dữ liệu, chính sách y tế hay phát thải ảnh hưởng hàng triệu người lạ và thế hệ tương lai. Trách nhiệm vì vậy gồm thiết kế thể chế, không chỉ tử tế riêng tư. Đạo đức vừa thân mật vừa cấu trúc, từ trung thực gia đình đến công bằng nơi làm việc, kiềm chế chiến tranh, chăm sóc động vật và quản trị hành tinh.",
+        "mechanism": "Các bên liên quan và hậu quả được xác định; quyền, nghĩa vụ, đức hạnh và quan hệ được cân nhắc; nguyên tắc được kiểm tra trước trường hợp khó; thể chế tạo động lực cùng trách nhiệm giải trình; suy ngẫm sau hành động sửa chuẩn mực và khắc phục tổn hại khi có thể.",
+        "example": "Bệnh viện phân bổ giường chăm sóc tích cực khan hiếm cần tiêu chí minh bạch dựa trên nhu cầu y tế và khả năng hưởng lợi, không dựa trên giàu có hay địa vị xã hội, cùng quy trình rà soát mà bệnh nhân và gia đình có thể tin.",
+        "misconception": "Đạo đức không đơn giản là tuân theo quy tắc hay pháp luật. Luật có thể bất công, quy tắc có thể xung đột, và phán đoán đạo đức cần thiết khi không quy tắc nào bao phủ tình huống mới.",
+        "quiz": {
+          "question": "Câu hỏi nào là trung tâm của đạo đức?",
+          "options": [
+            "Điều gì nhanh nhất bất kể tổn hại?",
+            "Ai bị ảnh hưởng, và ta nợ họ điều gì?",
+            "Điều gì làm quyết định phổ biến?",
+            "Làm sao giấu trách nhiệm?"
+          ],
+          "answer_index": 1,
+          "explanation": "Đạo đức xem xét ảnh hưởng lên người khác, quyền, nghĩa vụ, công bằng, phẩm chất và trách nhiệm, không chỉ tiện lợi."
+        },
+        "audio_script": "Đạo đức hỏi ai bị ảnh hưởng và ta nợ họ điều gì. Một lựa chọn có thể hợp pháp hoặc có lợi mà vẫn sai. Ta phải cân nhắc tổn hại, quyền, nghĩa vụ, công bằng và phẩm chất thói quen tạo nên. Trong thế giới kết nối, trách nhiệm còn nghĩa là thiết kế thể chế công bằng. Đạo đức mở rộng vòng chăm sóc trước khi ta hành động, gồm người lạ, động vật và thế hệ chưa đến."
+      },
+      "sources": [
+        {
+          "title": "Stanford Encyclopedia of Philosophy: Ethics",
+          "publisher": "Stanford University",
+          "type": "reference"
+        },
+        {
+          "title": "The Elements of Moral Philosophy",
+          "authors": [
+            "James Rachels",
+            "Stuart Rachels"
+          ],
+          "publisher": "McGraw Hill",
+          "type": "textbook"
+        },
+        {
+          "title": "After Virtue",
+          "author": "Alasdair MacIntyre",
+          "publisher": "University of Notre Dame Press",
+          "type": "book"
+        }
+      ],
+      "threshold": {
+        "number": 6,
+        "en": "Human societies develop shared norms for cooperation, care, punishment, and responsibility.",
+        "vi": "Xã hội con người phát triển chuẩn mực chung về hợp tác, chăm sóc, trừng phạt và trách nhiệm."
+      },
+      "related": [
+        "philosophy",
+        "meaning",
+        "ai",
+        "climate",
+        "future"
+      ],
+      "diagram": {
+        "type": "flow",
+        "en": {
+          "title": "Ethical decision-making",
+          "nodes": [
+            "Who is affected",
+            "Harms and benefits",
+            "Rights and duties",
+            "Fair process",
+            "Action",
+            "Repair and learn"
+          ],
+          "caption": "Good intentions need evidence, principles, and accountable institutions."
+        },
+        "vi": {
+          "title": "Ra quyết định đạo đức",
+          "nodes": [
+            "Ai bị ảnh hưởng",
+            "Tổn hại và lợi ích",
+            "Quyền và nghĩa vụ",
+            "Quy trình công bằng",
+            "Hành động",
+            "Khắc phục và học hỏi"
+          ],
+          "caption": "Ý định tốt cần bằng chứng, nguyên tắc và thể chế có trách nhiệm giải trình."
+        }
+      }
+    },
+    {
+      "slug": "meaning",
+      "title": {
+        "en": "Meaning",
+        "vi": "Ý nghĩa"
+      },
+      "en": {
+        "title": "Meaning",
+        "definition": "Meaning is the significance something has within a life, relationship, story, or system of values, connecting facts and events to purpose, identity, and care.",
+        "explanation": "Meaning is not a substance hidden inside objects. A wedding ring, a childhood home, a song, and a scientific discovery become meaningful through relationships, memory, purpose, and the stories people can truthfully tell about them. Human beings seek coherence: we want suffering to be intelligible, work to matter, love to endure, and death not to erase every achievement. Cultures answer through religion, philosophy, art, family, service, nature, and national memory. Psychology adds that meaning often grows from belonging, purpose, storytelling, and experiences of transcendence rather than constant happiness. A meaningful life may include grief, discipline, and sacrifice. It may also be quiet: raising a child, tending a garden, teaching a student, repairing a neighborhood. Cosmic scale can make human concerns seem small, yet significance is not measured by size or duration alone. A brief act of courage can matter deeply to those it saves. Meaning is therefore both discovered and made: constrained by reality, but completed by commitment.",
+        "mechanism": "Attention selects what matters; memory links events into narrative; values rank purposes; relationships confirm belonging; repeated action turns declared purpose into identity; reflection revises the story when loss or new evidence breaks old coherence.",
+        "example": "Two people may perform the same nursing work for the same pay. One experiences only exhaustion, while the other also sees continuity with a parent's care and a commitment to strangers, making the work a source of meaning.",
+        "misconception": "Meaning is not the same as pleasure or success. A comfortable life can feel empty, while a difficult life devoted to love or justice can feel deeply meaningful.",
+        "quiz": {
+          "question": "Which combination most often supports a sense of meaning?",
+          "options": [
+            "Belonging, purpose, coherent story, and valued action",
+            "Constant pleasure without relationships",
+            "Fame regardless of character",
+            "Avoiding every difficulty"
+          ],
+          "answer_index": 0,
+          "explanation": "Meaning grows when people belong, pursue purposes they endorse, understand their story, and act in ways consistent with their values."
+        },
+        "audio_script": "Meaning is not hidden inside objects. It grows through love, memory, purpose, belonging, and the stories we can truthfully tell. A meaningful life is not always happy or easy. It may involve sacrifice, grief, and patient care. The universe is vast, but significance is not measured by size. A brief act of courage or kindness can matter for generations."
+      },
+      "vi": {
+        "title": "Ý nghĩa",
+        "definition": "Ý nghĩa là tầm quan trọng một điều có trong đời sống, quan hệ, câu chuyện hoặc hệ giá trị, nối sự kiện với mục đích, danh tính và sự chăm sóc.",
+        "explanation": "Ý nghĩa không phải chất ẩn trong vật. Nhẫn cưới, nhà tuổi thơ, bài hát và khám phá khoa học có ý nghĩa qua quan hệ, ký ức, mục đích cùng câu chuyện kể được trung thực. Con người tìm nhất quán: muốn khổ đau hiểu được, công việc có giá trị, tình yêu bền lâu, cái chết không xóa mọi thành tựu. Tâm lý học cho thấy ý nghĩa lớn lên từ thuộc về, mục đích, kể chuyện và vượt lên bản thân hơn hạnh phúc thường trực. Đời có ý nghĩa có thể gồm đau buồn, kỷ luật, hy sinh, hoặc lặng lẽ nuôi con, chăm vườn, dạy học sinh, sửa khu phố. Quy mô vũ trụ khiến con người dường như nhỏ, nhưng tầm quan trọng không chỉ đo bằng kích thước hay thời lượng. Hành động can đảm ngắn ngủi có thể cứu người và vang qua nhiều thế hệ. Ý nghĩa vừa được khám phá vừa được tạo ra.",
+        "mechanism": "Chú ý chọn điều quan trọng; ký ức nối sự kiện thành câu chuyện; giá trị xếp hạng mục đích; quan hệ xác nhận thuộc về; hành động lặp lại biến mục đích đã tuyên bố thành danh tính; suy ngẫm sửa câu chuyện khi mất mát hoặc bằng chứng mới phá vỡ nhất quán cũ.",
+        "example": "Hai người có thể làm cùng công việc điều dưỡng với cùng lương. Một người chỉ cảm thấy kiệt sức, trong khi người kia còn thấy sự tiếp nối với chăm sóc của cha mẹ và cam kết với người lạ, khiến công việc thành nguồn ý nghĩa.",
+        "misconception": "Ý nghĩa không giống khoái lạc hay thành công. Một đời sống thoải mái có thể cảm thấy trống rỗng, trong khi đời sống khó khăn tận hiến cho tình yêu hoặc công lý có thể cảm thấy sâu sắc có ý nghĩa.",
+        "quiz": {
+          "question": "Kết hợp nào thường hỗ trợ cảm giác ý nghĩa nhất?",
+          "options": [
+            "Thuộc về, mục đích, câu chuyện nhất quán và hành động có giá trị",
+            "Khoái lạc thường trực không quan hệ",
+            "Danh tiếng bất kể phẩm chất",
+            "Tránh mọi khó khăn"
+          ],
+          "answer_index": 0,
+          "explanation": "Ý nghĩa lớn lên khi con người thuộc về, theo đuổi mục đích mình tán thành, hiểu câu chuyện của mình và hành động nhất quán với giá trị."
+        },
+        "audio_script": "Ý nghĩa không ẩn trong vật. Nó lớn lên qua tình yêu, ký ức, mục đích, thuộc về và những câu chuyện ta có thể kể trung thực. Đời sống có ý nghĩa không luôn hạnh phúc hay dễ dàng. Nó có thể gồm hy sinh, đau buồn và chăm sóc kiên nhẫn. Vũ trụ rộng lớn, nhưng tầm quan trọng không đo bằng kích thước. Một hành động can đảm hoặc tử tế ngắn ngủi có thể quan trọng qua nhiều thế hệ."
+      },
+      "sources": [
+        {
+          "title": "Man's Search for Meaning",
+          "author": "Viktor E. Frankl",
+          "publisher": "Beacon Press",
+          "type": "book"
+        },
+        {
+          "title": "The Power of Meaning",
+          "author": "Emily Esfahani Smith",
+          "publisher": "Crown",
+          "type": "book"
+        },
+        {
+          "title": "Stanford Encyclopedia of Philosophy: The Meaning of Life",
+          "publisher": "Stanford University",
+          "type": "reference"
+        }
+      ],
+      "threshold": {
+        "number": 6,
+        "en": "Language, memory, and collective learning let humans ask what their lives signify.",
+        "vi": "Ngôn ngữ, ký ức và học tập tập thể giúp con người hỏi đời sống của mình có ý nghĩa gì."
+      },
+      "related": [
+        "philosophy",
+        "ethics",
+        "future",
+        "geography",
+        "science"
+      ],
+      "diagram": {
+        "type": "network",
+        "en": {
+          "title": "Sources of meaning",
+          "nodes": [
+            "Belonging",
+            "Purpose",
+            "Story",
+            "Values",
+            "Action",
+            "Transcendence"
+          ],
+          "caption": "Meaning strengthens when inner purpose and outward action agree."
+        },
+        "vi": {
+          "title": "Nguồn của ý nghĩa",
+          "nodes": [
+            "Thuộc về",
+            "Mục đích",
+            "Câu chuyện",
+            "Giá trị",
+            "Hành động",
+            "Vượt lên bản thân"
+          ],
+          "caption": "Ý nghĩa mạnh lên khi mục đích bên trong và hành động bên ngoài phù hợp."
+        }
+      }
+    },
+    {
+      "slug": "systems-biology",
+      "title": {
+        "en": "Systems Biology",
+        "vi": "Sinh học hệ thống"
+      },
+      "en": {
+        "title": "Systems Biology",
+        "definition": "Systems biology studies living organisms as integrated networks of genes, proteins, metabolites, cells, organs, and environments whose interactions produce behavior no part explains alone.",
+        "explanation": "Systems biology begins with a simple insight: a cell is not a bag of independent parts. Genes regulate one another, proteins form signaling networks, metabolic pathways share intermediates, and cells exchange messages within tissues and ecosystems. Changing one component can therefore produce distant, delayed, or counterintuitive effects. Researchers combine high-throughput measurements, imaging, perturbation experiments, and mathematical models to map these networks and predict how they respond. Feedback loops maintain blood sugar and temperature; redundancy lets organisms survive damage; modular design allows evolution to rewire one function without rebuilding everything. The approach is essential for understanding cancer, immunity, development, aging, microbial communities, and drug side effects. It also changes the meaning of explanation. A list of molecules is not enough; we need topology, timing, quantities, spatial organization, and context. Systems biology thus connects molecular detail with whole-organism behavior and, at larger scales, with ecology and planetary health. Life appears less like a machine with fixed parts and more like a dynamic, self-repairing conversation.",
+        "mechanism": "Components interact through regulatory, metabolic, and signaling networks; feedback stabilizes or amplifies change; thresholds and delays create nonlinear responses; models integrate measurements and perturbations to predict network behavior under new conditions.",
+        "example": "In diabetes, insulin, liver glucose production, muscle uptake, gut hormones, inflammation, sleep, and diet interact. Treating only blood sugar without the network can miss causes and unintended effects.",
+        "misconception": "Systems biology does not reject reductionist experiments. It depends on precise molecular knowledge, then asks how those parts behave when connected in living context.",
+        "quiz": {
+          "question": "Why can changing one gene have wide effects?",
+          "options": [
+            "Genes act only in isolation",
+            "Genes participate in interacting regulatory networks",
+            "Cells contain no feedback",
+            "Proteins never affect one another"
+          ],
+          "answer_index": 1,
+          "explanation": "Network connections, feedback, timing, and context can propagate a local change across many processes."
+        },
+        "audio_script": "Systems biology studies life as a network. Genes, proteins, cells, organs, and environments continually signal to one another. Feedback keeps the body stable, redundancy provides backup, and small changes can sometimes cascade. A list of parts is not enough. We need connections, timing, quantities, and context to understand health, disease, and the living conversation inside us."
+      },
+      "vi": {
+        "title": "Sinh học hệ thống",
+        "definition": "Sinh học hệ thống nghiên cứu sinh vật như mạng tích hợp của gen, protein, chất chuyển hóa, tế bào, cơ quan và môi trường mà tương tác của chúng tạo hành vi không phần riêng nào giải thích trọn.",
+        "explanation": "Sinh học hệ thống bắt đầu từ nhận thức tế bào không phải túi phần độc lập. Gen điều hòa nhau, protein tạo mạng tín hiệu, con đường chuyển hóa chia sẻ chất trung gian, tế bào trao thông điệp trong mô cùng hệ sinh thái. Đổi một thành phần có thể tạo hiệu ứng xa, chậm hoặc trái trực giác. Nhà nghiên cứu kết hợp đo lường thông lượng cao, hình ảnh, thí nghiệm gây nhiễu và mô hình toán để vẽ mạng, dự đoán phản ứng. Vòng phản hồi giữ đường huyết cùng nhiệt độ; dự phòng giúp sống sót tổn thương; thiết kế theo mô-đun giúp tiến hóa nối lại một chức năng mà không xây lại mọi thứ. Cách nhìn này thiết yếu cho ung thư, miễn dịch, phát triển, lão hóa, cộng đồng vi sinh và tác dụng phụ thuốc. Danh sách phân tử chưa đủ; cần cấu trúc mạng, thời điểm, số lượng, tổ chức không gian và bối cảnh. Sự sống là cuộc trò chuyện năng động, tự sửa chữa.",
+        "mechanism": "Thành phần tương tác qua mạng điều hòa, chuyển hóa và tín hiệu; phản hồi ổn định hoặc khuếch đại thay đổi; ngưỡng và độ trễ tạo phản ứng phi tuyến; mô hình tích hợp đo lường cùng gây nhiễu để dự đoán hành vi mạng trong điều kiện mới.",
+        "example": "Trong bệnh tiểu đường, insulin, sản xuất đường của gan, hấp thu của cơ, chất truyền tin của ruột, viêm, giấc ngủ và chế độ ăn tương tác. Chỉ điều trị đường huyết mà không xét mạng lưới có thể bỏ sót nguyên nhân cùng hiệu ứng ngoài ý muốn.",
+        "misconception": "Sinh học hệ thống không bác bỏ thí nghiệm rút gọn. Nó phụ thuộc tri thức phân tử chính xác, rồi hỏi các phần ấy hành xử ra sao khi kết nối trong bối cảnh sống.",
+        "quiz": {
+          "question": "Vì sao thay đổi một gen có thể có hiệu ứng rộng?",
+          "options": [
+            "Gen chỉ hành động cô lập",
+            "Gen tham gia mạng điều hòa tương tác",
+            "Tế bào không có phản hồi",
+            "Protein không bao giờ ảnh hưởng nhau"
+          ],
+          "answer_index": 1,
+          "explanation": "Kết nối mạng, phản hồi, thời điểm và bối cảnh có thể lan truyền thay đổi cục bộ qua nhiều quá trình."
+        },
+        "audio_script": "Sinh học hệ thống nghiên cứu sự sống như một mạng lưới. Gen, protein, tế bào, cơ quan và môi trường liên tục gửi tín hiệu cho nhau. Phản hồi giữ cơ thể ổn định, dự phòng cung cấp phương án thay thế, và thay đổi nhỏ đôi khi có thể lan truyền. Danh sách các phần là chưa đủ. Ta cần kết nối, thời điểm, số lượng và bối cảnh để hiểu sức khỏe, bệnh tật và cuộc trò chuyện sống bên trong ta."
+      },
+      "sources": [
+        {
+          "title": "Systems Biology: Properties of Reconstructed Networks",
+          "author": "Bernhard O. Palsson",
+          "publisher": "Cambridge University Press",
+          "type": "book"
+        },
+        {
+          "title": "An Introduction to Systems Biology",
+          "author": "Uri Alon",
+          "publisher": "CRC Press",
+          "type": "book"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax",
+          "type": "textbook"
+        }
+      ],
+      "threshold": {
+        "number": 5,
+        "en": "Threshold five: life emerges as organized, self-maintaining chemical systems.",
+        "vi": "Ngưỡng năm: sự sống xuất hiện như hệ hóa học có tổ chức và tự duy trì."
+      },
+      "related": [
+        "chemical-elements",
+        "earth",
+        "climate",
+        "science",
+        "ai"
+      ],
+      "diagram": {
+        "type": "network",
+        "en": {
+          "title": "Life as interacting networks",
+          "nodes": [
+            "Genes",
+            "Proteins",
+            "Metabolism",
+            "Cells",
+            "Organs",
+            "Environment",
+            "Feedback"
+          ],
+          "caption": "Behavior emerges from connections, timing, and context, not parts alone."
+        },
+        "vi": {
+          "title": "Sự sống như mạng tương tác",
+          "nodes": [
+            "Gen",
+            "Protein",
+            "Chuyển hóa",
+            "Tế bào",
+            "Cơ quan",
+            "Môi trường",
+            "Phản hồi"
+          ],
+          "caption": "Hành vi xuất hiện từ kết nối, thời điểm và bối cảnh, không chỉ từ các phần."
+        }
+      }
+    }
+  ],
+  "concept_count": 17
+}

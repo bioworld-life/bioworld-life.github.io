@@ -1,0 +1,1603 @@
+{
+  "version": 1,
+  "batch": "concepts-02",
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "notes": {
+    "en": "Deep concept enrichment for Bio World and Big History. Each concept contains parallel English and Vietnamese content, a quiz, a ninety-second audio script, sources, a Big History threshold, related concepts, and a diagram specification.",
+    "vi": "Nội dung mở rộng chuyên sâu cho Bio World và Lịch Sử Lớn. Mỗi khái niệm gồm nội dung tiếng Anh và tiếng Việt song song, câu hỏi kiểm tra, kịch bản âm thanh chín mươi giây, nguồn tham khảo, ngưỡng Lịch Sử Lớn, các khái niệm liên quan và mô tả sơ đồ."
+  },
+  "concepts": [
+    {
+      "slug": "anatomy",
+      "threshold": 5,
+      "related": [
+        "physiology",
+        "homeostasis",
+        "brain",
+        "neuron"
+      ],
+      "diagram": {
+        "type": "layered-body-map",
+        "title": {
+          "en": "Levels of body organization",
+          "vi": "Các cấp tổ chức của cơ thể"
+        },
+        "elements": [
+          {
+            "en": "Cells",
+            "vi": "Tế bào"
+          },
+          {
+            "en": "Tissues",
+            "vi": "Mô"
+          },
+          {
+            "en": "Organs",
+            "vi": "Cơ quan"
+          },
+          {
+            "en": "Organ systems",
+            "vi": "Hệ cơ quan"
+          },
+          {
+            "en": "Whole organism",
+            "vi": "Toàn bộ cơ thể"
+          }
+        ],
+        "caption": {
+          "en": "Anatomy maps structures from cells to interacting organ systems.",
+          "vi": "Giải phẫu học mô tả cấu trúc từ tế bào đến các hệ cơ quan tương tác với nhau."
+        }
+      },
+      "sources": [
+        {
+          "title": "Anatomy and Physiology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Human Anatomy",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ],
+      "en": {
+        "title": "Anatomy",
+        "definition": "Anatomy is the study of the structures of living organisms, including their parts, positions, shapes, sizes, and relationships to one another.",
+        "explanation": "Anatomy answers the question of what a living body is made of and how its parts are arranged. It begins with cells, the smallest living units, then follows their organization into tissues, organs, and organ systems. A heart, for example, is not merely a lump of muscle; it has chambers, valves, vessels, and conducting tissue arranged so blood moves in one direction. Bones provide support and leverage, muscles produce movement, nerves carry signals, and skin forms a protective boundary. Anatomical knowledge also reveals similarities across species. The forelimb bones of a human, bat, whale, and horse share a common pattern inherited from an ancestor, even though they serve different functions. Modern anatomy uses dissection, microscopy, medical imaging, and three-dimensional models. By mapping structure precisely, anatomy gives medicine, evolution, and physiology a shared framework for understanding how bodies are built and how injury or disease changes them.",
+        "mechanism": "Development builds anatomy through cell division, differentiation, migration, folding, and programmed cell death. Genes guide these processes, while mechanical forces and chemical signals refine the final form.",
+        "example": "The arrangement of the thumb opposite the fingers lets a human hand grip tools precisely, showing how skeletal and muscular structure creates a new capability.",
+        "misconception": "Anatomy is not only memorizing names. Names matter because they identify relationships, pathways, and likely consequences when a structure is damaged.",
+        "quiz": {
+          "question": "Which sequence shows increasing anatomical organization?",
+          "choices": [
+            "System, organ, cell, tissue",
+            "Organ, cell, tissue, system",
+            "Cell, tissue, organ, organ system",
+            "Tissue, system, cell, organ"
+          ],
+          "answer_index": 2,
+          "explanation": "Cells form tissues, tissues form organs, and organs work together in organ systems."
+        },
+        "audio_script_90s": "Anatomy is the map of a living body. It asks what the parts are, where they sit, and how they connect. At the smallest scale are cells. Similar cells form tissues, tissues build organs, and organs cooperate in systems such as circulation, digestion, and movement. Consider the heart. Its chambers, valves, vessels, and muscle are arranged so that blood is pushed forward instead of flowing backward. Change that arrangement, and function changes with it. Anatomy also tells an evolutionary story. Your arm, a bat wing, a whale flipper, and a horse leg contain corresponding bones because they descend from a shared ancestral limb. Natural selection reshaped the same basic pattern for grasping, flying, swimming, and running. Today, imaging lets us explore anatomy without opening the body, while microscopy reveals structures far below ordinary sight. Anatomy is therefore more than a list of names. It is the structural logic that makes physiology possible and helps us understand growth, injury, disease, and the deep kinship among living things. A useful way to remember anatomy is to ask three questions of every part: where is it, what does it connect to, and what would fail if it were damaged? Those questions turn a catalogue of names into a working map. They also reveal why a small valve, nerve, or joint can matter to the whole organism."
+      },
+      "vi": {
+        "title": "Giải Phẫu Học",
+        "definition": "Giải phẫu học là ngành nghiên cứu cấu trúc của sinh vật, gồm các bộ phận, vị trí, hình dạng, kích thước và mối quan hệ giữa chúng.",
+        "explanation": "Giải phẫu học trả lời câu hỏi cơ thể sống gồm những gì và các bộ phận được sắp xếp ra sao. Ngành này đi từ tế bào đến mô, cơ quan và hệ cơ quan. Tim có các buồng, van, mạch máu cùng mô dẫn truyền được sắp xếp để máu chảy một chiều. Xương nâng đỡ, cơ tạo chuyển động, dây thần kinh truyền tín hiệu, da bảo vệ cơ thể. Xương chi trước của người, dơi, cá voi và ngựa có mẫu chung thừa hưởng từ tổ tiên, dù chức năng khác nhau. Giải phẫu học hiện đại dùng phẫu tích, kính hiển vi, hình ảnh y học và mô hình ba chiều để hiểu tăng trưởng, chấn thương cùng bệnh tật.",
+        "mechanism": "Quá trình phát triển xây dựng cấu trúc cơ thể bằng phân chia tế bào, biệt hóa, di chuyển, gấp nếp và chết tế bào theo chương trình. Gen hướng dẫn các quá trình này, còn lực cơ học và tín hiệu hóa học tinh chỉnh hình dạng cuối cùng.",
+        "example": "Ngón cái nằm đối diện các ngón khác giúp bàn tay người cầm nắm công cụ chính xác, cho thấy cấu trúc xương và cơ tạo nên một khả năng mới.",
+        "misconception": "Giải phẫu học không chỉ là ghi nhớ tên gọi. Tên gọi quan trọng vì chúng xác định mối quan hệ, đường đi và hậu quả có thể xảy ra khi một cấu trúc bị tổn thương.",
+        "quiz": {
+          "question": "Dãy nào thể hiện mức tổ chức giải phẫu tăng dần?",
+          "choices": [
+            "Hệ cơ quan, cơ quan, tế bào, mô",
+            "Cơ quan, tế bào, mô, hệ cơ quan",
+            "Tế bào, mô, cơ quan, hệ cơ quan",
+            "Mô, hệ cơ quan, tế bào, cơ quan"
+          ],
+          "answer_index": 2,
+          "explanation": "Tế bào tạo thành mô, mô tạo thành cơ quan, và các cơ quan phối hợp trong hệ cơ quan."
+        },
+        "audio_script_90s": "Giải phẫu học là bản đồ của một cơ thể sống. Ngành này hỏi các bộ phận là gì, nằm ở đâu và kết nối với nhau như thế nào. Ở cấp nhỏ nhất là tế bào. Các tế bào giống nhau tạo thành mô, mô xây dựng cơ quan, và các cơ quan phối hợp trong những hệ như tuần hoàn, tiêu hóa và vận động. Hãy xét trái tim. Các buồng, van, mạch máu và cơ của tim được sắp xếp để máu được đẩy về phía trước thay vì chảy ngược lại. Khi cách sắp xếp ấy thay đổi, chức năng cũng thay đổi theo. Giải phẫu học còn kể câu chuyện tiến hóa. Cánh tay của bạn, cánh dơi, vây cá voi và chân ngựa chứa những xương tương ứng vì chúng bắt nguồn từ một chi tổ tiên chung. Chọn lọc tự nhiên đã biến đổi cùng một mẫu cơ bản để cầm nắm, bay, bơi và chạy. Ngày nay, kỹ thuật tạo hình ảnh giúp khám phá cơ thể mà không cần mở ra, còn kính hiển vi cho thấy những cấu trúc nhỏ hơn tầm nhìn thông thường. Vì vậy, giải phẫu học không chỉ là danh sách tên gọi. Đó là logic cấu trúc làm cho sinh lý học trở nên khả thi và giúp ta hiểu sự tăng trưởng, chấn thương, bệnh tật cùng mối quan hệ sâu xa giữa các sinh vật. Cách hữu ích để nhớ giải phẫu là hỏi ba câu về mỗi bộ phận: nó ở đâu, nối với gì, và điều gì thất bại nếu nó hư hại? Những câu hỏi ấy biến danh mục tên gọi thành bản đồ vận hành. Chúng cũng cho thấy vì sao một van, dây thần kinh hay khớp nhỏ có thể quan trọng với toàn cơ thể."
+      }
+    },
+    {
+      "slug": "physiology",
+      "threshold": 5,
+      "related": [
+        "anatomy",
+        "homeostasis",
+        "immune-system",
+        "neuron"
+      ],
+      "diagram": {
+        "type": "systems-flow",
+        "title": {
+          "en": "How body systems exchange matter and energy",
+          "vi": "Cách các hệ cơ quan trao đổi vật chất và năng lượng"
+        },
+        "elements": [
+          {
+            "en": "Food and oxygen enter",
+            "vi": "Thức ăn và oxy đi vào"
+          },
+          {
+            "en": "Blood transports materials",
+            "vi": "Máu vận chuyển các chất"
+          },
+          {
+            "en": "Cells release usable energy",
+            "vi": "Tế bào giải phóng năng lượng sử dụng được"
+          },
+          {
+            "en": "Wastes leave the body",
+            "vi": "Chất thải rời khỏi cơ thể"
+          }
+        ],
+        "caption": {
+          "en": "Physiology traces flows of matter, energy, and information through the body.",
+          "vi": "Sinh lý học theo dõi dòng vật chất, năng lượng và thông tin trong cơ thể."
+        }
+      },
+      "sources": [
+        {
+          "title": "Anatomy and Physiology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Physiology",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ],
+      "en": {
+        "title": "Physiology",
+        "definition": "Physiology is the study of how living organisms and their parts function, from molecules and cells to organs and whole-body systems.",
+        "explanation": "Physiology explains what living structures do and how their activities are coordinated. Anatomy may identify the lungs, heart, kidneys, and nerves, but physiology follows oxygen entering the blood, the heart pumping it onward, cells using it to release energy, and kidneys removing wastes. These processes depend on gradients, membranes, chemical reactions, pressure, and feedback. A muscle contracts when nerve signals trigger calcium release and protein filaments slide past one another. Digestion breaks large molecules into absorbable units, while hormones adjust blood sugar, growth, reproduction, and stress responses. Physiology operates across scales: a single ion channel can influence a heartbeat, and a change in breathing can alter blood chemistry throughout the body. It also explains adaptation to exercise, altitude, heat, fasting, and illness. By linking mechanism to outcome, physiology turns the body from a collection of parts into a dynamic, regulated system whose functions emerge from countless interacting processes.",
+        "mechanism": "Cells use membranes, enzymes, ion gradients, and signaling molecules to transform matter and energy. Organs amplify and coordinate these cellular processes through circulation, nerves, and hormones.",
+        "example": "During exercise, breathing and heart rate rise, blood is redirected toward active muscles, and sweating increases, matching oxygen delivery and heat removal to demand.",
+        "misconception": "Physiology is not separate from anatomy. Structure constrains function, and function often explains why a structure has its particular shape.",
+        "quiz": {
+          "question": "Which question is most physiological?",
+          "choices": [
+            "How does the kidney regulate water balance?",
+            "What is the shape of a rib?",
+            "Where is the kidney located?",
+            "How many bones form the wrist?"
+          ],
+          "answer_index": 0,
+          "explanation": "Physiology focuses on function and regulation, including how the kidney controls water balance."
+        },
+        "audio_script_90s": "If anatomy is the map of the body, physiology is the story of what happens on that map. It follows matter, energy, and information as they move through living systems. Oxygen enters the lungs and passes into the blood. The heart pumps that blood to tissues, where cells use oxygen and nutrients to release energy. Carbon dioxide and other wastes travel back for removal. No organ works alone. When you run, muscles demand more oxygen and produce more heat. Breathing quickens, the heart beats faster, blood vessels redirect flow, and sweat glands cool the skin. Hormones and nerves coordinate these changes from moment to moment. At a smaller scale, physiology explains how ion channels create nerve signals, how enzymes speed chemical reactions, and how membranes decide what enters or leaves a cell. A tiny molecular change can therefore alter a heartbeat or a thought. Physiology connects those scales. It shows that life is not a static structure, but a continuous performance of transport, transformation, communication, and control. Physiology also explains why the same body behaves differently at rest, during fever, at altitude, or after a meal. The parts have not changed, but their rates, signals, and priorities have. Health is therefore not a fixed state. It is the successful adjustment of many processes to changing demands, hour after hour and year after year."
+      },
+      "vi": {
+        "title": "Sinh Lý Học",
+        "definition": "Sinh lý học là ngành nghiên cứu cách sinh vật và các bộ phận của chúng hoạt động, từ phân tử và tế bào đến cơ quan và toàn bộ cơ thể.",
+        "explanation": "Sinh lý học giải thích các cấu trúc sống làm gì và phối hợp ra sao. Oxy vào phổi, chuyển vào máu, được tim bơm tới tế bào để giải phóng năng lượng, còn chất thải được đưa đi loại bỏ. Các quá trình này phụ thuộc màng tế bào, phản ứng hóa học, áp suất và phản hồi. Cơ co khi tín hiệu thần kinh giải phóng canxi. Tiêu hóa phân tách phân tử lớn, hormone điều chỉnh đường huyết, tăng trưởng và căng thẳng. Một kênh ion có thể ảnh hưởng nhịp tim; thay đổi hô hấp có thể biến đổi máu toàn cơ thể. Sinh lý học biến cơ thể thành hệ động, được điều hòa, thích nghi với vận động, độ cao, nóng, nhịn ăn và bệnh tật.",
+        "mechanism": "Tế bào dùng màng, enzym, chênh lệch ion và phân tử tín hiệu để biến đổi vật chất và năng lượng. Các cơ quan khuếch đại và phối hợp những quá trình tế bào này qua tuần hoàn, thần kinh và hormone.",
+        "example": "Khi vận động, nhịp thở và nhịp tim tăng, máu được chuyển hướng tới cơ đang hoạt động và mồ hôi tăng lên, giúp cung cấp oxy và thải nhiệt theo nhu cầu.",
+        "misconception": "Sinh lý học không tách rời giải phẫu học. Cấu trúc giới hạn chức năng, và chức năng thường giải thích vì sao một cấu trúc có hình dạng đặc biệt ấy.",
+        "quiz": {
+          "question": "Câu hỏi nào thuộc sinh lý học nhất?",
+          "choices": [
+            "Thận điều hòa cân bằng nước như thế nào?",
+            "Xương sườn có hình dạng gì?",
+            "Thận nằm ở đâu?",
+            "Cổ tay gồm bao nhiêu xương?"
+          ],
+          "answer_index": 0,
+          "explanation": "Sinh lý học tập trung vào chức năng và điều hòa, gồm cách thận kiểm soát cân bằng nước."
+        },
+        "audio_script_90s": "Nếu giải phẫu học là bản đồ của cơ thể, sinh lý học là câu chuyện về những gì diễn ra trên bản đồ ấy. Ngành này theo dõi vật chất, năng lượng và thông tin khi chúng di chuyển trong hệ sống. Oxy đi vào phổi và chuyển vào máu. Tim bơm máu tới các mô, nơi tế bào dùng oxy và chất dinh dưỡng để giải phóng năng lượng. Khí cacbonic cùng các chất thải khác được đưa trở lại để loại bỏ. Không cơ quan nào hoạt động đơn độc. Khi bạn chạy, cơ cần nhiều oxy hơn và tạo nhiều nhiệt hơn. Hô hấp nhanh hơn, tim đập nhanh hơn, mạch máu chuyển hướng dòng chảy và tuyến mồ hôi làm mát da. Hormone cùng dây thần kinh phối hợp những thay đổi này từng khoảnh khắc. Ở cấp nhỏ hơn, sinh lý học giải thích kênh ion tạo tín hiệu thần kinh, enzym tăng tốc phản ứng hóa học và màng tế bào quyết định chất nào đi vào hay rời khỏi tế bào. Một thay đổi phân tử rất nhỏ vì thế có thể làm biến đổi nhịp tim hoặc suy nghĩ. Sinh lý học kết nối các cấp độ ấy và cho thấy sự sống là một quá trình liên tục của vận chuyển, biến đổi, truyền tin và kiểm soát. Sinh lý học còn giải thích vì sao cùng cơ thể hành xử khác nhau khi nghỉ, sốt, ở độ cao hoặc sau bữa ăn. Bộ phận không đổi, nhưng tốc độ, tín hiệu và ưu tiên thay đổi. Sức khỏe không phải trạng thái cố định. Đó là điều chỉnh thành công nhiều quá trình trước nhu cầu thay đổi, từng giờ và từng năm."
+      }
+    },
+    {
+      "slug": "homeostasis",
+      "threshold": 5,
+      "related": [
+        "physiology",
+        "immune-system",
+        "brain",
+        "aging"
+      ],
+      "diagram": {
+        "type": "feedback-loop",
+        "title": {
+          "en": "A negative feedback loop",
+          "vi": "Một vòng phản hồi âm"
+        },
+        "elements": [
+          {
+            "en": "Change is detected",
+            "vi": "Sự thay đổi được phát hiện"
+          },
+          {
+            "en": "Control center compares a set range",
+            "vi": "Trung tâm điều khiển so sánh với khoảng chuẩn"
+          },
+          {
+            "en": "Response opposes the change",
+            "vi": "Phản ứng chống lại sự thay đổi"
+          },
+          {
+            "en": "Balance is restored",
+            "vi": "Cân bằng được khôi phục"
+          }
+        ],
+        "caption": {
+          "en": "Sensors, control centers, and effectors keep internal conditions within workable limits.",
+          "vi": "Cảm biến, trung tâm điều khiển và cơ quan đáp ứng giữ điều kiện bên trong trong giới hạn hoạt động được."
+        }
+      },
+      "sources": [
+        {
+          "title": "Anatomy and Physiology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Homeostasis",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ],
+      "en": {
+        "title": "Homeostasis",
+        "definition": "Homeostasis is the active regulation of internal conditions within a range that allows cells and organs to function despite changes inside or outside the body.",
+        "explanation": "Homeostasis keeps variables such as temperature, blood sugar, acidity, water, salts, and blood pressure within workable limits. It is not passive stillness; it is continuous correction. Sensors detect a change, control centers compare it with a preferred range, and effectors produce a response. When body temperature rises, blood vessels widen and sweating increases. When it falls, vessels narrow and shivering generates heat. After a meal, insulin helps cells absorb glucose and encourages storage; during fasting, glucagon promotes glucose release. Most homeostatic controls use negative feedback, meaning the response reduces the original disturbance. Some processes use positive feedback, such as blood clotting or childbirth, where a change is amplified until an endpoint is reached. Homeostasis explains both resilience and vulnerability. Small disturbances are corrected quickly, but overwhelming stress, damaged sensors, or failing organs can push the system beyond recovery and produce disease.",
+        "mechanism": "Receptors sense change, integrating centers evaluate it, and effectors such as muscles, glands, kidneys, and blood vessels respond. Negative feedback reduces deviation from a regulated range.",
+        "example": "When blood glucose rises after eating, pancreatic beta cells release insulin, increasing glucose uptake and storage until blood glucose returns toward its usual range.",
+        "misconception": "Homeostasis does not mean every internal value stays perfectly constant. Healthy regulation allows fluctuation within limits and can adjust the target range when needed.",
+        "quiz": {
+          "question": "Why is sweating during heat a negative feedback response?",
+          "choices": [
+            "It stops all heat production",
+            "It removes the need for sensors",
+            "It raises body temperature further",
+            "It reduces the temperature increase"
+          ],
+          "answer_index": 3,
+          "explanation": "Evaporating sweat removes heat, opposing the rise that triggered sweating."
+        },
+        "audio_script_90s": "Your body survives because it constantly corrects itself. That active balancing act is homeostasis. Temperature, blood sugar, water, salts, acidity, and blood pressure must remain within limits that cells can tolerate. Yet the outside world keeps changing, and so does your activity. Sensors detect these changes. Control centers compare them with a preferred range. Then muscles, glands, kidneys, and blood vessels respond. If you become too warm, vessels near the skin widen and sweating increases. If you become too cold, vessels narrow and shivering produces heat. After a meal, insulin helps move glucose from blood into cells and storage. Hours later, other hormones release stored fuel. This is mainly negative feedback: the response pushes back against the disturbance. Homeostasis is not perfect stillness. Values rise and fall within a living range, and targets can shift during fever, exercise, or pregnancy. Health depends on flexible correction. Disease often begins when sensors misread, signals fail, or effectors can no longer restore balance. Think of homeostasis as a thermostat with many rooms and many dials. No single controller manages everything, yet the controls communicate. When one system compensates, another may pay the cost. That is why a treatment helping one measure can disturb another, and why the whole pattern matters more than any isolated number."
+      },
+      "vi": {
+        "title": "Cân Bằng Nội Môi",
+        "definition": "Cân bằng nội môi là quá trình chủ động điều hòa điều kiện bên trong trong một khoảng cho phép tế bào và cơ quan hoạt động, bất chấp thay đổi bên trong hay bên ngoài cơ thể.",
+        "explanation": "Cân bằng nội môi giữ nhiệt độ, đường huyết, độ axit, nước, muối và huyết áp trong giới hạn hoạt động được. Đây là điều chỉnh liên tục, không phải đứng yên. Cảm biến phát hiện thay đổi, trung tâm điều khiển so sánh với khoảng chuẩn, cơ quan đáp ứng tạo phản ứng. Khi nóng, mạch máu giãn và mồ hôi tăng; khi lạnh, mạch co và run cơ tạo nhiệt. Sau bữa ăn, insulin giúp hấp thu glucose; khi nhịn ăn, glucagon giải phóng glucose dự trữ. Phần lớn cơ chế dùng phản hồi âm để giảm xáo trộn. Một số quá trình, như đông máu, dùng phản hồi dương cho tới điểm kết thúc. Khi cảm biến, tín hiệu hoặc cơ quan đáp ứng thất bại, bệnh có thể xuất hiện.",
+        "mechanism": "Thụ thể cảm nhận thay đổi, trung tâm tích hợp đánh giá thay đổi, và các cơ quan đáp ứng như cơ, tuyến, thận, mạch máu phản ứng. Phản hồi âm làm giảm độ lệch khỏi khoảng được điều hòa.",
+        "example": "Khi đường huyết tăng sau bữa ăn, tế bào beta của tụy tiết insulin, làm tăng hấp thu và dự trữ glucose cho đến khi đường huyết trở về gần khoảng thường lệ.",
+        "misconception": "Cân bằng nội môi không có nghĩa mọi chỉ số bên trong luôn hằng định tuyệt đối. Điều hòa khỏe mạnh cho phép dao động trong giới hạn và có thể điều chỉnh khoảng mục tiêu khi cần.",
+        "quiz": {
+          "question": "Vì sao đổ mồ hôi khi nóng là phản ứng phản hồi âm?",
+          "choices": [
+            "Nó chấm dứt mọi quá trình tạo nhiệt",
+            "Nó loại bỏ nhu cầu cảm biến",
+            "Nó làm nhiệt độ cơ thể tăng thêm",
+            "Nó làm giảm sự tăng nhiệt độ"
+          ],
+          "answer_index": 3,
+          "explanation": "Mồ hôi bốc hơi lấy đi nhiệt, chống lại sự tăng nhiệt đã kích hoạt việc đổ mồ hôi."
+        },
+        "audio_script_90s": "Cơ thể bạn tồn tại vì nó liên tục tự điều chỉnh. Hoạt động cân bằng chủ động ấy là cân bằng nội môi. Nhiệt độ, đường huyết, nước, muối, độ axit và huyết áp phải nằm trong giới hạn tế bào chịu đựng được. Nhưng thế giới bên ngoài luôn thay đổi, và hoạt động của bạn cũng vậy. Cảm biến phát hiện những thay đổi này. Trung tâm điều khiển so sánh chúng với khoảng ưu tiên. Sau đó cơ, tuyến, thận và mạch máu phản ứng. Nếu bạn quá nóng, mạch máu gần da giãn ra và mồ hôi tăng lên. Nếu bạn quá lạnh, mạch máu co lại và run cơ tạo nhiệt. Sau bữa ăn, insulin giúp chuyển glucose từ máu vào tế bào và nơi dự trữ. Nhiều giờ sau, các hormone khác giải phóng nhiên liệu đã dự trữ. Đây chủ yếu là phản hồi âm: phản ứng đẩy ngược lại xáo trộn. Cân bằng nội môi không phải sự đứng yên hoàn hảo. Các chỉ số tăng và giảm trong một khoảng sống động, còn mục tiêu có thể thay đổi khi sốt, vận động hoặc mang thai. Sức khỏe phụ thuộc vào khả năng điều chỉnh linh hoạt. Bệnh thường bắt đầu khi cảm biến đọc sai, tín hiệu thất bại hoặc cơ quan đáp ứng không còn khôi phục được cân bằng. Hãy hình dung cân bằng nội môi như bộ điều nhiệt có nhiều phòng và nhiều núm chỉnh. Không bộ điều khiển duy nhất quản lý mọi thứ, nhưng các cơ chế truyền tin với nhau. Khi hệ này bù trừ, hệ khác có thể chịu chi phí. Vì vậy điều trị giúp một chỉ số có thể làm rối chỉ số khác, và toàn mẫu hình quan trọng hơn con số tách biệt."
+      }
+    },
+    {
+      "slug": "immune-system",
+      "threshold": 5,
+      "related": [
+        "homeostasis",
+        "cancer",
+        "physiology",
+        "aging"
+      ],
+      "diagram": {
+        "type": "defense-layers",
+        "title": {
+          "en": "Layers of immune defense",
+          "vi": "Các lớp phòng thủ miễn dịch"
+        },
+        "elements": [
+          {
+            "en": "Skin and mucous barriers",
+            "vi": "Da và hàng rào niêm mạc"
+          },
+          {
+            "en": "Innate immune cells",
+            "vi": "Tế bào miễn dịch bẩm sinh"
+          },
+          {
+            "en": "Antibodies and killer T cells",
+            "vi": "Kháng thể và tế bào T tiêu diệt"
+          },
+          {
+            "en": "Immune memory",
+            "vi": "Trí nhớ miễn dịch"
+          }
+        ],
+        "caption": {
+          "en": "Barriers, rapid general responses, targeted responses, and memory protect the body.",
+          "vi": "Hàng rào, phản ứng chung nhanh, phản ứng đích và trí nhớ bảo vệ cơ thể."
+        }
+      },
+      "sources": [
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Anatomy and Physiology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Immune System",
+          "publisher": "National Institute of Allergy and Infectious Diseases"
+        }
+      ],
+      "en": {
+        "title": "Immune System",
+        "definition": "The immune system is the network of barriers, cells, tissues, and molecules that distinguishes harmful threats from the body itself and responds to infection, injury, and abnormal cells.",
+        "explanation": "The immune system protects a body that is constantly exposed to microbes, damaged cells, and foreign particles. Skin and mucous membranes form the first barriers. If invaders cross them, innate immune cells detect common microbial patterns, engulf pathogens, release inflammatory signals, and recruit reinforcements. The adaptive immune system is slower at first but far more specific. B cells produce antibodies that tag targets, helper T cells coordinate the response, and killer T cells destroy infected or abnormal cells. Afterward, memory cells remain, allowing a faster and stronger response to the same threat. Vaccination uses this memory by presenting a safe form or part of a pathogen. Immunity must be balanced: too little defense permits infection, while excessive or misdirected responses cause allergy, autoimmune disease, or tissue damage. The immune system therefore performs recognition, communication, attack, restraint, repair, and remembrance across the whole body.",
+        "mechanism": "Immune receptors recognize molecular patterns. Innate cells respond rapidly, while B and T lymphocytes undergo selection and expansion to produce targeted antibodies, cellular killing, and long-lived memory.",
+        "example": "After vaccination, memory B and T cells can recognize the targeted pathogen later and mount a rapid response before severe illness develops.",
+        "misconception": "A stronger immune response is not always better. Uncontrolled inflammation or attack against healthy tissue can be as harmful as infection.",
+        "quiz": {
+          "question": "What is the main advantage of adaptive immune memory?",
+          "choices": [
+            "It prevents all microbes entering",
+            "It responds faster to a previously encountered threat",
+            "It replaces skin barriers",
+            "It removes the need for antibodies"
+          ],
+          "answer_index": 1,
+          "explanation": "Memory lymphocytes persist after exposure and enable a quicker, stronger later response."
+        },
+        "audio_script_90s": "Your immune system is not a single organ. It is a distributed network of barriers, cells, tissues, and chemical messages. Skin and mucus stop many microbes before they enter. If they cross that boundary, innate immune cells recognize broad danger patterns, swallow invaders, and trigger inflammation to recruit help. A second system is more precise. B cells make antibodies that tag specific targets. Helper T cells coordinate the campaign. Killer T cells destroy infected or abnormal cells. The first encounter may take days to organize, but memory cells remain afterward. If the same threat returns, the response is faster and stronger. Vaccines train that memory without requiring the full danger of disease. Balance is essential. Too little immunity leaves the body exposed. Too much, or immunity aimed at the wrong target, can produce allergy, autoimmune disease, and damaging inflammation. The immune system must therefore recognize, attack, restrain itself, repair tissue, and remember. It is both an army and a learning system, continually negotiating the boundary between self and threat. The immune system also learns from the microbes living on skin and in the gut. Those communities help train tolerance, so defense does not attack every harmless presence. Health depends on discrimination as much as strength: knowing what to ignore, what to contain, what to destroy, and when to stop fighting and begin repair."
+      },
+      "vi": {
+        "title": "Hệ Miễn Dịch",
+        "definition": "Hệ miễn dịch là mạng lưới hàng rào, tế bào, mô và phân tử phân biệt mối đe dọa có hại với chính cơ thể, đồng thời đáp ứng nhiễm trùng, tổn thương và tế bào bất thường.",
+        "explanation": "Hệ miễn dịch bảo vệ cơ thể luôn tiếp xúc vi sinh vật, tế bào hư hại và hạt lạ. Da cùng niêm mạc là hàng rào đầu tiên. Tế bào bẩm sinh nhận diện mẫu nguy hiểm chung, nuốt mầm bệnh, tiết tín hiệu viêm và huy động hỗ trợ. Hệ thích ứng chậm hơn nhưng đặc hiệu hơn: tế bào B tạo kháng thể, tế bào T hỗ trợ phối hợp, tế bào T tiêu diệt phá hủy tế bào nhiễm bệnh hoặc bất thường. Tế bào nhớ giúp phản ứng sau nhanh và mạnh hơn; tiêm chủng huấn luyện trí nhớ này an toàn. Miễn dịch phải cân bằng, vì quá yếu gây nhiễm trùng, quá mạnh hoặc sai hướng gây dị ứng, bệnh tự miễn và tổn thương mô.",
+        "mechanism": "Thụ thể miễn dịch nhận diện các mẫu phân tử. Tế bào bẩm sinh phản ứng nhanh, còn lympho bào B và T được chọn lọc, nhân lên để tạo kháng thể đích, tiêu diệt tế bào và trí nhớ lâu dài.",
+        "example": "Sau tiêm chủng, tế bào B và T nhớ có thể nhận diện mầm bệnh mục tiêu về sau và tạo phản ứng nhanh trước khi bệnh nặng phát triển.",
+        "misconception": "Phản ứng miễn dịch mạnh hơn không phải lúc nào cũng tốt hơn. Viêm không kiểm soát hoặc tấn công mô khỏe mạnh có thể gây hại như nhiễm trùng.",
+        "quiz": {
+          "question": "Lợi thế chính của trí nhớ miễn dịch thích ứng là gì?",
+          "choices": [
+            "Ngăn mọi vi sinh vật xâm nhập",
+            "Phản ứng nhanh hơn với mối đe dọa đã gặp",
+            "Thay thế hàng rào da",
+            "Loại bỏ nhu cầu kháng thể"
+          ],
+          "answer_index": 1,
+          "explanation": "Lympho bào nhớ tồn tại sau lần tiếp xúc và giúp phản ứng về sau nhanh, mạnh hơn."
+        },
+        "audio_script_90s": "Hệ miễn dịch của bạn không phải một cơ quan duy nhất. Đó là mạng lưới phân tán gồm hàng rào, tế bào, mô và thông điệp hóa học. Da cùng chất nhầy ngăn nhiều vi sinh vật trước khi chúng xâm nhập. Nếu chúng vượt qua ranh giới ấy, tế bào miễn dịch bẩm sinh nhận diện các mẫu nguy hiểm chung, nuốt kẻ xâm nhập và kích hoạt viêm để huy động hỗ trợ. Hệ thứ hai chính xác hơn. Tế bào B tạo kháng thể đánh dấu mục tiêu cụ thể. Tế bào T hỗ trợ phối hợp toàn bộ phản ứng. Tế bào T tiêu diệt phá hủy tế bào nhiễm bệnh hoặc bất thường. Lần gặp đầu tiên có thể cần nhiều ngày để tổ chức, nhưng tế bào nhớ còn lại sau đó. Nếu cùng mối đe dọa trở lại, phản ứng sẽ nhanh và mạnh hơn. Vắc xin huấn luyện trí nhớ ấy mà không cần trải qua toàn bộ nguy hiểm của bệnh. Cân bằng là điều thiết yếu. Miễn dịch quá yếu khiến cơ thể dễ bị tấn công. Miễn dịch quá mạnh hoặc nhắm sai mục tiêu có thể gây dị ứng, bệnh tự miễn và viêm gây tổn thương. Vì vậy, hệ miễn dịch phải nhận diện, tấn công, tự kiềm chế, sửa chữa mô và ghi nhớ. Đó vừa là một đội quân, vừa là một hệ học tập liên tục xác định ranh giới giữa bản thân và mối đe dọa. Hệ miễn dịch còn học từ vi sinh vật sống trên da và trong ruột. Cộng đồng ấy huấn luyện dung nạp, để phòng thủ không tấn công mọi hiện diện vô hại. Sức khỏe phụ thuộc phân biệt cũng như sức mạnh: biết điều gì bỏ qua, điều gì kiềm chế, điều gì tiêu diệt, và khi nào ngừng chiến đấu để sửa chữa."
+      }
+    },
+    {
+      "slug": "cancer",
+      "threshold": 5,
+      "related": [
+        "immune-system",
+        "aging",
+        "homeostasis",
+        "physiology"
+      ],
+      "diagram": {
+        "type": "progression",
+        "title": {
+          "en": "From damaged cell to spreading cancer",
+          "vi": "Từ tế bào hư hại đến ung thư lan rộng"
+        },
+        "elements": [
+          {
+            "en": "DNA damage accumulates",
+            "vi": "Hư hại ADN tích lũy"
+          },
+          {
+            "en": "Growth controls fail",
+            "vi": "Kiểm soát tăng trưởng thất bại"
+          },
+          {
+            "en": "A tumor forms",
+            "vi": "Khối u hình thành"
+          },
+          {
+            "en": "Cells invade and spread",
+            "vi": "Tế bào xâm lấn và lan rộng"
+          }
+        ],
+        "caption": {
+          "en": "Cancer develops through accumulating genetic and cellular changes, not one single event.",
+          "vi": "Ung thư phát triển qua những thay đổi di truyền và tế bào tích lũy, không phải một sự kiện duy nhất."
+        }
+      },
+      "sources": [
+        {
+          "title": "What Is Cancer?",
+          "publisher": "National Cancer Institute"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Cancer",
+          "publisher": "World Health Organization"
+        }
+      ],
+      "en": {
+        "title": "Cancer",
+        "definition": "Cancer is a group of diseases in which abnormal cells grow without normal control, invade nearby tissues, and may spread to distant parts of the body.",
+        "explanation": "Cancer begins when changes in DNA alter the instructions controlling cell division, repair, specialization, or death. One mutation is usually not enough. Over time, a lineage of cells may accumulate changes that let it grow continuously, ignore stop signals, resist death, attract blood vessels, evade immune detection, and invade surrounding tissue. Some growths remain benign because they do not invade or spread. Malignant tumors can enter blood or lymph vessels and establish secondary tumors elsewhere, a process called metastasis. Causes include inherited variants, aging, tobacco, radiation, some infections, alcohol, and other exposures, but chance also plays a role because DNA copying is imperfect. Cancer is therefore many diseases with shared principles rather than one uniform illness. Early detection matters because smaller, localized cancers are often easier to remove or control. Modern treatment combines surgery, radiation, chemotherapy, hormone therapy, targeted drugs, and immunotherapy according to the tumor type and molecular profile.",
+        "mechanism": "Mutations and epigenetic changes disable growth brakes, activate growth accelerators, impair DNA repair, and block cell death. Selection favors cell lineages that survive, divide, invade, and resist treatment.",
+        "example": "A colon polyp can accumulate genetic changes over years and become malignant, which is why screening can prevent cancer by removing precancerous growths.",
+        "misconception": "Cancer is not usually caused by one food, one injury, or one mutation. It generally reflects interacting genetic, environmental, infectious, and chance factors over time.",
+        "quiz": {
+          "question": "What distinguishes a malignant tumor from a benign growth?",
+          "choices": [
+            "It never forms a mass",
+            "It always grows slowly",
+            "It can invade and spread",
+            "It contains no DNA"
+          ],
+          "answer_index": 2,
+          "explanation": "Malignant cells can invade nearby tissue and metastasize to distant sites."
+        },
+        "audio_script_90s": "Cancer is what happens when the controls on cell growth fail. Healthy cells divide when needed, repair damage, specialize for a job, and die when they are worn out or dangerous. Changes in DNA can disturb every one of those instructions. Usually, cancer is not caused by a single mutation. A cell lineage accumulates changes over time. It may divide without permission, ignore stop signals, avoid death, recruit blood vessels, hide from the immune system, and invade nearby tissue. If cells enter blood or lymph and start new tumors elsewhere, the cancer has metastasized. Risk rises with age because more copying errors and exposures accumulate. Tobacco, radiation, some infections, inherited variants, and other factors can increase that risk, while chance also matters. Because cancers differ by tissue and molecular behavior, treatment must be matched to the disease. Surgery, radiation, medicines, hormone therapy, targeted drugs, and immunotherapy can all play roles. The central lesson is that cancer is evolution inside the body: variation and selection acting among our own cells. Prevention and screening work at different points in this story. Avoiding tobacco, treating certain infections, vaccination against cancer-causing viruses, and reducing harmful exposures lower the chance of dangerous changes. Screening can find precancerous growths or early tumors, when intervention is simpler. Understanding mechanism turns fear into specific actions that save lives."
+      },
+      "vi": {
+        "title": "Ung Thư",
+        "definition": "Ung thư là nhóm bệnh trong đó tế bào bất thường tăng trưởng mất kiểm soát bình thường, xâm lấn mô lân cận và có thể lan tới những phần xa của cơ thể.",
+        "explanation": "Ung thư bắt đầu khi thay đổi ADN làm rối loạn kiểm soát phân chia, sửa chữa, biệt hóa hoặc chết tế bào. Một đột biến thường chưa đủ. Dòng tế bào tích lũy thay đổi giúp tăng trưởng liên tục, phớt lờ tín hiệu dừng, tránh cái chết, thu hút mạch máu, ẩn khỏi miễn dịch và xâm lấn mô. Khối u lành tính không xâm lấn hay lan rộng; khối u ác tính có thể di căn qua máu hoặc bạch huyết. Nguy cơ đến từ di truyền, lão hóa, thuốc lá, bức xạ, một số nhiễm trùng, rượu, phơi nhiễm khác và ngẫu nhiên. Phát hiện sớm giúp điều trị dễ hơn. Điều trị kết hợp phẫu thuật, xạ trị, hóa trị, hormone, thuốc đích và miễn dịch tùy loại u.",
+        "mechanism": "Đột biến và thay đổi biểu sinh làm mất phanh tăng trưởng, kích hoạt yếu tố thúc đẩy tăng trưởng, suy giảm sửa chữa ADN và ngăn chết tế bào. Chọn lọc ưu tiên dòng tế bào sống sót, phân chia, xâm lấn và kháng điều trị.",
+        "example": "Polyp đại tràng có thể tích lũy thay đổi di truyền qua nhiều năm rồi trở thành ác tính, vì vậy tầm soát có thể phòng ung thư bằng cách loại bỏ tổn thương tiền ung thư.",
+        "misconception": "Ung thư thường không do một món ăn, một chấn thương hay một đột biến duy nhất gây ra. Bệnh thường phản ánh tương tác giữa di truyền, môi trường, nhiễm trùng và ngẫu nhiên theo thời gian.",
+        "quiz": {
+          "question": "Điều gì phân biệt khối u ác tính với tăng trưởng lành tính?",
+          "choices": [
+            "Không bao giờ tạo khối",
+            "Luôn tăng trưởng chậm",
+            "Có thể xâm lấn và lan rộng",
+            "Không chứa ADN"
+          ],
+          "answer_index": 2,
+          "explanation": "Tế bào ác tính có thể xâm lấn mô lân cận và di căn tới vị trí xa."
+        },
+        "audio_script_90s": "Ung thư xảy ra khi cơ chế kiểm soát tăng trưởng tế bào thất bại. Tế bào khỏe mạnh phân chia khi cần, sửa chữa hư hại, biệt hóa để làm một nhiệm vụ và chết khi đã mòn hoặc trở nên nguy hiểm. Thay đổi trong ADN có thể làm rối loạn mọi chỉ dẫn ấy. Thông thường, ung thư không do một đột biến duy nhất gây ra. Một dòng tế bào tích lũy thay đổi theo thời gian. Nó có thể phân chia không cần phép, phớt lờ tín hiệu dừng, tránh cái chết, huy động mạch máu, ẩn khỏi hệ miễn dịch và xâm lấn mô lân cận. Nếu tế bào đi vào máu hoặc bạch huyết rồi tạo khối u mới ở nơi khác, ung thư đã di căn. Nguy cơ tăng theo tuổi vì lỗi sao chép và phơi nhiễm tích lũy nhiều hơn. Thuốc lá, bức xạ, một số nhiễm trùng, biến thể di truyền cùng các yếu tố khác có thể làm tăng nguy cơ, trong khi ngẫu nhiên cũng quan trọng. Vì ung thư khác nhau theo mô và hành vi phân tử, điều trị phải phù hợp với từng bệnh. Phẫu thuật, xạ trị, thuốc, liệu pháp hormone, thuốc đích và liệu pháp miễn dịch đều có thể đóng vai trò. Bài học trung tâm là ung thư là tiến hóa bên trong cơ thể: biến dị và chọn lọc diễn ra giữa chính các tế bào của chúng ta. Phòng ngừa và tầm soát tác động ở những điểm khác nhau. Tránh thuốc lá, điều trị một số nhiễm trùng, tiêm chủng chống vi rút gây ung thư và giảm phơi nhiễm có hại làm giảm thay đổi nguy hiểm. Tầm soát tìm tổn thương tiền ung thư hoặc u sớm, khi can thiệp đơn giản hơn. Hiểu cơ chế biến sợ hãi thành hành động cụ thể cứu sống."
+      }
+    },
+    {
+      "slug": "aging",
+      "threshold": 5,
+      "related": [
+        "cancer",
+        "homeostasis",
+        "immune-system",
+        "brain"
+      ],
+      "diagram": {
+        "type": "accumulation-curve",
+        "title": {
+          "en": "Damage, repair, and reserve over a lifetime",
+          "vi": "Hư hại, sửa chữa và dự trữ trong một đời người"
+        },
+        "elements": [
+          {
+            "en": "Damage accumulates",
+            "vi": "Hư hại tích lũy"
+          },
+          {
+            "en": "Repair becomes less efficient",
+            "vi": "Sửa chữa kém hiệu quả hơn"
+          },
+          {
+            "en": "Reserve declines",
+            "vi": "Dự trữ suy giảm"
+          },
+          {
+            "en": "Disease risk rises",
+            "vi": "Nguy cơ bệnh tăng"
+          }
+        ],
+        "caption": {
+          "en": "Aging reflects changing balances among damage, maintenance, adaptation, and reserve.",
+          "vi": "Lão hóa phản ánh cán cân thay đổi giữa hư hại, bảo trì, thích nghi và dự trữ."
+        }
+      },
+      "sources": [
+        {
+          "title": "Aging and Health",
+          "publisher": "National Institute on Aging"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Ageing and Health",
+          "publisher": "World Health Organization"
+        }
+      ],
+      "en": {
+        "title": "Aging",
+        "definition": "Aging is the gradual, time-dependent change in cells, tissues, and organ systems that reduces reserve and increases vulnerability to disease, injury, and death.",
+        "explanation": "Aging is not a single clock or one broken part. It emerges from many interacting processes: DNA damage, shortened telomeres, altered gene regulation, defective protein disposal, mitochondrial decline, chronic inflammation, stem-cell exhaustion, and accumulation of senescent cells. Repair systems correct much of this damage, but not perfectly. Over decades, tissues lose cells, elasticity, strength, and regenerative capacity. The immune system becomes less responsive to new threats yet more prone to persistent inflammation. Blood vessels stiffen, muscles shrink, bones thin, and the brain may process information more slowly even while knowledge and judgment remain strong. Genes influence lifespan, but so do nutrition, activity, sleep, infections, pollution, smoking, social connection, and access to care. Aging also differs among organs and individuals, so chronological age is an imperfect measure of biological condition. Understanding aging helps distinguish inevitable change from preventable disease and supports strategies that extend healthspan, the years lived in good function, rather than lifespan alone.",
+        "mechanism": "Molecular damage accumulates faster than maintenance can fully repair it. Senescent cells, inflammation, stem-cell decline, and altered signaling spread local damage into tissue-wide loss of resilience.",
+        "example": "An older adult may function well at rest but recover more slowly from infection or surgery because physiological reserve has declined.",
+        "misconception": "Aging is not simply wear and tear like a machine. Living bodies repair and remodel themselves, and rates of aging vary greatly among tissues and people.",
+        "quiz": {
+          "question": "What does healthspan mean?",
+          "choices": [
+            "Age when growth stops",
+            "Time needed to recover from exercise",
+            "Maximum possible lifespan",
+            "Years lived in good health and function"
+          ],
+          "answer_index": 3,
+          "explanation": "Healthspan measures the portion of life spent healthy and functionally capable."
+        },
+        "audio_script_90s": "Aging is not one clock ticking inside the body. It is the slow result of damage, repair, adaptation, and loss of reserve. DNA accumulates errors. Proteins misfold. Mitochondria become less efficient. Stem cells lose regenerative power, and some damaged cells enter senescence, where they stop dividing but release inflammatory signals. For years, maintenance systems keep these changes in check. Eventually, tissues become less elastic, muscles weaker, bones thinner, vessels stiffer, and immune responses less precise. Yet aging is uneven. One person may have a strong heart and fragile joints; another may think clearly while recovering slowly from infection. Genes matter, but movement, sleep, food, smoking, pollution, social connection, and medical care also shape the trajectory. The goal is not merely to add years. It is to extend healthspan: the years in which a person can move, think, connect, and live independently. Aging biology therefore asks a hopeful question. If decline has mechanisms, some of those mechanisms may be delayed, softened, or repaired. Aging research also warns against simple promises. A treatment that changes one marker may not improve strength, memory, immunity, or independence. The meaningful test is function in real life. Longer life matters most when added years preserve agency, relationships, curiosity, and the ability to contribute to others."
+      },
+      "vi": {
+        "title": "Lão Hóa",
+        "definition": "Lão hóa là sự thay đổi dần dần theo thời gian ở tế bào, mô và hệ cơ quan, làm giảm dự trữ và tăng tính dễ tổn thương trước bệnh tật, chấn thương và tử vong.",
+        "explanation": "Lão hóa xuất phát từ nhiều quá trình tương tác: hư hại ADN, telomere ngắn lại, điều hòa gen thay đổi, protein lỗi, ty thể suy giảm, viêm mạn tính, tế bào gốc cạn kiệt và tế bào lão hóa tích lũy. Sửa chữa khắc phục phần lớn nhưng không hoàn hảo. Theo thời gian, mô mất đàn hồi, cơ yếu, xương mỏng, mạch cứng, miễn dịch kém chính xác và dự trữ giảm. Gen ảnh hưởng tuổi thọ, nhưng vận động, dinh dưỡng, giấc ngủ, nhiễm trùng, ô nhiễm, hút thuốc, kết nối xã hội và chăm sóc cũng quan trọng. Lão hóa khác nhau giữa cơ quan và cá nhân. Mục tiêu là kéo dài năm sống khỏe, không chỉ thêm năm sống.",
+        "mechanism": "Hư hại phân tử tích lũy nhanh hơn khả năng bảo trì sửa chữa hoàn toàn. Tế bào lão hóa, viêm, suy giảm tế bào gốc và tín hiệu thay đổi lan truyền hư hại cục bộ thành mất khả năng chống chịu của mô.",
+        "example": "Người cao tuổi có thể hoạt động tốt khi nghỉ nhưng hồi phục chậm hơn sau nhiễm trùng hoặc phẫu thuật vì dự trữ sinh lý đã giảm.",
+        "misconception": "Lão hóa không đơn giản là hao mòn như máy móc. Cơ thể sống tự sửa chữa và tái cấu trúc, còn tốc độ lão hóa khác nhau rất nhiều giữa mô và con người.",
+        "quiz": {
+          "question": "Tuổi thọ khỏe mạnh có nghĩa là gì?",
+          "choices": [
+            "Tuổi khi tăng trưởng dừng lại",
+            "Thời gian hồi phục sau vận động",
+            "Tuổi thọ tối đa có thể",
+            "Số năm sống khỏe và hoạt động tốt"
+          ],
+          "answer_index": 3,
+          "explanation": "Tuổi thọ khỏe mạnh đo phần đời sống trong tình trạng khỏe và có khả năng hoạt động."
+        },
+        "audio_script_90s": "Lão hóa không phải một chiếc đồng hồ duy nhất đang chạy trong cơ thể. Đó là kết quả chậm của hư hại, sửa chữa, thích nghi và mất dự trữ. ADN tích lũy lỗi. Protein gấp sai. Ty thể kém hiệu quả hơn. Tế bào gốc mất khả năng tái tạo, và một số tế bào hư hại bước vào trạng thái lão hóa, ngừng phân chia nhưng tiết tín hiệu viêm. Trong nhiều năm, hệ bảo trì giữ những thay đổi này trong tầm kiểm soát. Cuối cùng, mô kém đàn hồi hơn, cơ yếu hơn, xương mỏng hơn, mạch máu cứng hơn và phản ứng miễn dịch kém chính xác hơn. Tuy nhiên, lão hóa không đồng đều. Một người có thể có tim khỏe nhưng khớp yếu; người khác suy nghĩ rõ ràng nhưng hồi phục chậm sau nhiễm trùng. Gen quan trọng, nhưng vận động, giấc ngủ, thức ăn, hút thuốc, ô nhiễm, kết nối xã hội và chăm sóc y tế cũng định hình quỹ đạo. Mục tiêu không chỉ là thêm năm sống. Mục tiêu là kéo dài tuổi thọ khỏe mạnh: những năm con người có thể di chuyển, suy nghĩ, kết nối và sống độc lập. Vì vậy, sinh học lão hóa đặt ra một câu hỏi đầy hy vọng. Nếu suy giảm có cơ chế, một số cơ chế ấy có thể được trì hoãn, làm nhẹ đi hoặc sửa chữa. Nghiên cứu lão hóa cũng cảnh báo lời hứa đơn giản. Điều trị thay đổi một dấu ấn có thể không cải thiện sức mạnh, trí nhớ, miễn dịch hay độc lập. Kiểm tra ý nghĩa là chức năng trong đời thực. Sống lâu quan trọng nhất khi năm thêm vào bảo tồn quyền tự chủ, quan hệ, tò mò và khả năng đóng góp."
+      }
+    },
+    {
+      "slug": "brain",
+      "threshold": 6,
+      "related": [
+        "neuron",
+        "consciousness",
+        "psychology",
+        "habit"
+      ],
+      "diagram": {
+        "type": "network-map",
+        "title": {
+          "en": "Brain networks for sensing, acting, and remembering",
+          "vi": "Mạng lưới não cho cảm nhận, hành động và ghi nhớ"
+        },
+        "elements": [
+          {
+            "en": "Sensory input",
+            "vi": "Đầu vào cảm giác"
+          },
+          {
+            "en": "Integration and prediction",
+            "vi": "Tích hợp và dự đoán"
+          },
+          {
+            "en": "Memory and emotion",
+            "vi": "Trí nhớ và cảm xúc"
+          },
+          {
+            "en": "Action and feedback",
+            "vi": "Hành động và phản hồi"
+          }
+        ],
+        "caption": {
+          "en": "Brain regions work as interacting networks rather than isolated centers.",
+          "vi": "Các vùng não hoạt động như mạng lưới tương tác thay vì trung tâm tách biệt."
+        }
+      },
+      "sources": [
+        {
+          "title": "Anatomy and Physiology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Brain Basics",
+          "publisher": "National Institute of Neurological Disorders and Stroke"
+        },
+        {
+          "title": "Psychology 2e",
+          "publisher": "OpenStax"
+        }
+      ],
+      "en": {
+        "title": "Brain",
+        "definition": "The brain is the central organ of the nervous system, composed of neurons and supporting cells that sense, integrate, remember, decide, and coordinate behavior.",
+        "explanation": "The human brain contains roughly eighty-six billion neurons connected by trillions of synapses, supported by glial cells that nourish, insulate, defend, and regulate them. Different regions specialize without working in isolation. Sensory areas construct representations of sight, sound, touch, taste, and smell. The hippocampus helps form new memories, the amygdala assigns emotional significance, the cerebellum refines movement and timing, and the prefrontal cortex supports planning, inhibition, and working memory. The brainstem regulates breathing, arousal, and basic survival functions. Yet cognition emerges from networks whose activity changes with context and learning. The brain is also predictive: it combines incoming signals with prior experience to anticipate the world and guide action. It consumes a disproportionate share of the body's energy and depends on continuous blood flow. Development, sleep, exercise, disease, injury, and experience continually reshape its connections, making the brain both an inherited organ and a record of a life.",
+        "mechanism": "Neurons communicate through electrical impulses and chemical synapses. Changing synaptic strength, network rhythms, and neuromodulators allow learning, memory, attention, emotion, and coordinated action.",
+        "example": "Catching a ball requires visual prediction, body-position sensing, motor planning, cerebellar timing, and rapid correction as new sensory information arrives.",
+        "misconception": "People do not use only ten percent of their brains. Even during rest, widespread networks remain active, and damage to small regions can have major effects.",
+        "quiz": {
+          "question": "Which structure is especially important for forming new episodic memories?",
+          "choices": [
+            "Hippocampus",
+            "Medulla",
+            "Corpus callosum only",
+            "Spinal cord"
+          ],
+          "answer_index": 0,
+          "explanation": "The hippocampus helps encode and consolidate new memories of events and contexts."
+        },
+        "audio_script_90s": "The brain is an organ built from connections. About eighty-six billion neurons communicate through trillions of synapses, while glial cells support, insulate, defend, and regulate them. No single region contains the whole mind. Vision, hearing, touch, memory, emotion, language, and planning arise from networks that cooperate and compete. The hippocampus helps form new memories. The amygdala marks what feels important or threatening. The cerebellum fine-tunes timing and movement. The prefrontal cortex helps hold goals in mind and restrain impulses. The brainstem keeps breathing and arousal going. Your brain does not simply receive the world. It predicts it, comparing incoming signals with past experience so you can act quickly. That is why learning changes perception itself. Sleep, exercise, illness, injury, and practice reshape connections throughout life. The brain is therefore both biology and biography: an evolved organ continually rewritten by experience. Understanding it means following signals across scales, from molecules at a synapse to the stories a person tells about who they are. The brain also depends on the body it controls. Blood sugar, oxygen, hormones, inflammation, gut signals, and sleep all alter thought and mood. Mental life is not floating above biology. It is biology organized at a level where memory, language, imagination, and self-control become possible."
+      },
+      "vi": {
+        "title": "Não Bộ",
+        "definition": "Não bộ là cơ quan trung tâm của hệ thần kinh, gồm tế bào thần kinh và tế bào hỗ trợ có chức năng cảm nhận, tích hợp, ghi nhớ, quyết định và phối hợp hành vi.",
+        "explanation": "Não người chứa khoảng tám mươi sáu tỷ tế bào thần kinh nối bằng hàng nghìn tỷ khớp thần kinh, được tế bào đệm hỗ trợ, cách điện, bảo vệ và điều hòa. Các vùng chuyên hóa nhưng hoạt động thành mạng lưới. Vùng cảm giác xây dựng hình ảnh, âm thanh, xúc giác, vị và mùi. Hồi hải mã hình thành ký ức mới, hạch hạnh nhân gán ý nghĩa cảm xúc, tiểu não tinh chỉnh vận động, vỏ não trước trán hỗ trợ kế hoạch cùng kiềm chế, thân não duy trì hô hấp và tỉnh thức. Não kết hợp tín hiệu với kinh nghiệm để dự đoán thế giới. Giấc ngủ, vận động, bệnh, chấn thương và trải nghiệm liên tục tái cấu trúc kết nối của não.",
+        "mechanism": "Tế bào thần kinh truyền tin bằng xung điện và khớp thần kinh hóa học. Thay đổi độ mạnh khớp thần kinh, nhịp mạng lưới và chất điều hòa thần kinh cho phép học tập, trí nhớ, chú ý, cảm xúc và hành động phối hợp.",
+        "example": "Bắt một quả bóng đòi hỏi dự đoán thị giác, cảm nhận vị trí cơ thể, lập kế hoạch vận động, căn thời gian của tiểu não và sửa chữa nhanh khi thông tin cảm giác mới đến.",
+        "misconception": "Con người không chỉ dùng mười phần trăm bộ não. Ngay cả khi nghỉ, mạng lưới rộng vẫn hoạt động, và tổn thương vùng nhỏ có thể gây hậu quả lớn.",
+        "quiz": {
+          "question": "Cấu trúc nào đặc biệt quan trọng để hình thành ký ức sự kiện mới?",
+          "choices": [
+            "Hồi hải mã",
+            "Hành não",
+            "Chỉ thể chai",
+            "Tủy sống"
+          ],
+          "answer_index": 0,
+          "explanation": "Hồi hải mã giúp mã hóa và củng cố ký ức mới về sự kiện cùng bối cảnh."
+        },
+        "audio_script_90s": "Não bộ là cơ quan được xây dựng từ các kết nối. Khoảng tám mươi sáu tỷ tế bào thần kinh truyền tin qua hàng nghìn tỷ khớp thần kinh, trong khi tế bào đệm hỗ trợ, cách điện, bảo vệ và điều hòa chúng. Không vùng đơn lẻ nào chứa toàn bộ tâm trí. Thị giác, thính giác, xúc giác, trí nhớ, cảm xúc, ngôn ngữ và lập kế hoạch xuất phát từ những mạng lưới hợp tác và cạnh tranh. Hồi hải mã giúp hình thành ký ức mới. Hạch hạnh nhân đánh dấu điều cảm thấy quan trọng hoặc đe dọa. Tiểu não tinh chỉnh thời gian và vận động. Vỏ não trước trán giúp giữ mục tiêu trong tâm trí và kiềm chế xung động. Thân não duy trì hô hấp cùng tỉnh thức. Não của bạn không chỉ tiếp nhận thế giới. Nó dự đoán thế giới, so sánh tín hiệu đến với kinh nghiệm quá khứ để bạn hành động nhanh. Vì vậy, học tập thay đổi chính nhận thức. Giấc ngủ, vận động, bệnh, chấn thương và luyện tập tái cấu trúc kết nối suốt đời. Não bộ vừa là sinh học, vừa là tiểu sử: một cơ quan tiến hóa liên tục được trải nghiệm viết lại. Hiểu não nghĩa là theo dõi tín hiệu qua nhiều cấp độ, từ phân tử tại khớp thần kinh đến câu chuyện con người kể về chính mình. Não còn phụ thuộc cơ thể nó kiểm soát. Đường huyết, oxy, hormone, viêm, tín hiệu ruột và giấc ngủ đều thay đổi suy nghĩ cùng tâm trạng. Đời sống tinh thần không lơ lửng trên sinh học. Đó là sinh học tổ chức ở cấp mà trí nhớ, ngôn ngữ, tưởng tượng và tự kiểm soát trở nên khả thi."
+      }
+    },
+    {
+      "slug": "neuron",
+      "threshold": 5,
+      "related": [
+        "brain",
+        "consciousness",
+        "physiology",
+        "habit"
+      ],
+      "diagram": {
+        "type": "signal-path",
+        "title": {
+          "en": "Signal flow through a neuron",
+          "vi": "Dòng tín hiệu qua tế bào thần kinh"
+        },
+        "elements": [
+          {
+            "en": "Dendrites receive signals",
+            "vi": "Sợi nhánh nhận tín hiệu"
+          },
+          {
+            "en": "Cell body integrates inputs",
+            "vi": "Thân tế bào tích hợp đầu vào"
+          },
+          {
+            "en": "Axon carries an impulse",
+            "vi": "Sợi trục truyền xung"
+          },
+          {
+            "en": "Synapse releases transmitter",
+            "vi": "Khớp thần kinh giải phóng chất truyền tin"
+          }
+        ],
+        "caption": {
+          "en": "A neuron converts chemical and electrical signals into communication with other cells.",
+          "vi": "Tế bào thần kinh chuyển tín hiệu hóa học và điện thành truyền tin với tế bào khác."
+        }
+      },
+      "sources": [
+        {
+          "title": "Anatomy and Physiology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Biology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Brain Basics",
+          "publisher": "National Institute of Neurological Disorders and Stroke"
+        }
+      ],
+      "en": {
+        "title": "Neuron",
+        "definition": "A neuron is a specialized cell that receives, integrates, and transmits electrical and chemical signals within the nervous system.",
+        "explanation": "A neuron is built for communication. Dendrites receive signals from other cells, the cell body maintains the neuron and integrates inputs, and the axon carries an electrical impulse toward its terminals. At a synapse, that impulse usually triggers release of neurotransmitter molecules, which bind receptors on the next cell and make it more or less likely to fire. The impulse itself, called an action potential, depends on ion channels opening and closing in sequence, briefly reversing the voltage across the membrane. Myelin insulation and gaps called nodes allow some axons to conduct signals rapidly. Neurons vary greatly: sensory neurons report touch or light, motor neurons command muscles, and interneurons connect circuits within the brain and spinal cord. Learning often involves strengthening or weakening synapses rather than adding entirely new neurons. A single neuron is therefore both a biological cell with metabolism and repair needs and a node in networks that produce perception, movement, memory, and thought.",
+        "mechanism": "Ion gradients create membrane voltage. Threshold stimulation opens sodium channels, producing an action potential; potassium flow restores voltage. Synaptic transmitter release then influences the next cell.",
+        "example": "Touching a hot surface activates sensory neurons, spinal circuits trigger withdrawal, and signals reaching the brain produce the conscious feeling of pain.",
+        "misconception": "Neurons do not usually touch like wires in a circuit. Most communicate across a tiny synaptic gap using chemical messengers, which allows modulation and learning.",
+        "quiz": {
+          "question": "What normally happens when an action potential reaches a synapse?",
+          "choices": [
+            "Myelin becomes muscle",
+            "The axon disappears",
+            "Neurotransmitter is released",
+            "DNA is copied"
+          ],
+          "answer_index": 2,
+          "explanation": "The arriving impulse triggers neurotransmitter release into the synaptic gap."
+        },
+        "audio_script_90s": "A neuron is a cell specialized for communication. Branching dendrites receive signals from other cells. The cell body keeps the neuron alive and integrates those inputs. If the combined signal crosses a threshold, an electrical impulse races down the axon. This impulse is created by ion channels opening and closing in a precise sequence, briefly changing the voltage across the membrane. Many axons are wrapped in myelin, insulation that lets the signal jump rapidly between small gaps. At the end, the neuron usually releases neurotransmitter molecules across a synapse. Those molecules excite or inhibit the next cell. Sensory neurons report the world, motor neurons command muscles, and interneurons build the circuits between them. Learning often changes the strength of synapses, so the same network responds differently after experience. A thought is never just one neuron firing. It is a pattern across populations, shaped by chemistry, timing, and context. Yet every grand mental act begins with these cellular events: voltage, ions, transmitter, and connection. Neurons also need energy and maintenance. Their long branches must transport materials, repair membranes, and clear waste. When support cells, blood supply, or protein disposal fail, signaling suffers. Many brain disorders can therefore be understood as failures of communication, energy, insulation, or cellular housekeeping within vast networks."
+      },
+      "vi": {
+        "title": "Tế Bào Thần Kinh",
+        "definition": "Tế bào thần kinh là tế bào chuyên hóa tiếp nhận, tích hợp và truyền tín hiệu điện cùng hóa học trong hệ thần kinh.",
+        "explanation": "Tế bào thần kinh được xây dựng để truyền tin. Sợi nhánh nhận tín hiệu, thân tế bào tích hợp đầu vào, sợi trục truyền xung điện tới đầu tận cùng. Tại khớp thần kinh, xung kích hoạt giải phóng chất truyền tin, làm tế bào tiếp theo dễ hoặc khó phát xung hơn. Điện thế hoạt động phụ thuộc kênh ion mở đóng theo trình tự. Myelin và eo Ranvier giúp một số sợi trục dẫn nhanh. Tế bào cảm giác báo cáo thế giới, tế bào vận động ra lệnh cho cơ, tế bào trung gian nối mạch não và tủy sống. Học tập thường thay đổi độ mạnh khớp thần kinh. Một tế bào vừa là đơn vị sinh học, vừa là nút trong mạng lưới nhận thức, vận động, trí nhớ và suy nghĩ.",
+        "mechanism": "Chênh lệch ion tạo điện áp màng. Kích thích đạt ngưỡng mở kênh natri, tạo điện thế hoạt động; dòng kali khôi phục điện áp. Chất truyền tin tại khớp thần kinh sau đó ảnh hưởng tế bào tiếp theo.",
+        "example": "Chạm vào bề mặt nóng kích hoạt tế bào thần kinh cảm giác, mạch tủy sống kích hoạt rút tay, và tín hiệu tới não tạo cảm giác đau có ý thức.",
+        "misconception": "Tế bào thần kinh thường không chạm nhau như dây trong mạch điện. Phần lớn truyền tin qua khoảng khớp thần kinh rất nhỏ bằng chất truyền tin hóa học, cho phép điều hòa và học tập.",
+        "quiz": {
+          "question": "Điều gì thường xảy ra khi điện thế hoạt động tới khớp thần kinh?",
+          "choices": [
+            "Myelin trở thành cơ",
+            "Sợi trục biến mất",
+            "Chất truyền tin thần kinh được giải phóng",
+            "ADN được sao chép"
+          ],
+          "answer_index": 2,
+          "explanation": "Xung đến kích hoạt giải phóng chất truyền tin thần kinh vào khe khớp thần kinh."
+        },
+        "audio_script_90s": "Tế bào thần kinh là tế bào chuyên hóa cho truyền tin. Các sợi nhánh phân cành nhận tín hiệu từ tế bào khác. Thân tế bào giữ tế bào sống và tích hợp những đầu vào ấy. Nếu tín hiệu kết hợp vượt ngưỡng, một xung điện chạy dọc sợi trục. Xung này được tạo bởi kênh ion mở và đóng theo trình tự chính xác, làm điện áp qua màng thay đổi trong thời gian ngắn. Nhiều sợi trục được bọc myelin, lớp cách điện giúp tín hiệu nhảy nhanh giữa các khoảng trống nhỏ. Ở đầu tận cùng, tế bào thường giải phóng phân tử chất truyền tin thần kinh qua khớp thần kinh. Những phân tử ấy kích thích hoặc ức chế tế bào tiếp theo. Tế bào cảm giác báo cáo thế giới, tế bào vận động ra lệnh cho cơ, và tế bào trung gian xây dựng mạch nối giữa chúng. Học tập thường thay đổi độ mạnh của khớp thần kinh, nên cùng một mạng lưới phản ứng khác đi sau trải nghiệm. Một suy nghĩ không bao giờ chỉ là một tế bào phát xung. Đó là mẫu hình trên nhiều quần thể tế bào, được định hình bởi hóa học, thời gian và bối cảnh. Tuy vậy, mọi hoạt động tinh thần lớn đều bắt đầu từ những sự kiện tế bào này: điện áp, ion, chất truyền tin và kết nối. Tế bào thần kinh cũng cần năng lượng và bảo trì. Nhánh dài phải vận chuyển vật liệu, sửa màng, dọn chất thải. Khi tế bào hỗ trợ, máu hoặc thải protein thất bại, tín hiệu suy giảm. Nhiều rối loạn não vì vậy là thất bại truyền tin, năng lượng, cách điện hoặc dọn dẹp tế bào trong mạng lưới rộng."
+      }
+    },
+    {
+      "slug": "consciousness",
+      "threshold": 6,
+      "related": [
+        "brain",
+        "neuron",
+        "psychology",
+        "habit"
+      ],
+      "diagram": {
+        "type": "levels",
+        "title": {
+          "en": "From arousal to self-awareness",
+          "vi": "Từ tỉnh thức đến tự nhận thức"
+        },
+        "elements": [
+          {
+            "en": "Wakefulness",
+            "vi": "Trạng thái thức"
+          },
+          {
+            "en": "Sensory awareness",
+            "vi": "Nhận thức cảm giác"
+          },
+          {
+            "en": "Attention and working memory",
+            "vi": "Chú ý và trí nhớ làm việc"
+          },
+          {
+            "en": "Self-awareness and reflection",
+            "vi": "Tự nhận thức và suy ngẫm"
+          }
+        ],
+        "caption": {
+          "en": "Consciousness includes wakefulness, experience, attention, and reflection on oneself.",
+          "vi": "Ý thức gồm trạng thái thức, trải nghiệm, chú ý và suy ngẫm về bản thân."
+        }
+      },
+      "sources": [
+        {
+          "title": "Psychology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Consciousness",
+          "publisher": "Stanford Encyclopedia of Philosophy"
+        },
+        {
+          "title": "Brain Basics",
+          "publisher": "National Institute of Neurological Disorders and Stroke"
+        }
+      ],
+      "en": {
+        "title": "Consciousness",
+        "definition": "Consciousness is the state of being awake and aware, including subjective experience of sensations, thoughts, emotions, memories, and oneself.",
+        "explanation": "Consciousness is both familiar and scientifically difficult. It includes wakefulness, but being awake is not the whole story: a person can be awake yet unaware of a stimulus, and dreams can produce vivid experience during sleep. Conscious contents range from colors and sounds to pain, hunger, intentions, memories, and awareness of oneself as a continuing person. Neuroscience links consciousness to coordinated activity across thalamic, cortical, and brainstem systems, especially when information becomes widely available for report, decision, and memory. Attention selects some signals for deeper processing, while much perception, learning, and motor control proceeds unconsciously. The central unresolved question is why physical brain processes are accompanied by subjective experience at all. Theories propose global information sharing, recurrent processing, prediction, integration, and higher-order representation, but none commands complete agreement. Studying consciousness matters for anesthesia, coma, mental illness, animal welfare, artificial intelligence, and understanding what makes a life experienced from within.",
+        "mechanism": "Brainstem arousal enables wakefulness, while recurrent interactions among thalamus and cortex integrate selected information into a reportable, memorable, and action-guiding state.",
+        "example": "Under general anesthesia, brain activity continues, but coordinated communication is disrupted enough that awareness and later memory of surgery are normally absent.",
+        "misconception": "Consciousness is not an all-or-nothing light switch. It varies across sleep, dreaming, meditation, anesthesia, injury, and disorders of awareness.",
+        "quiz": {
+          "question": "Which statement best distinguishes wakefulness from conscious content?",
+          "choices": [
+            "Dreams never involve experience",
+            "Attention plays no role in awareness",
+            "They are always identical",
+            "A person can be awake but unaware of a particular stimulus"
+          ],
+          "answer_index": 3,
+          "explanation": "Wakefulness is a level of arousal; conscious content concerns what is experienced."
+        },
+        "audio_script_90s": "Consciousness is the fact that experience is present from the inside. You do not merely process light; you see color. You do not merely register tissue damage; you feel pain. You remember a past, imagine a future, and recognize yourself as the one having these experiences. Neuroscience can track many conditions that make consciousness possible. Brainstem systems support wakefulness. The thalamus and cortex exchange signals. Attention selects some information for memory, report, and deliberate action, while countless processes remain unconscious. Anesthesia, sleep, dreaming, coma, and brain injury show that consciousness can fade, fragment, or change form. Yet a deep question remains: why does brain activity feel like anything at all? Competing theories emphasize global sharing of information, recurrent processing, prediction, integration, or representation of one's own mental states. No final answer has won. Consciousness is therefore a meeting point of biology, psychology, and philosophy. It asks how billions of neurons create not only behavior, but a lived world. This question has practical consequences. Doctors must judge awareness after brain injury, scientists debate animal experience, and engineers ask whether machines could ever be conscious. A careful answer requires evidence, not intuition alone. Consciousness reminds us that explaining behavior and explaining experience are related, but they are not identical tasks."
+      },
+      "vi": {
+        "title": "Ý Thức",
+        "definition": "Ý thức là trạng thái thức và nhận biết, gồm trải nghiệm chủ quan về cảm giác, suy nghĩ, cảm xúc, ký ức và bản thân.",
+        "explanation": "Ý thức vừa quen thuộc vừa khó nghiên cứu. Thức không đồng nghĩa nhận biết mọi kích thích, và giấc mơ có thể tạo trải nghiệm sống động khi ngủ. Nội dung ý thức gồm màu sắc, âm thanh, đau, đói, ý định, ký ức và cảm giác về bản thân liên tục. Khoa học thần kinh liên kết ý thức với hoạt động phối hợp của thân não, đồi thị và vỏ não, khi thông tin sẵn sàng cho báo cáo, quyết định cùng trí nhớ. Chú ý chọn tín hiệu xử lý sâu; nhiều quá trình vẫn vô thức. Câu hỏi chưa giải quyết là vì sao hoạt động não tạo trải nghiệm chủ quan. Các lý thuyết về chia sẻ thông tin, xử lý hồi quy, dự đoán và tích hợp vẫn cạnh tranh.",
+        "mechanism": "Hệ kích hoạt thân não tạo trạng thái thức, trong khi tương tác hồi quy giữa đồi thị và vỏ não tích hợp thông tin được chọn thành trạng thái có thể báo cáo, ghi nhớ và hướng dẫn hành động.",
+        "example": "Dưới gây mê toàn thân, hoạt động não vẫn tiếp diễn, nhưng truyền tin phối hợp bị gián đoạn đủ để nhận thức và ký ức về phẫu thuật thường vắng mặt.",
+        "misconception": "Ý thức không phải công tắc bật tắt hoàn toàn. Ý thức thay đổi qua giấc ngủ, mơ, thiền, gây mê, chấn thương và rối loạn nhận thức.",
+        "quiz": {
+          "question": "Phát biểu nào phân biệt tốt nhất trạng thái thức với nội dung ý thức?",
+          "choices": [
+            "Giấc mơ không bao giờ có trải nghiệm",
+            "Chú ý không đóng vai trò trong nhận thức",
+            "Chúng luôn giống hệt nhau",
+            "Một người có thể đang thức nhưng không nhận biết một kích thích cụ thể"
+          ],
+          "answer_index": 3,
+          "explanation": "Trạng thái thức là mức tỉnh táo; nội dung ý thức liên quan điều được trải nghiệm."
+        },
+        "audio_script_90s": "Ý thức là sự hiện diện của trải nghiệm từ bên trong. Bạn không chỉ xử lý ánh sáng; bạn nhìn thấy màu sắc. Bạn không chỉ ghi nhận tổn thương mô; bạn cảm thấy đau. Bạn nhớ quá khứ, tưởng tượng tương lai và nhận ra chính mình là người đang có những trải nghiệm ấy. Khoa học thần kinh có thể theo dõi nhiều điều kiện làm ý thức trở nên khả thi. Hệ thân não hỗ trợ trạng thái thức. Đồi thị và vỏ não trao đổi tín hiệu. Chú ý chọn một số thông tin cho trí nhớ, báo cáo và hành động có chủ ý, trong khi vô số quá trình vẫn vô thức. Gây mê, giấc ngủ, mơ, hôn mê và chấn thương não cho thấy ý thức có thể mờ dần, phân mảnh hoặc thay đổi hình thức. Tuy vậy, một câu hỏi sâu xa còn lại: vì sao hoạt động não lại tạo cảm giác nào đó? Các lý thuyết cạnh tranh nhấn mạnh chia sẻ thông tin toàn cục, xử lý hồi quy, dự đoán, tích hợp hoặc biểu diễn trạng thái tinh thần của chính mình. Chưa đáp án cuối cùng nào chiến thắng. Vì vậy, ý thức là điểm gặp gỡ của sinh học, tâm lý học và triết học. Nó hỏi hàng tỷ tế bào thần kinh tạo ra không chỉ hành vi, mà còn một thế giới được sống từ bên trong như thế nào. Câu hỏi này có hậu quả thực tiễn. Thầy thuốc phải đánh giá nhận thức sau chấn thương não, nhà khoa học tranh luận trải nghiệm động vật, kỹ sư hỏi máy móc có thể có ý thức không. Đáp án cẩn thận cần bằng chứng, không chỉ trực giác. Giải thích hành vi và giải thích trải nghiệm liên quan, nhưng không phải nhiệm vụ giống hệt."
+      }
+    },
+    {
+      "slug": "psychology",
+      "threshold": 6,
+      "related": [
+        "consciousness",
+        "habit",
+        "brain",
+        "collective-learning"
+      ],
+      "diagram": {
+        "type": "causal-web",
+        "title": {
+          "en": "Biology, mind, behavior, and environment",
+          "vi": "Sinh học, tâm trí, hành vi và môi trường"
+        },
+        "elements": [
+          {
+            "en": "Biology and development",
+            "vi": "Sinh học và phát triển"
+          },
+          {
+            "en": "Perception and memory",
+            "vi": "Nhận thức và trí nhớ"
+          },
+          {
+            "en": "Emotion and motivation",
+            "vi": "Cảm xúc và động lực"
+          },
+          {
+            "en": "Behavior in social context",
+            "vi": "Hành vi trong bối cảnh xã hội"
+          }
+        ],
+        "caption": {
+          "en": "Psychology studies interacting causes rather than isolated traits or single explanations.",
+          "vi": "Tâm lý học nghiên cứu các nguyên nhân tương tác thay vì đặc điểm tách biệt hay lời giải thích duy nhất."
+        }
+      },
+      "sources": [
+        {
+          "title": "Psychology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Introduction to Psychology",
+          "publisher": "Open Textbook Library"
+        },
+        {
+          "title": "Psychology",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ],
+      "en": {
+        "title": "Psychology",
+        "definition": "Psychology is the scientific study of mind and behavior, including perception, learning, memory, emotion, personality, development, social interaction, and mental health.",
+        "explanation": "Psychology investigates how people and other animals perceive, learn, remember, feel, decide, and act. It connects biology to experience: genes, brain circuits, hormones, and development shape capacities, while families, culture, language, institutions, and personal history shape how those capacities are used. Psychologists use experiments, observation, surveys, case studies, and statistical models, each with strengths and limits. The field has learned that memory is reconstructive, attention is selective, judgments rely on shortcuts, and behavior is powerfully influenced by context and incentives. It also studies development across the lifespan, differences in personality and intelligence, social identity, persuasion, prejudice, and the causes and treatment of mental disorders. Good psychology avoids single-cause explanations. A habit, fear, or achievement usually reflects interacting biological, psychological, and social factors. Its practical aim is not merely to label people, but to predict, explain, and improve learning, health, relationships, work, and well-being with evidence that can be tested and revised.",
+        "mechanism": "Psychological processes arise from brain activity interacting with body states, learning history, social relationships, culture, and immediate situations. Feedback among these levels continually reshapes behavior.",
+        "example": "A student may avoid mathematics because of anxiety, prior failure, teaching style, peer norms, and beliefs about ability, not simply because of low intelligence.",
+        "misconception": "Psychology is not mind reading or common sense dressed in technical words. Its claims require defined measures, comparison, replication, and openness to correction.",
+        "quiz": {
+          "question": "Why do psychologists prefer multiple interacting explanations for behavior?",
+          "choices": [
+            "Behavior usually reflects biological, personal, and social factors together",
+            "Experiments cannot measure behavior",
+            "Culture removes individual differences",
+            "Single causes are always false in physics"
+          ],
+          "answer_index": 0,
+          "explanation": "Mind and behavior emerge from interacting biological, psychological, and social influences."
+        },
+        "audio_script_90s": "Psychology is the science of mind and behavior. It asks how we perceive the world, learn from experience, remember the past, feel emotion, form personality, and influence one another. A psychological explanation rarely has one cause. Consider anxiety before an examination. Brain circuits, sleep, past success or failure, family expectations, classroom culture, and beliefs about ability all interact. Psychology studies those interactions with experiments, observation, surveys, and careful measurement. It has shown that memory is not a perfect recording, attention is selective, and judgment often uses shortcuts that help quickly but can mislead. It also examines childhood development, aging, social identity, persuasion, prejudice, and mental health. The field must be humble because people are complex and research findings can fail to replicate. But its promise is practical: better teaching, healthier habits, stronger relationships, safer workplaces, and treatments that relieve suffering. Psychology connects the inner life of a person with the social world that helps create it. Psychology also teaches caution about labels. A diagnosis or personality score can guide help, but it does not capture a whole person. Context can make the same person brave in one setting and silent in another. The science is strongest when it respects both measurable patterns and individual lives."
+      },
+      "vi": {
+        "title": "Tâm Lý Học",
+        "definition": "Tâm lý học là ngành khoa học nghiên cứu tâm trí và hành vi, gồm nhận thức, học tập, trí nhớ, cảm xúc, nhân cách, phát triển, tương tác xã hội và sức khỏe tinh thần.",
+        "explanation": "Tâm lý học khảo sát cách con người nhận thức, học, nhớ, cảm nhận, quyết định và hành động. Gen, mạch não, hormone cùng phát triển định hình năng lực; gia đình, văn hóa, ngôn ngữ, thể chế và lịch sử cá nhân định hình cách dùng năng lực ấy. Nhà tâm lý học dùng thí nghiệm, quan sát, khảo sát, nghiên cứu trường hợp và thống kê. Trí nhớ tái cấu trúc, chú ý chọn lọc, phán đoán dùng lối tắt, hành vi chịu ảnh hưởng bối cảnh cùng khuyến khích. Ngành này nghiên cứu phát triển, nhân cách, trí tuệ, bản sắc, thuyết phục, định kiến và sức khỏe tinh thần. Mục tiêu là giải thích, dự đoán và cải thiện đời sống bằng bằng chứng kiểm tra được.",
+        "mechanism": "Quá trình tâm lý xuất phát từ hoạt động não tương tác với trạng thái cơ thể, lịch sử học tập, quan hệ xã hội, văn hóa và tình huống trước mắt. Phản hồi giữa các cấp độ này liên tục tái định hình hành vi.",
+        "example": "Học sinh có thể tránh toán vì lo âu, thất bại trước đây, phong cách giảng dạy, chuẩn mực bạn bè và niềm tin về năng lực, không đơn giản vì trí tuệ thấp.",
+        "misconception": "Tâm lý học không phải đọc tâm trí hay lẽ thường khoác từ kỹ thuật. Khẳng định của ngành này cần thước đo rõ ràng, so sánh, lặp lại nghiên cứu và sẵn sàng sửa chữa.",
+        "quiz": {
+          "question": "Vì sao nhà tâm lý học ưu tiên nhiều lời giải thích tương tác cho hành vi?",
+          "choices": [
+            "Hành vi thường phản ánh yếu tố sinh học, cá nhân và xã hội cùng lúc",
+            "Thí nghiệm không thể đo hành vi",
+            "Văn hóa loại bỏ khác biệt cá nhân",
+            "Nguyên nhân duy nhất luôn sai trong vật lý"
+          ],
+          "answer_index": 0,
+          "explanation": "Tâm trí và hành vi xuất phát từ ảnh hưởng sinh học, tâm lý và xã hội tương tác."
+        },
+        "audio_script_90s": "Tâm lý học là khoa học về tâm trí và hành vi. Ngành này hỏi chúng ta nhận thức thế giới, học từ trải nghiệm, nhớ quá khứ, cảm nhận cảm xúc, hình thành nhân cách và ảnh hưởng lẫn nhau như thế nào. Một lời giải thích tâm lý hiếm khi có một nguyên nhân duy nhất. Hãy xét lo âu trước kỳ thi. Mạch não, giấc ngủ, thành công hay thất bại trong quá khứ, kỳ vọng gia đình, văn hóa lớp học và niềm tin về năng lực đều tương tác. Tâm lý học nghiên cứu những tương tác ấy bằng thí nghiệm, quan sát, khảo sát và đo lường cẩn thận. Ngành này cho thấy trí nhớ không phải bản ghi hoàn hảo, chú ý có chọn lọc, và phán đoán thường dùng lối tắt giúp nhanh nhưng có thể gây sai lệch. Tâm lý học cũng khảo sát phát triển trẻ em, lão hóa, bản sắc xã hội, thuyết phục, định kiến và sức khỏe tinh thần. Lĩnh vực này phải khiêm tốn vì con người phức tạp và kết quả nghiên cứu có thể không lặp lại được. Nhưng hứa hẹn thực tiễn của nó là giảng dạy tốt hơn, thói quen khỏe hơn, quan hệ mạnh hơn, nơi làm việc an toàn hơn và điều trị giảm đau khổ. Tâm lý học kết nối đời sống nội tâm của một người với thế giới xã hội góp phần tạo nên nó. Tâm lý học cũng dạy thận trọng với nhãn. Chẩn đoán hay điểm nhân cách có thể hướng dẫn hỗ trợ, nhưng không nắm trọn một con người. Bối cảnh làm cùng người dũng cảm nơi này, im lặng nơi khác. Khoa học mạnh nhất khi tôn trọng cả mẫu đo được lẫn đời sống cá nhân."
+      }
+    },
+    {
+      "slug": "habit",
+      "threshold": 6,
+      "related": [
+        "psychology",
+        "brain",
+        "consciousness",
+        "collective-learning"
+      ],
+      "diagram": {
+        "type": "loop",
+        "title": {
+          "en": "The habit loop",
+          "vi": "Vòng lặp thói quen"
+        },
+        "elements": [
+          {
+            "en": "Cue",
+            "vi": "Tín hiệu gợi mở"
+          },
+          {
+            "en": "Routine",
+            "vi": "Hành động lặp lại"
+          },
+          {
+            "en": "Reward",
+            "vi": "Phần thưởng"
+          },
+          {
+            "en": "Stronger association",
+            "vi": "Liên kết mạnh hơn"
+          }
+        ],
+        "caption": {
+          "en": "Repeated cue, action, and reward sequences become increasingly automatic.",
+          "vi": "Chuỗi tín hiệu, hành động và phần thưởng lặp lại trở nên ngày càng tự động."
+        }
+      },
+      "sources": [
+        {
+          "title": "Psychology 2e",
+          "publisher": "OpenStax"
+        },
+        {
+          "title": "Habits and the Brain",
+          "publisher": "National Institute on Drug Abuse"
+        },
+        {
+          "title": "Learning and Memory",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ],
+      "en": {
+        "title": "Habit",
+        "definition": "A habit is a learned pattern of behavior that becomes increasingly automatic when a cue repeatedly triggers an action followed by a rewarding outcome.",
+        "explanation": "Habits allow the brain to save effort by turning repeated actions into automatic routines. A cue such as a time, place, emotion, person, or preceding action triggers a behavior; if the result is rewarding, the association strengthens. Brushing teeth after waking, checking a phone when bored, practicing scales before rehearsal, and reaching for food under stress can all follow this pattern. Brain circuits involving the basal ganglia help shift control from deliberate decision-making toward cue-driven response. Habits are useful because attention is limited: skilled drivers, musicians, athletes, and readers depend on automated subroutines. They become harmful when rewards are immediate but costs are delayed, as with smoking, gambling, or compulsive scrolling. Changing a habit usually works better by redesigning cues and environments, substituting a new routine, making rewards visible, and repeating the replacement than by relying on willpower alone. Identity and social support also matter because people repeat actions that fit the person and group they believe themselves to be.",
+        "mechanism": "Dopamine-related reward learning strengthens cue-action associations. Repetition in a stable context transfers control toward basal-ganglia circuits, reducing the need for conscious deliberation.",
+        "example": "Placing running shoes beside the bed creates a morning cue, making exercise easier to start than deciding from scratch each day.",
+        "misconception": "Habits are not formed in a universal twenty-one days. Formation varies with complexity, context, reward, and the person, and old habits can reappear under stress.",
+        "quiz": {
+          "question": "Which change most directly weakens an unwanted habit?",
+          "choices": [
+            "Waiting exactly twenty-one days",
+            "Relying only on willpower",
+            "Removing or altering its cue and substituting a routine",
+            "Thinking about it more often"
+          ],
+          "answer_index": 2,
+          "explanation": "Changing cues and replacing the routine interrupts the learned loop."
+        },
+        "audio_script_90s": "A habit is behavior that has learned to run with little conscious effort. It begins with a cue: a place, time, emotion, person, or action that came just before. The cue triggers a routine. If a reward follows, the brain records the sequence as worth repeating. Over time, the association strengthens and the behavior feels automatic. Habits are not enemies. They let you drive, type, read, play music, and brush your teeth without planning every movement. Attention is limited, so automation frees it for harder problems. Trouble begins when the reward is immediate and the cost arrives later. A phone check relieves boredom now; lost sleep comes tonight. A cigarette calms a moment; disease develops over years. Changing a habit therefore means redesigning the loop. Remove or alter the cue. Make the desired action easy. Substitute a better routine. Reward progress visibly. Repeat in a stable context. Willpower matters, but environment often decides whether willpower must fight all day. Good habits are architecture for future behavior. Small repetitions matter because identity grows from evidence. Each completed walk, page, practice session, or honest conversation tells the brain that this is what a person like you does. Habits therefore shape character quietly. They are votes cast daily for the future self, long before results become visible."
+      },
+      "vi": {
+        "title": "Thói Quen",
+        "definition": "Thói quen là mẫu hành vi đã học trở nên ngày càng tự động khi một tín hiệu lặp lại kích hoạt hành động tiếp nối bởi kết quả được thưởng.",
+        "explanation": "Thói quen giúp não tiết kiệm nỗ lực bằng cách biến hành động lặp lại thành quy trình tự động. Tín hiệu như thời gian, nơi chốn, cảm xúc, con người hoặc hành động trước kích hoạt hành vi; phần thưởng củng cố liên kết. Đánh răng, kiểm tra điện thoại, luyện nhạc và ăn khi căng thẳng đều theo mẫu này. Hạch nền giúp chuyển kiểm soát từ quyết định có chủ ý sang phản ứng theo tín hiệu. Tự động hóa giải phóng chú ý cho việc khó, nhưng gây hại khi phần thưởng đến ngay, chi phí đến muộn. Thay đổi thói quen hiệu quả bằng thiết kế lại tín hiệu, môi trường, thay quy trình, thưởng tiến bộ và lặp lại, thay vì chỉ dựa ý chí.",
+        "mechanism": "Học tập phần thưởng liên quan dopamine tăng cường liên kết tín hiệu và hành động. Lặp lại trong bối cảnh ổn định chuyển kiểm soát sang mạch hạch nền, giảm nhu cầu cân nhắc có ý thức.",
+        "example": "Đặt giày chạy cạnh giường tạo tín hiệu buổi sáng, giúp bắt đầu vận động dễ hơn là quyết định từ đầu mỗi ngày.",
+        "misconception": "Thói quen không hình thành trong hai mươi mốt ngày phổ quát. Thời gian hình thành thay đổi theo độ phức tạp, bối cảnh, phần thưởng và con người, còn thói quen cũ có thể trở lại khi căng thẳng.",
+        "quiz": {
+          "question": "Thay đổi nào làm suy yếu trực tiếp nhất một thói quen không mong muốn?",
+          "choices": [
+            "Chờ đúng hai mươi mốt ngày",
+            "Chỉ dựa vào ý chí",
+            "Loại bỏ hoặc thay đổi tín hiệu và thay thế quy trình",
+            "Nghĩ về nó thường xuyên hơn"
+          ],
+          "answer_index": 2,
+          "explanation": "Thay đổi tín hiệu và thay thế quy trình làm gián đoạn vòng lặp đã học."
+        },
+        "audio_script_90s": "Thói quen là hành vi đã học cách vận hành với ít nỗ lực ý thức. Nó bắt đầu bằng tín hiệu: địa điểm, thời gian, cảm xúc, con người hoặc hành động vừa xảy ra trước đó. Tín hiệu kích hoạt một quy trình. Nếu phần thưởng tiếp nối, não ghi nhận chuỗi ấy đáng lặp lại. Theo thời gian, liên kết mạnh lên và hành vi cảm thấy tự động. Thói quen không phải kẻ thù. Chúng giúp bạn lái xe, đánh máy, đọc, chơi nhạc và đánh răng mà không lập kế hoạch từng chuyển động. Chú ý có giới hạn, nên tự động hóa giải phóng chú ý cho vấn đề khó hơn. Rắc rối bắt đầu khi phần thưởng đến ngay còn chi phí đến muộn. Kiểm tra điện thoại làm giảm buồn chán lúc này; mất ngủ đến tối nay. Điếu thuốc làm dịu một khoảnh khắc; bệnh phát triển qua nhiều năm. Vì vậy, thay đổi thói quen nghĩa là thiết kế lại vòng lặp. Loại bỏ hoặc thay đổi tín hiệu. Làm hành động mong muốn trở nên dễ. Thay thế bằng quy trình tốt hơn. Thưởng tiến bộ rõ ràng. Lặp lại trong bối cảnh ổn định. Ý chí quan trọng, nhưng môi trường thường quyết định ý chí có phải chiến đấu cả ngày hay không. Thói quen tốt là kiến trúc cho hành vi tương lai. Lặp lại nhỏ quan trọng vì bản sắc lớn lên từ bằng chứng. Mỗi lần đi bộ, trang sách, buổi luyện hay cuộc trò chuyện trung thực hoàn thành nói với não đây là điều người như bạn làm. Thói quen âm thầm định hình tính cách. Chúng là phiếu bầu hằng ngày cho bản thân tương lai, lâu trước kết quả hiện rõ."
+      }
+    },
+    {
+      "slug": "collective-learning",
+      "threshold": 6,
+      "related": [
+        "psychology",
+        "habit",
+        "agriculture",
+        "civilization",
+        "institutions"
+      ],
+      "diagram": {
+        "type": "accumulation",
+        "title": {
+          "en": "Knowledge accumulating across generations",
+          "vi": "Tri thức tích lũy qua các thế hệ"
+        },
+        "elements": [
+          {
+            "en": "Discovery",
+            "vi": "Khám phá"
+          },
+          {
+            "en": "Language and teaching",
+            "vi": "Ngôn ngữ và giảng dạy"
+          },
+          {
+            "en": "Records and tools",
+            "vi": "Hồ sơ và công cụ"
+          },
+          {
+            "en": "Innovation builds on inheritance",
+            "vi": "Đổi mới xây trên di sản"
+          }
+        ],
+        "caption": {
+          "en": "Collective learning lets each generation begin where earlier generations ended.",
+          "vi": "Học tập tập thể giúp mỗi thế hệ bắt đầu từ nơi thế hệ trước kết thúc."
+        }
+      },
+      "sources": [
+        {
+          "title": "Big History: Collective Learning",
+          "publisher": "Big History Project"
+        },
+        {
+          "title": "Sapiens: A Brief History of Humankind",
+          "publisher": "Yuval Noah Harari"
+        },
+        {
+          "title": "Psychology 2e",
+          "publisher": "OpenStax"
+        }
+      ],
+      "en": {
+        "title": "Collective Learning",
+        "definition": "Collective learning is the human capacity to preserve, share, combine, and improve knowledge across individuals and generations through language, teaching, records, and institutions.",
+        "explanation": "Collective learning is the engine that distinguishes human history from the history of other species. Individual animals learn, and some traditions pass through groups, but humans use precise language, imitation, teaching, symbols, writing, printing, and digital networks to accumulate knowledge far beyond one lifetime. A farmer inherits seeds and seasonal knowledge; an engineer inherits mathematics, materials science, standards, and machines; a physician inherits anatomy, germ theory, imaging, and clinical trials. Each generation can criticize and extend what it receives. Population size and connectedness matter because more people produce more ideas and larger networks preserve them against loss. Yet collective learning is not automatically wise. Societies can preserve falsehoods, suppress inquiry, lose records, or apply knowledge destructively. Its power depends on communication, education, trust, open criticism, and institutions that test claims. In Big History, collective learning marks the threshold of humans because it allows cultural change to accelerate much faster than biological evolution.",
+        "mechanism": "Language and symbols encode experience outside individual brains. Teaching, records, tools, and networks preserve information, while criticism and experimentation revise it and recombination creates innovation.",
+        "example": "Modern aviation combines inherited mathematics, metallurgy, weather science, electronics, safety investigations, and pilot training that no single person could invent alone.",
+        "misconception": "Collective learning does not mean humanity always becomes wiser. Knowledge can be lost, distorted, monopolized, or used for harm as well as benefit.",
+        "quiz": {
+          "question": "Why does collective learning accelerate human change?",
+          "choices": [
+            "Biological evolution stops",
+            "Language removes disagreement",
+            "Each person must rediscover everything",
+            "Knowledge is preserved and improved across generations"
+          ],
+          "answer_index": 3,
+          "explanation": "Preserved knowledge lets later generations build on earlier discoveries instead of starting over."
+        },
+        "audio_script_90s": "Collective learning is humanity's great accelerator. Other animals learn, and some pass traditions through a group. Humans do something more powerful: we preserve knowledge outside a single brain. Language lets one person teach another. Writing stores ideas beyond memory. Printing multiplies them. Digital networks connect billions of minds. A modern pilot does not invent aerodynamics, metallurgy, weather forecasting, electronics, and safety science alone. Those achievements were accumulated, tested, criticized, and combined across generations. The same is true of farming, medicine, music, law, and mathematics. Larger and better-connected populations can generate more ideas and preserve them more reliably. But collective learning is not automatic wisdom. False beliefs can also spread. Records can burn. Institutions can suppress questions. Knowledge can heal or destroy. Its value depends on education, honest communication, open criticism, and the freedom to revise inherited claims. In Big History, collective learning is the threshold that made humans different. Culture began evolving faster than genes, and history started to accelerate. Collective learning also explains why isolation is dangerous for knowledge. A skill held by one person can vanish; a skill taught, recorded, and practiced by many can survive disaster. Preservation is not passive storage. Each generation must understand, test, and teach what it hopes the next will inherit."
+      },
+      "vi": {
+        "title": "Học Tập Tập Thể",
+        "definition": "Học tập tập thể là năng lực của con người trong việc bảo tồn, chia sẻ, kết hợp và cải thiện tri thức giữa cá nhân cùng các thế hệ qua ngôn ngữ, giảng dạy, hồ sơ và thể chế.",
+        "explanation": "Học tập tập thể phân biệt lịch sử loài người với loài khác. Con người dùng ngôn ngữ, bắt chước, giảng dạy, biểu tượng, chữ viết, in ấn và mạng số để tích lũy tri thức vượt một đời người. Nông dân thừa hưởng hạt giống cùng mùa vụ; kỹ sư thừa hưởng toán, vật liệu, tiêu chuẩn, máy móc; thầy thuốc thừa hưởng giải phẫu, thuyết mầm bệnh, hình ảnh và thử nghiệm. Mỗi thế hệ phê phán, mở rộng điều nhận được. Dân số lớn, kết nối tốt tạo và bảo tồn nhiều ý tưởng hơn. Nhưng tri thức sai cũng lan truyền, hồ sơ có thể mất, thể chế có thể đàn áp tìm tòi. Học tập tập thể làm văn hóa tiến hóa nhanh hơn gen.",
+        "mechanism": "Ngôn ngữ và biểu tượng mã hóa trải nghiệm bên ngoài bộ não cá nhân. Giảng dạy, hồ sơ, công cụ và mạng lưới bảo tồn thông tin, trong khi phê phán cùng thử nghiệm sửa chữa nó và tái kết hợp tạo đổi mới.",
+        "example": "Hàng không hiện đại kết hợp toán học, luyện kim, khoa học thời tiết, điện tử, điều tra an toàn và đào tạo phi công thừa hưởng mà không cá nhân nào tự phát minh nổi.",
+        "misconception": "Học tập tập thể không có nghĩa nhân loại luôn khôn ngoan hơn. Tri thức có thể bị mất, bóp méo, độc quyền hoặc dùng gây hại cũng như đem lại lợi ích.",
+        "quiz": {
+          "question": "Vì sao học tập tập thể tăng tốc thay đổi của con người?",
+          "choices": [
+            "Tiến hóa sinh học dừng lại",
+            "Ngôn ngữ loại bỏ bất đồng",
+            "Mỗi người phải khám phá lại mọi thứ",
+            "Tri thức được bảo tồn và cải thiện qua các thế hệ"
+          ],
+          "answer_index": 3,
+          "explanation": "Tri thức được bảo tồn giúp thế hệ sau xây trên khám phá trước thay vì bắt đầu lại."
+        },
+        "audio_script_90s": "Học tập tập thể là bộ tăng tốc vĩ đại của nhân loại. Động vật khác học tập, và một số truyền truyền thống qua nhóm. Con người làm điều mạnh hơn: chúng ta bảo tồn tri thức bên ngoài một bộ não duy nhất. Ngôn ngữ giúp người này dạy người khác. Chữ viết lưu ý tưởng vượt khỏi trí nhớ. In ấn nhân bản chúng. Mạng số kết nối hàng tỷ tâm trí. Phi công hiện đại không tự phát minh khí động học, luyện kim, dự báo thời tiết, điện tử và khoa học an toàn. Những thành tựu ấy được tích lũy, kiểm tra, phê phán và kết hợp qua các thế hệ. Điều tương tự đúng với nông nghiệp, y học, âm nhạc, luật pháp và toán học. Dân số lớn hơn và kết nối tốt hơn có thể tạo nhiều ý tưởng hơn, bảo tồn chúng đáng tin cậy hơn. Nhưng học tập tập thể không tự động là trí tuệ. Niềm tin sai cũng có thể lan truyền. Hồ sơ có thể cháy. Thể chế có thể đàn áp câu hỏi. Tri thức có thể chữa lành hoặc hủy diệt. Giá trị của nó phụ thuộc giáo dục, truyền thông trung thực, phê phán mở và tự do sửa chữa khẳng định thừa hưởng. Trong Lịch Sử Lớn, học tập tập thể là ngưỡng làm con người khác biệt. Văn hóa bắt đầu tiến hóa nhanh hơn gen, và lịch sử bắt đầu tăng tốc. Học tập tập thể còn giải thích vì sao cô lập nguy hiểm cho tri thức. Kỹ năng một người giữ có thể biến mất; kỹ năng được dạy, ghi, luyện bởi nhiều người sống qua thảm họa. Bảo tồn không phải lưu trữ thụ động. Mỗi thế hệ phải hiểu, kiểm tra, dạy điều hy vọng thế hệ sau thừa hưởng."
+      }
+    },
+    {
+      "slug": "agriculture",
+      "threshold": 7,
+      "related": [
+        "collective-learning",
+        "civilization",
+        "institutions",
+        "empire"
+      ],
+      "diagram": {
+        "type": "cycle",
+        "title": {
+          "en": "From domestication to food surplus",
+          "vi": "Từ thuần hóa đến thặng dư lương thực"
+        },
+        "elements": [
+          {
+            "en": "Select useful plants and animals",
+            "vi": "Chọn cây trồng và vật nuôi hữu ích"
+          },
+          {
+            "en": "Plant, tend, and protect",
+            "vi": "Gieo trồng, chăm sóc và bảo vệ"
+          },
+          {
+            "en": "Harvest and store surplus",
+            "vi": "Thu hoạch và dự trữ thặng dư"
+          },
+          {
+            "en": "Support specialists and settlements",
+            "vi": "Nuôi chuyên gia và khu định cư"
+          }
+        ],
+        "caption": {
+          "en": "Farming converted solar energy into storable food and larger human populations.",
+          "vi": "Nông nghiệp chuyển năng lượng mặt trời thành lương thực dự trữ được và dân số lớn hơn."
+        }
+      },
+      "sources": [
+        {
+          "title": "Big History: Agriculture",
+          "publisher": "Big History Project"
+        },
+        {
+          "title": "Guns, Germs, and Steel",
+          "publisher": "Jared Diamond"
+        },
+        {
+          "title": "Agriculture",
+          "publisher": "Encyclopaedia Britannica"
+        }
+      ],
+      "en": {
+        "title": "Agriculture",
+        "definition": "Agriculture is the deliberate cultivation of plants and raising of animals to produce food, fiber, fuel, and other materials for human use.",
+        "explanation": "Agriculture emerged independently in several regions after the last ice age, when warmer and more stable climates made farming more reliable. People selected seeds from plants with larger, tastier, or easier-to-harvest traits and bred animals that were calmer, more productive, or more useful. Over generations, domesticated species changed genetically while humans changed their landscapes through clearing, irrigation, fertilizing, fencing, and storage. Farming could produce much more food per area than foraging, supporting denser populations and permanent settlements. Surpluses freed some people from food production to become builders, priests, soldiers, merchants, artisans, and rulers. Yet agriculture also brought heavier labor, narrower diets, dependence on harvests, social inequality, epidemic disease from crowding and animals, and vulnerability to drought or pests. It was not a simple march of progress. It was a new ecological relationship in which humans, domesticated species, soils, water, and climate became bound together, setting the stage for villages, cities, states, and empires.",
+        "mechanism": "Selection changes domesticated species, while cultivation concentrates water, nutrients, labor, and protection. Stored surplus converts seasonal harvests into year-round support for larger, specialized populations.",
+        "example": "Rice terraces in Asia combine selected varieties, controlled water, accumulated ecological knowledge, and coordinated labor to produce dense and reliable harvests.",
+        "misconception": "Agriculture did not immediately make everyone healthier or freer. Early farmers often worked harder and ate less varied diets than many foragers, even as populations grew.",
+        "quiz": {
+          "question": "Why did agricultural surplus transform societies?",
+          "choices": [
+            "It ended all disease",
+            "It supported specialists and denser settlements",
+            "It made climate irrelevant",
+            "It prevented social hierarchy"
+          ],
+          "answer_index": 1,
+          "explanation": "Stored food allowed some people to specialize while settlements grew larger."
+        },
+        "audio_script_90s": "Agriculture changed the human relationship with energy. Foragers gathered food that ecosystems produced. Farmers learned to direct ecosystems themselves. They selected seeds, bred animals, cleared land, moved water, returned nutrients, and stored harvests against hunger. This began independently in several parts of the world after the last ice age. Domesticated wheat, rice, maize, potatoes, cattle, sheep, pigs, and chickens evolved alongside human societies. Farming produced more food from a given area, so populations grew and settlements became permanent. Stored surplus supported builders, artisans, priests, merchants, soldiers, and rulers. But the bargain had costs. Work became heavier and more repetitive. Diets narrowed. Crowding and close contact with animals spread disease. Failed harvests could starve whole regions, and control of land and grain created inequality. Agriculture was therefore not simple progress. It was a powerful ecological partnership and a trap of dependence. Once populations grew beyond what foraging could support, there was no easy return. Villages, cities, states, and empires grew from the surplus of the field. Farming also reshaped time. Sowing, waiting, harvesting, and storing imposed calendars and patience on human life. People began planning around seasons, debts, rents, and festivals tied to crops. The field fed the body, but it also reorganized labor, family, property, and the imagination of the future."
+      },
+      "vi": {
+        "title": "Nông Nghiệp",
+        "definition": "Nông nghiệp là việc chủ động trồng cây và chăn nuôi động vật để sản xuất lương thực, sợi, nhiên liệu cùng vật liệu khác cho con người sử dụng.",
+        "explanation": "Nông nghiệp xuất hiện độc lập nhiều nơi sau kỷ băng hà cuối, khi khí hậu ấm và ổn định hơn. Con người chọn cây dễ thu hoạch, gây giống vật nuôi hiền và hữu ích. Loài thuần hóa thay đổi di truyền; cảnh quan thay đổi nhờ khai hoang, tưới tiêu, bón phân, rào chắn, dự trữ. Canh tác tạo nhiều lương thực trên cùng diện tích, nuôi dân số dày, định cư lâu dài và chuyên gia ngoài nông nghiệp. Nhưng lao động nặng hơn, khẩu phần hẹp, bệnh dịch, bất bình đẳng, phụ thuộc mùa màng tăng. Nông nghiệp là quan hệ sinh thái mới gắn con người, loài thuần hóa, đất, nước, khí hậu, tạo tiền đề cho làng, thành phố, nhà nước, đế quốc.",
+        "mechanism": "Chọn lọc thay đổi loài thuần hóa, trong khi canh tác tập trung nước, dinh dưỡng, lao động và bảo vệ. Thặng dư dự trữ chuyển mùa thu hoạch theo mùa thành hỗ trợ quanh năm cho dân số lớn, chuyên hóa.",
+        "example": "Ruộng bậc thang lúa ở châu Á kết hợp giống được chọn, nước được kiểm soát, tri thức sinh thái tích lũy và lao động phối hợp để tạo mùa màng dày, đáng tin cậy.",
+        "misconception": "Nông nghiệp không lập tức làm mọi người khỏe hơn hay tự do hơn. Nông dân đầu tiên thường lao động nặng hơn và ăn ít đa dạng hơn nhiều người săn bắt hái lượm, dù dân số tăng.",
+        "quiz": {
+          "question": "Vì sao thặng dư nông nghiệp biến đổi xã hội?",
+          "choices": [
+            "Nó chấm dứt mọi bệnh tật",
+            "Nó hỗ trợ chuyên gia và khu định cư dày hơn",
+            "Nó làm khí hậu không còn quan trọng",
+            "Nó ngăn thứ bậc xã hội"
+          ],
+          "answer_index": 1,
+          "explanation": "Lương thực dự trữ cho phép một số người chuyên hóa trong khi khu định cư lớn hơn."
+        },
+        "audio_script_90s": "Nông nghiệp thay đổi quan hệ của con người với năng lượng. Người săn bắt hái lượm thu thập lương thực hệ sinh thái sản xuất. Nông dân học cách điều hướng chính hệ sinh thái. Họ chọn hạt giống, gây giống động vật, khai hoang, dẫn nước, trả lại dinh dưỡng và dự trữ mùa màng chống đói. Quá trình này bắt đầu độc lập ở nhiều nơi trên thế giới sau kỷ băng hà cuối. Lúa mì, lúa gạo, ngô, khoai tây, bò, cừu, lợn và gà thuần hóa tiến hóa cùng xã hội loài người. Canh tác tạo nhiều lương thực hơn trên một diện tích nhất định, nên dân số tăng và khu định cư trở nên lâu dài. Thặng dư dự trữ nuôi thợ xây, thợ thủ công, tu sĩ, thương nhân, binh lính và người cai trị. Nhưng thỏa thuận ấy có chi phí. Lao động nặng và lặp lại hơn. Khẩu phần hẹp lại. Đông đúc cùng tiếp xúc gần động vật lan truyền bệnh. Mất mùa có thể làm cả vùng đói, còn kiểm soát đất cùng ngũ cốc tạo bất bình đẳng. Vì vậy, nông nghiệp không phải tiến bộ đơn giản. Đó là quan hệ đối tác sinh thái mạnh mẽ và cái bẫy phụ thuộc. Khi dân số tăng vượt khả năng săn bắt hái lượm nuôi sống, không còn đường quay lại dễ dàng. Làng, thành phố, nhà nước và đế quốc lớn lên từ thặng dư của đồng ruộng. Canh tác còn tái định hình thời gian. Gieo, chờ, thu hoạch, dự trữ áp đặt lịch và kiên nhẫn lên đời sống. Con người lập kế hoạch quanh mùa, nợ, thuê đất, lễ hội gắn cây trồng. Đồng ruộng nuôi cơ thể, đồng thời tổ chức lại lao động, gia đình, tài sản và tưởng tượng tương lai."
+      }
+    },
+    {
+      "slug": "civilization",
+      "threshold": 7,
+      "related": [
+        "agriculture",
+        "collective-learning",
+        "institutions",
+        "money",
+        "empire"
+      ],
+      "diagram": {
+        "type": "network",
+        "title": {
+          "en": "Interlocking parts of a civilization",
+          "vi": "Các bộ phận liên kết của một nền văn minh"
+        },
+        "elements": [
+          {
+            "en": "Food and energy",
+            "vi": "Lương thực và năng lượng"
+          },
+          {
+            "en": "Cities and trade",
+            "vi": "Thành phố và thương mại"
+          },
+          {
+            "en": "Law and government",
+            "vi": "Luật pháp và chính quyền"
+          },
+          {
+            "en": "Writing, art, and knowledge",
+            "vi": "Chữ viết, nghệ thuật và tri thức"
+          }
+        ],
+        "caption": {
+          "en": "Civilizations coordinate large populations through material, political, and cultural systems.",
+          "vi": "Văn minh phối hợp dân số lớn qua hệ thống vật chất, chính trị và văn hóa."
+        }
+      },
+      "sources": [
+        {
+          "title": "Big History: Early Civilizations",
+          "publisher": "Big History Project"
+        },
+        {
+          "title": "Civilization",
+          "publisher": "Encyclopaedia Britannica"
+        },
+        {
+          "title": "Sapiens: A Brief History of Humankind",
+          "publisher": "Yuval Noah Harari"
+        }
+      ],
+      "en": {
+        "title": "Civilization",
+        "definition": "A civilization is a complex society with cities, specialized labor, organized government, shared culture, and systems for producing, exchanging, recording, and governing at large scale.",
+        "explanation": "Civilization emerged when agricultural surplus, population growth, trade, and political organization allowed societies to coordinate far beyond kinship groups. Cities concentrated artisans, merchants, officials, priests, soldiers, and laborers. Writing and accounting helped rulers tax, store grain, issue laws, and administer territory. Monumental buildings, roads, canals, calendars, religions, and art expressed shared identity while also displaying power. Early civilizations arose along rivers such as the Nile, Tigris and Euphrates, Indus, and Yellow River, but they were never isolated; trade and migration linked them to wider networks. Civilization increased collective capacity: irrigation, metallurgy, astronomy, mathematics, medicine, and long-distance exchange could develop through specialization. It also intensified hierarchy, slavery, warfare, taxation, patriarchy, and ecological strain. The term should not imply that farming city-dwellers were morally superior to foragers or pastoralists. Civilization is a form of social organization with extraordinary creative power and equally serious costs, dependent on energy, legitimacy, communication, and the continued cooperation or coercion of many people.",
+        "mechanism": "Surplus energy supports specialization; cities concentrate exchange; writing and bureaucracy coordinate information; law, religion, and force stabilize cooperation and hierarchy across large populations.",
+        "example": "Ancient Egypt combined Nile agriculture, grain storage, scribal administration, monumental construction, religion, and trade into a durable civilizational system.",
+        "misconception": "Civilization is not a synonym for goodness or intelligence. Complex societies can create art and science while also organizing oppression and destructive war.",
+        "quiz": {
+          "question": "Which combination most clearly indicates an early civilization?",
+          "choices": [
+            "Seasonal migration without settlement",
+            "One family hunting together",
+            "Cities, specialization, government, and records",
+            "A single cave painting"
+          ],
+          "answer_index": 2,
+          "explanation": "Civilizations coordinate large populations through cities, specialized roles, government, and record-keeping."
+        },
+        "audio_script_90s": "A civilization is society organized at a new scale. Agriculture produces surplus. Population grows. Cities gather farmers, artisans, merchants, priests, officials, soldiers, and laborers into dense networks. Specialists can spend their lives making tools, keeping accounts, studying stars, healing bodies, or building temples because others grow their food. Writing helps rulers tax grain, record debts, issue laws, and govern people they will never meet. Roads, canals, markets, calendars, religions, and monuments bind strangers into a shared order. Early civilizations grew along great rivers, but trade and migration connected them far beyond their valleys. Their achievements were immense: mathematics, astronomy, metallurgy, medicine, literature, and architecture. Their costs were also immense: hierarchy, slavery, conquest, heavy taxation, and pressure on land and water. Civilization should not be confused with moral superiority. It is a way of coordinating energy, information, and power among many people. When that coordination works, collective learning accelerates. When legitimacy, food, or ecology fails, the same complexity can fracture with remarkable speed. Civilizations also depend on ordinary maintenance. Canals silt up, roads crack, records decay, and trust erodes. Grand monuments survive longer than the daily cooperation that built them. A civilization lasts not only through founding heroes or victories, but through countless acts of repair, teaching, farming, and administration."
+      },
+      "vi": {
+        "title": "Văn Minh",
+        "definition": "Văn minh là xã hội phức tạp có thành phố, lao động chuyên hóa, chính quyền tổ chức, văn hóa chung và hệ thống sản xuất, trao đổi, ghi chép, cai trị ở quy mô lớn.",
+        "explanation": "Văn minh xuất hiện khi thặng dư nông nghiệp, dân số, thương mại và tổ chức chính trị phối hợp xã hội vượt nhóm họ hàng. Thành phố tập trung thợ thủ công, thương nhân, quan chức, tu sĩ, binh lính, lao động. Chữ viết, kế toán giúp thu thuế, dự trữ ngũ cốc, ban luật, quản lãnh thổ. Đường, kênh, lịch, tôn giáo, nghệ thuật gắn kết bản sắc và phô bày quyền lực. Văn minh đầu tiên dọc các sông lớn vẫn nối với mạng thương mại, di cư rộng. Chuyên hóa thúc đẩy tưới tiêu, luyện kim, thiên văn, toán, y học; đồng thời thứ bậc, nô lệ, chiến tranh, thuế và áp lực sinh thái tăng. Văn minh không đồng nghĩa vượt trội đạo đức.",
+        "mechanism": "Năng lượng thặng dư hỗ trợ chuyên hóa; thành phố tập trung trao đổi; chữ viết và bộ máy hành chính phối hợp thông tin; luật pháp, tôn giáo và vũ lực ổn định hợp tác cùng thứ bậc trong dân số lớn.",
+        "example": "Ai Cập cổ đại kết hợp nông nghiệp sông Nin, dự trữ ngũ cốc, hành chính thư lại, xây dựng lớn, tôn giáo và thương mại thành hệ thống văn minh bền vững.",
+        "misconception": "Văn minh không đồng nghĩa với tốt đẹp hay thông minh. Xã hội phức tạp có thể tạo nghệ thuật, khoa học đồng thời tổ chức áp bức và chiến tranh hủy diệt.",
+        "quiz": {
+          "question": "Kết hợp nào cho thấy rõ nhất một nền văn minh đầu tiên?",
+          "choices": [
+            "Di cư theo mùa không định cư",
+            "Một gia đình săn bắn cùng nhau",
+            "Thành phố, chuyên hóa, chính quyền và hồ sơ",
+            "Một bức tranh hang động duy nhất"
+          ],
+          "answer_index": 2,
+          "explanation": "Văn minh phối hợp dân số lớn qua thành phố, vai trò chuyên hóa, chính quyền và ghi chép."
+        },
+        "audio_script_90s": "Văn minh là xã hội được tổ chức ở quy mô mới. Nông nghiệp tạo thặng dư. Dân số tăng. Thành phố tập hợp nông dân, thợ thủ công, thương nhân, tu sĩ, quan chức, binh lính và lao động vào mạng lưới dày đặc. Chuyên gia có thể dành đời mình chế tạo công cụ, giữ sổ sách, nghiên cứu sao, chữa bệnh hoặc xây đền vì người khác trồng lương thực cho họ. Chữ viết giúp người cai trị thu thuế ngũ cốc, ghi nợ, ban hành luật và cai trị những người họ không bao giờ gặp. Đường sá, kênh đào, chợ, lịch, tôn giáo và công trình gắn kết người lạ thành trật tự chung. Văn minh đầu tiên lớn lên dọc các sông lớn, nhưng thương mại cùng di cư nối chúng vượt xa thung lũng. Thành tựu của chúng rất lớn: toán học, thiên văn, luyện kim, y học, văn học và kiến trúc. Chi phí cũng rất lớn: thứ bậc, nô lệ, chinh phục, thuế nặng và áp lực lên đất cùng nước. Không nên nhầm văn minh với vượt trội đạo đức. Đó là cách phối hợp năng lượng, thông tin và quyền lực giữa nhiều người. Khi phối hợp vận hành, học tập tập thể tăng tốc. Khi tính chính danh, lương thực hoặc sinh thái thất bại, chính sự phức tạp ấy có thể tan vỡ nhanh đáng kinh ngạc. Văn minh còn phụ thuộc bảo trì thường nhật. Kênh bồi lắng, đường nứt, hồ sơ mục, niềm tin mòn. Công trình lớn sống lâu hơn hợp tác hằng ngày xây nên chúng. Văn minh bền không chỉ nhờ anh hùng sáng lập hay chiến thắng, mà nhờ vô số sửa chữa, giảng dạy, canh tác, hành chính."
+      }
+    },
+    {
+      "slug": "institutions",
+      "threshold": 7,
+      "related": [
+        "civilization",
+        "collective-learning",
+        "money",
+        "empire",
+        "habit"
+      ],
+      "diagram": {
+        "type": "structure",
+        "title": {
+          "en": "Rules, roles, and enforcement",
+          "vi": "Quy tắc, vai trò và thực thi"
+        },
+        "elements": [
+          {
+            "en": "Shared rules and norms",
+            "vi": "Quy tắc và chuẩn mực chung"
+          },
+          {
+            "en": "Roles and organizations",
+            "vi": "Vai trò và tổ chức"
+          },
+          {
+            "en": "Incentives and enforcement",
+            "vi": "Khuyến khích và thực thi"
+          },
+          {
+            "en": "Trust and predictable behavior",
+            "vi": "Niềm tin và hành vi dự đoán được"
+          }
+        ],
+        "caption": {
+          "en": "Institutions stabilize expectations so strangers can cooperate repeatedly.",
+          "vi": "Thể chế ổn định kỳ vọng để người lạ có thể hợp tác lặp lại."
+        }
+      },
+      "sources": [
+        {
+          "title": "Why Nations Fail",
+          "publisher": "Daron Acemoglu and James A. Robinson"
+        },
+        {
+          "title": "Institutions",
+          "publisher": "Encyclopaedia Britannica"
+        },
+        {
+          "title": "Big History: Early Civilizations",
+          "publisher": "Big History Project"
+        }
+      ],
+      "en": {
+        "title": "Institutions",
+        "definition": "Institutions are enduring rules, norms, roles, and organizations that shape how people cooperate, compete, exchange, govern, and resolve conflict.",
+        "explanation": "Institutions are the operating rules of a society. Some are formal, such as constitutions, courts, property rights, schools, banks, and electoral systems. Others are informal, including customs, professional ethics, family expectations, and norms of trust or reciprocity. Institutions matter because large societies require cooperation among strangers who cannot rely only on personal knowledge. Predictable rules reduce uncertainty: merchants invest when contracts are enforced, citizens participate when votes count, and scientists share findings when credit and criticism are organized fairly. Institutions also distribute power. Inclusive arrangements broaden access to education, property, political voice, and opportunity; extractive arrangements concentrate benefits and block rivals. Institutions persist because habits, laws, interests, and expectations reinforce one another, even after conditions change. Reform is therefore difficult but possible, especially during crises when old rules lose legitimacy. Studying institutions explains why similar technologies or resources can produce prosperity in one society and stagnation in another: outcomes depend on incentives, accountability, inclusion, and the capacity to adapt rules without destroying trust.",
+        "mechanism": "Rules define permitted actions, roles assign responsibility, incentives reward or punish behavior, and enforcement makes expectations credible. Repetition turns these arrangements into habits and shared beliefs.",
+        "example": "Independent courts and reliable land registration can encourage farmers and businesses to invest because they expect rights and contracts to be honored.",
+        "misconception": "Institutions are not only buildings or government agencies. Marriage customs, markets, languages of law, scientific peer review, and norms of queueing are also institutions.",
+        "quiz": {
+          "question": "What is the central function of institutions?",
+          "choices": [
+            "To make behavior more predictable and cooperation possible",
+            "To replace culture completely",
+            "To ensure leaders never change",
+            "To eliminate all conflict"
+          ],
+          "answer_index": 0,
+          "explanation": "Institutions stabilize rules and expectations, enabling repeated cooperation at scale."
+        },
+        "audio_script_90s": "Institutions are the rules that let strangers cooperate. A constitution, court, school, bank, market, marriage custom, or professional code tells people what to expect from one another. Some institutions are written into law. Others live as norms: keep your promise, respect the queue, cite your sources, care for your parents. When rules are predictable and fairly enforced, people can invest, trade, learn, vote, and build beyond their immediate family. When rules protect a narrow elite, the same society may waste talent and block innovation. Institutions endure because laws, habits, interests, and beliefs reinforce one another. That stability is valuable, but it can also preserve injustice long after conditions change. Reform must therefore change incentives and expectations, not merely announce new intentions. The quality of institutions helps explain why similar resources lead to different outcomes. Technology provides tools, but institutions decide who may use them, who bears risk, who receives reward, and whether power can be challenged. They are the social architecture within which collective learning either flourishes or stalls. Good institutions also make correction possible without violence. Elections replace rulers, courts review power, markets reveal shortages, and science revises claims. No institution is perfect, but a society that can detect error and change course has an advantage over one that must protect every inherited rule."
+      },
+      "vi": {
+        "title": "Thể Chế",
+        "definition": "Thể chế là quy tắc, chuẩn mực, vai trò và tổ chức bền vững định hình cách con người hợp tác, cạnh tranh, trao đổi, cai trị và giải quyết xung đột.",
+        "explanation": "Thể chế là quy tắc vận hành xã hội. Thể chế chính thức gồm hiến pháp, tòa án, quyền tài sản, trường học, ngân hàng, bầu cử. Thể chế phi chính thức gồm phong tục, đạo đức nghề, kỳ vọng gia đình, chuẩn mực tin cậy. Xã hội lớn cần hợp tác giữa người lạ. Quy tắc dự đoán được giảm bất định, khuyến khích đầu tư, tham gia, chia sẻ tri thức. Thể chế phân phối quyền lực: sắp xếp bao trùm mở cơ hội; sắp xếp khai thác tập trung lợi ích, chặn đối thủ. Thói quen, luật, lợi ích, kỳ vọng củng cố thể chế nên cải cách khó. Chất lượng thể chế giải thích vì sao tài nguyên tương tự tạo thịnh vượng nơi này, đình trệ nơi khác.",
+        "mechanism": "Quy tắc xác định hành động được phép, vai trò giao trách nhiệm, khuyến khích thưởng hoặc phạt hành vi, và thực thi làm kỳ vọng đáng tin. Lặp lại biến sắp xếp này thành thói quen cùng niềm tin chung.",
+        "example": "Tòa án độc lập và đăng ký đất đáng tin có thể khuyến khích nông dân, doanh nghiệp đầu tư vì họ kỳ vọng quyền cùng hợp đồng được tôn trọng.",
+        "misconception": "Thể chế không chỉ là tòa nhà hay cơ quan chính phủ. Phong tục hôn nhân, thị trường, ngôn ngữ pháp luật, bình duyệt khoa học và chuẩn mực xếp hàng cũng là thể chế.",
+        "quiz": {
+          "question": "Chức năng trung tâm của thể chế là gì?",
+          "choices": [
+            "Làm hành vi dự đoán được hơn và hợp tác khả thi",
+            "Thay thế hoàn toàn văn hóa",
+            "Đảm bảo lãnh đạo không bao giờ thay đổi",
+            "Loại bỏ mọi xung đột"
+          ],
+          "answer_index": 0,
+          "explanation": "Thể chế ổn định quy tắc và kỳ vọng, cho phép hợp tác lặp lại ở quy mô lớn."
+        },
+        "audio_script_90s": "Thể chế là quy tắc giúp người lạ hợp tác. Hiến pháp, tòa án, trường học, ngân hàng, thị trường, phong tục hôn nhân hay quy tắc nghề nghiệp cho con người biết kỳ vọng gì ở nhau. Một số thể chế được viết thành luật. Số khác sống như chuẩn mực: giữ lời hứa, tôn trọng hàng đợi, trích dẫn nguồn, chăm sóc cha mẹ. Khi quy tắc dự đoán được và thực thi công bằng, con người có thể đầu tư, buôn bán, học tập, bỏ phiếu và xây dựng vượt khỏi gia đình trực tiếp. Khi quy tắc bảo vệ nhóm tinh hoa hẹp, cùng xã hội ấy có thể lãng phí tài năng và chặn đổi mới. Thể chế bền vững vì luật pháp, thói quen, lợi ích và niềm tin củng cố lẫn nhau. Sự ổn định ấy có giá trị, nhưng cũng có thể bảo tồn bất công lâu sau khi điều kiện thay đổi. Vì vậy cải cách phải thay đổi khuyến khích cùng kỳ vọng, không chỉ tuyên bố ý định mới. Chất lượng thể chế giúp giải thích vì sao tài nguyên tương tự dẫn tới kết quả khác nhau. Công nghệ cung cấp công cụ, nhưng thể chế quyết định ai được dùng, ai chịu rủi ro, ai nhận phần thưởng và quyền lực có thể bị thách thức hay không. Đó là kiến trúc xã hội trong đó học tập tập thể hoặc nở rộ, hoặc đình trệ. Thể chế tốt còn giúp sửa chữa không cần bạo lực. Bầu cử thay người cai trị, tòa án xem xét quyền lực, thị trường lộ thiếu hụt, khoa học sửa khẳng định. Không thể chế hoàn hảo, nhưng xã hội phát hiện lỗi và đổi hướng có lợi thế hơn xã hội bảo vệ mọi quy tắc thừa hưởng."
+      }
+    },
+    {
+      "slug": "money",
+      "threshold": 7,
+      "related": [
+        "institutions",
+        "civilization",
+        "collective-learning",
+        "empire"
+      ],
+      "diagram": {
+        "type": "functions",
+        "title": {
+          "en": "Three functions of money",
+          "vi": "Ba chức năng của tiền"
+        },
+        "elements": [
+          {
+            "en": "Medium of exchange",
+            "vi": "Phương tiện trao đổi"
+          },
+          {
+            "en": "Unit of account",
+            "vi": "Đơn vị tính toán"
+          },
+          {
+            "en": "Store of value",
+            "vi": "Nơi lưu trữ giá trị"
+          },
+          {
+            "en": "Trust supported by institutions",
+            "vi": "Niềm tin được thể chế hỗ trợ"
+          }
+        ],
+        "caption": {
+          "en": "Money works when people trust that others will accept it later.",
+          "vi": "Tiền vận hành khi con người tin người khác sẽ chấp nhận nó về sau."
+        }
+      },
+      "sources": [
+        {
+          "title": "Money",
+          "publisher": "Encyclopaedia Britannica"
+        },
+        {
+          "title": "The Ascent of Money",
+          "publisher": "Niall Ferguson"
+        },
+        {
+          "title": "Sapiens: A Brief History of Humankind",
+          "publisher": "Yuval Noah Harari"
+        }
+      ],
+      "en": {
+        "title": "Money",
+        "definition": "Money is a socially accepted medium of exchange, unit of account, and store of value that allows people to trade, price, save, lend, and settle obligations.",
+        "explanation": "Money solves problems that barter cannot solve at scale. A farmer who wants shoes need not find a shoemaker who wants grain at the same moment; both can accept a common medium and trade later. Money also provides a shared unit for prices, wages, debts, taxes, and accounts, and it stores purchasing power across time, though inflation can erode that value. Shells, grain, metal coins, paper notes, bank deposits, and digital balances have all served as money when communities trusted them. Their value rests less on material than on institutions, law, scarcity, and the expectation that others will accept them. Money enables specialization, long-distance trade, credit, investment, and large states, but it also creates new risks: counterfeiting, debt crises, speculation, inequality, and loss of confidence. Understanding money means seeing it as a social technology. It coordinates strangers by turning trust into a portable, measurable claim on goods and services.",
+        "mechanism": "Shared acceptance creates liquidity. Issuers, banks, laws, accounting, and payment networks maintain confidence, while supply, demand, credit, and expectations influence purchasing power.",
+        "example": "A teacher paid in bank deposits can buy food from a stranger because both trust the currency and payment system, without exchanging services directly.",
+        "misconception": "Money is not valuable only because of the material it is made from. Paper and digital money work through trust, institutions, and expected future acceptance.",
+        "quiz": {
+          "question": "Which is not a core function of money?",
+          "choices": [
+            "Medium of exchange",
+            "Unit of account",
+            "Store of value",
+            "Guarantee of happiness"
+          ],
+          "answer_index": 3,
+          "explanation": "Money facilitates exchange, measurement, and saving; it does not guarantee happiness."
+        },
+        "audio_script_90s": "Money is one of humanity's most successful shared fictions, but fiction does not mean useless. It works because people trust that others will accept it. Barter requires a double coincidence: I must have what you want, and you must have what I want, at the same time. Money breaks that problem. It becomes a medium of exchange, a unit for measuring prices and debts, and a store of value for the future. Shells, grain, coins, paper, bank deposits, and digital balances can all perform these roles. Their power comes from law, institutions, scarcity, and confidence. Money lets specialists trade with strangers, governments collect taxes, banks extend credit, and merchants move goods across continents. It also makes debt, inflation, speculation, and financial panic possible. When trust collapses, money can fail even if the paper remains unchanged. Money is therefore a social technology: portable trust, measured in numbers, that coordinates the labor and desires of millions. Money also changes memory and obligation. A gift creates a relationship; a price can end one. Credit lets people build before they have saved, but debt can bind the future. The same tool that expands freedom can narrow it, depending on rules, trust, and who controls issuance. That is why confidence is not decoration around money; confidence is the substance that lets symbols command real work."
+      },
+      "vi": {
+        "title": "Tiền Tệ",
+        "definition": "Tiền tệ là phương tiện trao đổi, đơn vị tính toán và nơi lưu trữ giá trị được xã hội chấp nhận, giúp con người buôn bán, định giá, tiết kiệm, cho vay và thanh toán nghĩa vụ.",
+        "explanation": "Tiền giải quyết giới hạn hàng đổi hàng ở quy mô lớn. Người bán chấp nhận phương tiện chung rồi trao đổi sau, không cần trùng hợp nhu cầu cùng lúc. Tiền đo giá, lương, nợ, thuế, sổ sách và lưu sức mua, dù lạm phát làm mòn giá trị. Vỏ sò, ngũ cốc, tiền xu, tiền giấy, tiền gửi, số dư số đều làm tiền khi được tin tưởng. Giá trị dựa thể chế, luật, khan hiếm, kỳ vọng chấp nhận hơn vật liệu. Tiền thúc đẩy chuyên hóa, thương mại xa, tín dụng, đầu tư, nhà nước lớn; đồng thời tạo giả mạo, khủng hoảng nợ, đầu cơ, bất bình đẳng, mất niềm tin. Tiền là công nghệ xã hội biến niềm tin thành quyền yêu cầu đo được.",
+        "mechanism": "Chấp nhận chung tạo tính thanh khoản. Tổ chức phát hành, ngân hàng, luật pháp, kế toán và mạng thanh toán duy trì niềm tin, trong khi cung, cầu, tín dụng và kỳ vọng ảnh hưởng sức mua.",
+        "example": "Giáo viên nhận lương qua tiền gửi ngân hàng có thể mua thức ăn từ người lạ vì cả hai tin đồng tiền cùng hệ thanh toán, không cần trao đổi dịch vụ trực tiếp.",
+        "misconception": "Tiền không chỉ có giá trị vì vật liệu tạo nên nó. Tiền giấy và tiền số vận hành nhờ niềm tin, thể chế và kỳ vọng được chấp nhận trong tương lai.",
+        "quiz": {
+          "question": "Điều nào không phải chức năng cốt lõi của tiền?",
+          "choices": [
+            "Phương tiện trao đổi",
+            "Đơn vị tính toán",
+            "Nơi lưu trữ giá trị",
+            "Bảo đảm hạnh phúc"
+          ],
+          "answer_index": 3,
+          "explanation": "Tiền hỗ trợ trao đổi, đo lường và tiết kiệm; nó không bảo đảm hạnh phúc."
+        },
+        "audio_script_90s": "Tiền là một trong những hư cấu chung thành công nhất của nhân loại, nhưng hư cấu không có nghĩa vô ích. Nó vận hành vì con người tin người khác sẽ chấp nhận. Hàng đổi hàng đòi hỏi trùng hợp kép: tôi phải có thứ bạn muốn, và bạn phải có thứ tôi muốn, cùng một lúc. Tiền phá vỡ vấn đề ấy. Nó trở thành phương tiện trao đổi, đơn vị đo giá cả cùng nợ, và nơi lưu trữ giá trị cho tương lai. Vỏ sò, ngũ cốc, tiền xu, giấy, tiền gửi ngân hàng và số dư số đều có thể đảm nhiệm vai trò này. Sức mạnh của chúng đến từ luật pháp, thể chế, độ khan hiếm và niềm tin. Tiền giúp chuyên gia trao đổi với người lạ, chính phủ thu thuế, ngân hàng cấp tín dụng và thương nhân chuyển hàng qua các châu lục. Nó cũng làm nợ, lạm phát, đầu cơ và hoảng loạn tài chính trở nên khả thi. Khi niềm tin sụp đổ, tiền có thể thất bại dù tờ giấy không thay đổi. Vì vậy, tiền là công nghệ xã hội: niềm tin mang theo được, đo bằng con số, phối hợp lao động cùng mong muốn của hàng triệu người. Tiền còn thay đổi ký ức và nghĩa vụ. Món quà tạo quan hệ; giá cả có thể kết thúc quan hệ. Tín dụng giúp xây dựng trước khi tiết kiệm, nhưng nợ trói tương lai. Cùng công cụ mở rộng tự do có thể thu hẹp tự do, tùy quy tắc, niềm tin và người kiểm soát phát hành. Vì vậy niềm tin không phải trang trí quanh tiền; niềm tin là chất liệu giúp biểu tượng điều động lao động thật trong đời sống."
+      }
+    },
+    {
+      "slug": "empire",
+      "threshold": 7,
+      "related": [
+        "civilization",
+        "institutions",
+        "money",
+        "agriculture",
+        "collective-learning"
+      ],
+      "diagram": {
+        "type": "center-periphery",
+        "title": {
+          "en": "Center, provinces, and frontier",
+          "vi": "Trung tâm, tỉnh và biên giới"
+        },
+        "elements": [
+          {
+            "en": "Imperial center",
+            "vi": "Trung tâm đế quốc"
+          },
+          {
+            "en": "Taxes and tribute flow inward",
+            "vi": "Thuế và cống nạp chảy vào trong"
+          },
+          {
+            "en": "Armies and officials move outward",
+            "vi": "Quân đội và quan chức di chuyển ra ngoài"
+          },
+          {
+            "en": "Frontier pressure and resistance",
+            "vi": "Áp lực biên giới và kháng cự"
+          }
+        ],
+        "caption": {
+          "en": "Empires integrate diverse peoples through administration, force, trade, and ideology.",
+          "vi": "Đế quốc tích hợp các dân tộc đa dạng qua hành chính, vũ lực, thương mại và ý thức hệ."
+        }
+      },
+      "sources": [
+        {
+          "title": "Empire",
+          "publisher": "Encyclopaedia Britannica"
+        },
+        {
+          "title": "Sapiens: A Brief History of Humankind",
+          "publisher": "Yuval Noah Harari"
+        },
+        {
+          "title": "Big History: Early Civilizations",
+          "publisher": "Big History Project"
+        }
+      ],
+      "en": {
+        "title": "Empire",
+        "definition": "An empire is a large political system in which a central power rules multiple peoples and territories, often acquired through conquest and maintained through administration, taxation, military force, and ideology.",
+        "explanation": "Empires arise when a state expands beyond its original people and territory and governs diverse populations under one political order. Conquest may create an empire, but administration sustains it: censuses, taxes, roads, garrisons, courts, standardized measures, official languages, and appointed governors move resources and commands between center and provinces. Empires can integrate trade, spread technologies and religions, protect routes, and support large cities and monumental works. Roman law, Persian administration, Han bureaucracy, Mongol relay stations, and British maritime trade all show different imperial mechanisms. Yet empire also rests on unequal power. Conquered peoples may lose land, autonomy, lives, and cultural freedom; extraction can enrich the center while impoverishing peripheries. Resistance, succession disputes, fiscal strain, disease, climate stress, and overextended frontiers repeatedly challenge imperial control. Empires are therefore neither simple engines of progress nor only machines of oppression. They are large-scale systems for coordinating and coercing diversity, whose legacies remain in borders, languages, laws, cities, and memories long after formal rule ends.",
+        "mechanism": "Military conquest and political incorporation bring territories under central authority. Taxation, bureaucracy, infrastructure, ideology, and selective accommodation extract resources while managing diverse populations.",
+        "example": "The Roman Empire linked Europe, North Africa, and western Asia through roads, law, cities, military service, taxation, and trade, while relying on conquest and slavery.",
+        "misconception": "An empire is not merely a very large country. Its defining feature is rule over multiple peoples and territories, usually with unequal status between center and periphery.",
+        "quiz": {
+          "question": "What most clearly distinguishes an empire from a small homogeneous state?",
+          "choices": [
+            "It has no taxes",
+            "It rules multiple peoples and territories under a central power",
+            "It never uses armies",
+            "It has only one city"
+          ],
+          "answer_index": 1,
+          "explanation": "Empires govern diverse peoples and territories from a dominant center."
+        },
+        "audio_script_90s": "An empire is power organized across difference. A central ruler governs many peoples, languages, religions, and territories, often after conquest. Armies may win land, but administration keeps an empire alive. Officials count people, collect taxes, build roads, station garrisons, enforce law, and carry commands between capital and province. Empires can create vast zones of trade and communication. Technologies, crops, religions, legal ideas, and artistic styles travel farther than they would inside small states. Rome, Persia, Han China, the Mongols, the Ottomans, Spain, and Britain each integrated diversity in different ways. But integration was rarely equal. Conquered peoples could lose land, freedom, and life, while wealth flowed toward the center. Resistance never disappears; it changes form. Succession struggles, empty treasuries, disease, climate pressure, and frontiers too far to defend can weaken even mighty systems. Empires leave deep legacies in borders, languages, cities, and law. They show both the creative power of large-scale coordination and the human cost when coordination depends on domination. Empires also shape the conquered as well as the conquerors. Soldiers, merchants, translators, and mixed families carry customs across borders. Resistance itself may adopt imperial roads, languages, and weapons. Long after an empire falls, its categories can remain inside the nations that replaced it."
+      },
+      "vi": {
+        "title": "Đế Quốc",
+        "definition": "Đế quốc là hệ thống chính trị lớn trong đó quyền lực trung tâm cai trị nhiều dân tộc và lãnh thổ, thường giành được bằng chinh phục và duy trì bằng hành chính, thuế, quân đội cùng ý thức hệ.",
+        "explanation": "Đế quốc xuất hiện khi nhà nước cai trị nhiều dân tộc, lãnh thổ dưới một trật tự. Chinh phục tạo đế quốc, hành chính duy trì: điều tra dân, thuế, đường, đồn trú, tòa án, thước đo chuẩn, ngôn ngữ chính thức, quan cai trị. Đế quốc tích hợp thương mại, công nghệ, tôn giáo, bảo vệ tuyến đường, nuôi thành phố, công trình lớn. Nhưng quyền lực bất bình đẳng: dân bị chinh phục mất đất, tự chủ, sinh mạng, tự do văn hóa; của cải chảy về trung tâm. Kháng cự, tranh kế vị, áp lực tài chính, bệnh, khí hậu, biên giới quá rộng thách thức kiểm soát. Đế quốc vừa phối hợp quy mô lớn, vừa cưỡng ép đa dạng, để di sản trong biên giới, ngôn ngữ, luật, thành phố, ký ức.",
+        "mechanism": "Chinh phục quân sự và sáp nhập chính trị đưa lãnh thổ dưới quyền trung tâm. Thuế, bộ máy hành chính, hạ tầng, ý thức hệ và nhượng bộ chọn lọc khai thác tài nguyên đồng thời quản lý dân cư đa dạng.",
+        "example": "Đế quốc La Mã nối châu Âu, Bắc Phi và Tây Á qua đường sá, luật pháp, thành phố, nghĩa vụ quân sự, thuế và thương mại, đồng thời dựa vào chinh phục cùng nô lệ.",
+        "misconception": "Đế quốc không chỉ là quốc gia rất lớn. Đặc điểm xác định là cai trị nhiều dân tộc và lãnh thổ, thường với địa vị bất bình đẳng giữa trung tâm và ngoại vi.",
+        "quiz": {
+          "question": "Điều gì phân biệt rõ nhất đế quốc với nhà nước nhỏ đồng nhất?",
+          "choices": [
+            "Không có thuế",
+            "Cai trị nhiều dân tộc và lãnh thổ dưới quyền lực trung tâm",
+            "Không bao giờ dùng quân đội",
+            "Chỉ có một thành phố"
+          ],
+          "answer_index": 1,
+          "explanation": "Đế quốc cai trị dân tộc và lãnh thổ đa dạng từ trung tâm thống trị."
+        },
+        "audio_script_90s": "Đế quốc là quyền lực được tổ chức xuyên qua khác biệt. Người cai trị trung tâm quản lý nhiều dân tộc, ngôn ngữ, tôn giáo và lãnh thổ, thường sau chinh phục. Quân đội có thể giành đất, nhưng hành chính giữ đế quốc sống. Quan chức đếm dân, thu thuế, xây đường, đóng quân, thực thi luật và chuyển mệnh lệnh giữa kinh đô cùng tỉnh. Đế quốc có thể tạo vùng thương mại, truyền thông rộng lớn. Công nghệ, cây trồng, tôn giáo, ý tưởng pháp luật và phong cách nghệ thuật đi xa hơn trong nhà nước nhỏ. La Mã, Ba Tư, Trung Hoa thời Hán, Mông Cổ, Ottoman, Tây Ban Nha và Anh tích hợp đa dạng theo cách khác nhau. Nhưng tích hợp hiếm khi bình đẳng. Dân tộc bị chinh phục có thể mất đất, tự do và sinh mạng, trong khi của cải chảy về trung tâm. Kháng cự không bao giờ biến mất; nó thay đổi hình thức. Tranh chấp kế vị, ngân khố trống, bệnh tật, áp lực khí hậu và biên giới quá xa để bảo vệ có thể làm yếu ngay hệ thống hùng mạnh. Đế quốc để lại di sản sâu trong biên giới, ngôn ngữ, thành phố và luật pháp. Chúng cho thấy cả sức sáng tạo của phối hợp quy mô lớn lẫn chi phí con người khi phối hợp dựa trên thống trị. Đế quốc còn định hình người bị chinh phục lẫn kẻ chinh phục. Binh lính, thương nhân, phiên dịch, gia đình hỗn hợp mang phong tục qua biên giới. Kháng cự có thể dùng đường, ngôn ngữ, vũ khí đế quốc. Lâu sau khi đế quốc sụp đổ, phạm trù của nó còn trong quốc gia thay thế."
+      }
+    }
+  ]
+}

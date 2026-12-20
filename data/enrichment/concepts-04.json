@@ -1,0 +1,2220 @@
+{
+  "collection": "BioWorld concept enrichment",
+  "version": "1.0",
+  "batch": "concepts-04",
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "concept_count": 17,
+  "notes": {
+    "en": "Each explanation is 120-180 whitespace-separated words. English and Vietnamese fields are written in pure language, apart from proper names in bibliographic source titles.",
+    "vi": "Mỗi phần giải thích dài 120-180 từ tách bằng khoảng trắng. Trường tiếng Anh và tiếng Việt được viết thuần ngôn ngữ, ngoại trừ tên riêng trong nhan đề nguồn thư mục."
+  },
+  "concepts": [
+    {
+      "slug": "proteomics",
+      "threshold": {
+        "number": 5,
+        "en": "Life - Proteins are the working molecules that build cells and carry out metabolism, signaling, and reproduction.",
+        "vi": "Sự sống - Prôtêin là những phân tử lao động xây dựng tế bào và thực hiện trao đổi chất, truyền tín hiệu cùng sinh sản."
+      },
+      "related": [
+        "genomics",
+        "cell-biology",
+        "biochemistry",
+        "systems-biology",
+        "biomarkers"
+      ],
+      "sources": [
+        {
+          "title": "Molecular Biology of the Cell",
+          "author_or_publisher": "Alberts and colleagues",
+          "year": 2022,
+          "note": {
+            "en": "Background on proteins, cell function, and molecular methods.",
+            "vi": "Nền tảng về prôtêin, chức năng tế bào và phương pháp phân tử."
+          }
+        },
+        {
+          "title": "Proteomics",
+          "author_or_publisher": "National Human Genome Research Institute",
+          "year": 2024,
+          "note": {
+            "en": "A concise public explanation of proteomes and proteomics.",
+            "vi": "Giải thích ngắn gọn cho công chúng về hệ prôtêin và lĩnh vực nghiên cứu này."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "en": {
+          "title": "From sample to biological meaning",
+          "nodes": [
+            "Sample",
+            "Protein extraction",
+            "Peptides",
+            "Mass measurement",
+            "Database matching",
+            "Biological interpretation"
+          ],
+          "caption": "A flow diagram showing a biological sample becoming identified proteins and then a biological interpretation."
+        },
+        "vi": {
+          "title": "Từ mẫu đến ý nghĩa sinh học",
+          "nodes": [
+            "Mẫu",
+            "Chiết xuất prôtêin",
+            "Đoạn prôtêin ngắn",
+            "Đo khối lượng",
+            "Đối chiếu dữ liệu",
+            "Diễn giải sinh học"
+          ],
+          "caption": "Sơ đồ dòng chảy cho thấy mẫu sinh học được biến thành các prôtêin đã nhận diện rồi thành diễn giải sinh học."
+        }
+      },
+      "en": {
+        "title": "Proteomics",
+        "definition": "The large-scale study of all proteins present in a cell, tissue, or organism, including their amounts, locations, modifications, and interactions.",
+        "explanation": "Proteomics is the large-scale study of the proteins present in a cell, tissue, or organism at a particular time. Unlike a genome, which is comparatively stable, a proteome changes with development, health, diet, stress, and environment. Researchers identify which proteins are present, estimate their amounts, locate them, and examine chemical modifications that alter their activity. They also map interactions, because proteins rarely act alone; they form pathways and molecular machines. Modern proteomics combines careful sample preparation, separation, mass spectrometry, and computation. Its results can reveal disease mechanisms, biomarkers, drug targets, and responses to treatment. Yet abundance is not the same as importance: a rare signaling protein may matter more than a plentiful structural one. Good proteomics therefore links measurement to biological context, repeats experiments, controls contamination, and validates key findings by independent methods before drawing clinical conclusions.",
+        "mechanism": "Proteins are extracted and often cut into peptides. The peptides are separated, ionized, and measured by mass spectrometry. Their mass patterns are matched to sequence databases, allowing identification and comparison of abundance between samples.",
+        "example": "Comparing blood proteins before and during infection can reveal inflammatory proteins that rise early, helping researchers search for diagnostic markers and understand how the immune response develops over time.",
+        "misconception": "Common misconception: If the genome is known, the proteome is already known. Correction: A genome lists possible proteins, but cells choose which ones to make, modify, move, and destroy according to conditions.",
+        "quiz": {
+          "question": "Why can two cells with the same genome have different proteomes?",
+          "options": [
+            "They always contain different genes",
+            "They express and modify proteins differently",
+            "Proteins never change after birth",
+            "Only diseased cells contain proteins"
+          ],
+          "answer_index": 1,
+          "explanation": "Gene expression, protein modification, location, and breakdown vary with cell type and conditions.",
+          "answer": "They express and modify proteins differently"
+        },
+        "audio_script": "Your genome is a library of possible instructions. Your proteome is the set of molecular workers actually on duty. Proteomics measures those workers: which proteins are present, how many there are, where they act, and how they have been modified. Because this workforce changes with health, age, stress, and environment, proteomics can reveal disease processes that DNA alone cannot show. Its power comes from combining chemistry, sensitive instruments, and computation, then checking important findings carefully before using them in medicine."
+      },
+      "vi": {
+        "title": "Nghiên cứu hệ prôtêin",
+        "definition": "Việc nghiên cứu trên quy mô lớn mọi prôtêin có mặt trong tế bào, mô hoặc cơ thể, gồm lượng, vị trí, biến đổi và tương tác của chúng.",
+        "explanation": "Nghiên cứu hệ prôtêin khảo sát các prôtêin trong tế bào, mô hoặc cơ thể tại một thời điểm. Khác hệ gen tương đối ổn định, hệ prôtêin thay đổi theo phát triển, sức khỏe, dinh dưỡng, căng thẳng, môi trường. Nhà nghiên cứu xác định prôtêin nào hiện diện, lượng bao nhiêu, ở đâu, bị biến đổi hóa học ra sao và tương tác thế nào. Prôtêin hiếm khi hoạt động đơn độc; chúng tạo con đường sinh hóa, cỗ máy phân tử, truyền tín hiệu, xây cấu trúc. Phương pháp hiện đại kết hợp chuẩn bị mẫu, tách chất, đo khối lượng phân tử, tính toán. Kết quả giúp hiểu cơ chế bệnh, tìm dấu hiệu sinh học, đích thuốc, đáp ứng điều trị. Tuy nhiên lượng nhiều chưa chắc quan trọng hơn; prôtêin truyền tín hiệu hiếm có thể quyết định hơn prôtêin cấu trúc dồi dào. Nghiên cứu tốt phải gắn phép đo với bối cảnh, lặp lại thí nghiệm, kiểm soát nhiễm bẩn, kiểm chứng độc lập.",
+        "mechanism": "Prôtêin được chiết xuất và thường được cắt thành các đoạn ngắn. Các đoạn này được tách, ion hóa và đo bằng phương pháp đo khối lượng phân tử. Mẫu khối lượng được đối chiếu với cơ sở dữ liệu trình tự để nhận diện và so sánh lượng giữa các mẫu.",
+        "example": "So sánh prôtêin trong máu trước và trong lúc nhiễm trùng có thể cho thấy các prôtêin gây viêm tăng sớm, giúp tìm dấu hiệu chẩn đoán và hiểu đáp ứng miễn dịch phát triển theo thời gian.",
+        "misconception": "Quan niệm sai thường gặp: Khi đã biết hệ gen thì cũng đã biết hệ prôtêin. Điều đúng là: Hệ gen liệt kê các prôtêin có thể tạo ra, nhưng tế bào quyết định prôtêin nào được tạo, biến đổi, di chuyển và phân hủy tùy điều kiện.",
+        "quiz": {
+          "question": "Vì sao hai tế bào có cùng hệ gen vẫn có thể có hệ prôtêin khác nhau?",
+          "options": [
+            "Chúng luôn chứa các gen khác nhau",
+            "Chúng biểu hiện và biến đổi prôtêin theo cách khác nhau",
+            "Prôtêin không bao giờ thay đổi sau khi sinh",
+            "Chỉ tế bào bệnh mới chứa prôtêin"
+          ],
+          "answer_index": 1,
+          "explanation": "Sự biểu hiện gen, biến đổi prôtêin, vị trí và quá trình phân hủy thay đổi theo loại tế bào và điều kiện.",
+          "answer": "Chúng biểu hiện và biến đổi prôtêin theo cách khác nhau"
+        },
+        "audio_script": "Hệ gen của bạn giống một thư viện chứa các chỉ dẫn có thể dùng. Hệ prôtêin là tập hợp những nhân viên phân tử đang thực sự làm việc. Nghiên cứu hệ prôtêin đo các nhân viên ấy: prôtêin nào đang có mặt, số lượng bao nhiêu, chúng hoạt động ở đâu và đã bị biến đổi ra sao. Vì đội ngũ này thay đổi theo sức khỏe, tuổi tác, căng thẳng và môi trường, nó có thể hé lộ quá trình bệnh mà riêng vật chất di truyền chưa cho thấy. Sức mạnh của lĩnh vực nằm ở sự kết hợp hóa học, thiết bị nhạy và tính toán, rồi kiểm chứng kỹ trước khi ứng dụng trong y học."
+      }
+    },
+    {
+      "slug": "tissue-engineering",
+      "threshold": {
+        "number": 8,
+        "en": "Modern revolution - It applies modern biotechnology, materials science, computation, and medicine to deliberately rebuild living tissues.",
+        "vi": "Cách mạng hiện đại - Lĩnh vực này ứng dụng công nghệ sinh học, khoa học vật liệu, tính toán và y học hiện đại để chủ động tái tạo mô sống."
+      },
+      "related": [
+        "stem-cells",
+        "regenerative-medicine",
+        "biomaterials",
+        "organ-transplantation",
+        "cell-biology"
+      ],
+      "sources": [
+        {
+          "title": "Principles of Tissue Engineering",
+          "author_or_publisher": "Lanza, Langer, and Vacanti, editors",
+          "year": 2020,
+          "note": {
+            "en": "A standard reference on scaffolds, cells, signals, and translation.",
+            "vi": "Tài liệu tham khảo chuẩn về khung nâng đỡ, tế bào, tín hiệu và ứng dụng."
+          }
+        },
+        {
+          "title": "Tissue Engineering and Regenerative Medicine",
+          "author_or_publisher": "National Institute of Biomedical Imaging and Bioengineering",
+          "year": 2024,
+          "note": {
+            "en": "A public overview of goals, methods, and challenges.",
+            "vi": "Tổng quan cho công chúng về mục tiêu, phương pháp và thách thức."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "en": {
+          "title": "Building a living tissue substitute",
+          "nodes": [
+            "Cells",
+            "Scaffold",
+            "Growth signals",
+            "Maturation",
+            "Implantation",
+            "Integration"
+          ],
+          "caption": "Cells, a scaffold, and growth signals converge during maturation before implantation and integration."
+        },
+        "vi": {
+          "title": "Tạo dựng mô sống thay thế",
+          "nodes": [
+            "Tế bào",
+            "Khung nâng đỡ",
+            "Tín hiệu tăng trưởng",
+            "Trưởng thành",
+            "Cấy ghép",
+            "Hòa nhập"
+          ],
+          "caption": "Tế bào, khung nâng đỡ và tín hiệu tăng trưởng hội tụ trong giai đoạn trưởng thành trước cấy ghép và hòa nhập."
+        }
+      },
+      "en": {
+        "title": "Tissue Engineering",
+        "definition": "The design and construction of living tissue substitutes by combining cells, supportive materials, and biological signals.",
+        "explanation": "Tissue engineering aims to repair, replace, or improve damaged tissues by building living substitutes rather than relying only on inert implants. It usually combines three ingredients: cells that perform the needed function, a scaffold that gives shape and mechanical support, and signals that guide growth, specialization, and blood vessel formation. The construct may mature in a laboratory bioreactor, where oxygen, nutrients, flow, and mechanical forces imitate conditions in the body. After implantation, it must integrate with surrounding tissue, avoid harmful immune reactions, and remodel without collapsing or becoming scar tissue. Skin, cartilage, bone, cornea, and blood vessels illustrate both progress and difficulty. Thick organs remain especially hard because every cell needs nearby circulation. Success therefore depends not only on growing cells, but also on architecture, vascular supply, immune compatibility, manufacturing quality, safety testing, and long-term function in real patients.",
+        "mechanism": "Cells are seeded onto or within a scaffold, supplied with nutrients and growth signals, and conditioned by flow or mechanical forces. The scaffold gradually degrades as cells deposit their own matrix and organize into functional tissue.",
+        "example": "A laboratory-grown skin substitute can cover a severe burn temporarily or permanently, protecting against fluid loss and infection while the patient heals.",
+        "misconception": "Common misconception: Tissue engineering simply prints a complete organ and implants it. Correction: Printing can place cells and materials, but living organs also need blood vessels, nerves, immune compatibility, maturation, and proven long-term function.",
+        "quiz": {
+          "question": "Why are thick engineered organs difficult to keep alive?",
+          "options": [
+            "Cells dislike scaffolds",
+            "Inner cells need nearby blood supply",
+            "Organs contain no water",
+            "Growth signals always stop cell division"
+          ],
+          "answer_index": 1,
+          "explanation": "Oxygen and nutrients cannot diffuse far enough to sustain deep cells without circulation.",
+          "answer": "Inner cells need nearby blood supply"
+        },
+        "audio_script": "Tissue engineering tries to rebuild living parts of the body. Scientists combine cells, a supporting scaffold, and signals that tell cells how to grow and specialize. The challenge is not merely making a shape. The new tissue needs blood vessels, strength, immune compatibility, and the ability to keep working after implantation. Thin tissues such as skin are easier than thick organs, whose inner cells would starve without circulation. The field advances when biology, materials science, engineering, and careful clinical testing solve these problems together."
+      },
+      "vi": {
+        "title": "Kỹ thuật mô",
+        "definition": "Việc thiết kế và tạo dựng mô sống thay thế bằng cách kết hợp tế bào, vật liệu nâng đỡ và các tín hiệu sinh học.",
+        "explanation": "Kỹ thuật mô sửa chữa, thay thế, cải thiện mô tổn thương bằng mô sống thay thế, thay vì chỉ dùng vật cấy trơ. Nó kết hợp tế bào thực hiện chức năng, khung nâng đỡ tạo hình, độ bền, cùng tín hiệu hướng dẫn tăng trưởng, biệt hóa, hình thành mạch máu. Cấu trúc có thể trưởng thành trong buồng nuôi cấy, nơi dưỡng khí, dinh dưỡng, dòng chảy, lực cơ học mô phỏng cơ thể. Sau cấy ghép, mô phải hòa nhập, tránh phản ứng miễn dịch hại, tự tái cấu trúc, không sụp đổ, không thành sẹo. Da, sụn, xương, giác mạc, mạch máu cho thấy tiến bộ, khó khăn. Cơ quan dày đặc biệt khó vì mọi tế bào cần tuần hoàn gần. Thành công phụ thuộc kiến trúc, nguồn máu, tương hợp miễn dịch, chất lượng sản xuất, an toàn, chức năng lâu dài ở người bệnh thật.",
+        "mechanism": "Tế bào được gieo lên hoặc vào trong khung nâng đỡ, được cung cấp chất dinh dưỡng và tín hiệu tăng trưởng, đồng thời được rèn luyện bằng dòng chảy hoặc lực cơ học. Khung dần phân hủy khi tế bào tiết chất nền của chính chúng và tổ chức thành mô có chức năng.",
+        "example": "Mô da thay thế nuôi trong phòng thí nghiệm có thể che phủ vết bỏng nặng tạm thời hoặc lâu dài, giúp chống mất dịch và nhiễm trùng trong khi người bệnh hồi phục.",
+        "misconception": "Quan niệm sai thường gặp: Kỹ thuật mô chỉ đơn giản là in một cơ quan hoàn chỉnh rồi cấy ghép. Điều đúng là: In có thể sắp đặt tế bào và vật liệu, nhưng cơ quan sống còn cần mạch máu, thần kinh, tương hợp miễn dịch, quá trình trưởng thành và chức năng lâu dài đã được chứng minh.",
+        "quiz": {
+          "question": "Vì sao cơ quan nhân tạo dày khó duy trì sự sống?",
+          "options": [
+            "Tế bào không thích khung nâng đỡ",
+            "Tế bào bên trong cần nguồn máu ở gần",
+            "Cơ quan không chứa nước",
+            "Tín hiệu tăng trưởng luôn ngăn tế bào phân chia"
+          ],
+          "answer_index": 1,
+          "explanation": "Dưỡng khí và chất dinh dưỡng không thể khuếch tán đủ xa để nuôi tế bào sâu nếu thiếu tuần hoàn.",
+          "answer": "Tế bào bên trong cần nguồn máu ở gần"
+        },
+        "audio_script": "Kỹ thuật mô cố gắng tái tạo những phần sống của cơ thể. Các nhà khoa học kết hợp tế bào, khung nâng đỡ và tín hiệu cho tế bào biết cách tăng trưởng, biệt hóa. Thách thức không chỉ là tạo ra một hình dạng. Mô mới cần mạch máu, độ bền, tương hợp miễn dịch và khả năng tiếp tục hoạt động sau cấy ghép. Mô mỏng như da dễ hơn cơ quan dày, vì tế bào bên trong cơ quan dày sẽ thiếu dưỡng chất nếu không có tuần hoàn. Lĩnh vực tiến lên khi sinh học, khoa học vật liệu, kỹ thuật và thử nghiệm lâm sàng cẩn thận cùng giải quyết các vấn đề ấy."
+      }
+    },
+    {
+      "slug": "radiobiology",
+      "threshold": {
+        "number": 5,
+        "en": "Life - It explains how energy from the environment can damage, alter, or be used against living cells.",
+        "vi": "Sự sống - Lĩnh vực này giải thích cách năng lượng từ môi trường có thể làm tổn thương, biến đổi hoặc được dùng chống lại tế bào sống."
+      },
+      "related": [
+        "radiation",
+        "dna-repair",
+        "cancer",
+        "radiotherapy",
+        "energy"
+      ],
+      "sources": [
+        {
+          "title": "Radiobiology for the Radiologist",
+          "author_or_publisher": "Hall and Giaccia",
+          "year": 2019,
+          "note": {
+            "en": "A standard text on cellular and tissue responses to radiation.",
+            "vi": "Giáo trình chuẩn về đáp ứng của tế bào và mô đối với bức xạ."
+          }
+        },
+        {
+          "title": "Radiation and Health",
+          "author_or_publisher": "World Health Organization",
+          "year": 2023,
+          "note": {
+            "en": "Public guidance on exposure, health effects, and protection.",
+            "vi": "Hướng dẫn công cộng về phơi nhiễm, tác động sức khỏe và bảo vệ."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "en": {
+          "title": "From radiation energy to tissue outcome",
+          "nodes": [
+            "Radiation",
+            "Ionization",
+            "Reactive radicals",
+            "Molecular damage",
+            "Cell response",
+            "Tissue outcome"
+          ],
+          "caption": "Radiation causes ionization and radicals, leading to molecular damage, cell responses, and tissue outcomes."
+        },
+        "vi": {
+          "title": "Từ năng lượng bức xạ đến kết quả ở mô",
+          "nodes": [
+            "Bức xạ",
+            "Ion hóa",
+            "Gốc phản ứng",
+            "Tổn thương phân tử",
+            "Đáp ứng tế bào",
+            "Kết quả ở mô"
+          ],
+          "caption": "Bức xạ gây ion hóa và gốc phản ứng, dẫn đến tổn thương phân tử, đáp ứng tế bào và kết quả ở mô."
+        }
+      },
+      "en": {
+        "title": "Radiobiology",
+        "definition": "The study of how ionizing and non-ionizing radiation affects living cells, tissues, organisms, and ecosystems.",
+        "explanation": "Radiobiology studies how radiation transfers energy to living matter and how organisms respond. Ionizing radiation can remove electrons from atoms, break chemical bonds, damage membranes and proteins, and create lesions in DNA. Some damage is direct, when radiation strikes a critical molecule; much is indirect, when water is split into reactive radicals that attack nearby structures. Cells detect damage, pause division, repair DNA, or die if injury is too severe. Tissues differ in sensitivity according to cell division rate, oxygen supply, repair capacity, and organization. Dose, dose rate, radiation type, and exposed volume therefore matter greatly. Radiobiology underlies radiation protection, medical imaging safety, and radiotherapy, where beams are shaped to destroy tumors while sparing healthy tissue. It also informs spaceflight, environmental exposure, and emergency planning. Careful evidence distinguishes measurable risk from fear, while recognizing that no useful exposure should be given without justification and optimization.",
+        "mechanism": "Radiation deposits energy, producing ionization and reactive radicals. Molecular damage triggers repair pathways, cell-cycle checkpoints, senescence, or cell death. Tissue outcomes emerge from cell loss, inflammation, vascular injury, and regeneration.",
+        "example": "In radiotherapy, multiple beams converge on a tumor so the target receives a high dose while each path through healthy tissue receives less.",
+        "misconception": "Common misconception: Any radiation exposure causes immediate sickness or cancer. Correction: Effects depend on dose, dose rate, radiation type, exposed tissue, and individual repair. Low doses may cause no detectable injury, while high doses can be lethal.",
+        "quiz": {
+          "question": "What is indirect radiation damage?",
+          "options": [
+            "Damage only after many years",
+            "Reactive radicals from water attack molecules",
+            "Radiation reflected by skin",
+            "Damage caused by fear of radiation"
+          ],
+          "answer_index": 1,
+          "explanation": "Radiation often splits water, creating radicals that then damage DNA and other molecules.",
+          "answer": "Reactive radicals from water attack molecules"
+        },
+        "audio_script": "Radiobiology asks what happens when radiation energy enters living tissue. Ionizing radiation can break molecules directly, or split water into reactive fragments that damage DNA and membranes. Cells respond by repairing, pausing, aging, or dying. The outcome depends on dose, timing, radiation type, and the tissue exposed. This knowledge protects patients and workers, guides medical imaging, and makes radiotherapy possible by concentrating dose on tumors while sparing healthy tissue as much as possible."
+      },
+      "vi": {
+        "title": "Sinh học bức xạ",
+        "definition": "Việc nghiên cứu cách bức xạ ion hóa và không ion hóa tác động lên tế bào, mô, cơ thể sống và hệ sinh thái.",
+        "explanation": "Sinh học bức xạ nghiên cứu cách bức xạ truyền năng lượng cho vật chất sống, cách cơ thể đáp ứng. Bức xạ ion hóa tách điện tử, phá liên kết hóa học, hại màng, prôtêin, tạo thương tổn vật chất di truyền. Tổn thương có thể trực tiếp khi bức xạ chạm phân tử quan trọng, hoặc gián tiếp khi nước thành gốc phản ứng tấn công lân cận. Tế bào phát hiện tổn thương, dừng phân chia, sửa chữa, hoặc chết nếu thương tổn nặng. Độ nhạy mô tùy tốc độ phân chia, dưỡng khí, khả năng sửa chữa, tổ chức. Liều, tốc độ liều, loại bức xạ, thể tích chiếu đều quan trọng. Lĩnh vực này nền tảng cho bảo vệ bức xạ, an toàn hình ảnh y học, xạ trị phá u, giữ mô lành. Nó cũng hỗ trợ bay không gian, phơi nhiễm môi trường, kế hoạch khẩn cấp. Bằng chứng giúp phân biệt nguy cơ đo được với sợ hãi.",
+        "mechanism": "Bức xạ truyền năng lượng, tạo ion hóa và các gốc phản ứng. Tổn thương phân tử kích hoạt con đường sửa chữa, điểm kiểm soát chu kỳ tế bào, lão hóa tế bào hoặc chết tế bào. Kết quả ở mô xuất phát từ mất tế bào, viêm, tổn thương mạch máu và tái tạo.",
+        "example": "Trong xạ trị, nhiều chùm tia hội tụ vào khối u để đích nhận liều cao, trong khi mỗi đường đi qua mô lành nhận liều thấp hơn.",
+        "misconception": "Quan niệm sai thường gặp: Bất kỳ phơi nhiễm bức xạ nào cũng gây bệnh ngay hoặc ung thư. Điều đúng là: Tác động phụ thuộc liều, tốc độ liều, loại bức xạ, mô bị chiếu và khả năng sửa chữa của từng người. Liều thấp có thể không gây tổn thương phát hiện được, còn liều cao có thể gây chết.",
+        "quiz": {
+          "question": "Tổn thương bức xạ gián tiếp là gì?",
+          "options": [
+            "Tổn thương chỉ xuất hiện sau nhiều năm",
+            "Các gốc phản ứng từ nước tấn công phân tử",
+            "Bức xạ bị da phản xạ",
+            "Tổn thương do sợ bức xạ"
+          ],
+          "answer_index": 1,
+          "explanation": "Bức xạ thường tách nước, tạo các gốc phản ứng rồi làm tổn thương vật chất di truyền và phân tử khác.",
+          "answer": "Các gốc phản ứng từ nước tấn công phân tử"
+        },
+        "audio_script": "Sinh học bức xạ hỏi điều gì xảy ra khi năng lượng bức xạ đi vào mô sống. Bức xạ ion hóa có thể phá vỡ phân tử trực tiếp, hoặc tách nước thành các mảnh phản ứng làm tổn thương vật chất di truyền và màng tế bào. Tế bào đáp ứng bằng sửa chữa, tạm dừng, lão hóa hoặc chết. Kết quả phụ thuộc liều, thời gian, loại bức xạ và mô bị chiếu. Kiến thức này bảo vệ người bệnh cùng người lao động, hướng dẫn hình ảnh y học và giúp xạ trị khả thi bằng cách tập trung liều vào khối u, đồng thời bảo vệ mô lành tối đa."
+      }
+    },
+    {
+      "slug": "sensory-systems",
+      "threshold": {
+        "number": 5,
+        "en": "Life - Sensory systems allow living organisms to detect conditions, find resources, avoid danger, and coordinate action.",
+        "vi": "Sự sống - Hệ cảm giác giúp sinh vật phát hiện điều kiện, tìm tài nguyên, tránh nguy hiểm và phối hợp hành động."
+      },
+      "related": [
+        "nervous-system",
+        "perception",
+        "brain",
+        "information",
+        "robot"
+      ],
+      "sources": [
+        {
+          "title": "Principles of Neural Science",
+          "author_or_publisher": "Kandel and colleagues",
+          "year": 2021,
+          "note": {
+            "en": "A standard reference on receptors, pathways, and perception.",
+            "vi": "Tài liệu chuẩn về thụ thể, đường dẫn và tri giác."
+          }
+        },
+        {
+          "title": "Biology 2e",
+          "author_or_publisher": "OpenStax",
+          "year": 2018,
+          "note": {
+            "en": "Accessible chapters on sensory systems and nervous organization.",
+            "vi": "Các chương dễ tiếp cận về hệ cảm giác và tổ chức thần kinh."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "en": {
+          "title": "From stimulus to action",
+          "nodes": [
+            "Stimulus",
+            "Receptor",
+            "Neural signal",
+            "Brain integration",
+            "Perception",
+            "Action"
+          ],
+          "caption": "A stimulus is transduced by receptors, integrated by the brain, perceived, and used for action."
+        },
+        "vi": {
+          "title": "Từ kích thích đến hành động",
+          "nodes": [
+            "Kích thích",
+            "Thụ thể",
+            "Tín hiệu thần kinh",
+            "Kết hợp trong não",
+            "Tri giác",
+            "Hành động"
+          ],
+          "caption": "Kích thích được thụ thể chuyển đổi, được não kết hợp, trở thành tri giác và được dùng cho hành động."
+        }
+      },
+      "en": {
+        "title": "Sensory Systems",
+        "definition": "The receptors, neural pathways, and brain processes that detect stimuli and construct perception to guide behavior.",
+        "explanation": "Sensory systems connect an organism to its internal and external worlds. Specialized receptor cells convert light, sound, pressure, chemicals, temperature, movement, or tissue state into electrical and chemical signals. This conversion, called transduction, preserves selected features while discarding much of the incoming energy. Neural pathways then compare signals across space and time, amplify contrasts, filter noise, and combine information from different senses. Perception is therefore an active construction, not a passive recording. Vision emphasizes edges and motion, hearing separates frequencies and timing, touch maps location and texture, and balance integrates head movement with vision and body position. Internal senses report hunger, breath, heartbeat, pain, and visceral state. These signals guide attention, learning, emotion, and action. Sensory systems differ among species because each lineage samples the cues that matter for survival. Understanding them improves medicine, prostheses, robotics, architecture, education, and the design of safer human environments.",
+        "mechanism": "Receptors transduce stimuli into neural signals. Pathways encode intensity, location, timing, and quality, while central circuits compare, filter, and integrate signals with memory and bodily state before perception and action.",
+        "example": "When a person turns the head, visual motion, inner-ear balance signals, and neck position sense are integrated so the world appears stable rather than spinning.",
+        "misconception": "Common misconception: The senses record the world exactly as a camera and microphone do. Correction: Receptors sample limited features, and the brain filters, predicts, and integrates signals. Perception is useful, but selective and sometimes mistaken.",
+        "quiz": {
+          "question": "What does sensory transduction mean?",
+          "options": [
+            "Memorizing a stimulus",
+            "Converting stimulus energy into neural signals",
+            "Ignoring weak stimuli",
+            "Moving a muscle"
+          ],
+          "answer_index": 1,
+          "explanation": "Receptor cells convert physical or chemical stimuli into signals the nervous system can process.",
+          "answer": "Converting stimulus energy into neural signals"
+        },
+        "audio_script": "Your senses do not simply record the world. Receptors sample light, sound, pressure, chemicals, balance, and signals from inside the body. They convert those events into neural messages. The brain compares, filters, and combines the messages with memory and expectation. The result is perception: a practical model that helps you act quickly. That is why illusions occur, why attention changes what you notice, and why different species can inhabit very different sensory worlds while sharing the same environment."
+      },
+      "vi": {
+        "title": "Hệ cảm giác",
+        "definition": "Các thụ thể, đường dẫn thần kinh và quá trình trong não phát hiện kích thích, tạo tri giác và hướng dẫn hành vi.",
+        "explanation": "Hệ cảm giác nối cơ thể với thế giới trong, ngoài. Thụ thể chuyên biệt biến ánh sáng, âm thanh, áp lực, hóa chất, nhiệt độ, chuyển động, trạng thái mô thành tín hiệu điện, hóa học. Chuyển đổi này giữ đặc điểm chọn lọc, bỏ phần lớn năng lượng vào. Đường thần kinh so sánh tín hiệu theo không gian, thời gian, khuếch đại tương phản, lọc nhiễu, kết hợp nhiều giác quan. Tri giác là kiến tạo chủ động, không ghi chép thụ động. Thị giác nhấn đường biên, chuyển động; thính giác tách tần số, thời điểm; xúc giác lập bản đồ vị trí, bề mặt; thăng bằng kết hợp đầu, thị giác, tư thế. Cảm giác trong báo đói, thở, tim, đau, nội tạng. Tín hiệu hướng dẫn chú ý, học, cảm xúc, hành động. Loài khác nhau chọn dấu hiệu sinh tồn khác nhau. Hiểu hệ cảm giác cải thiện y học, chi giả, rô-bốt, kiến trúc, giáo dục, môi trường an toàn.",
+        "mechanism": "Thụ thể chuyển kích thích thành tín hiệu thần kinh. Các đường dẫn mã hóa cường độ, vị trí, thời điểm và tính chất, trong khi mạch trung ương so sánh, lọc và kết hợp tín hiệu với trí nhớ cùng trạng thái cơ thể trước tri giác và hành động.",
+        "example": "Khi một người quay đầu, chuyển động thị giác, tín hiệu thăng bằng từ tai trong và cảm giác vị trí cổ được kết hợp để thế giới trông ổn định thay vì quay cuồng.",
+        "misconception": "Quan niệm sai thường gặp: Giác quan ghi lại thế giới chính xác như máy quay và máy thu âm. Điều đúng là: Thụ thể chỉ lấy mẫu một số đặc điểm, còn não lọc, dự đoán và kết hợp tín hiệu. Tri giác hữu ích nhưng có chọn lọc và đôi khi sai.",
+        "quiz": {
+          "question": "Chuyển đổi cảm giác có nghĩa là gì?",
+          "options": [
+            "Ghi nhớ một kích thích",
+            "Biến năng lượng kích thích thành tín hiệu thần kinh",
+            "Bỏ qua kích thích yếu",
+            "Di chuyển một cơ"
+          ],
+          "answer_index": 1,
+          "explanation": "Tế bào thụ thể biến kích thích vật lý hoặc hóa học thành tín hiệu mà hệ thần kinh có thể xử lý.",
+          "answer": "Biến năng lượng kích thích thành tín hiệu thần kinh"
+        },
+        "audio_script": "Giác quan của bạn không đơn giản ghi lại thế giới. Thụ thể lấy mẫu ánh sáng, âm thanh, áp lực, hóa chất, thăng bằng và tín hiệu từ bên trong cơ thể. Chúng biến các sự kiện ấy thành thông điệp thần kinh. Não so sánh, lọc và kết hợp thông điệp với trí nhớ cùng kỳ vọng. Kết quả là tri giác: một mô hình thực tế giúp bạn hành động nhanh. Đó là lý do ảo giác xuất hiện, chú ý làm thay đổi điều bạn nhận thấy, và các loài khác nhau có thể sống trong những thế giới cảm giác rất khác nhau dù cùng chia sẻ một môi trường."
+      }
+    },
+    {
+      "slug": "plant-ecology",
+      "threshold": {
+        "number": 5,
+        "en": "Life - Plants capture sunlight and build the food, habitats, and carbon stores on which most ecosystems depend.",
+        "vi": "Sự sống - Thực vật thu nhận ánh sáng mặt trời và tạo thức ăn, nơi sống cùng kho các-bon mà hầu hết hệ sinh thái dựa vào."
+      },
+      "related": [
+        "ecology",
+        "photosynthesis",
+        "biodiversity",
+        "climate-change",
+        "succession"
+      ],
+      "sources": [
+        {
+          "title": "Plant Ecology",
+          "author_or_publisher": "Schulze, Beck, and Muller-Hohenstein",
+          "year": 2005,
+          "note": {
+            "en": "A broad treatment of plant function, communities, and ecosystems.",
+            "vi": "Trình bày rộng về chức năng thực vật, quần xã và hệ sinh thái."
+          }
+        },
+        {
+          "title": "Biology 2e",
+          "author_or_publisher": "OpenStax",
+          "year": 2018,
+          "note": {
+            "en": "Accessible background on plant structure, ecology, and succession.",
+            "vi": "Nền tảng dễ tiếp cận về cấu trúc thực vật, sinh thái và diễn thế."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "network",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "en": {
+          "title": "Plant community interactions",
+          "nodes": [
+            "Climate and soil",
+            "Plants",
+            "Pollinators",
+            "Herbivores",
+            "Fungi and bacteria",
+            "Disturbance"
+          ],
+          "caption": "Plants interact with climate, soil, pollinators, herbivores, microbes, and disturbance."
+        },
+        "vi": {
+          "title": "Tương tác trong quần xã thực vật",
+          "nodes": [
+            "Khí hậu và đất",
+            "Thực vật",
+            "Sinh vật thụ phấn",
+            "Động vật ăn thực vật",
+            "Nấm và vi khuẩn",
+            "Xáo trộn"
+          ],
+          "caption": "Thực vật tương tác với khí hậu, đất, sinh vật thụ phấn, động vật ăn thực vật, vi sinh vật và xáo trộn."
+        }
+      },
+      "en": {
+        "title": "Plant Ecology",
+        "definition": "The study of how plants interact with climate, soil, water, other organisms, disturbance, and human activity.",
+        "explanation": "Plant ecology examines where plants grow, why communities differ, and how vegetation changes through time. Plants are rooted in place, so they must tolerate local light, temperature, water, soil chemistry, wind, fire, grazing, and competition. Their leaves, roots, stems, seeds, and life histories reflect trade-offs: fast growth may sacrifice defense, while deep roots cost energy but improve drought survival. Plants also transform their surroundings. They shade soil, slow erosion, store carbon, release oxygen, feed herbivores, shelter animals, and exchange nutrients with fungi and bacteria. Pollinators and seed dispersers link plant reproduction to animal movement. Disturbance such as fire, flood, logging, or storms can reset succession, creating opportunities for some species and losses for others. Human land use and climate change now alter ranges, flowering times, and interactions at large scales. Plant ecology therefore guides conservation, restoration, agriculture, forestry, urban greening, and predictions about carbon storage and ecosystem resilience.",
+        "mechanism": "Environmental filters and species traits determine establishment and survival. Competition, herbivory, mutualism, dispersal, disturbance, and succession then reshape abundance and community composition over time.",
+        "example": "After a forest fire, light-loving shrubs and young trees may dominate first, while shade-tolerant species increase later as the canopy closes.",
+        "misconception": "Common misconception: Plants are passive scenery that merely respond to weather. Correction: Plants compete, defend themselves, form mutualisms, alter soil and microclimate, and strongly shape animal life and carbon cycles.",
+        "quiz": {
+          "question": "What is ecological succession?",
+          "options": [
+            "A plant changing color in autumn",
+            "Community change through time after disturbance or colonization",
+            "Seeds traveling by wind",
+            "Roots absorbing minerals"
+          ],
+          "answer_index": 1,
+          "explanation": "Succession describes changing species composition as organisms colonize, modify conditions, and replace one another.",
+          "answer": "Community change through time after disturbance or colonization"
+        },
+        "audio_script": "Plants may look still, but they are negotiating constantly. They compete for light and water, defend leaves, trade nutrients with fungi, attract pollinators, and send seeds into new places. Fire, flood, grazing, and human land use can rearrange whole communities. In return, vegetation cools soil, holds slopes, stores carbon, and feeds much of the living world. Plant ecology explains these relationships and helps people restore damaged land, farm wisely, and prepare ecosystems for a changing climate."
+      },
+      "vi": {
+        "title": "Sinh thái học thực vật",
+        "definition": "Việc nghiên cứu cách thực vật tương tác với khí hậu, đất, nước, sinh vật khác, xáo trộn và hoạt động của con người.",
+        "explanation": "Sinh thái học thực vật xét cây mọc đâu, vì sao quần xã khác nhau, thảm thực vật đổi theo thời gian. Cây bám rễ tại chỗ, phải chịu sáng, nhiệt, nước, hóa tính đất, gió, lửa, ăn cỏ, cạnh tranh. Lá, rễ, thân, hạt, vòng đời phản ánh đánh đổi: lớn nhanh giảm phòng vệ, rễ sâu tốn năng lượng nhưng chịu hạn. Cây biến đổi môi trường: che đất, chậm xói mòn, lưu các-bon, thải dưỡng khí, nuôi động vật, che chở muông thú, trao đổi dinh dưỡng với nấm, vi khuẩn. Thụ phấn, phát tán hạt nối sinh sản cây với động vật. Lửa, lũ, khai thác, bão khởi động diễn thế, tạo cơ hội, tổn thất. Sử dụng đất, biến đổi khí hậu đổi vùng phân bố, ra hoa, tương tác lớn. Lĩnh vực hướng dẫn bảo tồn, phục hồi, nông nghiệp, lâm nghiệp, phủ xanh, dự báo các-bon, chống chịu.",
+        "mechanism": "Bộ lọc môi trường và đặc điểm loài quyết định khả năng bén rễ, sống sót. Cạnh tranh, ăn thực vật, cộng sinh, phát tán, xáo trộn và diễn thế sau đó định hình lại số lượng cùng thành phần quần xã theo thời gian.",
+        "example": "Sau cháy rừng, cây bụi ưa sáng và cây non có thể chiếm ưu thế trước, trong khi loài chịu bóng tăng dần khi tán rừng khép lại.",
+        "misconception": "Quan niệm sai thường gặp: Thực vật chỉ là cảnh nền thụ động phản ứng với thời tiết. Điều đúng là: Thực vật cạnh tranh, tự phòng vệ, tạo quan hệ cộng sinh, biến đổi đất cùng vi khí hậu, đồng thời định hình mạnh mẽ đời sống động vật và chu trình các-bon.",
+        "quiz": {
+          "question": "Diễn thế sinh thái là gì?",
+          "options": [
+            "Cây đổi màu vào mùa thu",
+            "Quần xã thay đổi theo thời gian sau xáo trộn hoặc xâm chiếm",
+            "Hạt di chuyển nhờ gió",
+            "Rễ hấp thụ khoáng chất"
+          ],
+          "answer_index": 1,
+          "explanation": "Diễn thế mô tả thành phần loài thay đổi khi sinh vật đến cư trú, biến đổi điều kiện và thay thế lẫn nhau.",
+          "answer": "Quần xã thay đổi theo thời gian sau xáo trộn hoặc xâm chiếm"
+        },
+        "audio_script": "Thực vật có thể trông tĩnh lặng, nhưng chúng luôn thương lượng. Chúng cạnh tranh ánh sáng và nước, bảo vệ lá, trao đổi chất dinh dưỡng với nấm, thu hút sinh vật thụ phấn và gửi hạt đến nơi mới. Lửa, lũ, chăn thả và sử dụng đất của con người có thể sắp xếp lại cả quần xã. Đổi lại, thảm thực vật làm mát đất, giữ sườn dốc, lưu trữ các-bon và nuôi phần lớn thế giới sống. Sinh thái học thực vật giải thích các quan hệ ấy, giúp con người phục hồi đất hư hại, canh tác khôn ngoan và chuẩn bị hệ sinh thái cho khí hậu đang thay đổi."
+      }
+    },
+    {
+      "slug": "population",
+      "threshold": {
+        "number": 5,
+        "en": "Life - Population growth and variation are central to reproduction, evolution, ecology, and later human collective learning.",
+        "vi": "Sự sống - Tăng trưởng và biến dị quần thể là trung tâm của sinh sản, tiến hóa, sinh thái và học tập tập thể của con người về sau."
+      },
+      "related": [
+        "ecology",
+        "evolution",
+        "demography",
+        "carrying-capacity",
+        "migration"
+      ],
+      "sources": [
+        {
+          "title": "Ecology: Concepts and Applications",
+          "author_or_publisher": "Molles and Sher",
+          "year": 2019,
+          "note": {
+            "en": "Population growth, regulation, and species interactions.",
+            "vi": "Tăng trưởng quần thể, điều tiết và tương tác loài."
+          }
+        },
+        {
+          "title": "World Population Prospects",
+          "author_or_publisher": "United Nations",
+          "year": 2024,
+          "note": {
+            "en": "Global demographic estimates and projections with methods.",
+            "vi": "Ước lượng và dự báo dân số toàn cầu kèm phương pháp."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "edges": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "en": {
+          "title": "What changes population size",
+          "nodes": [
+            "Population size",
+            "Births",
+            "Immigration",
+            "Deaths",
+            "Emigration",
+            "Resources and limits"
+          ],
+          "caption": "Births and immigration add individuals, deaths and emigration remove them, and resources influence the rates."
+        },
+        "vi": {
+          "title": "Điều gì làm thay đổi kích thước quần thể",
+          "nodes": [
+            "Kích thước quần thể",
+            "Sinh",
+            "Nhập cư",
+            "Tử vong",
+            "Xuất cư",
+            "Tài nguyên và giới hạn"
+          ],
+          "caption": "Sinh và nhập cư thêm cá thể, tử vong và xuất cư làm giảm cá thể, còn tài nguyên ảnh hưởng các tốc độ."
+        }
+      },
+      "en": {
+        "title": "Population",
+        "definition": "A group of individuals of the same species living in a defined area, or, in human studies, all people in a defined place and time.",
+        "explanation": "A population is a group of individuals of the same species in a defined area, studied through size, density, age structure, births, deaths, immigration, and emigration. Population change reflects the balance of these processes. When resources are abundant, growth may be rapid; as food, space, disease, predators, or waste become limiting, growth slows and may stabilize, fluctuate, or crash. Age and sex structure matter because a population with many young individuals has different future growth from one dominated by older individuals. Genetic variation within populations enables adaptation, while small isolated populations risk inbreeding and loss of diversity. Human populations add migration, urbanization, education, health care, contraception, policy, and economic change. Population thinking is essential in ecology, conservation, epidemiology, public health, planning, and economics. Numbers alone are not enough: distribution, health, skills, consumption, rights, and environmental impact determine what a population means for a place and for the future.",
+        "mechanism": "Population size changes through births and immigration adding individuals, and deaths and emigration removing them. Resource limits, interactions, age structure, and environmental variation shape the rates.",
+        "example": "A deer population may grow after predators decline, then damage young trees and face food shortage, disease, and winter deaths until numbers fall.",
+        "misconception": "Common misconception: Populations always grow until they suddenly collapse. Correction: Many populations stabilize, cycle, migrate, or change gradually. Outcomes depend on resources, interactions, age structure, and environmental conditions.",
+        "quiz": {
+          "question": "Which combination increases population size?",
+          "options": [
+            "Deaths and emigration",
+            "Births and immigration",
+            "Disease and food shortage",
+            "Aging and isolation"
+          ],
+          "answer_index": 1,
+          "explanation": "Births and immigration add individuals; deaths and emigration remove them.",
+          "answer": "Births and immigration"
+        },
+        "audio_script": "A population is more than a head count. Its future depends on births, deaths, migration, age structure, health, resources, and interactions with other species. A young population can keep growing even after family size falls. A small isolated wildlife population may lose genetic diversity even if its numbers look stable for a while. Population thinking helps us protect endangered species, plan cities and health care, understand epidemics, and judge environmental pressure with evidence rather than slogans."
+      },
+      "vi": {
+        "title": "Quần thể",
+        "definition": "Nhóm cá thể cùng loài sống trong một khu vực xác định, hoặc trong nghiên cứu con người, toàn bộ người dân tại một nơi và thời điểm xác định.",
+        "explanation": "Quần thể là nhóm cùng loài trong khu vực xác định, nghiên cứu qua kích thước, mật độ, cấu trúc tuổi, sinh, tử, nhập cư, xuất cư. Thay đổi phản ánh cân bằng các quá trình ấy. Tài nguyên dồi dào, tăng trưởng nhanh; thức ăn, không gian, bệnh, thú săn, chất thải giới hạn, tăng trưởng chậm, ổn định, dao động, sụp giảm. Cấu trúc tuổi, giới quan trọng: nhiều cá thể trẻ tương lai khác nhiều cá thể già. Biến dị di truyền giúp thích nghi; quần thể nhỏ cô lập nguy cơ cận huyết, mất đa dạng. Quần thể người thêm di cư, đô thị hóa, giáo dục, y tế, tránh thai, chính sách, kinh tế. Tư duy quần thể thiết yếu trong sinh thái, bảo tồn, dịch tễ, y tế công cộng, quy hoạch, kinh tế. Con số chưa đủ: phân bố, sức khỏe, kỹ năng, tiêu dùng, quyền, tác động môi trường quyết định ý nghĩa tương lai.",
+        "mechanism": "Kích thước quần thể thay đổi khi sinh và nhập cư thêm cá thể, còn tử vong và xuất cư làm giảm cá thể. Giới hạn tài nguyên, tương tác, cấu trúc tuổi và biến động môi trường định hình các tốc độ ấy.",
+        "example": "Quần thể hươu có thể tăng sau khi thú săn mồi giảm, rồi làm hại cây non và đối mặt thiếu thức ăn, bệnh tật cùng chết mùa đông cho đến khi số lượng giảm.",
+        "misconception": "Quan niệm sai thường gặp: Quần thể luôn tăng cho đến khi đột ngột sụp đổ. Điều đúng là: Nhiều quần thể ổn định, dao động theo chu kỳ, di cư hoặc thay đổi dần. Kết quả phụ thuộc tài nguyên, tương tác, cấu trúc tuổi và điều kiện môi trường.",
+        "quiz": {
+          "question": "Kết hợp nào làm tăng kích thước quần thể?",
+          "options": [
+            "Tử vong và xuất cư",
+            "Sinh và nhập cư",
+            "Bệnh tật và thiếu thức ăn",
+            "Lão hóa và cô lập"
+          ],
+          "answer_index": 1,
+          "explanation": "Sinh và nhập cư thêm cá thể; tử vong và xuất cư làm giảm cá thể.",
+          "answer": "Sinh và nhập cư"
+        },
+        "audio_script": "Quần thể không chỉ là con số đếm đầu. Tương lai của nó phụ thuộc sinh, tử, di cư, cấu trúc tuổi, sức khỏe, tài nguyên và tương tác với loài khác. Quần thể trẻ có thể tiếp tục tăng ngay cả khi quy mô gia đình giảm. Quần thể hoang dã nhỏ bị cô lập có thể mất đa dạng di truyền dù số lượng trông ổn định một thời gian. Tư duy quần thể giúp bảo vệ loài nguy cấp, quy hoạch đô thị cùng chăm sóc sức khỏe, hiểu dịch bệnh và đánh giá áp lực môi trường bằng bằng chứng thay vì khẩu hiệu."
+      }
+    },
+    {
+      "slug": "complexity",
+      "threshold": {
+        "number": 1,
+        "en": "Big Bang - Complexity increases across thresholds as energy flows create stars, chemistry, life, minds, and societies.",
+        "vi": "Vụ nổ lớn - Tính phức tạp tăng qua các ngưỡng khi dòng năng lượng tạo sao, hóa học, sự sống, tâm trí và xã hội."
+      },
+      "related": [
+        "systems-thinking",
+        "emergence",
+        "feedback",
+        "networks",
+        "information"
+      ],
+      "sources": [
+        {
+          "title": "Complexity: A Guided Tour",
+          "author_or_publisher": "Melanie Mitchell",
+          "year": 2009,
+          "note": {
+            "en": "An accessible introduction to emergence, networks, and adaptation.",
+            "vi": "Giới thiệu dễ tiếp cận về xuất hiện cấp cao, mạng lưới và thích nghi."
+          }
+        },
+        {
+          "title": "Thinking in Systems",
+          "author_or_publisher": "Donella H. Meadows",
+          "year": 2008,
+          "note": {
+            "en": "Feedback, stocks, flows, delays, and intervention points.",
+            "vi": "Phản hồi, lượng tích trữ, dòng chảy, độ trễ và điểm can thiệp."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "network",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "en": {
+          "title": "Interacting parts and emergent behavior",
+          "nodes": [
+            "Parts",
+            "Interactions",
+            "Feedback",
+            "Adaptation",
+            "Emergent pattern",
+            "Environment"
+          ],
+          "caption": "Parts interact through feedback and adaptation within an environment, producing emergent patterns."
+        },
+        "vi": {
+          "title": "Thành phần tương tác và hành vi xuất hiện cấp cao",
+          "nodes": [
+            "Thành phần",
+            "Tương tác",
+            "Phản hồi",
+            "Thích nghi",
+            "Mẫu hình cấp cao",
+            "Môi trường"
+          ],
+          "caption": "Các thành phần tương tác qua phản hồi và thích nghi trong môi trường, tạo mẫu hình cấp cao."
+        }
+      },
+      "en": {
+        "title": "Complexity",
+        "definition": "The property of systems whose many interacting parts produce behavior that cannot be understood from isolated parts alone.",
+        "explanation": "Complexity describes systems made of many interacting parts whose collective behavior is more than a simple sum. Weather, cells, brains, ecosystems, cities, markets, and languages are complex because components influence one another through feedback, networks, thresholds, and history. Small changes can sometimes fade away and sometimes cascade, producing tipping points or unexpected patterns. Emergence means that higher-level behavior, such as flocking, consciousness, traffic flow, or market panic, arises from local rules without a single controller. Complexity is not the same as complication: a complicated machine may have many parts but predictable interactions, while a complex system adapts and changes its own relationships. Studying complexity requires models, data, simulation, and humility about prediction. We often forecast ranges and risks better than exact outcomes. The concept matters because interventions can backfire when feedback is ignored. Good policy and design therefore test small changes, monitor responses, preserve diversity, build buffers, and adapt as evidence arrives.",
+        "mechanism": "Local interactions, feedback loops, network structure, adaptation, and thresholds generate emergent patterns. Positive feedback amplifies change, negative feedback stabilizes, and delays can create oscillation or overshoot.",
+        "example": "A traffic jam can emerge without an accident when many drivers brake slightly; each local response amplifies the slowdown behind them.",
+        "misconception": "Common misconception: If we know every part, we can predict the whole system exactly. Correction: Interactions, feedback, adaptation, sensitivity, and incomplete data can make exact long-term prediction impossible even when basic rules are known.",
+        "quiz": {
+          "question": "What is emergence?",
+          "options": [
+            "A part becoming larger",
+            "Higher-level patterns arising from local interactions",
+            "A system with no rules",
+            "Complete randomness"
+          ],
+          "answer_index": 1,
+          "explanation": "Emergent behavior arises from interactions among parts rather than being directed by one controller.",
+          "answer": "Higher-level patterns arising from local interactions"
+        },
+        "audio_script": "Complexity appears when many parts interact and the whole begins to behave in ways no single part intended. A flock turns, a market panics, a city grows, or a brain forms a thought. Feedback can stabilize a system or amplify a small disturbance into a cascade. That is why exact prediction is often impossible, while patterns, risks, and tipping points can still be studied. Respecting complexity means testing interventions, watching feedback, keeping diversity, and adapting instead of assuming control."
+      },
+      "vi": {
+        "title": "Tính phức tạp",
+        "definition": "Tính chất của hệ thống có nhiều thành phần tương tác, tạo hành vi không thể hiểu chỉ từ từng thành phần riêng lẻ.",
+        "explanation": "Tính phức tạp mô tả hệ nhiều thành phần tương tác, hành vi tập thể vượt tổng đơn giản. Thời tiết, tế bào, não, hệ sinh thái, đô thị, thị trường, ngôn ngữ phức tạp vì thành phần ảnh hưởng qua phản hồi, mạng, ngưỡng, lịch sử. Thay đổi nhỏ có thể tan, hoặc lan thành thác, điểm bùng phát, mẫu bất ngờ. Xuất hiện cấp cao là hành vi tầng trên, như bầy chim, ý thức, giao thông, hoảng loạn thị trường, nảy sinh từ quy tắc cục bộ, không bộ điều khiển duy nhất. Phức tạp khác rắc rối: máy rắc rối nhiều bộ phận, tương tác đoán được; hệ phức tạp thích nghi, đổi quan hệ. Nghiên cứu cần mô hình, dữ liệu, mô phỏng, khiêm tốn dự báo. Ta dự báo khoảng, rủi ro tốt hơn kết quả chính xác. Can thiệp bỏ phản hồi dễ phản tác dụng. Thiết kế tốt thử nhỏ, theo dõi, giữ đa dạng, vùng đệm, thích nghi.",
+        "mechanism": "Tương tác cục bộ, vòng phản hồi, cấu trúc mạng, thích nghi và ngưỡng tạo ra mẫu hình xuất hiện cấp cao. Phản hồi dương khuếch đại thay đổi, phản hồi âm ổn định, còn độ trễ có thể tạo dao động hoặc vượt quá mức.",
+        "example": "Ùn tắc giao thông có thể xuất hiện mà không có tai nạn khi nhiều người lái phanh nhẹ; mỗi phản ứng cục bộ khuếch đại sự chậm lại phía sau.",
+        "misconception": "Quan niệm sai thường gặp: Nếu biết mọi thành phần, ta có thể dự đoán chính xác toàn bộ hệ thống. Điều đúng là: Tương tác, phản hồi, thích nghi, độ nhạy và dữ liệu chưa đầy đủ có thể khiến dự đoán dài hạn chính xác trở nên bất khả thi dù đã biết quy tắc cơ bản.",
+        "quiz": {
+          "question": "Sự xuất hiện cấp cao là gì?",
+          "options": [
+            "Một thành phần trở nên lớn hơn",
+            "Mẫu hình tầng trên nảy sinh từ tương tác cục bộ",
+            "Hệ thống không có quy tắc",
+            "Ngẫu nhiên hoàn toàn"
+          ],
+          "answer_index": 1,
+          "explanation": "Hành vi xuất hiện cấp cao nảy sinh từ tương tác giữa các thành phần, không do một bộ điều khiển duy nhất chỉ đạo.",
+          "answer": "Mẫu hình tầng trên nảy sinh từ tương tác cục bộ"
+        },
+        "audio_script": "Tính phức tạp xuất hiện khi nhiều thành phần tương tác và toàn thể bắt đầu hành xử theo cách không thành phần đơn lẻ nào dự định. Một đàn chim đổi hướng, thị trường hoảng loạn, đô thị tăng trưởng hoặc não hình thành ý nghĩ. Phản hồi có thể ổn định hệ thống hoặc khuếch đại xáo trộn nhỏ thành thác lan truyền. Đó là lý do dự đoán chính xác thường bất khả thi, trong khi mẫu hình, rủi ro và điểm bùng phát vẫn có thể nghiên cứu. Tôn trọng tính phức tạp nghĩa là thử can thiệp, quan sát phản hồi, giữ đa dạng và thích nghi thay vì giả định mình kiểm soát được mọi thứ."
+      }
+    },
+    {
+      "slug": "energy",
+      "threshold": {
+        "number": 1,
+        "en": "Big Bang - Energy flows from the early universe made stars, planets, chemistry, life, and human technology possible.",
+        "vi": "Vụ nổ lớn - Dòng năng lượng từ vũ trụ sơ khai làm cho sao, hành tinh, hóa học, sự sống và công nghệ con người trở nên khả thi."
+      },
+      "related": [
+        "entropy",
+        "photosynthesis",
+        "climate",
+        "electricity",
+        "complexity"
+      ],
+      "sources": [
+        {
+          "title": "Energy and Civilization",
+          "author_or_publisher": "Vaclav Smil",
+          "year": 2017,
+          "note": {
+            "en": "Energy flows in nature, technology, food, and society.",
+            "vi": "Dòng năng lượng trong tự nhiên, công nghệ, lương thực và xã hội."
+          }
+        },
+        {
+          "title": "University Physics",
+          "author_or_publisher": "OpenStax",
+          "year": 2016,
+          "note": {
+            "en": "Work, energy, conservation, heat, and entropy.",
+            "vi": "Công, năng lượng, bảo toàn, nhiệt và độ hỗn loạn."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "en": {
+          "title": "Energy transformation with heat loss",
+          "nodes": [
+            "Energy source",
+            "Conversion",
+            "Useful work",
+            "Dispersed heat",
+            "Environment"
+          ],
+          "caption": "An energy source is converted into useful work and dispersed heat within the environment."
+        },
+        "vi": {
+          "title": "Biến đổi năng lượng kèm mất nhiệt",
+          "nodes": [
+            "Nguồn năng lượng",
+            "Biến đổi",
+            "Công hữu ích",
+            "Nhiệt phân tán",
+            "Môi trường"
+          ],
+          "caption": "Nguồn năng lượng được biến thành công hữu ích và nhiệt phân tán trong môi trường."
+        }
+      },
+      "en": {
+        "title": "Energy",
+        "definition": "The capacity to do work or cause change, transferred and transformed between forms while total energy is conserved.",
+        "explanation": "Energy is the capacity to do work or cause change. It appears as motion, heat, light, chemical bonds, electrical potential, nuclear binding, sound, and stored position. Energy is not created or destroyed in ordinary physical and chemical processes; it is transferred and transformed. A falling object converts potential energy into motion, a plant converts sunlight into chemical energy, and a muscle converts chemical energy into movement and heat. Every real conversion disperses some energy as heat, increasing entropy and limiting efficiency. Energy flow is therefore as important as energy amount. Stars shine because fusion releases energy; Earth receives sunlight and radiates heat to space, allowing weather, oceans, and life to maintain organized processes. Human societies depend on energy services such as warmth, light, mobility, computation, and manufactured goods. The central challenge is not simply finding more energy, but obtaining useful energy flows with low pollution, fair access, resilience, and respect for planetary limits.",
+        "mechanism": "Energy transfers by work, heat, radiation, and matter flow. Transformations follow conservation of energy, while entropy increases and useful energy becomes more dispersed in real processes.",
+        "example": "A hydroelectric dam converts the potential energy of elevated water into motion, then electricity, while some energy becomes heat and sound.",
+        "misconception": "Common misconception: Energy is used up and disappears when a device runs. Correction: Energy is transformed and dispersed, often as heat. Useful energy declines, but total energy is conserved.",
+        "quiz": {
+          "question": "Why can no real engine be perfectly efficient?",
+          "options": [
+            "Energy is destroyed in engines",
+            "Some energy disperses as heat",
+            "Motion has no energy",
+            "Heat cannot move"
+          ],
+          "answer_index": 1,
+          "explanation": "Real conversions increase entropy and disperse some energy as heat.",
+          "answer": "Some energy disperses as heat"
+        },
+        "audio_script": "Energy is the ability to cause change. It moves and changes form: sunlight becomes plant tissue, food becomes muscle movement, falling water becomes electricity. Energy is conserved, but useful energy spreads out as heat, so no machine is perfectly efficient. Life exists because energy flows through Earth from the Sun and back into space. Human progress depends on directing those flows wisely, with clean sources, efficient tools, fair access, and care for the climate that makes civilization possible."
+      },
+      "vi": {
+        "title": "Năng lượng",
+        "definition": "Khả năng thực hiện công hoặc gây thay đổi, được truyền và biến đổi giữa các dạng trong khi tổng năng lượng được bảo toàn.",
+        "explanation": "Năng lượng là khả năng thực hiện công, gây thay đổi. Nó là chuyển động, nhiệt, sáng, liên kết hóa học, điện thế, liên kết hạt nhân, âm, vị trí tích trữ. Trong quá trình thường, năng lượng không sinh, mất; nó truyền, biến đổi. Vật rơi biến năng lượng vị trí thành chuyển động; cây biến sáng thành hóa học; cơ biến hóa học thành vận động, nhiệt. Biến đổi thật phân tán phần thành nhiệt, tăng hỗn loạn, giới hạn hiệu suất. Dòng năng lượng quan trọng như lượng. Sao sáng nhờ hợp hạch; Trái Đất nhận sáng, bức xạ nhiệt không gian, cho thời tiết, đại dương, sự sống tổ chức. Xã hội phụ thuộc sưởi, sáng, di chuyển, tính toán, hàng hóa. Thách thức là dòng hữu ích ít ô nhiễm, tiếp cận công bằng, chống chịu, tôn trọng giới hạn hành tinh.",
+        "mechanism": "Năng lượng truyền qua công, nhiệt, bức xạ và dòng vật chất. Biến đổi tuân theo bảo toàn năng lượng, trong khi độ hỗn loạn tăng và năng lượng hữu ích trở nên phân tán hơn trong quá trình thật.",
+        "example": "Đập thủy điện biến năng lượng vị trí của nước ở cao thành chuyển động, rồi thành điện, trong khi một phần năng lượng thành nhiệt và âm thanh.",
+        "misconception": "Quan niệm sai thường gặp: Năng lượng bị dùng hết và biến mất khi thiết bị vận hành. Điều đúng là: Năng lượng được biến đổi và phân tán, thường thành nhiệt. Năng lượng hữu ích giảm, nhưng tổng năng lượng được bảo toàn.",
+        "quiz": {
+          "question": "Vì sao không động cơ thật nào đạt hiệu suất hoàn hảo?",
+          "options": [
+            "Năng lượng bị phá hủy trong động cơ",
+            "Một phần năng lượng phân tán thành nhiệt",
+            "Chuyển động không có năng lượng",
+            "Nhiệt không thể di chuyển"
+          ],
+          "answer_index": 1,
+          "explanation": "Biến đổi thật làm tăng độ hỗn loạn và phân tán một phần năng lượng thành nhiệt.",
+          "answer": "Một phần năng lượng phân tán thành nhiệt"
+        },
+        "audio_script": "Năng lượng là khả năng gây thay đổi. Nó di chuyển và đổi dạng: ánh sáng mặt trời thành mô thực vật, thức ăn thành vận động cơ, nước rơi thành điện. Năng lượng được bảo toàn, nhưng năng lượng hữu ích phân tán thành nhiệt, nên không máy móc nào đạt hiệu suất hoàn hảo. Sự sống tồn tại vì năng lượng chảy qua Trái Đất từ Mặt Trời rồi trở lại không gian. Tiến bộ của con người phụ thuộc vào việc điều hướng các dòng ấy khôn ngoan, bằng nguồn sạch, công cụ hiệu quả, tiếp cận công bằng và chăm sóc khí hậu làm nền cho văn minh."
+      }
+    },
+    {
+      "slug": "information",
+      "threshold": {
+        "number": 5,
+        "en": "Life - Genetic information allowed life to store, copy, vary, and evolve instructions across generations.",
+        "vi": "Sự sống - Thông tin di truyền cho phép sự sống lưu trữ, sao chép, biến đổi và tiến hóa chỉ dẫn qua các thế hệ."
+      },
+      "related": [
+        "dna",
+        "language",
+        "culture",
+        "complexity",
+        "sensory-systems"
+      ],
+      "sources": [
+        {
+          "title": "Information: A Very Short Introduction",
+          "author_or_publisher": "Luciano Floridi",
+          "year": 2010,
+          "note": {
+            "en": "Concepts of data, meaning, knowledge, and information ethics.",
+            "vi": "Khái niệm dữ liệu, ý nghĩa, tri thức và đạo đức thông tin."
+          }
+        },
+        {
+          "title": "The Information",
+          "author_or_publisher": "James Gleick",
+          "year": 2011,
+          "note": {
+            "en": "A history of signals, computation, biology, and communication.",
+            "vi": "Lịch sử tín hiệu, tính toán, sinh học và truyền thông."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "en": {
+          "title": "From source to decision",
+          "nodes": [
+            "Source",
+            "Encoding",
+            "Carrier and channel",
+            "Decoding",
+            "Meaning",
+            "Decision"
+          ],
+          "caption": "A source encodes a pattern, a channel carries it, and a receiver decodes meaning for a decision."
+        },
+        "vi": {
+          "title": "Từ nguồn đến quyết định",
+          "nodes": [
+            "Nguồn",
+            "Mã hóa",
+            "Vật mang và kênh",
+            "Giải mã",
+            "Ý nghĩa",
+            "Quyết định"
+          ],
+          "caption": "Nguồn mã hóa mẫu hình, kênh mang nó đi, còn người nhận giải mã ý nghĩa để quyết định."
+        }
+      },
+      "en": {
+        "title": "Information",
+        "definition": "A pattern or message that reduces uncertainty for a receiver and can guide interpretation, decision, or action.",
+        "explanation": "Information is a pattern that makes a difference to a receiver. In technical terms, it reduces uncertainty among possible states; in biological and social life, it also carries meaning, relevance, and consequences. DNA sequences store instructions for building proteins, sensory signals report conditions, language coordinates memory and plans, and data systems record measurements for later use. Information requires a physical carrier, such as molecules, sound waves, light, marks on paper, or electrical states, and a system able to interpret it. Copying can preserve information across generations, but errors, noise, distortion, and selective attention also transform it. More data does not automatically mean better knowledge. Quality depends on accuracy, context, provenance, timeliness, and the questions being asked. Information can empower learning and cooperation, yet misinformation, secrecy, overload, and manipulation can mislead. Understanding information therefore joins physics, biology, language, computation, and ethics: what pattern exists, who can read it, what it means, and what action it should guide.",
+        "mechanism": "A source encodes a pattern in a carrier, a channel transmits it with possible noise, and a receiver decodes it using shared rules, context, and prior knowledge.",
+        "example": "A weather forecast turns satellite measurements and models into information that helps farmers decide when to plant, irrigate, or harvest.",
+        "misconception": "Common misconception: Information is the same as data volume. Correction: Data become informative only when patterns are accurate, interpretable, relevant, and connected to a question or decision.",
+        "quiz": {
+          "question": "Why does the same message inform one receiver but not another?",
+          "options": [
+            "Messages have no carrier",
+            "Interpretation requires shared rules and context",
+            "Information cannot be copied",
+            "Noise always removes meaning"
+          ],
+          "answer_index": 1,
+          "explanation": "A receiver needs a code, context, and prior knowledge to decode a pattern.",
+          "answer": "Interpretation requires shared rules and context"
+        },
+        "audio_script": "Information is a pattern that reduces uncertainty and can guide action. It lives in DNA, senses, language, books, sensors, and computers, but it always needs a physical carrier and an interpreter. Copying preserves information, while noise and bias distort it. More data is not automatically more wisdom. We must ask whether a message is accurate, relevant, timely, and trustworthy, and who benefits when it spreads. In that sense, information links the physics of signals to the ethics of communication."
+      },
+      "vi": {
+        "title": "Thông tin",
+        "definition": "Mẫu hình hoặc thông điệp làm giảm bất định cho người nhận và có thể hướng dẫn diễn giải, quyết định hoặc hành động.",
+        "explanation": "Thông tin là mẫu hình tạo khác biệt cho người nhận. Kỹ thuật, nó giảm bất định giữa trạng thái có thể; sinh học, xã hội, nó mang ý nghĩa, liên quan, hệ quả. Vật chất di truyền lưu chỉ dẫn tạo prôtêin; cảm giác báo điều kiện; ngôn ngữ phối hợp ký ức, kế hoạch; hệ dữ liệu ghi đo lường. Thông tin cần vật mang như phân tử, sóng âm, sáng, dấu giấy, trạng thái điện, cùng hệ diễn giải. Sao chép giữ qua thế hệ; lỗi, nhiễu, méo, chú ý chọn lọc biến đổi. Nhiều dữ liệu không tự thành tri thức tốt. Chất lượng tùy chính xác, bối cảnh, nguồn, kịp thời, câu hỏi. Thông tin trao quyền học, hợp tác; thông tin sai, bí mật, quá tải, thao túng gây lầm lạc. Hiểu thông tin nối vật lý, sinh học, ngôn ngữ, tính toán, đạo đức.",
+        "mechanism": "Nguồn mã hóa mẫu hình vào vật mang, kênh truyền nó kèm nhiễu có thể xảy ra, còn người nhận giải mã bằng quy tắc chung, bối cảnh và tri thức trước đó.",
+        "example": "Dự báo thời tiết biến phép đo vệ tinh và mô hình thành thông tin giúp nông dân quyết định khi gieo trồng, tưới nước hoặc thu hoạch.",
+        "misconception": "Quan niệm sai thường gặp: Thông tin đồng nghĩa với khối lượng dữ liệu. Điều đúng là: Dữ liệu chỉ trở nên có thông tin khi mẫu hình chính xác, diễn giải được, liên quan và gắn với câu hỏi hoặc quyết định.",
+        "quiz": {
+          "question": "Vì sao cùng một thông điệp có thể cung cấp thông tin cho người này nhưng không cho người khác?",
+          "options": [
+            "Thông điệp không có vật mang",
+            "Diễn giải cần quy tắc chung và bối cảnh",
+            "Thông tin không thể sao chép",
+            "Nhiễu luôn xóa ý nghĩa"
+          ],
+          "answer_index": 1,
+          "explanation": "Người nhận cần mã, bối cảnh và tri thức trước đó để giải mã mẫu hình.",
+          "answer": "Diễn giải cần quy tắc chung và bối cảnh"
+        },
+        "audio_script": "Thông tin là mẫu hình làm giảm bất định và có thể hướng dẫn hành động. Nó sống trong vật chất di truyền, giác quan, ngôn ngữ, sách, cảm biến và máy tính, nhưng luôn cần vật mang vật lý cùng người diễn giải. Sao chép giữ thông tin, còn nhiễu và thiên lệch làm méo mó nó. Nhiều dữ liệu hơn không tự động là nhiều minh triết hơn. Ta phải hỏi thông điệp có chính xác, liên quan, kịp thời và đáng tin không, cùng ai hưởng lợi khi nó lan truyền. Theo nghĩa ấy, thông tin nối vật lý của tín hiệu với đạo đức của truyền thông."
+      }
+    },
+    {
+      "slug": "language",
+      "threshold": {
+        "number": 6,
+        "en": "Humans and collective learning - Symbolic language allowed knowledge to accumulate, specialize, and pass between generations.",
+        "vi": "Con người và học tập tập thể - Ngôn ngữ ký hiệu cho phép tri thức tích lũy, chuyên môn hóa và truyền giữa các thế hệ."
+      },
+      "related": [
+        "culture",
+        "information",
+        "collective-learning",
+        "writing",
+        "cognition"
+      ],
+      "sources": [
+        {
+          "title": "The Language Instinct",
+          "author_or_publisher": "Steven Pinker",
+          "year": 1994,
+          "note": {
+            "en": "Language structure, learning, and human cognition.",
+            "vi": "Cấu trúc ngôn ngữ, học tập và nhận thức con người."
+          }
+        },
+        {
+          "title": "Language Death",
+          "author_or_publisher": "David Crystal",
+          "year": 2000,
+          "note": {
+            "en": "Language endangerment, documentation, and cultural loss.",
+            "vi": "Nguy cơ mất ngôn ngữ, tư liệu hóa và tổn thất văn hóa."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "en": {
+          "title": "Language in social learning",
+          "nodes": [
+            "Experience",
+            "Words and grammar",
+            "Conversation",
+            "Shared memory",
+            "Teaching",
+            "New experience"
+          ],
+          "caption": "Experience is encoded in language, shared in conversation, stored as memory, taught, and tested in new experience."
+        },
+        "vi": {
+          "title": "Ngôn ngữ trong học tập xã hội",
+          "nodes": [
+            "Trải nghiệm",
+            "Từ và ngữ pháp",
+            "Đối thoại",
+            "Ký ức chung",
+            "Giảng dạy",
+            "Trải nghiệm mới"
+          ],
+          "caption": "Trải nghiệm được mã hóa thành ngôn ngữ, chia sẻ trong đối thoại, lưu thành ký ức, được giảng dạy và thử nghiệm trong trải nghiệm mới."
+        }
+      },
+      "en": {
+        "title": "Language",
+        "definition": "A shared symbolic system of sounds, signs, or writing and grammar used to communicate meaning, memory, identity, and plans.",
+        "explanation": "Language is a shared symbolic system that lets people communicate far beyond the immediate moment. Words and signs stand for objects, actions, relations, feelings, and abstract ideas, while grammar combines them into new meanings. Because symbols are conventional, children learn them through social interaction, imitation, correction, and play. Language preserves memory, coordinates work, teaches skills, negotiates conflict, tells stories, and imagines futures that do not yet exist. Writing extends this power across distance and generations, and digital media accelerate it further. Languages change as communities migrate, trade, invent, and contact one another; no living language is frozen or inherently superior. Each carries classifications, metaphors, humor, and knowledge shaped by a people's environment and history. Losing a language can therefore lose ecological knowledge and cultural memory, not merely vocabulary. Language also shapes thought without imprisoning it: speakers can learn new distinctions, translate imperfectly, and create terms when experience demands them.",
+        "mechanism": "Speakers encode meaning with shared sounds, signs, words, and grammar. Listeners decode using context, memory, gesture, and feedback, then repair misunderstandings through conversation.",
+        "example": "A fishing community may have precise words for winds, currents, tides, and fish behavior, preserving practical knowledge in everyday speech.",
+        "misconception": "Common misconception: Some languages are primitive because they lack words for modern technology. Correction: All living languages have grammar and expressive power. Speakers coin, borrow, and adapt terms as new needs arise.",
+        "quiz": {
+          "question": "What makes language especially powerful for collective learning?",
+          "options": [
+            "It only describes the present",
+            "It stores and transmits knowledge across people and generations",
+            "It never changes",
+            "It removes the need for experience"
+          ],
+          "answer_index": 1,
+          "explanation": "Language lets knowledge accumulate beyond one person's memory and lifetime.",
+          "answer": "It stores and transmits knowledge across people and generations"
+        },
+        "audio_script": "Language turns private experience into shared knowledge. With words, signs, grammar, and stories, people can remember the past, coordinate work, teach children, and imagine futures together. Writing carries those messages across distance and generations. Every living language changes, borrows, invents, and carries a people's way of noticing the world. Protecting languages therefore protects memory, identity, ecological knowledge, and the many human answers to the question of how to live."
+      },
+      "vi": {
+        "title": "Ngôn ngữ",
+        "definition": "Hệ thống ký hiệu chung gồm âm thanh, dấu hiệu hoặc chữ viết cùng ngữ pháp, dùng để truyền đạt ý nghĩa, ký ức, bản sắc và kế hoạch.",
+        "explanation": "Ngôn ngữ là hệ ký hiệu chung, truyền đạt vượt khoảnh khắc hiện tại. Từ, dấu hiệu đại diện vật, hành động, quan hệ, cảm xúc, ý trừu tượng; ngữ pháp kết hợp thành ý mới. Ký hiệu theo quy ước, trẻ học qua tương tác, bắt chước, sửa, chơi. Ngôn ngữ giữ ký ức, phối hợp việc, dạy kỹ năng, thương lượng, kể chuyện, tưởng tượng tương lai. Chữ viết mở qua khoảng cách, thế hệ; phương tiện số tăng tốc. Ngôn ngữ đổi khi di cư, buôn bán, phát minh, tiếp xúc; không ngôn ngữ sống bất động, cao hơn vốn dĩ. Mỗi ngôn ngữ mang phân loại, ẩn dụ, hài hước, tri thức từ môi trường, lịch sử dân tộc. Mất ngôn ngữ mất tri thức sinh thái, ký ức văn hóa, không chỉ từ. Ngôn ngữ định hình tư duy, không giam cầm: người nói học phân biệt mới, dịch, tạo thuật ngữ.",
+        "mechanism": "Người nói mã hóa ý nghĩa bằng âm thanh, dấu hiệu, từ và ngữ pháp chung. Người nghe giải mã nhờ bối cảnh, trí nhớ, cử chỉ và phản hồi, rồi sửa hiểu lầm qua đối thoại.",
+        "example": "Một cộng đồng đánh cá có thể có từ chính xác cho gió, dòng chảy, thủy triều và hành vi của cá, giữ tri thức thực tiễn trong lời nói hằng ngày.",
+        "misconception": "Quan niệm sai thường gặp: Một số ngôn ngữ nguyên thủy vì thiếu từ cho công nghệ hiện đại. Điều đúng là: Mọi ngôn ngữ sống đều có ngữ pháp và sức biểu đạt. Người nói tạo, vay mượn, thích ứng thuật ngữ khi nhu cầu mới xuất hiện.",
+        "quiz": {
+          "question": "Điều gì khiến ngôn ngữ đặc biệt mạnh cho học tập tập thể?",
+          "options": [
+            "Nó chỉ mô tả hiện tại",
+            "Nó lưu trữ và truyền tri thức qua con người, thế hệ",
+            "Nó không bao giờ thay đổi",
+            "Nó xóa nhu cầu trải nghiệm"
+          ],
+          "answer_index": 1,
+          "explanation": "Ngôn ngữ cho phép tri thức tích lũy vượt trí nhớ và đời sống của một cá nhân.",
+          "answer": "Nó lưu trữ và truyền tri thức qua con người, thế hệ"
+        },
+        "audio_script": "Ngôn ngữ biến trải nghiệm riêng thành tri thức chung. Bằng từ, dấu hiệu, ngữ pháp và câu chuyện, con người có thể nhớ quá khứ, phối hợp công việc, dạy trẻ em và cùng tưởng tượng tương lai. Chữ viết mang thông điệp ấy qua khoảng cách, thế hệ. Mọi ngôn ngữ sống đều thay đổi, vay mượn, sáng tạo và mang cách một dân tộc quan sát thế giới. Bảo vệ ngôn ngữ vì vậy là bảo vệ ký ức, bản sắc, tri thức sinh thái và nhiều đáp án của con người cho câu hỏi sống như thế nào."
+      }
+    },
+    {
+      "slug": "culture",
+      "threshold": {
+        "number": 6,
+        "en": "Humans and collective learning - Culture stores collective learning in practices, symbols, institutions, and memory beyond individual lifetimes.",
+        "vi": "Con người và học tập tập thể - Văn hóa lưu học tập tập thể trong thực hành, ký hiệu, thể chế và ký ức vượt đời sống cá nhân."
+      },
+      "related": [
+        "language",
+        "collective-learning",
+        "identity",
+        "ritual",
+        "inequality"
+      ],
+      "sources": [
+        {
+          "title": "Cultural Anthropology",
+          "author_or_publisher": "Conrad Phillip Kottak",
+          "year": 2019,
+          "note": {
+            "en": "Culture, transmission, diversity, and social institutions.",
+            "vi": "Văn hóa, truyền nối, đa dạng và thể chế xã hội."
+          }
+        },
+        {
+          "title": "The Interpretation of Cultures",
+          "author_or_publisher": "Clifford Geertz",
+          "year": 1973,
+          "note": {
+            "en": "Meaning, symbols, and ethnographic interpretation.",
+            "vi": "Ý nghĩa, ký hiệu và diễn giải dân tộc học."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "network",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "en": {
+          "title": "Culture as living transmission",
+          "nodes": [
+            "Stories and language",
+            "Practices and skills",
+            "Values and norms",
+            "Institutions",
+            "Identity",
+            "Innovation"
+          ],
+          "caption": "Stories, practices, values, institutions, identity, and innovation continually reshape one another."
+        },
+        "vi": {
+          "title": "Văn hóa như truyền nối sống động",
+          "nodes": [
+            "Câu chuyện và ngôn ngữ",
+            "Thực hành và kỹ năng",
+            "Giá trị và chuẩn mực",
+            "Thể chế",
+            "Bản sắc",
+            "Đổi mới"
+          ],
+          "caption": "Câu chuyện, thực hành, giá trị, thể chế, bản sắc và đổi mới liên tục định hình lẫn nhau."
+        }
+      },
+      "en": {
+        "title": "Culture",
+        "definition": "The learned and shared patterns of meaning, practice, value, skill, and identity transmitted within a community.",
+        "explanation": "Culture is the learned pattern of meanings and practices shared by a community. It includes language, food, clothing, rituals, art, technology, law, manners, stories, values, and ideas about family, nature, time, and the sacred. Culture is transmitted through teaching, imitation, participation, media, and institutions, but it is never merely copied. Each generation interprets inherited patterns under new conditions, borrows from neighbors, resists some norms, and invents new forms. Culture helps people coordinate, belong, remember, and make life meaningful. It also preserves practical knowledge about farming, healing, navigation, craft, and ecosystems. At the same time, cultural norms can exclude, silence, or harm when power protects them from criticism. No culture is a single voice: region, class, age, gender, religion, migration, and personal experience create internal diversity. Respectful study therefore avoids stereotypes, listens to insiders in their plurality, and distinguishes appreciation from appropriation. Culture lives by continuity and change together.",
+        "mechanism": "Culture is transmitted by observation, teaching, ritual, media, and institutions. People internalize norms, perform identities, innovate, borrow, and negotiate change across generations.",
+        "example": "A harvest festival can preserve farming calendars, recipes, music, gratitude, and mutual aid while also adapting to new crops and returning migrants.",
+        "misconception": "Common misconception: Culture is fixed tradition that should never change. Correction: Living cultures continually reinterpret, borrow, and invent. Continuity and change are both normal features of cultural life.",
+        "quiz": {
+          "question": "Why is a culture never a single voice?",
+          "options": [
+            "Members never communicate",
+            "Region, age, class, belief, and experience create internal diversity",
+            "Culture exists only in museums",
+            "Traditions cannot be learned"
+          ],
+          "answer_index": 1,
+          "explanation": "Communities contain different positions and interpretations, so insiders may disagree about their own culture.",
+          "answer": "Region, age, class, belief, and experience create internal diversity"
+        },
+        "audio_script": "Culture is what a community learns, shares, and hands on: language, food, stories, skills, rituals, values, and ways of belonging. It preserves practical knowledge and gives life meaning. Yet culture is not frozen, and it is never one single voice. Each generation borrows, questions, resists, and creates. To respect a culture is to listen to its people in their diversity, protect living transmission, and allow continuity and change to walk together."
+      },
+      "vi": {
+        "title": "Văn hóa",
+        "definition": "Những mẫu hình ý nghĩa, thực hành, giá trị, kỹ năng và bản sắc được học hỏi, chia sẻ, truyền trong một cộng đồng.",
+        "explanation": "Văn hóa là mẫu ý nghĩa, thực hành học hỏi, chia sẻ trong cộng đồng. Nó gồm ngôn ngữ, ẩm thực, trang phục, nghi lễ, nghệ thuật, công nghệ, luật, ứng xử, chuyện, giá trị, ý niệm gia đình, thiên nhiên, thời gian, thiêng liêng. Văn hóa truyền qua dạy, bắt chước, tham gia, truyền thông, thể chế, nhưng không sao chép đơn thuần. Mỗi thế hệ diễn giải thừa hưởng trong điều kiện mới, vay mượn, chống chuẩn mực, sáng tạo. Văn hóa giúp phối hợp, thuộc về, nhớ, ý nghĩa. Nó giữ tri thức canh tác, chữa bệnh, hàng hải, thủ công, hệ sinh thái. Chuẩn mực có thể loại trừ, im lặng, hại khi quyền lực chặn phê phán. Không văn hóa một tiếng nói: vùng, giai tầng, tuổi, giới, tôn giáo, di cư, trải nghiệm tạo đa dạng. Nghiên cứu tôn trọng tránh định kiến, nghe người trong cuộc đa dạng, phân biệt trân trọng, chiếm đoạt.",
+        "mechanism": "Văn hóa được truyền bằng quan sát, giảng dạy, nghi lễ, truyền thông và thể chế. Con người nội tâm hóa chuẩn mực, thể hiện bản sắc, đổi mới, vay mượn và thương lượng thay đổi qua các thế hệ.",
+        "example": "Lễ hội mùa gặt có thể giữ lịch nông vụ, món ăn, âm nhạc, lòng biết ơn và tương trợ, đồng thời thích ứng với cây trồng mới cùng người di cư trở về.",
+        "misconception": "Quan niệm sai thường gặp: Văn hóa là truyền thống cố định không bao giờ nên thay đổi. Điều đúng là: Văn hóa sống liên tục diễn giải lại, vay mượn và sáng tạo. Tiếp nối cùng thay đổi đều là đặc điểm bình thường của đời sống văn hóa.",
+        "quiz": {
+          "question": "Vì sao một văn hóa không bao giờ là một tiếng nói duy nhất?",
+          "options": [
+            "Thành viên không bao giờ giao tiếp",
+            "Vùng miền, tuổi, giai tầng, niềm tin và trải nghiệm tạo đa dạng nội tại",
+            "Văn hóa chỉ tồn tại trong bảo tàng",
+            "Truyền thống không thể học được"
+          ],
+          "answer_index": 1,
+          "explanation": "Cộng đồng chứa nhiều vị thế, diễn giải khác nhau, nên người trong cuộc có thể bất đồng về văn hóa của chính họ.",
+          "answer": "Vùng miền, tuổi, giai tầng, niềm tin và trải nghiệm tạo đa dạng nội tại"
+        },
+        "audio_script": "Văn hóa là điều cộng đồng học hỏi, chia sẻ và trao truyền: ngôn ngữ, ẩm thực, câu chuyện, kỹ năng, nghi lễ, giá trị cùng cách thuộc về. Nó giữ tri thức thực tiễn và đem lại ý nghĩa cho đời sống. Nhưng văn hóa không đóng băng, cũng không bao giờ là một tiếng nói duy nhất. Mỗi thế hệ vay mượn, chất vấn, chống lại và sáng tạo. Tôn trọng một văn hóa là lắng nghe con người của nó trong tính đa dạng, bảo vệ sự truyền nối sống động và để tiếp nối cùng thay đổi bước đi bên nhau."
+      }
+    },
+    {
+      "slug": "economics",
+      "threshold": {
+        "number": 7,
+        "en": "Agriculture - Farming created surpluses, specialization, trade, taxation, cities, and new questions of allocation and distribution.",
+        "vi": "Nông nghiệp - Nông nghiệp tạo thặng dư, chuyên môn hóa, thương mại, thuế, đô thị và câu hỏi mới về phân bổ, phân phối."
+      },
+      "related": [
+        "inequality",
+        "population",
+        "energy",
+        "culture",
+        "trade"
+      ],
+      "sources": [
+        {
+          "title": "Principles of Economics",
+          "author_or_publisher": "N. Gregory Mankiw",
+          "year": 2021,
+          "note": {
+            "en": "Scarcity, markets, incentives, policy, and distribution.",
+            "vi": "Khan hiếm, thị trường, động lực, chính sách và phân phối."
+          }
+        },
+        {
+          "title": "Economics for a Changing World",
+          "author_or_publisher": "CORE Econ",
+          "year": 2024,
+          "note": {
+            "en": "Institutions, inequality, environment, and evidence-based economics.",
+            "vi": "Thể chế, bất bình đẳng, môi trường và kinh tế học dựa trên bằng chứng."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "en": {
+          "title": "Choices under scarcity",
+          "nodes": [
+            "Scarce resources",
+            "Incentives and institutions",
+            "Production",
+            "Exchange",
+            "Distribution",
+            "Well-being and ecology"
+          ],
+          "caption": "Scarce resources and institutions shape production, exchange, distribution, and wider outcomes."
+        },
+        "vi": {
+          "title": "Lựa chọn trong khan hiếm",
+          "nodes": [
+            "Tài nguyên khan hiếm",
+            "Động lực và thể chế",
+            "Sản xuất",
+            "Trao đổi",
+            "Phân phối",
+            "Phúc lợi và sinh thái"
+          ],
+          "caption": "Tài nguyên khan hiếm cùng thể chế định hình sản xuất, trao đổi, phân phối và kết quả rộng hơn."
+        }
+      },
+      "en": {
+        "title": "Economics",
+        "definition": "The study of how people and societies allocate scarce resources, produce and exchange goods and services, and distribute outcomes.",
+        "explanation": "Economics studies how individuals, firms, communities, and governments make choices when resources are scarce and wants compete. It examines production, exchange, prices, income, employment, money, trade, public goods, and distribution. Markets coordinate many decisions through prices and incentives, but they depend on property rights, trust, infrastructure, information, competition, and law. Markets can allocate efficiently in some settings and fail in others through monopoly, pollution, financial instability, missing information, or unpriced care work. Households, cooperatives, commons, charities, and states also organize economic life. Good economics therefore asks not only whether total output grows, but who gains, who bears risk, what is depleted, and whether well-being, security, freedom, and ecological stability improve. Models simplify reality to reveal mechanisms; evidence tests where those mechanisms hold. Because people respond to incentives and expectations, policies can have unintended effects. Economic reasoning is most useful when joined with history, institutions, ethics, psychology, and planetary limits rather than treated as a machine for single answers.",
+        "mechanism": "Scarcity forces trade-offs. Prices, wages, interest, taxes, norms, and institutions shape incentives; supply, demand, competition, and expectations then influence production, exchange, and distribution.",
+        "example": "A carbon price makes pollution costly, encouraging firms and households to save energy, switch fuels, or innovate, while revenue can protect low-income families.",
+        "misconception": "Common misconception: Economics is only about money and stock markets. Correction: Economics also studies work, care, health, education, environment, institutions, distribution, and choices without market prices.",
+        "quiz": {
+          "question": "What does scarcity mean in economics?",
+          "options": [
+            "Nothing exists",
+            "Resources are limited relative to competing uses",
+            "Prices never change",
+            "Only poor people make choices"
+          ],
+          "answer_index": 1,
+          "explanation": "Scarcity means choosing one use of time, labor, land, or materials means giving up another.",
+          "answer": "Resources are limited relative to competing uses"
+        },
+        "audio_script": "Economics begins with a simple fact: resources are limited, but human wants and needs compete. Prices, wages, taxes, laws, and customs shape incentives, while markets, households, communities, and governments organize production and exchange. Growth alone does not tell the whole story. We must also ask who gains, who carries risk, what nature loses, and whether people become healthier, freer, and more secure. Good economics joins evidence and models with ethics, history, and planetary limits."
+      },
+      "vi": {
+        "title": "Kinh tế học",
+        "definition": "Việc nghiên cứu cách con người, xã hội phân bổ tài nguyên khan hiếm, sản xuất, trao đổi hàng hóa, dịch vụ và phân phối kết quả.",
+        "explanation": "Kinh tế học nghiên cứu cá nhân, doanh nghiệp, cộng đồng, chính phủ lựa chọn khi tài nguyên khan hiếm, nhu cầu cạnh tranh. Nó xét sản xuất, trao đổi, giá, thu nhập, việc làm, tiền, thương mại, hàng công, phân phối. Thị trường phối hợp qua giá, động lực, nhưng phụ thuộc sở hữu, tin cậy, hạ tầng, thông tin, cạnh tranh, luật. Thị trường hiệu quả một số nơi, thất bại nơi khác do độc quyền, ô nhiễm, bất ổn tài chính, thiếu thông tin, chăm sóc không giá. Hộ gia đình, hợp tác xã, của chung, thiện nguyện, nhà nước cũng tổ chức kinh tế. Kinh tế tốt hỏi ai lợi, ai rủi ro, gì cạn, phúc lợi, an toàn, tự do, sinh thái cải thiện không, không chỉ sản lượng. Mô hình đơn giản hóa, bằng chứng kiểm tra. Chính sách gây hệ quả ngoài ý muốn vì người đáp ứng động lực, kỳ vọng.",
+        "mechanism": "Khan hiếm buộc phải đánh đổi. Giá, lương, lãi suất, thuế, chuẩn mực và thể chế định hình động lực; cung, cầu, cạnh tranh cùng kỳ vọng sau đó ảnh hưởng sản xuất, trao đổi và phân phối.",
+        "example": "Giá các-bon khiến ô nhiễm trở nên tốn kém, khuyến khích doanh nghiệp, hộ gia đình tiết kiệm năng lượng, đổi nhiên liệu hoặc đổi mới, trong khi nguồn thu có thể bảo vệ gia đình thu nhập thấp.",
+        "misconception": "Quan niệm sai thường gặp: Kinh tế học chỉ nói về tiền và thị trường chứng khoán. Điều đúng là: Kinh tế học còn nghiên cứu lao động, chăm sóc, sức khỏe, giáo dục, môi trường, thể chế, phân phối và lựa chọn không có giá thị trường.",
+        "quiz": {
+          "question": "Khan hiếm trong kinh tế học nghĩa là gì?",
+          "options": [
+            "Không có gì tồn tại",
+            "Tài nguyên giới hạn so với các cách dùng cạnh tranh",
+            "Giá không bao giờ thay đổi",
+            "Chỉ người nghèo mới lựa chọn"
+          ],
+          "answer_index": 1,
+          "explanation": "Khan hiếm nghĩa là chọn một cách dùng thời gian, lao động, đất hoặc vật liệu đồng thời từ bỏ cách dùng khác.",
+          "answer": "Tài nguyên giới hạn so với các cách dùng cạnh tranh"
+        },
+        "audio_script": "Kinh tế học bắt đầu từ sự thật đơn giản: tài nguyên giới hạn, nhưng mong muốn, nhu cầu của con người cạnh tranh nhau. Giá, lương, thuế, luật lệ và phong tục định hình động lực, trong khi thị trường, hộ gia đình, cộng đồng cùng chính phủ tổ chức sản xuất, trao đổi. Tăng trưởng một mình không kể hết câu chuyện. Ta còn phải hỏi ai hưởng lợi, ai chịu rủi ro, thiên nhiên mất gì, con người có khỏe hơn, tự do hơn, an toàn hơn không. Kinh tế học tốt nối bằng chứng, mô hình với đạo đức, lịch sử và giới hạn hành tinh."
+      }
+    },
+    {
+      "slug": "inequality",
+      "threshold": {
+        "number": 7,
+        "en": "Agriculture - Agricultural surpluses, land ownership, taxation, and hierarchy made durable large-scale inequality possible.",
+        "vi": "Nông nghiệp - Thặng dư nông nghiệp, sở hữu đất, thuế và thứ bậc khiến bất bình đẳng bền vững quy mô lớn trở nên khả thi."
+      },
+      "related": [
+        "economics",
+        "culture",
+        "power",
+        "poverty",
+        "justice"
+      ],
+      "sources": [
+        {
+          "title": "The Spirit Level",
+          "author_or_publisher": "Richard Wilkinson and Kate Pickett",
+          "year": 2009,
+          "note": {
+            "en": "Inequality and health, trust, education, and social outcomes.",
+            "vi": "Bất bình đẳng với sức khỏe, lòng tin, giáo dục và kết quả xã hội."
+          }
+        },
+        {
+          "title": "World Inequality Report",
+          "author_or_publisher": "World Inequality Lab",
+          "year": 2022,
+          "note": {
+            "en": "Global income and wealth distributions and methods.",
+            "vi": "Phân phối thu nhập, của cải toàn cầu và phương pháp."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "en": {
+          "title": "How advantage compounds",
+          "nodes": [
+            "Starting advantage",
+            "Better services",
+            "Networks and credentials",
+            "Higher income and wealth",
+            "Political influence",
+            "Rules favoring advantage"
+          ],
+          "caption": "Advantage improves services, networks, income, and influence, which can shape rules that renew advantage."
+        },
+        "vi": {
+          "title": "Lợi thế chồng chất ra sao",
+          "nodes": [
+            "Lợi thế khởi đầu",
+            "Dịch vụ tốt hơn",
+            "Quan hệ và bằng cấp",
+            "Thu nhập, của cải cao hơn",
+            "Ảnh hưởng chính trị",
+            "Luật lệ ưu ái lợi thế"
+          ],
+          "caption": "Lợi thế cải thiện dịch vụ, quan hệ, thu nhập, ảnh hưởng, rồi có thể định hình luật lệ tái tạo lợi thế."
+        }
+      },
+      "en": {
+        "title": "Inequality",
+        "definition": "Unequal access to resources, opportunities, status, security, voice, or outcomes among individuals and groups.",
+        "explanation": "Inequality means that people or groups have unequal access to resources, opportunities, security, status, voice, and outcomes. It can concern income and wealth, but also health, education, housing, legal protection, political power, digital access, environmental exposure, and respect. Some differences reflect choices, effort, age, or luck; inequality becomes a public concern when rules, inheritance, discrimination, geography, or concentrated power systematically advantage some and burden others. Advantages accumulate: wealth buys safer neighborhoods and better schooling, networks open jobs, and political influence shapes laws that protect further advantage. Disadvantages also compound through debt, illness, unstable work, and polluted environments. Measuring inequality requires looking at distributions, not averages alone, and at both starting points and results. Reducing harmful inequality may involve fair taxation, public services, labor rights, anti-discrimination law, land and housing policy, social insurance, and democratic voice. The goal need not be identical outcomes; it is a society where basic dignity, opportunity, and power are not determined mainly by birth or exclusion.",
+        "mechanism": "Initial advantages or disadvantages interact with institutions, markets, networks, discrimination, and policy. Feedback loops compound wealth, health, education, and power, or compound debt, illness, and exclusion.",
+        "example": "Two children with equal ability may face different futures if one inherits stable housing, tutoring, and professional networks while the other faces eviction, debt, and underfunded schools.",
+        "misconception": "Common misconception: Inequality only means some people earn more than others. Correction: Inequality also includes wealth, health, education, housing, legal protection, political voice, environmental risk, and social respect.",
+        "quiz": {
+          "question": "Why can averages hide inequality?",
+          "options": [
+            "Averages are always false",
+            "High gains at the top can mask stagnation or loss elsewhere",
+            "Distributions cannot be measured",
+            "Only income matters"
+          ],
+          "answer_index": 1,
+          "explanation": "A rising average may coexist with worsening conditions for many people.",
+          "answer": "High gains at the top can mask stagnation or loss elsewhere"
+        },
+        "audio_script": "Inequality is not only about income. It is unequal access to health, education, housing, safety, respect, legal protection, and political voice. Advantages compound when wealth buys opportunity and influence, while disadvantages compound through debt, illness, and exclusion. Averages can hide this story, so we must examine distributions and starting points. A fairer society does not require identical lives. It requires that dignity, opportunity, and power are not decided mainly by birth, discrimination, or concentrated privilege."
+      },
+      "vi": {
+        "title": "Bất bình đẳng",
+        "definition": "Sự tiếp cận không ngang nhau đối với tài nguyên, cơ hội, địa vị, an toàn, tiếng nói hoặc kết quả giữa cá nhân và nhóm.",
+        "explanation": "Bất bình đẳng là tiếp cận không ngang tài nguyên, cơ hội, an toàn, địa vị, tiếng nói, kết quả. Nó gồm thu nhập, của cải, sức khỏe, giáo dục, nhà ở, pháp lý, quyền lực, tiếp cận số, môi trường, tôn trọng. Khác biệt có thể do lựa chọn, nỗ lực, tuổi, may rủi; thành vấn đề công khi luật, thừa kế, phân biệt, địa lý, quyền lực tập trung lợi nhóm này, hại nhóm khác. Lợi thế tích lũy: của cải mua khu an toàn, trường tốt; quan hệ mở việc; ảnh hưởng định luật bảo vệ lợi thế. Bất lợi chồng qua nợ, bệnh, việc bấp bênh, ô nhiễm. Đo cần phân phối, không chỉ trung bình, điểm đầu, kết quả. Giảm hại gồm thuế công bằng, dịch vụ công, quyền lao động, chống phân biệt, đất, nhà, bảo hiểm xã hội, tiếng nói dân chủ. Mục tiêu không kết quả giống hệt, mà phẩm giá, cơ hội, quyền lực không do sinh, loại trừ quyết định.",
+        "mechanism": "Lợi thế hoặc bất lợi ban đầu tương tác với thể chế, thị trường, quan hệ, phân biệt đối xử và chính sách. Vòng phản hồi làm của cải, sức khỏe, giáo dục, quyền lực chồng chất, hoặc làm nợ, bệnh tật, loại trừ chồng chất.",
+        "example": "Hai đứa trẻ có năng lực ngang nhau vẫn đối mặt tương lai khác nhau nếu một em thừa hưởng nhà ở ổn định, dạy kèm, quan hệ nghề nghiệp, còn em kia đối mặt trục xuất khỏi nhà, nợ và trường thiếu kinh phí.",
+        "misconception": "Quan niệm sai thường gặp: Bất bình đẳng chỉ nghĩa là một số người kiếm nhiều hơn người khác. Điều đúng là: Bất bình đẳng còn gồm của cải, sức khỏe, giáo dục, nhà ở, bảo vệ pháp lý, tiếng nói chính trị, rủi ro môi trường và tôn trọng xã hội.",
+        "quiz": {
+          "question": "Vì sao số trung bình có thể che giấu bất bình đẳng?",
+          "options": [
+            "Số trung bình luôn sai",
+            "Mức tăng cao ở nhóm trên có thể che khuất trì trệ hoặc mất mát nơi khác",
+            "Không thể đo phân phối",
+            "Chỉ thu nhập quan trọng"
+          ],
+          "answer_index": 1,
+          "explanation": "Trung bình tăng vẫn có thể đi cùng điều kiện xấu đi đối với nhiều người.",
+          "answer": "Mức tăng cao ở nhóm trên có thể che khuất trì trệ hoặc mất mát nơi khác"
+        },
+        "audio_script": "Bất bình đẳng không chỉ là thu nhập. Đó là tiếp cận không ngang nhau đối với sức khỏe, giáo dục, nhà ở, an toàn, tôn trọng, bảo vệ pháp lý và tiếng nói chính trị. Lợi thế chồng chất khi của cải mua cơ hội, ảnh hưởng, còn bất lợi chồng chất qua nợ, bệnh tật, loại trừ. Số trung bình có thể che giấu câu chuyện ấy, nên ta phải xét phân phối cùng điểm khởi đầu. Xã hội công bằng hơn không đòi đời sống giống hệt. Nó đòi phẩm giá, cơ hội, quyền lực không chủ yếu bị quyết định bởi nơi sinh, phân biệt đối xử hay đặc quyền tập trung."
+      }
+    },
+    {
+      "slug": "robot",
+      "threshold": {
+        "number": 8,
+        "en": "Modern revolution - Robots combine modern energy, electronics, computation, materials, and global manufacturing.",
+        "vi": "Cách mạng hiện đại - Rô-bốt kết hợp năng lượng, điện tử, tính toán, vật liệu và sản xuất toàn cầu hiện đại."
+      },
+      "related": [
+        "artificial-intelligence",
+        "automation",
+        "sensory-systems",
+        "engineering",
+        "work"
+      ],
+      "sources": [
+        {
+          "title": "Introduction to Robotics",
+          "author_or_publisher": "John J. Craig",
+          "year": 2018,
+          "note": {
+            "en": "Kinematics, dynamics, control, sensing, and manipulation.",
+            "vi": "Động học, động lực học, điều khiển, cảm nhận và thao tác."
+          }
+        },
+        {
+          "title": "Robotics",
+          "author_or_publisher": "Encyclopaedia Britannica",
+          "year": 2024,
+          "note": {
+            "en": "A broad overview of robot types, control, and applications.",
+            "vi": "Tổng quan rộng về loại rô-bốt, điều khiển và ứng dụng."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "en": {
+          "title": "Robot control loop",
+          "nodes": [
+            "Environment",
+            "Sensors",
+            "Controller",
+            "Actuators",
+            "Movement",
+            "Feedback"
+          ],
+          "caption": "Sensors report the environment, the controller commands actuators, movement changes the environment, and feedback corrects errors."
+        },
+        "vi": {
+          "title": "Vòng điều khiển rô-bốt",
+          "nodes": [
+            "Môi trường",
+            "Cảm biến",
+            "Bộ điều khiển",
+            "Bộ phận chấp hành",
+            "Chuyển động",
+            "Phản hồi"
+          ],
+          "caption": "Cảm biến báo cáo môi trường, bộ điều khiển ra lệnh cho bộ phận chấp hành, chuyển động thay đổi môi trường, phản hồi sửa lỗi."
+        }
+      },
+      "en": {
+        "title": "Robot",
+        "definition": "A machine that senses conditions, processes information, and acts in the physical world through programmed or learned control.",
+        "explanation": "A robot is a machine that senses, decides, and acts in the physical world. Sensors measure position, force, vision, sound, temperature, or proximity; controllers process those signals; actuators such as motors, grippers, wheels, or arms produce movement. Some robots follow precise programs in factories, while mobile and humanoid robots must cope with uncertain environments, people, and changing objects. Modern robotics combines mechanics, electronics, control theory, computer vision, and machine learning. A robot need not look human: surgical arms, warehouse vehicles, agricultural machines, drones, prosthetic limbs, and planetary rovers are robots when sensing and action are coupled. Autonomy is a matter of degree, from remote control to supervised decisions to independent navigation. Safety, accountability, maintenance, energy use, and effects on work are central design questions. Robots can remove people from dangerous tasks, assist disability, and explore inaccessible places. They can also displace jobs, concentrate power, or cause harm when goals, data, and oversight are poor.",
+        "mechanism": "Sensors feed measurements to a controller, which estimates state, plans or selects actions, and commands actuators. Feedback compares intended and actual movement, correcting errors in real time.",
+        "example": "A warehouse robot senses shelves and obstacles, plans a route, carries goods to workers, and stops or reroutes when a person crosses its path.",
+        "misconception": "Common misconception: A robot must look and think like a human. Correction: Many robots are arms, vehicles, drones, or tools. Humanlike form is optional; sensing, control, and physical action define the robot.",
+        "quiz": {
+          "question": "What three functions define a robot?",
+          "options": [
+            "Sense, decide, act",
+            "Speak, dream, vote",
+            "Eat, sleep, reproduce",
+            "Look human, wear clothes, tell jokes"
+          ],
+          "answer_index": 0,
+          "explanation": "A robot couples sensing and information processing to physical action.",
+          "answer": "Sense, decide, act"
+        },
+        "audio_script": "A robot senses, decides, and acts. Sensors report the world, controllers choose movements, and motors or arms change the physical environment. Robots may build cars, assist surgery, carry warehouse goods, support people with disabilities, or explore other planets. They do not need human faces to matter. The important questions are safety, accountability, energy, work, and who controls the goals. Good robotics expands human capability without hiding responsibility behind the machine."
+      },
+      "vi": {
+        "title": "Rô-bốt",
+        "definition": "Cỗ máy cảm nhận điều kiện, xử lý thông tin và hành động trong thế giới vật lý qua điều khiển được lập trình hoặc học được.",
+        "explanation": "Rô-bốt cảm nhận, quyết định, hành động trong thế giới vật lý. Cảm biến đo vị trí, lực, hình, âm, nhiệt, gần; điều khiển xử lý; động cơ, kẹp, bánh, cánh tay tạo chuyển động. Rô-bốt nhà máy theo chương trình chính xác; rô-bốt di động, dạng người đối phó môi trường bất định, người, vật đổi. Rô-bốt học kết hợp cơ, điện tử, điều khiển, thị giác máy, học máy. Rô-bốt không cần giống người: tay phẫu thuật, xe kho, máy nông nghiệp, bay không người, chi giả, xe hành tinh đều là rô-bốt khi cảm nhận gắn hành động. Tự chủ nhiều mức: điều khiển xa, giám sát, tự định hướng. An toàn, trách nhiệm, bảo trì, năng lượng, việc làm là thiết kế trung tâm. Rô-bốt giảm việc nguy hiểm, hỗ trợ khuyết tật, khám phá nơi khó tới; cũng thay việc, tập trung quyền, gây hại nếu mục tiêu, dữ liệu, giám sát kém.",
+        "mechanism": "Cảm biến gửi phép đo tới bộ điều khiển; bộ này ước lượng trạng thái, lập kế hoạch hoặc chọn hành động, rồi ra lệnh cho bộ phận chấp hành. Phản hồi so sánh chuyển động dự định với thực tế, sửa lỗi theo thời gian thật.",
+        "example": "Rô-bốt kho hàng cảm nhận kệ, vật cản, lập tuyến đường, chở hàng tới người lao động, dừng hoặc đổi tuyến khi có người băng qua đường đi.",
+        "misconception": "Quan niệm sai thường gặp: Rô-bốt phải trông và suy nghĩ giống con người. Điều đúng là: Nhiều rô-bốt là cánh tay, phương tiện, thiết bị bay hoặc công cụ. Hình dạng giống người là tùy chọn; cảm nhận, điều khiển, hành động vật lý mới định nghĩa rô-bốt.",
+        "quiz": {
+          "question": "Ba chức năng nào định nghĩa rô-bốt?",
+          "options": [
+            "Cảm nhận, quyết định, hành động",
+            "Nói, mơ, bỏ phiếu",
+            "Ăn, ngủ, sinh sản",
+            "Trông giống người, mặc quần áo, kể chuyện cười"
+          ],
+          "answer_index": 0,
+          "explanation": "Rô-bốt gắn cảm nhận, xử lý thông tin với hành động vật lý.",
+          "answer": "Cảm nhận, quyết định, hành động"
+        },
+        "audio_script": "Rô-bốt cảm nhận, quyết định và hành động. Cảm biến báo cáo thế giới, bộ điều khiển chọn chuyển động, động cơ hoặc cánh tay thay đổi môi trường vật lý. Rô-bốt có thể chế tạo xe, hỗ trợ phẫu thuật, chở hàng trong kho, giúp người khuyết tật hoặc khám phá hành tinh khác. Chúng không cần khuôn mặt người mới quan trọng. Câu hỏi quan trọng là an toàn, trách nhiệm, năng lượng, việc làm và ai kiểm soát mục tiêu. Rô-bốt học tốt mở rộng năng lực con người mà không giấu trách nhiệm sau cỗ máy."
+      }
+    },
+    {
+      "slug": "esotericism",
+      "threshold": {
+        "number": 6,
+        "en": "Humans and collective learning - Esoteric traditions preserve symbolic collective learning about meaning, identity, nature, and transformation.",
+        "vi": "Con người và học tập tập thể - Truyền thống huyền học giữ học tập tập thể mang tính biểu tượng về ý nghĩa, bản sắc, thiên nhiên và biến đổi."
+      },
+      "related": [
+        "culture",
+        "religion",
+        "alchemy",
+        "mysticism",
+        "tao"
+      ],
+      "sources": [
+        {
+          "title": "Esotericism: A Guide for the Perplexed",
+          "author_or_publisher": "Wouter J. Hanegraaff",
+          "year": 2013,
+          "note": {
+            "en": "Definitions, history, and scholarly approaches to Western esotericism.",
+            "vi": "Định nghĩa, lịch sử và cách tiếp cận học thuật đối với huyền học phương Tây."
+          }
+        },
+        {
+          "title": "The Occult World",
+          "author_or_publisher": "Christopher Partridge, editor",
+          "year": 2015,
+          "note": {
+            "en": "Historical and contemporary occult traditions and culture.",
+            "vi": "Truyền thống, văn hóa huyền bí lịch sử và đương đại."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "en": {
+          "title": "Hidden teaching and transformation",
+          "nodes": [
+            "Hidden teaching",
+            "Symbols and ritual",
+            "Initiation",
+            "Interpretation",
+            "Transformation",
+            "Community"
+          ],
+          "caption": "Hidden teaching is mediated by symbols, ritual, and initiation, leading to interpretation, transformation, and community."
+        },
+        "vi": {
+          "title": "Giáo huấn ẩn giấu và biến đổi",
+          "nodes": [
+            "Giáo huấn ẩn giấu",
+            "Biểu tượng và nghi lễ",
+            "Truyền thụ nội môn",
+            "Diễn giải",
+            "Biến đổi",
+            "Cộng đồng"
+          ],
+          "caption": "Giáo huấn ẩn giấu được trung gian qua biểu tượng, nghi lễ, truyền thụ nội môn, dẫn đến diễn giải, biến đổi, cộng đồng."
+        }
+      },
+      "en": {
+        "title": "Esotericism",
+        "definition": "Beliefs, practices, and traditions centered on hidden, initiatory, or secret knowledge about reality, the self, or the divine.",
+        "explanation": "Esotericism refers to traditions that claim access to hidden or initiatory knowledge about reality, the self, nature, or the divine. The word comes from ideas of inner teaching, contrasted with public or outer doctrine. Historical forms include some strands of alchemy, astrology, Hermeticism, Kabbalah, theosophy, occultism, and mystical practice, though each tradition has its own history and should not be flattened into one belief. Esoteric movements often use symbols, correspondences, rituals, meditation, sacred texts, and graded initiation to transform the practitioner. They have influenced art, literature, psychology, science, and countercultures, sometimes preserving ideas rejected by dominant institutions. Scholarly study distinguishes insider claims from historical evidence and asks how secrecy creates authority, community, identity, and market value. Esotericism can support contemplation, meaning, and resistance, but it can also enable fraud, conspiracy thinking, dependency on gurus, and rejection of testable evidence. Respectful understanding neither mocks believers nor treats hiddenness itself as proof of truth.",
+        "mechanism": "Esoteric traditions transmit meaning through symbols, correspondences, ritual, initiation, and guarded texts. Secrecy and gradual revelation create authority, belonging, and a path of personal transformation.",
+        "example": "An alchemical image may simultaneously describe laboratory processes, moral purification, and spiritual rebirth, so reading it only as chemistry misses its symbolic layers.",
+        "misconception": "Common misconception: Esoteric means false, foolish, or merely supernatural entertainment. Correction: Esotericism is a historical field of traditions and practices. Its claims require evidence, but its cultural influence and meanings are real subjects of study.",
+        "quiz": {
+          "question": "What does esoteric most directly imply?",
+          "options": [
+            "Public and obvious",
+            "Hidden or initiatory",
+            "Scientific and proven",
+            "Ancient and false"
+          ],
+          "answer_index": 1,
+          "explanation": "Esoteric teaching is presented as inner, hidden, or revealed through initiation.",
+          "answer": "Hidden or initiatory"
+        },
+        "audio_script": "Esotericism is the world of hidden teachings: symbols, rituals, initiation, alchemy, astrology, mysticism, and claims to inner knowledge. These traditions have shaped art, literature, psychology, and spiritual searching. Studying them requires care. We can respect the meanings people find, trace real historical influence, and still ask for evidence when claims concern nature or health. Secrecy may create belonging and authority, but hiddenness alone is not proof. Curiosity works best with both openness and discernment."
+      },
+      "vi": {
+        "title": "Huyền học",
+        "definition": "Niềm tin, thực hành và truyền thống tập trung vào tri thức ẩn giấu, truyền thụ nội môn hoặc bí mật về thực tại, bản ngã hay điều thiêng liêng.",
+        "explanation": "Huyền học là truyền thống tuyên bố tri thức ẩn, nội môn về thực tại, bản ngã, thiên nhiên, thiêng liêng. Tên gọi từ giáo huấn trong, đối lập học thuyết công khai ngoài. Hình thức gồm dòng giả kim, chiêm tinh, Hermes, Kabbalah, thần trí, huyền bí, thần bí; mỗi truyền thống lịch sử riêng, không san thành một niềm tin. Phong trào dùng biểu tượng, tương ứng, nghi lễ, thiền, kinh thiêng, truyền thụ cấp bậc biến đổi người hành. Chúng ảnh hưởng nghệ thuật, văn chương, tâm lý, khoa học, văn hóa đối kháng, giữ ý bị thể chế bác. Nghiên cứu phân biệt tuyên bố trong cuộc, bằng chứng lịch sử; hỏi bí mật tạo uy quyền, cộng đồng, bản sắc, thị trường. Huyền học hỗ trợ chiêm niệm, ý nghĩa, kháng cự; cũng lừa đảo, âm mưu, lệ thuộc đạo sư, bác bằng chứng. Hiểu tôn trọng không chế giễu, không coi ẩn giấu là chứng cứ.",
+        "mechanism": "Truyền thống huyền học truyền ý nghĩa qua biểu tượng, tương ứng, nghi lễ, truyền thụ nội môn và văn bản được canh giữ. Bí mật cùng hé lộ dần tạo uy quyền, cảm giác thuộc về và con đường biến đổi cá nhân.",
+        "example": "Hình ảnh giả kim thuật có thể đồng thời mô tả quá trình phòng thí nghiệm, thanh lọc đạo đức và tái sinh tinh thần, nên đọc nó chỉ như hóa học sẽ bỏ sót tầng biểu tượng.",
+        "misconception": "Quan niệm sai thường gặp: Huyền học nghĩa là sai lầm, ngớ ngẩn hoặc chỉ là giải trí siêu nhiên. Điều đúng là: Huyền học là lĩnh vực lịch sử gồm truyền thống, thực hành. Tuyên bố của nó cần bằng chứng, nhưng ảnh hưởng văn hóa, ý nghĩa của nó là đối tượng nghiên cứu thật.",
+        "quiz": {
+          "question": "Huyền học trực tiếp hàm ý điều gì nhất?",
+          "options": [
+            "Công khai và hiển nhiên",
+            "Ẩn giấu hoặc nội môn",
+            "Khoa học và đã chứng minh",
+            "Cổ xưa và sai lầm"
+          ],
+          "answer_index": 1,
+          "explanation": "Giáo huấn huyền học được trình bày như bên trong, ẩn giấu hoặc hé lộ qua truyền thụ nội môn.",
+          "answer": "Ẩn giấu hoặc nội môn"
+        },
+        "audio_script": "Huyền học là thế giới giáo huấn ẩn giấu: biểu tượng, nghi lễ, truyền thụ nội môn, giả kim thuật, chiêm tinh, thần bí và tuyên bố về tri thức bên trong. Các truyền thống ấy định hình nghệ thuật, văn chương, tâm lý học, tìm kiếm tinh thần. Nghiên cứu chúng cần cẩn trọng. Ta có thể tôn trọng ý nghĩa con người tìm thấy, truy vết ảnh hưởng lịch sử thật, đồng thời vẫn đòi bằng chứng khi tuyên bố liên quan thiên nhiên, sức khỏe. Bí mật có thể tạo thuộc về, uy quyền, nhưng ẩn giấu một mình không phải chứng cứ. Tò mò phát huy tốt nhất khi đi cùng cởi mở, sáng suốt."
+      }
+    },
+    {
+      "slug": "tao",
+      "threshold": {
+        "number": 7,
+        "en": "Agriculture - Classical Taoist texts emerged in an agrarian civilization reflecting on nature, rulership, simplicity, and social order.",
+        "vi": "Nông nghiệp - Văn bản Đạo giáo cổ điển xuất hiện trong văn minh nông nghiệp, suy ngẫm về thiên nhiên, cai trị, giản dị, trật tự xã hội."
+      },
+      "related": [
+        "philosophy",
+        "esotericism",
+        "culture",
+        "complexity",
+        "nature"
+      ],
+      "sources": [
+        {
+          "title": "Tao Te Ching",
+          "author_or_publisher": "Laozi, translated by Ursula K. Le Guin",
+          "year": 1997,
+          "note": {
+            "en": "A poetic translation of the classic text on the Way.",
+            "vi": "Bản dịch giàu chất thơ của văn bản cổ về Đạo."
+          }
+        },
+        {
+          "title": "Daoism",
+          "author_or_publisher": "Stanford Encyclopedia of Philosophy",
+          "year": 2023,
+          "note": {
+            "en": "Scholarly overview of Taoist history, concepts, and practices.",
+            "vi": "Tổng quan học thuật về lịch sử, khái niệm, thực hành Đạo giáo."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "cycle",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "en": {
+          "title": "Living in accord with the Way",
+          "nodes": [
+            "Observe patterns",
+            "Reduce forcing",
+            "Act at the right time",
+            "Balance opposites",
+            "Harmony",
+            "Renewed observation"
+          ],
+          "caption": "Observation reduces forcing, timely action balances opposites, harmony renews observation."
+        },
+        "vi": {
+          "title": "Sống thuận Đạo",
+          "nodes": [
+            "Quan sát mẫu hình",
+            "Giảm cưỡng ép",
+            "Hành động đúng lúc",
+            "Cân bằng đối cực",
+            "Hài hòa",
+            "Quan sát mới"
+          ],
+          "caption": "Quan sát giảm cưỡng ép, hành động đúng lúc cân bằng đối cực, hài hòa làm mới quan sát."
+        }
+      },
+      "en": {
+        "title": "Tao",
+        "definition": "In Chinese philosophy, the Way: the underlying order and source of change, approached through harmony, humility, and non-forcing action.",
+        "explanation": "Tao, often translated as the Way, is a central idea in Chinese philosophy, especially Taoism. It names both the underlying order from which things arise and the path of living in accord with that order. The Tao is not simply a god, a law, or a thing that can be fully captured by names; classic texts warn that language points toward reality but also limits it. Human beings suffer when they force events against natural patterns, cling to rigid identities, or pursue excess. The alternative is responsive action: observing carefully, acting at the right time, using softness to overcome hardness, and leaving room for self-organization. Water is a recurring image because it nourishes, yields, finds low places, and yet reshapes stone. Taoist practice may include meditation, breathing, movement, simplicity, and ethical restraint. Interpretations vary across philosophical, religious, medical, and martial traditions. Read carefully, Tao offers a disciplined humility before complexity rather than passive resignation.",
+        "mechanism": "The Tao is approached by reducing forcing and excess, observing patterns, balancing opposites, and acting responsively. Harmony emerges when intervention fits timing, context, and natural self-organization.",
+        "example": "A gardener following the Way studies soil, season, water, and shade, then intervenes lightly instead of forcing every plant to grow on a rigid schedule.",
+        "misconception": "Common misconception: Following the Tao means doing nothing and accepting every harm. Correction: Non-forcing action is attentive and timely, not passive neglect. It avoids unnecessary coercion while still responding to real needs.",
+        "quiz": {
+          "question": "Why is water an image of the Tao?",
+          "options": [
+            "It is always still",
+            "It yields, nourishes, and gradually reshapes stone",
+            "It avoids all change",
+            "It represents rigid control"
+          ],
+          "answer_index": 1,
+          "explanation": "Water combines softness, humility, nourishment, persistence, and effective transformation.",
+          "answer": "It yields, nourishes, and gradually reshapes stone"
+        },
+        "audio_script": "The Tao means the Way. It points to an order deeper than our names and plans, from which change continually arises. Taoist wisdom warns against forcing life into rigid shapes. Instead, observe patterns, balance opposites, act at the right time, and leave room for things to organize themselves. Water is the model: low, soft, nourishing, and patient, yet able to reshape stone. Following the Tao is not passivity. It is disciplined humility before complexity."
+      },
+      "vi": {
+        "title": "Đạo",
+        "definition": "Trong triết học Trung Hoa, Đạo là con đường và trật tự nền tảng, nguồn của biến đổi, được tiếp cận qua hài hòa, khiêm nhường và hành động không cưỡng ép.",
+        "explanation": "Đạo là con đường, ý niệm trung tâm triết học Trung Hoa, đặc biệt Đạo giáo. Nó là trật tự nền tảng vạn vật sinh khởi, lối sống thuận trật tự ấy. Đạo không đơn giản thần, định luật, vật nắm trọn bằng tên; văn cổ cảnh báo ngôn ngữ chỉ thực tại, cũng giới hạn thực tại. Người khổ khi cưỡng ép trái tự nhiên, bám bản sắc cứng, theo đuổi quá mức. Lựa chọn khác là hành động đáp ứng: quan sát, đúng lúc, mềm thắng cứng, chừa tự tổ chức. Nước nuôi, nhường, tìm thấp, định hình đá. Thực hành gồm thiền, thở, vận động, giản dị, tiết chế. Diễn giải khác triết, tôn giáo, y, võ. Đọc kỹ, Đạo là khiêm nhường kỷ luật trước phức tạp, không buông xuôi thụ động.",
+        "mechanism": "Đạo được tiếp cận bằng giảm cưỡng ép, quá mức, quan sát mẫu hình, cân bằng đối cực, hành động đáp ứng. Hài hòa xuất hiện khi can thiệp hợp thời điểm, bối cảnh, tự tổ chức tự nhiên.",
+        "example": "Người làm vườn thuận Đạo nghiên cứu đất, mùa, nước, bóng mát, rồi can thiệp nhẹ nhàng thay vì ép mọi cây tăng trưởng theo lịch cứng nhắc.",
+        "misconception": "Quan niệm sai thường gặp: Thuận Đạo nghĩa là không làm gì và chấp nhận mọi tổn hại. Điều đúng là: Hành động không cưỡng ép là chú tâm, đúng lúc, không phải bỏ mặc thụ động. Nó tránh ép buộc không cần thiết nhưng vẫn đáp ứng nhu cầu thật.",
+        "quiz": {
+          "question": "Vì sao nước là hình ảnh của Đạo?",
+          "options": [
+            "Nó luôn bất động",
+            "Nó nhường nhịn, nuôi dưỡng và dần định hình lại đá",
+            "Nó tránh mọi thay đổi",
+            "Nó đại diện kiểm soát cứng nhắc"
+          ],
+          "answer_index": 1,
+          "explanation": "Nước kết hợp mềm mại, khiêm nhường, nuôi dưỡng, bền bỉ và biến đổi hiệu quả.",
+          "answer": "Nó nhường nhịn, nuôi dưỡng và dần định hình lại đá"
+        },
+        "audio_script": "Đạo nghĩa là con đường. Nó chỉ về trật tự sâu hơn tên gọi, kế hoạch của ta, từ đó biến đổi liên tục sinh khởi. Minh triết Đạo giáo cảnh báo chống ép đời sống vào hình dạng cứng nhắc. Thay vào đó, hãy quan sát mẫu hình, cân bằng đối cực, hành động đúng lúc, chừa chỗ cho vạn vật tự tổ chức. Nước là mẫu mực: thấp, mềm, nuôi dưỡng, kiên nhẫn, nhưng có thể định hình lại đá. Thuận Đạo không phải thụ động. Đó là khiêm nhường có kỷ luật trước tính phức tạp."
+      }
+    },
+    {
+      "slug": "life-science-careers",
+      "threshold": {
+        "number": 8,
+        "en": "Modern revolution - Specialized life science careers expanded with modern universities, medicine, biotechnology, conservation, and data systems.",
+        "vi": "Cách mạng hiện đại - Nghề khoa học sự sống chuyên biệt mở rộng cùng đại học, y học, công nghệ sinh học, bảo tồn, hệ dữ liệu hiện đại."
+      },
+      "related": [
+        "biology",
+        "biotechnology",
+        "ecology",
+        "medicine",
+        "education"
+      ],
+      "sources": [
+        {
+          "title": "Occupational Outlook Handbook: Life, Physical, and Social Science Occupations",
+          "author_or_publisher": "United States Bureau of Labor Statistics",
+          "year": 2024,
+          "note": {
+            "en": "Duties, education, pay, and outlook for science occupations.",
+            "vi": "Nhiệm vụ, học vấn, thu nhập, triển vọng của nghề khoa học."
+          }
+        },
+        {
+          "title": "Careers in the Life Sciences",
+          "author_or_publisher": "National Academies of Sciences, Engineering, and Medicine",
+          "year": 2023,
+          "note": {
+            "en": "Pathways, mentoring, and interdisciplinary preparation.",
+            "vi": "Con đường, hướng dẫn, chuẩn bị liên ngành."
+          }
+        }
+      ],
+      "diagram": {
+        "type": "flow",
+        "edges": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "en": {
+          "title": "Building a life science career",
+          "nodes": [
+            "Curiosity",
+            "Foundations",
+            "Practice and mentors",
+            "Specialization",
+            "Ethical service",
+            "Lifelong learning"
+          ],
+          "caption": "Curiosity builds foundations, practice and mentors support specialization, ethical service leads to lifelong learning."
+        },
+        "vi": {
+          "title": "Xây dựng nghề khoa học sự sống",
+          "nodes": [
+            "Tò mò",
+            "Nền tảng",
+            "Thực hành và hướng dẫn",
+            "Chuyên môn hóa",
+            "Phục vụ đạo đức",
+            "Học suốt đời"
+          ],
+          "caption": "Tò mò xây nền tảng, thực hành cùng hướng dẫn hỗ trợ chuyên môn hóa, phục vụ đạo đức dẫn đến học suốt đời."
+        }
+      },
+      "en": {
+        "title": "Life Science Careers",
+        "definition": "Occupations that study, protect, apply, or communicate knowledge about living organisms, health, ecosystems, and biotechnology.",
+        "explanation": "Life science careers apply knowledge of living systems to research, health, food, environment, industry, and public understanding. They include biologists, ecologists, microbiologists, genetic counselors, biomedical scientists, pharmacologists, conservationists, agricultural researchers, laboratory technologists, science writers, teachers, data analysts, and regulatory specialists. Some roles require doctoral training, while others value diplomas, certificates, field experience, technical skill, or portfolios. Modern work is increasingly interdisciplinary: a conservation scientist may use satellite data, statistics, and community knowledge; a drug researcher may combine cell biology, chemistry, computation, and clinical evidence. Career preparation therefore joins scientific foundations with communication, ethics, safety, project management, and digital literacy. Pathways are rarely straight lines. Internships, volunteering, undergraduate research, professional associations, and mentors help people test interests and build evidence of skill. Ethical responsibility matters because life science can heal, feed, and restore, but also create risks through dual-use research, ecological harm, inequitable access, or careless data use. A meaningful career asks not only what can be discovered, but whom the work serves.",
+        "mechanism": "Career pathways combine education, supervised practice, technical competence, communication, ethics, and evidence of work. Specialization grows through projects, mentors, credentials, and reflection on social purpose.",
+        "example": "A student interested in wetlands might volunteer in restoration, learn plant identification and data analysis, intern with a conservation agency, and later become an ecologist or environmental educator.",
+        "misconception": "Common misconception: Life science careers are only for professors in white coats. Correction: They include field, laboratory, clinical, technical, educational, communication, policy, data, conservation, and industry roles at many education levels.",
+        "quiz": {
+          "question": "Which preparation is most broadly useful for life science careers?",
+          "options": [
+            "Memorization alone",
+            "Scientific foundations plus communication, ethics, safety, and data skills",
+            "Avoiding field or laboratory experience",
+            "Choosing a specialty before exploring"
+          ],
+          "answer_index": 1,
+          "explanation": "Modern life science work is interdisciplinary and requires evidence, safety, ethics, communication, and digital competence.",
+          "answer": "Scientific foundations plus communication, ethics, safety, and data skills"
+        },
+        "audio_script": "Life science careers are wider than the laboratory coat. People study ecosystems, develop medicines, protect wildlife, improve crops, counsel families about genetics, analyze biological data, teach, write, and shape policy. Some paths need doctorates; others grow through diplomas, fieldwork, technical mastery, and portfolios. The strongest preparation combines science with communication, ethics, safety, and data skills. Ask not only what you want to discover, but whom your work should serve."
+      },
+      "vi": {
+        "title": "Nghề nghiệp khoa học sự sống",
+        "definition": "Các nghề nghiên cứu, bảo vệ, ứng dụng hoặc truyền đạt tri thức về sinh vật, sức khỏe, hệ sinh thái và công nghệ sinh học.",
+        "explanation": "Nghề khoa học sự sống ứng dụng tri thức hệ sống vào nghiên cứu, sức khỏe, lương thực, môi trường, công nghiệp, hiểu biết công cộng. Gồm sinh học, sinh thái, vi sinh, tư vấn di truyền, y sinh, dược lý, bảo tồn, nông nghiệp, kỹ thuật phòng thí nghiệm, viết khoa học, dạy, dữ liệu, quy định. Một số cần tiến sĩ; khác trọng văn bằng, chứng chỉ, thực địa, kỹ thuật, hồ sơ. Việc hiện đại liên ngành: bảo tồn dùng vệ tinh, thống kê, tri thức cộng đồng; nghiên cứu thuốc kết hợp tế bào, hóa, tính toán, lâm sàng. Chuẩn bị nối khoa học, truyền thông, đạo đức, an toàn, quản lý dự án, năng lực số. Đường nghề hiếm thẳng. Thực tập, tình nguyện, nghiên cứu đại học, hiệp hội, hướng dẫn giúp thử thích, chứng minh kỹ năng. Đạo đức quan trọng: khoa học chữa, nuôi, phục hồi; cũng rủi ro lưỡng dụng, hại sinh thái, bất công, dữ liệu cẩu thả.",
+        "mechanism": "Con đường nghề nghiệp kết hợp giáo dục, thực hành có giám sát, năng lực kỹ thuật, truyền thông, đạo đức, bằng chứng công việc. Chuyên môn hóa tăng qua dự án, người hướng dẫn, chứng chỉ, suy ngẫm về mục đích xã hội.",
+        "example": "Học sinh quan tâm đất ngập nước có thể tình nguyện phục hồi, học nhận diện thực vật, phân tích dữ liệu, thực tập tại cơ quan bảo tồn, sau này thành nhà sinh thái hoặc nhà giáo dục môi trường.",
+        "misconception": "Quan niệm sai thường gặp: Nghề khoa học sự sống chỉ dành cho giáo sư mặc áo trắng. Điều đúng là: Chúng gồm vai trò thực địa, phòng thí nghiệm, lâm sàng, kỹ thuật, giáo dục, truyền thông, chính sách, dữ liệu, bảo tồn, công nghiệp ở nhiều trình độ học vấn.",
+        "quiz": {
+          "question": "Chuẩn bị nào hữu ích rộng nhất cho nghề khoa học sự sống?",
+          "options": [
+            "Chỉ ghi nhớ",
+            "Nền tảng khoa học cùng truyền thông, đạo đức, an toàn, kỹ năng dữ liệu",
+            "Tránh kinh nghiệm thực địa, phòng thí nghiệm",
+            "Chọn chuyên ngành trước khi khám phá"
+          ],
+          "answer_index": 1,
+          "explanation": "Công việc khoa học sự sống hiện đại liên ngành, cần bằng chứng, an toàn, đạo đức, truyền thông, năng lực số.",
+          "answer": "Nền tảng khoa học cùng truyền thông, đạo đức, an toàn, kỹ năng dữ liệu"
+        },
+        "audio_script": "Nghề khoa học sự sống rộng hơn chiếc áo phòng thí nghiệm. Con người nghiên cứu hệ sinh thái, phát triển thuốc, bảo vệ động vật hoang dã, cải thiện cây trồng, tư vấn gia đình về di truyền, phân tích dữ liệu sinh học, giảng dạy, viết, định hình chính sách. Một số con đường cần tiến sĩ; con đường khác lớn lên qua văn bằng, thực địa, thành thạo kỹ thuật, hồ sơ công việc. Chuẩn bị mạnh nhất kết hợp khoa học với truyền thông, đạo đức, an toàn, kỹ năng dữ liệu. Hãy hỏi không chỉ bạn muốn khám phá điều gì, mà công việc nên phục vụ ai."
+      }
+    }
+  ]
+}
