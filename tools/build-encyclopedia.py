@@ -109,6 +109,10 @@ def enrich_items():
   for x in ENR[cat]:out.append((cat,x))
  return out
 ENRICH=enrich_items();assert len(ENRICH)==128
+ELAB_TAX={};ELAB=[]
+for fn in sorted(glob.glob(os.path.join(ROOT,'data/enrichment/elaboration-*.json'))):
+ d=json.load(open(fn));ELAB_TAX.update(d.get('taxonomy',{}));ELAB+=d.get('items',[])
+SUBM={(cat,sub['id']):sub for cat,subs in ELAB_TAX.items() for sub in subs}
 def enrich_url(cat,x,lang):
  base='/vi/' if lang=='vi' else '/';slug=x.get('slug') or x['id']
  if cat=='today_in_history':return base+'timeline/'+slug+'/'
@@ -147,10 +151,21 @@ for i,(cat,x) in enumerate(ENRICH):
  'en':{'title':x['en']['title'],'author':'Bio World Encyclopedia','summary':x['en']['summary']},
  'vi':{'title':x['vi']['title'],'author':'Bách Khoa Bio World','summary':x['vi']['summary']},
  'url':{'en':enrich_url(cat,x,'en'),'vi':enrich_url(cat,x,'vi')},'updated':'2026-12-19','path_order':200+i,'trending':i<5})
-json.dump({'generated':datetime.date.today().isoformat(),'categories':[{'id':c[0],'icon':c[1],'en':c[2],'vi':c[3]} for c in CATS],'thresholds':TH,'articles':articles},open(os.path.join(ROOT,'data/articles.json'),'w'),ensure_ascii=False,indent=1)
+for i,x in enumerate(ELAB):
+ cm=x['category'];th=x['threshold'];sub=SUBM.get((cm,x['subcategory']),{'en':x['subcategory'],'vi':x['subcategory']})
+ articles.append({'id':x['id'],'type':x.get('type','article'),'icon':x.get('icon',CATM[cm][1]),'color':'#0e7490','category':cm,
+ 'category_label':{'en':CATM[cm][2],'vi':CATM[cm][3]},'subcategory':x['subcategory'],
+ 'subcategory_label':{'en':sub['en'],'vi':sub['vi']},'threshold':th,
+ 'threshold_label':{'en':THM[th]['en'],'vi':THM[th]['vi']},'fields':x.get('fields',[])+x.get('related',[]),
+ 'en':{'title':x['en']['title'],'author':'Bio World Encyclopedia','summary':x['en']['summary']},
+ 'vi':{'title':x['vi']['title'],'author':'Bách Khoa Bio World','summary':x['vi']['summary']},
+ 'url':{'en':f"/articles/{x['id']}/",'vi':f"/vi/articles/{x['id']}/"},'updated':'2026-12-19','path_order':400+i,'trending':i%17==0})
+for a in articles:
+ a.setdefault('subcategory','');a.setdefault('subcategory_label',{'en':'','vi':''})
+json.dump({'generated':datetime.date.today().isoformat(),'categories':[{'id':c[0],'icon':c[1],'en':c[2],'vi':c[3],'subcategories':ELAB_TAX.get(c[0],[])} for c in CATS],'thresholds':TH,'articles':articles},open(os.path.join(ROOT,'data/articles.json'),'w'),ensure_ascii=False,indent=1)
 json.dump({'concepts':concepts,'edges':[{'from':c['slug'],'to':r} for c in concepts for r in c['related']]},open(os.path.join(ROOT,'data/concepts.json'),'w'),ensure_ascii=False,indent=1)
 CSS=open(os.path.join(ROOT,'tools/build-library.py')).read().split('CSS="""')[1].split('"""')[0]
-BW_V='20261219e'
+BW_V='20261219f'
 BW_MOBILE_FIX='<style id="bw-mobile-fix">html,body{overflow-x:clip;max-width:100%}.nav-burger,.nav-quick{display:none}.topbar-in{max-width:1440px!important;flex-wrap:wrap!important;row-gap:4px!important}.topnav{flex:1 1 auto;flex-wrap:wrap!important;justify-content:flex-end;overflow:visible!important;row-gap:2px}.topnav a{padding:6px 8px!important;font-size:13px!important}@media(max-width:1100px){.topnav{justify-content:flex-start}}@media(max-width:860px){.hero{padding:22px 16px 14px!important}.hero h1{font-size:clamp(28px,8.5vw,38px)!important;line-height:1.15}.hero p{font-size:15px!important;margin:8px auto!important;line-height:1.5}.topbar{position:sticky;top:0;z-index:50}.topbar-in{display:flex!important;flex-direction:row!important;flex-wrap:wrap;align-items:center!important;padding:9px 12px!important;gap:8px!important}.brand{margin-right:auto;font-size:20px}.nav-quick{display:flex;gap:6px;align-items:center}.nav-quick a{color:#d1fae5;text-decoration:none;border:1px solid #22c55e55;border-radius:99px;padding:7px 10px;font-size:15px;line-height:1}.nav-burger{display:grid;place-items:center;width:42px;height:38px;border-radius:12px;border:1px solid #22c55e66;background:#0c2416;color:#e7f5ec;font-size:20px;cursor:pointer}.topnav{display:none!important;width:100%;flex-direction:column;gap:2px;max-height:70vh;overflow-y:auto;padding:8px 2px 4px;border-top:1px solid #22c55e33}.topbar.open .topnav{display:flex!important}.topnav a{padding:12px 14px!important;font-size:16px!important;border-radius:12px;white-space:normal!important}.grid{grid-template-columns:1fr!important}.feature,.article-layout{grid-template-columns:1fr!important}.feature-main{min-height:220px!important;padding:22px!important}.wrap{padding:18px 14px 48px!important}img,video,iframe{max-width:100%}}</style>'
 def topbar(lang):
  root='/vi/' if lang=='vi' else '/'
@@ -194,7 +209,7 @@ for lang in ('en','vi'):
  root='/vi/' if lang=='vi' else '/';base='vi/' if lang=='vi' else ''
  opts=''.join(f'<option value="{c[0]}">{c[1]} {e(c[3] if lang=="vi" else c[2])}</option>' for c in CATS)
  thopts=''.join(f'<option value="{t["id"]}">{t["icon"]} {e(t[lang])}</option>' for t in TH)
- body=f'''<main class="wrap"><h1>{"Duyệt Bách Khoa" if lang=="vi" else "Browse the Encyclopedia"}</h1>{searchbox(lang)}<div class="toolbar"><input id="browse-q" placeholder="{"Lọc theo từ khóa…" if lang=="vi" else "Filter by keyword…"}"><select id="browse-cat"><option value="">{"Mọi chủ đề" if lang=="vi" else "All categories"}</option>{opts}</select><select id="browse-threshold"><option value="">{"Mọi ngưỡng" if lang=="vi" else "All thresholds"}</option>{thopts}</select><select id="browse-sort"><option value="relevance">{"Liên quan" if lang=="vi" else "Relevance"}</option><option value="recent">{"Mới nhất" if lang=="vi" else "Recently updated"}</option><option value="title">{"Tên A–Z" if lang=="vi" else "Title A–Z"}</option><option value="path">{"Lộ trình học" if lang=="vi" else "Learning path"}</option></select><span class="resultmeta" id="browse-meta"></span></div><div class="grid" id="browse-grid"></div></main>'''
+ body=f'''<main class="wrap"><h1>{"Duyệt Bách Khoa" if lang=="vi" else "Browse the Encyclopedia"}</h1>{searchbox(lang)}<div class="toolbar"><input id="browse-q" placeholder="{"Lọc theo từ khóa…" if lang=="vi" else "Filter by keyword…"}"><select id="browse-cat"><option value="">{"Mọi chủ đề" if lang=="vi" else "All categories"}</option>{opts}</select><select id="browse-sub"><option value="">{"Mọi tiểu mục" if lang=="vi" else "All subcategories"}</option></select><select id="browse-threshold"><option value="">{"Mọi ngưỡng" if lang=="vi" else "All thresholds"}</option>{thopts}</select><select id="browse-sort"><option value="relevance">{"Liên quan" if lang=="vi" else "Relevance"}</option><option value="recent">{"Mới nhất" if lang=="vi" else "Recently updated"}</option><option value="title">{"Tên A–Z" if lang=="vi" else "Title A–Z"}</option><option value="path">{"Lộ trình học" if lang=="vi" else "Learning path"}</option></select><span class="resultmeta" id="browse-meta"></span></div><div class="grid" id="browse-grid"></div></main>'''
  write(os.path.join(ROOT,base+'browse/index.html'),page(lang,'Browse',body))
  for c in CATS:
   extra=''
@@ -206,7 +221,10 @@ for lang in ('en','vi'):
   if c[0]=='procon':
    topics=[('Will AI make humans obsolete?','AI có làm con người lỗi thời?','artificial-intelligence'),('Is aging a disease to cure?','Lão hóa có phải bệnh cần chữa?','aging'),('Do institutions decide national success?','Thể chế có quyết định thành công quốc gia?','institutions')]
    extra=''.join(f'<section class="panel"><h2>{e(t[1] if lang=="vi" else t[0])}</h2><p><b>{"Ủng hộ:" if lang=="vi" else "For:"}</b> {"bằng chứng và cơ chế trong sách liên quan." if lang=="vi" else "evidence and mechanisms in the linked books."} <b>{"Phản biện:" if lang=="vi" else "Against:"}</b> {"giới hạn, ngoại lệ và chi phí ẩn." if lang=="vi" else "limits, exceptions and hidden costs."}</p><a href="{root}concepts/{t[2]}/">{"Đọc khái niệm →" if lang=="vi" else "Read the concept →"}</a></section>' for t in topics)
-  body=f'''<main class="wrap"><h1>{c[1]} {e(c[3] if lang=="vi" else c[2])}</h1>{searchbox(lang)}{extra}<div class="toolbar"><input id="browse-q" placeholder="{"Lọc…" if lang=="vi" else "Filter…"}"><select id="browse-cat" hidden><option value="{c[0]}" selected>{c[0]}</option></select><select id="browse-threshold"><option value="">{"Mọi ngưỡng" if lang=="vi" else "All thresholds"}</option>{thopts}</select><select id="browse-sort"><option value="relevance">{"Liên quan" if lang=="vi" else "Relevance"}</option><option value="recent">{"Mới nhất" if lang=="vi" else "Recent"}</option><option value="title">A–Z</option><option value="path">{"Lộ trình" if lang=="vi" else "Path"}</option></select><span class="resultmeta" id="browse-meta"></span></div><div class="grid" id="browse-grid"></div></main>'''
+  subs=ELAB_TAX.get(c[0],[])
+  if subs:
+   extra+='<section class="panel"><h2>'+('Tiểu Mục' if lang=='vi' else 'Subcategories')+' · '+str(len(subs))+'</h2><div class="grid">'+''.join(f'<a class="card" href="{root}browse/?cat={c[0]}&sub={sub["id"]}"><b>{e(sub[lang])}</b><p>{e(sub.get("desc_"+lang,""))}</p><p class="meta">{sum(1 for a in articles if a["category"]==c[0] and a.get("subcategory")==sub["id"])} {"bài mới" if lang=="vi" else "new articles"}</p></a>' for sub in subs)+'</div></section>'
+  body=f'''<main class="wrap"><h1>{c[1]} {e(c[3] if lang=="vi" else c[2])}</h1>{searchbox(lang)}{extra}<div class="toolbar"><input id="browse-q" placeholder="{"Lọc…" if lang=="vi" else "Filter…"}"><select id="browse-cat" hidden><option value="{c[0]}" selected>{c[0]}</option></select><select id="browse-sub"><option value="">{"Mọi tiểu mục" if lang=="vi" else "All subcategories"}</option></select><select id="browse-threshold"><option value="">{"Mọi ngưỡng" if lang=="vi" else "All thresholds"}</option>{thopts}</select><select id="browse-sort"><option value="relevance">{"Liên quan" if lang=="vi" else "Relevance"}</option><option value="recent">{"Mới nhất" if lang=="vi" else "Recent"}</option><option value="title">A–Z</option><option value="path">{"Lộ trình" if lang=="vi" else "Path"}</option></select><span class="resultmeta" id="browse-meta"></span></div><div class="grid" id="browse-grid"></div></main>'''
   write(os.path.join(ROOT,base+f'category/{c[0]}/index.html'),page(lang,c[3] if lang=='vi' else c[2],body))
  # Concepts index + pages
  cards=''.join(f'<a class="card" href="{c["slug"]}/"><div class="cover" style="background:linear-gradient(150deg,{c["color"]},#07130c)"><span class="ic">💡</span><b>{e(c[lang]["title"])}</b></div><p>{e(c[lang]["definition"])}</p><p class="meta">{THM[c["threshold"]]["icon"]} {e(THM[c["threshold"]][lang])} · {len(c["books"])} {"sách" if lang=="vi" else "books"}</p></a>' for c in concepts)
@@ -303,6 +321,32 @@ for lang in ('en','vi'):
  cards=''.join(f'<a class="card" href="{x["slug"]}/"><div class="cover" style="background:linear-gradient(150deg,#14532d,#07130c)"><span class="ic">🍎</span><b>{e(x[lang]["title"])}</b></div><p>{e(x[lang]["summary"])}</p><p class="meta">{e(x.get("grade_band",""))} · {x.get("duration_minutes","")} min</p></a>' for x in lessons)
  write(os.path.join(ROOT,base+'educators/index.html'),page(lang,'Educators',f'<main class="wrap"><h1>🍎 {"Tài Nguyên Giáo Viên" if lang=="vi" else "Educator Resources"} · {len(lessons)}</h1>{searchbox(lang)}<div class="grid">{cards}</div></main>'))
 
+# Elaboration article pages (deep EN+VI)
+ARTM={a['id']:a for a in articles}
+for lang in ('en','vi'):
+ root='/vi/' if lang=='vi' else '/';base='vi/' if lang=='vi' else ''
+ for x in ELAB:
+  y=x[lang];th=x['threshold'];cm=x['category'];sub=SUBM.get((cm,x['subcategory']),{'en':x['subcategory'],'vi':x['subcategory']})
+  quiz=y.get('quiz',{});opts=''.join(f'<button class="chip" data-ok="{1 if i==quiz.get("answer_index") else 0}">{e(o)}</button>' for i,o in enumerate(quiz.get('options',[])))
+  vid=''
+  if x.get('video'):
+   v=x['video'];vid=f'<section class="panel"><h2>🎥 Video</h2><p><a href="{e(v.get("url",""))}">{e(v.get("title",""))}</a> · {e(v.get("provider",""))}</p><p class="credit">{e(v.get("credit",""))}</p></section>'
+  rel=[]
+  for r in x.get('related',[]):
+   a=ARTM.get(r) or ARTM.get('concept-'+r)
+   if a:rel.append(f'<a href="{a["url"][lang]}">{e(a[lang]["title"])}</a>')
+  body=f'''<main class="wrap"><p><a href="{root}category/{cm}/">← {e(CATM[cm][3 if lang=='vi' else 2])}</a> · <a href="{root}browse/?cat={cm}&sub={x['subcategory']}">{e(sub[lang])}</a></p>
+  <p class="eyebrow">{x.get('icon','')} {e(sub[lang])} · {THM[th]['icon']} {e(THM[th][lang])}</p><h1 style="font-size:clamp(34px,6vw,58px)">{e(y['title'])}</h1>
+  <section class="panel"><p>{e(y['summary'])}</p></section>
+  <section class="panel">{''.join(f'<p>{e(par)}</p>' for par in y.get('body',[]))}<p><b>{'Ví dụ:' if lang=='vi' else 'Example:'}</b> {e(y.get('example',''))}</p><p><b>{'Hiểu lầm thường gặp:' if lang=='vi' else 'Common misconception:'}</b> {e(y.get('misconception',''))}</p></section>
+  {vid}
+  <section class="panel"><h2>{'Nghe bài học' if lang=='vi' else 'Listen'}</h2>{player_block(lang,x['id'],y['title'],th,y.get('audio_script',''))}</section>
+  <section class="panel quizbox"><h2>{'Trắc nghiệm' if lang=='vi' else 'Quiz'}</h2><p>{e(quiz.get('q',''))}</p><div class="controls">{opts}</div><p class="quiz-msg"></p><details><summary>{'Giải thích' if lang=='vi' else 'Explanation'}</summary><p>{e(quiz.get('explain',''))}</p></details></section>
+  <script>document.querySelectorAll('.quizbox button').forEach(b=>b.onclick=()=>{{b.className='chip '+(b.dataset.ok==='1'?'on':'');b.closest('.quizbox').querySelector('.quiz-msg').textContent=b.dataset.ok==='1'?'✓':'✗'}})</script>
+  <section class="panel"><h2>{'Liên quan' if lang=='vi' else 'Related'}</h2><p>{' · '.join(rel)}</p><p><a href="{root}journey/{th}/">{THM[th]['icon']} {e(THM[th][lang])} →</a> · <a href="{root}graph/">Graph</a> · <a href="{root}player/">🎧 Player</a></p>
+  <h3>{'Nguồn' if lang=='vi' else 'Sources'}</h3><ul>{''.join(f'<li><a href="{e(src.get("url",""))}">{e(src.get("label",""))}</a></li>' for src in x.get('sources',[]))}</ul>
+  <p class="cite">Bio World Encyclopedia · 2026-12-19</p></section></main>'''
+  write(os.path.join(ROOT,base+f"articles/{x['id']}/index.html"),page(lang,y['title'],body,y['summary']))
 # Sitemap additions
 urls=[]
 for lang,base in [('en',''),('vi','vi/')]:
@@ -310,6 +354,7 @@ for lang,base in [('en',''),('vi','vi/')]:
  urls += [f'https://bioworld-life.github.io/{base}category/{c[0]}/' for c in CATS]+[f'https://bioworld-life.github.io/{base}timeline/',f'https://bioworld-life.github.io/{base}educators/']
  urls += [f'https://bioworld-life.github.io/{base}concepts/{c["slug"]}/' for c in concepts]
  urls += ['https://bioworld-life.github.io'+enrich_url(cat,x,lang) for cat,x in ENRICH]
+ urls += [f'https://bioworld-life.github.io/{base}articles/{x["id"]}/' for x in ELAB]
 s=open(os.path.join(ROOT,'sitemap.xml')).read();old=re.findall(r'<loc>(.*?)</loc>',s)
 allurls=old+[u for u in urls if u not in old]
 open(os.path.join(ROOT,'sitemap.xml'),'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in allurls)+'\n</urlset>\n')
