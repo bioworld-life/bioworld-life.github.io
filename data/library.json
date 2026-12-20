@@ -1481,6 +1481,38 @@
     "meaning"
    ],
    "path_order": 48
+  },
+  {
+   "slug": "astronomy-2e",
+   "category": "ecology",
+   "icon": "🔭",
+   "color": "#0369a1",
+   "fields": [
+    "Stars",
+    "Elements",
+    "Galaxies",
+    "Big Bang"
+   ],
+   "source_url": "https://openstax.org/details/books/astronomy-2e",
+   "license": "Web reader · PDF · CC BY 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Astronomy 2e",
+    "author": "Fraknoi, Morrison & Wolff · OpenStax, Rice University",
+    "summary": "Clear, non-technical tour of the universe in 30 chapters: observing the sky, orbits and gravity, the Sun, birth and death of stars, galaxies, the Big Bang and life in the universe — how stars forge the elements."
+   },
+   "vi": {
+    "title": "Thiên Văn Học 2e",
+    "author": "Fraknoi, Morrison & Wolff · OpenStax, Đại học Rice",
+    "summary": "Hành trình vũ trụ dễ hiểu trong 30 chương: quan sát bầu trời, quỹ đạo và trọng lực, Mặt Trời, sự ra đời và cái chết của các sao, thiên hà, Vụ Nổ Lớn và sự sống trong vũ trụ — cách các sao tạo nên nguyên tố."
+   },
+   "threshold": "stars",
+   "cross": [
+    "universe",
+    "earth"
+   ],
+   "path_order": 0
   }
  ],
  "thresholds": [
