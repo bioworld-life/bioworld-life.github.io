@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bio World — Trình Phát Âm Thanh</title>
+<meta name="description" content="Bài học âm thanh, sách và khái niệm Lịch Sử Vĩ Đại. Chỉ nội dung BioWorld.">
+<link rel="alternate" type="application/rss+xml" title="Bio World Audio" href="/feeds/audio-vi.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/bw-player.css"></head><body>
+<header><nav class="eco"><a href="/vi/">🌌 Bio World</a>
+<a href="/vi/books/">📚 Thư viện</a>
+<a href="/vi/concepts/">💡 Khái niệm</a>
+<a href="/vi/graph/">🕸️ Graph</a>
+<a href="/vi/timeline/">⏳ Timeline</a>
+<a href="/player/">English</a></nav>
+<h1>🎧 Âm Thanh Bio World</h1>
+<p class="sub">Playlist tuyển chọn, xu hướng, bậc thầy & tác giả, khoa học & ý nghĩa, bí ẩn, triết học — thư viện sách với bìa, trích đoạn và mục lục chương. Chỉ nội dung BioWorld/Lịch Sử Vĩ Đại; không audiophile, nhạc, CD hay karaoke.</p>
+<div class="controls"><input id="q" type="search" placeholder="Tìm sách, khái niệm, tác giả…">
+<button id="shuffle">🔀 Trộn bài học</button>
+<button id="ask">❓ Hỏi Bio World</button></div></header>
+<main class="wrap" id="app"><p>⏳…</p></main>
+<div id="toc" onclick="if(event.target===this)this.classList.remove('open')"></div>
+<div id="bar"><div class="in"><div id="now"></div><audio id="audio" controls preload="metadata"></audio>
+<label><input type="checkbox" id="loud" checked> Chuẩn hóa âm lượng ≈ −14 LUFS</label>
+<label> Tốc độ <select id="speed"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select></label>
+</div></div><script src="/assets/bw-player.js"></script></body></html>

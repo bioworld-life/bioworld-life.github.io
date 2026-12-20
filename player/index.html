@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bio World — Audio Player</title>
+<meta name="description" content="Big History audio lessons, books and concepts. BioWorld content only.">
+<link rel="alternate" type="application/rss+xml" title="Bio World Audio" href="/feeds/audio-en.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/bw-player.css"></head><body>
+<header><nav class="eco"><a href="/">🌌 Bio World</a>
+<a href="/books/">📚 Library</a>
+<a href="/concepts/">💡 Concepts</a>
+<a href="/graph/">🕸️ Graph</a>
+<a href="/timeline/">⏳ Timeline</a>
+<a href="/vi/player/">Tiếng Việt</a></nav>
+<h1>🎧 Bio World Audio</h1>
+<p class="sub">Curated playlists, trending, masters & authors, science & meaning, mysteries, philosophy — a book library with covers, excerpts and chapter contents. BioWorld/Big History content only; no audiophile, music, CD or karaoke.</p>
+<div class="controls"><input id="q" type="search" placeholder="Search books, concepts, authors…">
+<button id="shuffle">🔀 Shuffle lessons</button>
+<button id="ask">❓ Ask Bio World</button></div></header>
+<main class="wrap" id="app"><p>⏳…</p></main>
+<div id="toc" onclick="if(event.target===this)this.classList.remove('open')"></div>
+<div id="bar"><div class="in"><div id="now"></div><audio id="audio" controls preload="metadata"></audio>
+<label><input type="checkbox" id="loud" checked> Normalize loudness ≈ −14 LUFS</label>
+<label> Speed <select id="speed"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>2</option></select></label>
+</div></div><script src="/assets/bw-player.js"></script></body></html>

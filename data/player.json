@@ -1,0 +1,246 @@
+{
+ "generated": "2026-12-20T00:26:44.290319+00:00",
+ "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
+ "tracks": [
+  {
+   "id": "overview-en",
+   "chapter": "overview",
+   "lang": "en",
+   "threshold": "universe",
+   "title": "Big History Project — Overview",
+   "desc": "How 13.8 billion years connect in one story.",
+   "url": "https://bioworld-life.github.io/assets/audio/big-history-project-en.mp3",
+   "bytes": 1657485,
+   "page": "https://bioworld-life.github.io/player/#track=overview-en"
+  },
+  {
+   "id": "overview-vi",
+   "chapter": "overview",
+   "lang": "vi",
+   "threshold": "universe",
+   "title": "Lịch Sử Vĩ Đại — Tổng Quan",
+   "desc": "13,8 tỷ năm nối thành một câu chuyện như thế nào.",
+   "url": "https://bioworld-life.github.io/assets/audio/big-history-project-vi.mp3",
+   "bytes": 1626093,
+   "page": "https://bioworld-life.github.io/vi/player/#track=overview-vi"
+  },
+  {
+   "id": "chapter-1-en",
+   "chapter": "chapter-1",
+   "lang": "en",
+   "threshold": "universe",
+   "title": "Chapter 1 — Our Universe",
+   "desc": "How everything began and first structures formed.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-1-universe-en.mp3",
+   "bytes": 198765,
+   "page": "https://bioworld-life.github.io/player/#track=chapter-1-en"
+  },
+  {
+   "id": "chapter-1-vi",
+   "chapter": "chapter-1",
+   "lang": "vi",
+   "threshold": "universe",
+   "title": "Chương 1 — Vũ Trụ Của Chúng Ta",
+   "desc": "Mọi thứ bắt đầu và cấu trúc đầu tiên hình thành ra sao.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-1-universe-vi.mp3",
+   "bytes": 232749,
+   "page": "https://bioworld-life.github.io/vi/player/#track=chapter-1-vi"
+  },
+  {
+   "id": "chapter-2-en",
+   "chapter": "chapter-2",
+   "lang": "en",
+   "threshold": "earth",
+   "title": "Chapter 2 — Solar System & Earth",
+   "desc": "How planets, and one habitable planet, came together.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-2-solar-system-earth-en.mp3",
+   "bytes": 380205,
+   "page": "https://bioworld-life.github.io/player/#track=chapter-2-en"
+  },
+  {
+   "id": "chapter-2-vi",
+   "chapter": "chapter-2",
+   "lang": "vi",
+   "threshold": "earth",
+   "title": "Chương 2 — Hệ Mặt Trời & Trái Đất",
+   "desc": "Các hành tinh và một hành tinh có thể sống hình thành thế nào.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-2-solar-system-earth-vi.mp3",
+   "bytes": 431757,
+   "page": "https://bioworld-life.github.io/vi/player/#track=chapter-2-vi"
+  },
+  {
+   "id": "chapter-3-en",
+   "chapter": "chapter-3",
+   "lang": "en",
+   "threshold": "life",
+   "title": "Chapter 3 — Life",
+   "desc": "How chemistry became cells, evolution and ecosystems.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-3-life-en.mp3",
+   "bytes": 298989,
+   "page": "https://bioworld-life.github.io/player/#track=chapter-3-en"
+  },
+  {
+   "id": "chapter-3-vi",
+   "chapter": "chapter-3",
+   "lang": "vi",
+   "threshold": "life",
+   "title": "Chương 3 — Sự Sống",
+   "desc": "Hóa học trở thành tế bào, tiến hóa và hệ sinh thái ra sao.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-3-life-vi.mp3",
+   "bytes": 370989,
+   "page": "https://bioworld-life.github.io/vi/player/#track=chapter-3-vi"
+  },
+  {
+   "id": "chapter-4-en",
+   "chapter": "chapter-4",
+   "lang": "en",
+   "threshold": "humans",
+   "title": "Chapter 4 — Humans",
+   "desc": "How collective learning made our species different.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-4-humans-en.mp3",
+   "bytes": 237357,
+   "page": "https://bioworld-life.github.io/player/#track=chapter-4-en"
+  },
+  {
+   "id": "chapter-4-vi",
+   "chapter": "chapter-4",
+   "lang": "vi",
+   "threshold": "humans",
+   "title": "Chương 4 — Con Người",
+   "desc": "Học tập tập thể làm loài người khác biệt thế nào.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-4-humans-vi.mp3",
+   "bytes": 242829,
+   "page": "https://bioworld-life.github.io/vi/player/#track=chapter-4-vi"
+  },
+  {
+   "id": "chapter-5-en",
+   "chapter": "chapter-5",
+   "lang": "en",
+   "threshold": "future",
+   "title": "Chapter 5 — Modern World & Future",
+   "desc": "How complexity accelerated — and what comes next.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-5-modern-revolution-future-en.mp3",
+   "bytes": 354861,
+   "page": "https://bioworld-life.github.io/player/#track=chapter-5-en"
+  },
+  {
+   "id": "chapter-5-vi",
+   "chapter": "chapter-5",
+   "lang": "vi",
+   "threshold": "future",
+   "title": "Chương 5 — Thế Giới Hiện Đại & Tương Lai",
+   "desc": "Độ phức tạp tăng tốc ra sao — và điều gì tiếp theo.",
+   "url": "https://bioworld-life.github.io/assets/audio/chapter-5-modern-revolution-future-vi.mp3",
+   "bytes": 375885,
+   "page": "https://bioworld-life.github.io/vi/player/#track=chapter-5-vi"
+  }
+ ],
+ "playlists": [
+  {
+   "id": "big-history-journey",
+   "title": {
+    "en": "🌌 Big History Journey",
+    "vi": "🌌 Hành Trình Lịch Sử Vĩ Đại"
+   },
+   "chapters": [
+    "chapter-1",
+    "chapter-2",
+    "chapter-3",
+    "chapter-4",
+    "chapter-5"
+   ]
+  },
+  {
+   "id": "science-and-meaning",
+   "title": {
+    "en": "🔭 Science & Meaning",
+    "vi": "🔭 Khoa Học & Ý Nghĩa"
+   },
+   "chapters": [
+    "overview",
+    "chapter-4",
+    "chapter-5"
+   ]
+  },
+  {
+   "id": "mysteries",
+   "title": {
+    "en": "🌀 Mysteries of Existence",
+    "vi": "🌀 Bí Ẩn Tồn Tại"
+   },
+   "chapters": [
+    "chapter-1",
+    "chapter-3",
+    "overview"
+   ]
+  },
+  {
+   "id": "philosophy-focus",
+   "title": {
+    "en": "🧭 Philosophy & Focus",
+    "vi": "🧭 Triết Học & Tiêu Điểm"
+   },
+   "chapters": [
+    "chapter-4",
+    "chapter-5",
+    "overview"
+   ]
+  },
+  {
+   "id": "inner-outer-world",
+   "title": {
+    "en": "☯️ Inner World — Outer World",
+    "vi": "☯️ Thế Giới Bên Trong — Bên Ngoài"
+   },
+   "chapters": [
+    "overview",
+    "chapter-3",
+    "chapter-4"
+   ]
+  }
+ ],
+ "ecosystem": [
+  {
+   "id": "library",
+   "en": "📚 Library",
+   "vi": "📚 Thư Viện Sách",
+   "url": "/books/",
+   "url_vi": "/vi/books/"
+  },
+  {
+   "id": "concepts",
+   "en": "💡 Concepts",
+   "vi": "💡 Khái Niệm",
+   "url": "/concepts/",
+   "url_vi": "/vi/concepts/"
+  },
+  {
+   "id": "graph",
+   "en": "🕸️ Knowledge Graph",
+   "vi": "🕸️ Đồ Thị Tri Thức",
+   "url": "/graph/",
+   "url_vi": "/vi/graph/"
+  },
+  {
+   "id": "timeline",
+   "en": "⏳ Timeline",
+   "vi": "⏳ Dòng Thời Gian",
+   "url": "/timeline/",
+   "url_vi": "/vi/timeline/"
+  },
+  {
+   "id": "videos",
+   "en": "🎬 Videos",
+   "vi": "🎬 Video",
+   "url": "/category/videos/",
+   "url_vi": "/vi/category/videos/"
+  },
+  {
+   "id": "educators",
+   "en": "🎓 Educators",
+   "vi": "🎓 Giáo Dục",
+   "url": "/educators/",
+   "url_vi": "/vi/educators/"
+  }
+ ]
+}
