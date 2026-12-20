@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:57:03.657599+00:00",
+ "generated": "2026-12-20T16:22:51.482737+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -133,6 +133,34 @@
    "url": "https://bioworld-life.github.io/assets/audio/chapter-5-modern-revolution-future-vi.mp3",
    "bytes": 375885,
    "page": "https://bioworld-life.github.io/vi/player/#track=chapter-5-vi"
+  },
+  {
+   "id": "article-ai-revolution-history-forecast-en",
+   "kind": "article",
+   "article": "ai-revolution-history-forecast",
+   "chapter": "article",
+   "lang": "en",
+   "threshold": "ai-revolution",
+   "title": "The AI Revolution: From Turing to Today — and the Next 5 and 10 Years",
+   "desc": "A sourced history of artificial intelligence from 1950 to now, then attributed forecasts and scenarios for about 2031 and 2036: jobs, economy, science, education, energy, safety, Viet Nam and Canada. Forecasts are labelled as forecasts, never as fact.",
+   "url": "https://archive.org/download/bioworld-article-audio/ai-revolution-history-forecast-en.mp3",
+   "bytes": 21241965,
+   "duration": 531,
+   "page": "https://bioworld-life.github.io/articles/ai-revolution-history-forecast/"
+  },
+  {
+   "id": "article-ai-revolution-history-forecast-vi",
+   "kind": "article",
+   "article": "ai-revolution-history-forecast",
+   "chapter": "article",
+   "lang": "vi",
+   "threshold": "ai-revolution",
+   "title": "Cách Mạng Trí Tuệ Nhân Tạo: Từ Turing Đến Hôm Nay — và 5, 10 Năm Tới",
+   "desc": "Lịch sử trí tuệ nhân tạo từ 1950 đến nay có nguồn dẫn, rồi các dự báo và kịch bản có ghi rõ tác giả cho khoảng 2031 và 2036: việc làm, kinh tế, khoa học, giáo dục, năng lượng, an toàn, Việt Nam và Canada. Dự báo luôn được gọi là dự báo, không bao giờ là sự thật chắc chắn.",
+   "url": "https://archive.org/download/bioworld-article-audio/ai-revolution-history-forecast-vi.mp3",
+   "bytes": 20295405,
+   "duration": 507,
+   "page": "https://bioworld-life.github.io/vi/articles/ai-revolution-history-forecast/"
   }
  ],
  "playlists": [

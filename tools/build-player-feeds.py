@@ -40,6 +40,21 @@ def tracks():
             out.append({"id":f"{cid}-{lang}","chapter":cid,"lang":lang,"threshold":thr,
               "title":title,"desc":desc,"url":f"{BASE}/assets/audio/{fn}",
               "bytes":os.path.getsize(p),"page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={cid}-{lang}"})
+    # Full-article audio (Henry Dec 20): data/article-audio.json registry
+    reg_path=os.path.join(ROOT,"data/article-audio.json")
+    if os.path.exists(reg_path):
+        reg=load("data/article-audio.json").get("articles",{})
+        arts={a["id"]:a for a in load("data/articles.json")["articles"]}
+        for aid,langs in reg.items():
+            a=arts.get(aid)
+            if not a: continue
+            for lang,info in langs.items():
+                out.append({"id":f"article-{aid}-{lang}","kind":"article","article":aid,
+                  "chapter":"article","lang":lang,"threshold":a.get("threshold",""),
+                  "title":info.get("title") or a[lang]["title"],
+                  "desc":a[lang].get("summary",""),"url":info["url"],
+                  "bytes":info.get("bytes",0),"duration":info.get("duration",0),
+                  "page":BASE+a["url"][lang]})
     return out
 def rss(title,desc,link,items,lang="en"):
     now=format_datetime(datetime.now(timezone.utc))
@@ -83,8 +98,16 @@ def main():
           f"{BASE}/{'vi/' if lang=='vi' else ''}player/",items,lang))
         for typ,name_en,name_vi in (("book","Books","Sách"),("concept","Key Concepts","Khái Niệm Then Chốt"),(None,"Articles","Bài Viết")):
             sel=[a for a in art if typ is None or a["type"]==typ]
-            items=[{"title":a[lang]["title"],"link":BASE+a["url"][lang],"guid":f"bw-{a['type']}-{a['id']}-{lang}",
-                    "desc":a[lang].get("summary") or a[lang].get("definition") or ""} for a in sel]
+            reg={}
+            if os.path.exists(os.path.join(ROOT,"data/article-audio.json")):
+                reg=load("data/article-audio.json").get("articles",{})
+            items=[]
+            for a in sel:
+                it={"title":a[lang]["title"],"link":BASE+a["url"][lang],"guid":f"bw-{a['type']}-{a['id']}-{lang}",
+                    "desc":a[lang].get("summary") or a[lang].get("definition") or ""}
+                info=reg.get(a["id"],{}).get(lang)
+                if info: it["enclosure"]={"url":info["url"],"bytes":info.get("bytes",0)}
+                items.append(it)
             fn=f"{'articles' if typ is None else typ+'s'}-{lang}.xml"
             write(fn,rss(f"Bio World — {name_en}" if lang=="en" else f"Bio World — {name_vi}",
               "BioWorld/Big History encyclopedia updates only." if lang=="en" else "Cập nhật bách khoa BioWorld/Lịch Sử Vĩ Đại.",

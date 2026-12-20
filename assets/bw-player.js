@@ -28,7 +28,8 @@ function render(){const tr=P.tracks.filter(t=>t.lang===LANG);
  $('#app').innerHTML=
   shelf('trend',T.trending,A.filter(a=>a.trending).slice(0,16))+
   `<section><h2>${T.playlists}</h2><div class="rail">${pls}</div></section>`+
-  shelf('lessons','🎧 '+(LANG==='vi'?'Bài học âm thanh':'Audio Lessons'),tr,trackCard)+
+  shelf('articles-audio','🎙️ '+(LANG==='vi'?'Âm thanh bài viết':'Article Audio')+' ('+tr.filter(t=>t.kind==='article').length+')',tr.filter(t=>t.kind==='article'),trackCard)+
+  shelf('lessons','🎧 '+(LANG==='vi'?'Bài học âm thanh':'Audio Lessons'),tr.filter(t=>t.kind!=='article'),trackCard)+
   `<section><h2>${T.masters}</h2><div class="rail">${masters}</div></section>`+
   shelf('sci',T.science,A.filter(a=>a.category==='science-tech').slice(0,16))+
   shelf('mys',T.mysteries,A.filter(a=>['universe','life'].includes(a.threshold)).slice(0,16))+
