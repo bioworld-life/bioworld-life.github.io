@@ -1513,6 +1513,309 @@
     "earth"
    ],
    "path_order": 0
+  },
+  {
+   "slug": "chemistry-2e",
+   "category": "ecology",
+   "icon": "🧪",
+   "color": "#047857",
+   "fields": [
+    "Elements",
+    "Atoms",
+    "Bonding",
+    "Reactions"
+   ],
+   "source_url": "https://openstax.org/details/books/chemistry-2e",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Chemistry 2e",
+    "author": "Flowers, Theopold, Langley & Robinson · OpenStax, Rice University",
+    "summary": "General chemistry in 21 chapters: atoms, molecules and ions, stoichiometry, thermochemistry, electronic structure and periodic properties, bonding, gases, equilibrium, acids and bases, electrochemistry, metals and nonmetals, organic and nuclear chemistry — the elements stars forged, at work on Earth.",
+    "chapters": "Atoms and molecules · Periodic properties · Bonding · Reactions and energy · Equilibrium · Electrochemistry"
+   },
+   "vi": {
+    "title": "Hóa Học 2e",
+    "author": "Flowers, Theopold, Langley & Robinson · OpenStax, Đại học Rice",
+    "summary": "Hóa học đại cương trong 21 chương: nguyên tử, phân tử và ion, tỉ lượng, nhiệt hóa học, cấu trúc electron và tính chất tuần hoàn, liên kết, chất khí, cân bằng, axit và bazơ, điện hóa, kim loại và phi kim, hóa hữu cơ và hóa hạt nhân — các nguyên tố do sao tạo nên, đang vận hành trên Trái Đất.",
+    "chapters": "Nguyên tử và phân tử · Tính chất tuần hoàn · Liên kết · Phản ứng và năng lượng · Cân bằng · Điện hóa"
+   },
+   "threshold": "stars",
+   "cross": [
+    "earth",
+    "life"
+   ],
+   "path_order": 1
+  },
+  {
+   "slug": "chemistry-atoms-first-2e",
+   "category": "ecology",
+   "icon": "⚛️",
+   "color": "#c2410c",
+   "fields": [
+    "Elements",
+    "Atomic Structure",
+    "Bonding",
+    "Periodic Table"
+   ],
+   "source_url": "https://openstax.org/details/books/chemistry-atoms-first-2e",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Chemistry: Atoms First 2e",
+    "author": "Flowers, Neth, Robinson, Theopold & Langley · OpenStax, Rice University",
+    "summary": "The same 21-chapter general chemistry, reordered atoms-first: atomic structure, electron configuration and bonding come early, stoichiometry later — start from the atom and build up to reactions, equilibrium, electrochemistry and organic chemistry.",
+    "chapters": "Atoms first · Electronic structure · Bonding · Composition and stoichiometry · Thermodynamics · Nuclear and organic"
+   },
+   "vi": {
+    "title": "Hóa Học: Nguyên Tử Trước 2e",
+    "author": "Flowers, Neth, Robinson, Theopold & Langley · OpenStax, Đại học Rice",
+    "summary": "Cùng chương trình hóa học đại cương 21 chương, sắp xếp lại theo hướng nguyên tử trước: cấu trúc nguyên tử, cấu hình electron và liên kết đến sớm, tỉ lượng đến sau — bắt đầu từ nguyên tử rồi xây lên phản ứng, cân bằng, điện hóa và hóa hữu cơ.",
+    "chapters": "Nguyên tử trước · Cấu trúc electron · Liên kết · Thành phần và tỉ lượng · Nhiệt động lực học · Hạt nhân và hữu cơ"
+   },
+   "threshold": "stars",
+   "cross": [
+    "earth",
+    "life"
+   ],
+   "path_order": 2
+  },
+  {
+   "slug": "organic-chemistry",
+   "category": "ecology",
+   "icon": "🧬",
+   "color": "#1e3a8a",
+   "fields": [
+    "Elements",
+    "Carbon",
+    "Molecules",
+    "Life Chemistry"
+   ],
+   "source_url": "https://openstax.org/details/books/organic-chemistry",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Organic Chemistry: A Tenth Edition",
+    "author": "John E. McMurry · OpenStax, Rice University",
+    "summary": "McMurry's classic two-semester organic chemistry in 31 chapters, free under open license: structure and bonding, functional groups, stereochemistry, spectroscopy, and the reactions of alkenes, aromatics, carbonyls, amines and biomolecules — carbon chemistry, the bridge from elements to life.",
+    "chapters": "Structure and bonding · Functional groups · Stereochemistry · Spectroscopy · Carbonyl chemistry · Biomolecules"
+   },
+   "vi": {
+    "title": "Hóa Học Hữu Cơ: Ấn Bản Thứ Mười",
+    "author": "John E. McMurry · OpenStax, Đại học Rice",
+    "summary": "Giáo trình hóa hữu cơ kinh điển hai học kỳ của McMurry trong 31 chương, miễn phí theo giấy phép mở: cấu trúc và liên kết, nhóm chức, hóa học lập thể, quang phổ, và phản ứng của anken, hợp chất thơm, cacbonyl, amin và phân tử sinh học — hóa học cacbon, cầu nối từ nguyên tố đến sự sống.",
+    "chapters": "Cấu trúc và liên kết · Nhóm chức · Hóa học lập thể · Quang phổ · Hóa học cacbonyl · Phân tử sinh học"
+   },
+   "threshold": "stars",
+   "cross": [
+    "earth",
+    "life"
+   ],
+   "path_order": 3
+  },
+  {
+   "slug": "college-physics-2e",
+   "category": "ecology",
+   "icon": "🚀",
+   "color": "#0369a1",
+   "fields": [
+    "Physics",
+    "Mechanics",
+    "Energy",
+    "Waves"
+   ],
+   "source_url": "https://openstax.org/details/books/college-physics-2e",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "College Physics 2e",
+    "author": "Urone & Hinrichs · OpenStax, Rice University",
+    "summary": "Algebra-based college physics with real-world and biological applications: motion, forces, energy, momentum, fluids, thermodynamics, waves, electricity, magnetism, optics and modern physics — the laws that govern stars and elements alike.",
+    "chapters": "Motion and forces · Energy · Thermodynamics · Electricity and magnetism · Optics · Modern physics"
+   },
+   "vi": {
+    "title": "Vật Lý Đại Học 2e",
+    "author": "Urone & Hinrichs · OpenStax, Đại học Rice",
+    "summary": "Vật lý đại học dựa trên đại số với ứng dụng thực tế và sinh học: chuyển động, lực, năng lượng, động lượng, chất lưu, nhiệt động lực học, sóng, điện, từ, quang học và vật lý hiện đại — các định luật chi phối sao và nguyên tố.",
+    "chapters": "Chuyển động và lực · Năng lượng · Nhiệt động lực học · Điện và từ · Quang học · Vật lý hiện đại"
+   },
+   "threshold": "universe",
+   "cross": [
+    "stars",
+    "earth"
+   ],
+   "path_order": 0
+  },
+  {
+   "slug": "college-physics-ap-courses-2e",
+   "category": "ecology",
+   "icon": "🎓",
+   "color": "#7c3aed",
+   "fields": [
+    "Physics",
+    "AP Physics",
+    "Mechanics",
+    "Energy"
+   ],
+   "source_url": "https://openstax.org/details/books/college-physics-ap-courses-2e",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "College Physics for AP Courses 2e",
+    "author": "Wolfe, Gasper, Stoke et al. · OpenStax, Rice University",
+    "summary": "AP-aligned college physics: kinematics, Newton's laws, gravitation, energy, momentum, rotation, oscillations, waves, electricity, magnetism and optics, built for inquiry and the Advanced Placement exam.",
+    "chapters": "Kinematics · Gravitation · Energy and momentum · Rotation · Waves · Electricity and optics"
+   },
+   "vi": {
+    "title": "Vật Lý Đại Học Cho Khóa AP 2e",
+    "author": "Wolfe, Gasper, Stoke và cộng sự · OpenStax, Đại học Rice",
+    "summary": "Vật lý đại học theo chương trình AP: động học, định luật Newton, hấp dẫn, năng lượng, động lượng, chuyển động quay, dao động, sóng, điện, từ và quang học, xây dựng cho học tập khám phá và kỳ thi Advanced Placement.",
+    "chapters": "Động học · Hấp dẫn · Năng lượng và động lượng · Chuyển động quay · Sóng · Điện và quang học"
+   },
+   "threshold": "universe",
+   "cross": [
+    "stars"
+   ],
+   "path_order": 1
+  },
+  {
+   "slug": "physics-high-school",
+   "category": "ecology",
+   "icon": "🏫",
+   "color": "#b45309",
+   "fields": [
+    "Physics",
+    "High School",
+    "Mechanics",
+    "Optics"
+   ],
+   "source_url": "https://openstax.org/details/books/physics",
+   "license": "Web reader · PDF · CC BY 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Physics (High School)",
+    "author": "Urone & Hinrichs · OpenStax, Rice University",
+    "summary": "One-year high-school physics in 23 chapters: motion, Newton's laws, energy, thermodynamics, waves and sound, light and optics, electricity and magnetism, the atom and particle physics — a first map of how the universe works.",
+    "chapters": "Motion · Newton's laws · Energy · Waves and light · Electricity and magnetism · Atom and particles"
+   },
+   "vi": {
+    "title": "Vật Lý (Trung Học)",
+    "author": "Urone & Hinrichs · OpenStax, Đại học Rice",
+    "summary": "Vật lý trung học một năm trong 23 chương: chuyển động, định luật Newton, năng lượng, nhiệt động lực học, sóng và âm thanh, ánh sáng và quang học, điện và từ, nguyên tử và vật lý hạt — bản đồ đầu tiên về cách vũ trụ vận hành.",
+    "chapters": "Chuyển động · Định luật Newton · Năng lượng · Sóng và ánh sáng · Điện và từ · Nguyên tử và hạt"
+   },
+   "threshold": "universe",
+   "cross": [
+    "stars"
+   ],
+   "path_order": 2
+  },
+  {
+   "slug": "university-physics-volume-1",
+   "category": "ecology",
+   "icon": "🌌",
+   "color": "#1d4ed8",
+   "fields": [
+    "Physics",
+    "Mechanics",
+    "Waves",
+    "Calculus-Based"
+   ],
+   "source_url": "https://openstax.org/details/books/university-physics-volume-1",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "University Physics Volume 1",
+    "author": "Moebs, Ling & Sanny · OpenStax, Rice University",
+    "summary": "Calculus-based physics, volume 1: units and vectors, motion, Newton's laws, energy, momentum, rotation, gravitation, fluids, oscillations, waves and sound — mechanics from falling apples to orbiting worlds.",
+    "chapters": "Vectors and motion · Newton's laws · Energy and momentum · Rotation · Gravitation · Waves and sound"
+   },
+   "vi": {
+    "title": "Vật Lý Đại Học Tập 1",
+    "author": "Moebs, Ling & Sanny · OpenStax, Đại học Rice",
+    "summary": "Vật lý dựa trên giải tích, tập 1: đơn vị và vectơ, chuyển động, định luật Newton, năng lượng, động lượng, chuyển động quay, hấp dẫn, chất lưu, dao động, sóng và âm thanh — cơ học từ quả táo rơi đến các thế giới trên quỹ đạo.",
+    "chapters": "Vectơ và chuyển động · Định luật Newton · Năng lượng và động lượng · Chuyển động quay · Hấp dẫn · Sóng và âm thanh"
+   },
+   "threshold": "universe",
+   "cross": [
+    "stars",
+    "earth"
+   ],
+   "path_order": 3
+  },
+  {
+   "slug": "university-physics-volume-2",
+   "category": "ecology",
+   "icon": "🔥",
+   "color": "#dc2626",
+   "fields": [
+    "Physics",
+    "Thermodynamics",
+    "Electricity",
+    "Magnetism"
+   ],
+   "source_url": "https://openstax.org/details/books/university-physics-volume-2",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "University Physics Volume 2",
+    "author": "Ling, Sanny & Moebs · OpenStax, Rice University",
+    "summary": "Calculus-based physics, volume 2: temperature and heat, kinetic theory, the laws of thermodynamics, electric charges and fields, circuits, magnetism, induction and electromagnetic waves — the energy physics inside stars.",
+    "chapters": "Temperature and heat · Laws of thermodynamics · Electric fields · Circuits · Magnetism · Electromagnetic waves"
+   },
+   "vi": {
+    "title": "Vật Lý Đại Học Tập 2",
+    "author": "Ling, Sanny & Moebs · OpenStax, Đại học Rice",
+    "summary": "Vật lý dựa trên giải tích, tập 2: nhiệt độ và nhiệt, thuyết động học, các định luật nhiệt động lực học, điện tích và điện trường, mạch điện, từ trường, cảm ứng và sóng điện từ — vật lý năng lượng bên trong các sao.",
+    "chapters": "Nhiệt độ và nhiệt · Định luật nhiệt động lực học · Điện trường · Mạch điện · Từ trường · Sóng điện từ"
+   },
+   "threshold": "stars",
+   "cross": [
+    "universe",
+    "earth"
+   ],
+   "path_order": 4
+  },
+  {
+   "slug": "university-physics-volume-3",
+   "category": "ecology",
+   "icon": "🔭",
+   "color": "#0f766e",
+   "fields": [
+    "Physics",
+    "Optics",
+    "Relativity",
+    "Quantum"
+   ],
+   "source_url": "https://openstax.org/details/books/university-physics-volume-3",
+   "license": "Web reader · PDF · CC BY-NC-SA 4.0 · Access for free at openstax.org",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "University Physics Volume 3",
+    "author": "Ling, Sanny & Moebs · OpenStax, Rice University",
+    "summary": "Calculus-based physics, volume 3: optics, interference and diffraction, special relativity, photons, quantum mechanics, atoms, molecules, condensed matter, nuclear and particle physics — from starlight to the building blocks of matter.",
+    "chapters": "Optics · Relativity · Photons and quantum · Atoms and molecules · Nuclear physics · Particles"
+   },
+   "vi": {
+    "title": "Vật Lý Đại Học Tập 3",
+    "author": "Ling, Sanny & Moebs · OpenStax, Đại học Rice",
+    "summary": "Vật lý dựa trên giải tích, tập 3: quang học, giao thoa và nhiễu xạ, thuyết tương đối hẹp, photon, cơ học lượng tử, nguyên tử, phân tử, vật chất ngưng tụ, vật lý hạt nhân và hạt — từ ánh sáng sao đến các khối xây dựng của vật chất.",
+    "chapters": "Quang học · Tương đối · Photon và lượng tử · Nguyên tử và phân tử · Vật lý hạt nhân · Hạt"
+   },
+   "threshold": "universe",
+   "cross": [
+    "stars"
+   ],
+   "path_order": 5
   }
  ],
  "thresholds": [
