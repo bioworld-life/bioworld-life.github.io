@@ -1,0 +1,42 @@
+(function(){
+const lang=document.documentElement.lang==='vi'?'vi':'en';
+const root=lang==='vi'?'/vi/':'/';
+const fold=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let data=null;
+async function load(){if(data)return data;const r=await fetch('/data/articles.json');data=await r.json();return data}
+function score(a,q){const t=fold(a[lang].title),x=fold(a[lang].title+' '+a[lang].summary+' '+a[lang].author+' '+(a.fields||[]).join(' ')+' '+a.category+' '+a.threshold);let s=0;fold(q).split(/\W+/).filter(Boolean).forEach(w=>{if(t.includes(w))s+=8;if(x.includes(w))s+=2});return s}
+function card(a){return `<a class="card" href="${a.url[lang]}"><div class="cover" style="background:linear-gradient(150deg,${a.color},#07130c)"><span class="ic">${a.icon}</span><b>${a[lang].title}</b></div><p class="org">${a[lang].author}</p><p class="meta">${a.type} · ${a.category_label[lang]} · ${a.threshold_label[lang]}</p><p>${a[lang].summary}</p><span class="btn">${lang==='vi'?'Đọc bài':'Read article'} →</span></a>`}
+async function searchInit(){
+ const input=document.getElementById('ency-search'),box=document.getElementById('suggest'),form=document.getElementById('ency-form');if(!input)return;
+ const d=await load();let active=-1;
+ function render(){const q=input.value.trim();if(q.length<2){box.innerHTML='';box.hidden=true;return}
+  const hits=d.articles.map(a=>[score(a,q),a]).filter(x=>x[0]>0).sort((a,b)=>b[0]-a[0]).slice(0,8);
+  box.innerHTML=hits.map(x=>`<a href="${x[1].url[lang]}"><b>${x[1][lang].title}</b><small>${x[1].category_label[lang]} · ${x[1][lang].summary}</small></a>`).join('')||`<a href="${root}browse/?q=${encodeURIComponent(q)}">${lang==='vi'?'Không thấy gợi ý — tìm toàn bộ':'No suggestion — search everything'}</a>`;
+  box.hidden=false;active=-1}
+ input.addEventListener('input',render);input.addEventListener('focus',render);
+ input.addEventListener('keydown',e=>{const links=[...box.querySelectorAll('a')];if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();active=(active+(e.key==='ArrowDown'?1:-1)+links.length)%links.length;links.forEach((a,i)=>a.classList.toggle('active',i===active))}if(e.key==='Enter'&&active>=0){e.preventDefault();location.href=links[active].href}if(e.key==='Escape')box.hidden=true});
+ document.addEventListener('click',e=>{if(!form.contains(e.target))box.hidden=true});
+ form.addEventListener('submit',e=>{e.preventDefault();location.href=root+'browse/?q='+encodeURIComponent(input.value.trim())});
+}
+async function browseInit(){
+ const grid=document.getElementById('browse-grid');if(!grid)return;const d=await load();
+ const q=document.getElementById('browse-q'),cat=document.getElementById('browse-cat'),th=document.getElementById('browse-threshold'),sort=document.getElementById('browse-sort'),meta=document.getElementById('browse-meta');
+ const p=new URLSearchParams(location.search);q.value=p.get('q')||'';cat.value=p.get('cat')||'';th.value=p.get('threshold')||'';
+ function render(){let hits=d.articles.filter(a=>(!q.value||score(a,q.value)>0)&&(!cat.value||a.category===cat.value)&&(!th.value||a.threshold===th.value));
+  if(sort.value==='title')hits.sort((a,b)=>a[lang].title.localeCompare(b[lang].title,lang));
+  else if(sort.value==='recent')hits.sort((a,b)=>(b.updated||'').localeCompare(a.updated||''));
+  else if(sort.value==='path')hits.sort((a,b)=>(a.path_order||0)-(b.path_order||0));
+  else if(q.value)hits.sort((a,b)=>score(b,q.value)-score(a,q.value));
+  grid.innerHTML=hits.map(card).join('');meta.textContent=hits.length+' / '+d.articles.length+(lang==='vi'?' bài':' articles');
+  history.replaceState(null,'','?'+new URLSearchParams({q:q.value,cat:cat.value,threshold:th.value}).toString())}
+ [q,cat,th,sort].forEach(el=>el.addEventListener('input',render));render();
+}
+async function dailyInit(){
+ const el=document.getElementById('daily-article');if(!el)return;const d=await load();
+ const day=Math.floor(Date.now()/86400000),a=d.articles[day%d.articles.length];
+ el.innerHTML=`<span class="eyebrow">${lang==='vi'?'Bài của ngày':'Article of the day'}</span><h2>${a[lang].title}</h2><p>${a[lang].summary}</p><b>${lang==='vi'?'Đọc ngay':'Read now'} →</b>`;el.href=a.url[lang];
+ const tr=document.getElementById('trending');if(tr)tr.innerHTML=d.articles.filter(x=>x.trending).slice(0,5).map(a=>`<a href="${a.url[lang]}"><span class="eyebrow">${a.category_label[lang]}</span><b>${a[lang].title}</b><span>${a[lang].summary}</span></a>`).join('');
+ const rec=document.getElementById('recent');if(rec)rec.innerHTML=[...d.articles].sort((a,b)=>(b.updated||'').localeCompare(a.updated||'')).slice(0,6).map(card).join('');
+}
+document.addEventListener('DOMContentLoaded',()=>{searchInit();browseInit();dailyInit()});
+})();

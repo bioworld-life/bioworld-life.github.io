@@ -1,0 +1,152 @@
+[
+  {
+    "id": "cognitive-revolution",
+    "en": "Cognitive Revolution",
+    "vi": "Cách mạng Nhận thức",
+    "provenance": "Sapiens Ch2 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Humans",
+    "definition_en": "Language let Sapiens cooperate flexibly in large numbers through shared stories.",
+    "definition_vi": "Ngôn ngữ giúp Sapiens hợp tác linh hoạt số đông nhờ câu chuyện chung.",
+    "related": [
+      "imagined-order",
+      "gossip"
+    ]
+  },
+  {
+    "id": "imagined-order",
+    "en": "Imagined Order",
+    "vi": "Trật tự Tưởng tượng",
+    "provenance": "Sapiens Ch6 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Agriculture",
+    "definition_en": "Money, empires and religions coordinate strangers who believe the same story.",
+    "definition_vi": "Tiền, đế chế, tôn giáo phối hợp người lạ cùng tin một câu chuyện.",
+    "related": [
+      "cognitive-revolution",
+      "money"
+    ]
+  },
+  {
+    "id": "agricultural-trap",
+    "en": "Agricultural Trap",
+    "vi": "Bẫy Nông nghiệp",
+    "provenance": "Sapiens Ch5 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Agriculture",
+    "definition_en": "Farming fed more people but often worsened individual diet, health and leisure.",
+    "definition_vi": "Nông nghiệp nuôi nhiều người hơn nhưng thường làm ăn uống, sức khỏe, nhàn rỗi cá nhân tệ hơn.",
+    "related": [
+      "imagined-order"
+    ]
+  },
+  {
+    "id": "money",
+    "en": "Money as Trust",
+    "vi": "Tiền là Niềm tin",
+    "provenance": "Sapiens Ch10 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Agriculture",
+    "definition_en": "Money works because everyone trusts everyone else to accept it.",
+    "definition_vi": "Tiền vận hành vì mọi người tin người khác sẽ chấp nhận nó.",
+    "related": [
+      "imagined-order"
+    ]
+  },
+  {
+    "id": "scientific-revolution",
+    "en": "Scientific Revolution",
+    "vi": "Cách mạng Khoa học",
+    "provenance": "Sapiens Ch14 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Modern",
+    "definition_en": "Admitting ignorance and funding research turned knowledge into power.",
+    "definition_vi": "Thừa nhận vô minh và đầu tư nghiên cứu biến tri thức thành sức mạnh.",
+    "related": [
+      "capitalist-creed"
+    ]
+  },
+  {
+    "id": "capitalist-creed",
+    "en": "Capitalist Creed",
+    "vi": "Tín điều Tư bản",
+    "provenance": "Sapiens Ch16 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Modern",
+    "definition_en": "Credit and growth beliefs channelled resources into future production.",
+    "definition_vi": "Niềm tin tín dụng và tăng trưởng dẫn nguồn lực vào sản xuất tương lai.",
+    "related": [
+      "scientific-revolution"
+    ]
+  },
+  {
+    "id": "new-human-agenda",
+    "en": "New Human Agenda",
+    "vi": "Nghị sự Nhân loại Mới",
+    "provenance": "Homo Deus Ch1 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Future",
+    "definition_en": "As famine, plague and war recede, immortality, happiness and divinity rise.",
+    "definition_vi": "Khi đói, dịch, chiến tranh lùi, bất tử, hạnh phúc, thần thánh nổi lên.",
+    "related": [
+      "dataism",
+      "humanism"
+    ]
+  },
+  {
+    "id": "humanism",
+    "en": "Humanism",
+    "vi": "Chủ nghĩa Nhân văn",
+    "provenance": "Homo Deus Ch7 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Modern",
+    "definition_en": "Human feelings and choices became the source of meaning and authority.",
+    "definition_vi": "Cảm xúc và lựa chọn con người thành nguồn ý nghĩa, thẩm quyền.",
+    "related": [
+      "dataism",
+      "liberal-story"
+    ]
+  },
+  {
+    "id": "dataism",
+    "en": "Dataism",
+    "vi": "Chủ nghĩa Dữ liệu",
+    "provenance": "Homo Deus Ch11 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Future",
+    "definition_en": "A worldview valuing data flow and algorithms over human feelings.",
+    "definition_vi": "Thế giới quan coi dòng dữ liệu và thuật toán hơn cảm xúc con người.",
+    "related": [
+      "humanism",
+      "new-human-agenda"
+    ]
+  },
+  {
+    "id": "liberal-story",
+    "en": "Liberal Story",
+    "vi": "Câu chuyện Tự do",
+    "provenance": "21 Lessons Ch1 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Future",
+    "definition_en": "Democracy, rights and markets as guiding story — now cracked.",
+    "definition_vi": "Dân chủ, nhân quyền, thị trường là câu chuyện dẫn đường — nay rạn nứt.",
+    "related": [
+      "disillusionment",
+      "humanism"
+    ]
+  },
+  {
+    "id": "disillusionment",
+    "en": "Disillusionment",
+    "vi": "Vỡ mộng",
+    "provenance": "21 Lessons Ch1 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Future",
+    "definition_en": "No grand story left: shock, panic risk, need for updated story.",
+    "definition_vi": "Không còn câu chuyện lớn: sốc, nguy cơ hoảng loạn, cần câu chuyện mới.",
+    "related": [
+      "liberal-story"
+    ]
+  },
+  {
+    "id": "irrelevance",
+    "en": "Fear of Irrelevance",
+    "vi": "Sợ Không còn Quan trọng",
+    "provenance": "21 Lessons Ch2 — Yuval Noah Harari (original Bio World summary)",
+    "threshold": "Future",
+    "definition_en": "Automation shifts fear from exploitation to being unnecessary.",
+    "definition_vi": "Tự động hóa chuyển nỗi sợ từ bị bóc lột sang không cần thiết.",
+    "related": [
+      "dataism"
+    ]
+  }
+]
