@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:56:17.278532+00:00",
+ "generated": "2026-12-20T18:30:16.263843+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -161,6 +161,34 @@
    "bytes": 20295405,
    "duration": 507,
    "page": "https://bioworld-life.github.io/vi/articles/ai-revolution-history-forecast/"
+  },
+  {
+   "id": "article-history-01-01-1804-en",
+   "kind": "article",
+   "article": "history-01-01-1804",
+   "chapter": "article",
+   "lang": "en",
+   "threshold": "modern",
+   "title": "Haiti Declares Independence",
+   "desc": "Haiti declared independence from France, becoming the first independent Black republic in the modern world after a successful revolt by enslaved people.",
+   "url": "https://archive.org/download/bioworld-article-audio/history-01-01-1804-en.mp3",
+   "bytes": 4821165,
+   "duration": 120,
+   "page": "https://bioworld-life.github.io/timeline/history-01-01-1804/"
+  },
+  {
+   "id": "article-history-01-01-1804-vi",
+   "kind": "article",
+   "article": "history-01-01-1804",
+   "chapter": "article",
+   "lang": "vi",
+   "threshold": "modern",
+   "title": "Haiti tuyên bố độc lập",
+   "desc": "Haiti tuyên bố độc lập khỏi Pháp, trở thành nước cộng hòa da đen độc lập đầu tiên trong thế giới hiện đại sau cuộc nổi dậy thành công của người bị nô lệ hóa.",
+   "url": "https://archive.org/download/bioworld-article-audio/history-01-01-1804-vi.mp3",
+   "bytes": 4743405,
+   "duration": 119,
+   "page": "https://bioworld-life.github.io/vi/timeline/history-01-01-1804/"
   }
  ],
  "playlists": [

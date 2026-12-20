@@ -171,6 +171,88 @@
      }
     ]
    }
+  },
+  "history-01-01-1804": {
+   "en": {
+    "url": "https://archive.org/download/bioworld-article-audio/history-01-01-1804-en.mp3",
+    "bytes": 4821165,
+    "duration": 120,
+    "title": "Haiti Declares Independence",
+    "transcriptCues": [
+     {
+      "start": 0,
+      "text": "Haiti Declares Independence"
+     },
+     {
+      "start": 1.9,
+      "text": "Haiti declared independence from France, becoming the first independent Black republic in the modern world after a successful revolt by enslaved people."
+     },
+     {
+      "start": 12.5,
+      "text": "What happened"
+     },
+     {
+      "start": 13.4,
+      "text": "On 1 January 1804, at Gonaïves, Jean-Jacques Dessalines proclaimed the independence of Haiti. The new state replaced the French colony of Saint-Domingue, once the richest sugar colony in the Caribbean, built on the forced labour of enslaved Africans. Haiti became the first independent Black republic"
+     },
+     {
+      "start": 41.3,
+      "text": "From revolt to independence"
+     },
+     {
+      "start": 43.2,
+      "text": "The struggle began in August 1791, when enslaved people in the north of Saint-Domingue rose in revolt. Over the following years, leaders such as Toussaint Louverture turned the uprising into an organized fight that abolished slavery in the colony and defeated Spanish, British and French forces. In 1"
+     },
+     {
+      "start": 86.9,
+      "text": "Why it matters"
+     },
+     {
+      "start": 87.8,
+      "text": "Haiti was the only state in history founded by a successful revolt of enslaved people. Its independence challenged the Atlantic slave system and inspired enslaved and free Black people across the Americas, while slaveholding powers reacted with fear and isolation. France recognized Haiti only in 182"
+     }
+    ]
+   },
+   "vi": {
+    "url": "https://archive.org/download/bioworld-article-audio/history-01-01-1804-vi.mp3",
+    "bytes": 4743405,
+    "duration": 119,
+    "title": "Haiti tuyên bố độc lập",
+    "transcriptCues": [
+     {
+      "start": 0,
+      "text": "Haiti tuyên bố độc lập"
+     },
+     {
+      "start": 1.4,
+      "text": "Haiti tuyên bố độc lập khỏi Pháp, trở thành nước cộng hòa da đen độc lập đầu tiên trong thế giới hiện đại sau cuộc nổi dậy thành công của người bị nô lệ hóa."
+     },
+     {
+      "start": 11.7,
+      "text": "Chuyện gì đã xảy ra"
+     },
+     {
+      "start": 12.9,
+      "text": "Ngày 1 tháng 1 năm 1804, tại Gonaïves, Jean-Jacques Dessalines tuyên bố Haiti độc lập. Quốc gia mới thay thế thuộc địa Saint-Domingue của Pháp, từng là thuộc địa đường giàu nhất vùng Caribe, được xây dựng bằng lao động cưỡng bức của người châu Phi bị nô lệ hóa. Haiti trở thành nước cộng hòa da đen đ"
+     },
+     {
+      "start": 38.6,
+      "text": "Từ cuộc nổi dậy đến độc lập"
+     },
+     {
+      "start": 40.3,
+      "text": "Cuộc đấu tranh bắt đầu vào tháng 8 năm 1791, khi những người bị nô lệ hóa ở miền bắc Saint-Domingue nổi dậy. Trong những năm sau đó, các lãnh đạo như Toussaint Louverture biến cuộc nổi dậy thành một cuộc chiến có tổ chức, bãi bỏ chế độ nô lệ trong thuộc địa và đánh bại quân Tây Ban Nha, Anh và Pháp."
+     },
+     {
+      "start": 83.1,
+      "text": "Vì sao sự kiện này quan trọng"
+     },
+     {
+      "start": 85.0,
+      "text": "Haiti là quốc gia duy nhất trong lịch sử được thành lập từ một cuộc nổi dậy thành công của những người bị nô lệ hóa. Nền độc lập của Haiti thách thức hệ thống nô lệ Đại Tây Dương và truyền cảm hứng cho người da đen, cả bị nô lệ lẫn tự do, khắp châu Mỹ, trong khi các cường quốc nô lệ phản ứng bằng sợ"
+     }
+    ]
+   }
   }
  }
 }
