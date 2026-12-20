@@ -185,6 +185,57 @@ def rss(title,desc,link,items,lang="en",feed_name=None):
       f"<title>{esc(title)}</title><link>{esc(link)}</link><description>{esc(desc)}</description>"
       f"<language>{'vi' if lang=='vi' else 'en'}</language><lastBuildDate>{last}</lastBuildDate>"
       + "".join(body) + "</channel></rss>\n")
+
+def mv_audiobooks_feed(tr):
+    # MyVietnam-player-compatible feed: one item per book/series,
+    # <myvn:tracks> JSON [[title,url],...]. Private Harari item has
+    # no public tracks, links the noindex private shelf only.
+    groups={}
+    for t in tr:
+        if t.get("kind")=="book":
+            key=re.sub(r"-(en|vi)$","",t["id"]); title=t["title"]
+            title=re.sub(r" — (Chapter|Chương) \d+$","",title)
+        elif t.get("kind")=="article":
+            key="article-audio-"+t["lang"]
+            title="Article Audio — English" if t["lang"]=="en" else "Âm Thanh Bài Viết — Tiếng Việt"
+        elif not t.get("kind"):
+            key="big-history-lessons-"+t["lang"]
+            title="Big History Lessons — English" if t["lang"]=="en" else "Bài Học Lịch Sử Vĩ Đại — Tiếng Việt"
+        else: continue
+        g=groups.setdefault(key,{"title":title,"tracks":[],"lang":t["lang"]})
+        g["tracks"].append([t["title"],t["url"]])
+    items=[]
+    for key,g in groups.items():
+        items.append({"title":g["title"],"link":BASE+"/player/#"+key,"guid":"bw-mv-"+key,
+          "desc":"BioWorld audiobook / audio series.","tracks":g["tracks"]})
+    items.append({"title":"Harari Trilogy — Private Library","link":BASE+"/harari/",
+      "guid":"bw-mv-harari-private","desc":"Sapiens · Homo Deus · 21 Lessons. Private shelf.",
+      "tracks":[]})
+    body=[]
+    for it in items:
+        trk=json.dumps(it["tracks"],ensure_ascii=False)
+        body.append(f"<item><title>{esc(it['title'])}</title><link>{esc(it['link'])}</link>"
+          f"<guid isPermaLink=\"false\">{esc(it['guid'])}</guid>"
+          f"<description>{esc(it['desc'])}</description>"
+          f"<category>BioWorld Books</category>"
+          f"<myvn:tracks><![CDATA[{trk}]]></myvn:tracks></item>")
+    xml=('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" '
+      'xmlns:myvn="https://bioworld-life.github.io/ns/myvn"><channel>'
+      "<title>BioWorld Audio Books</title><link>"+BASE+"/player/</link>"
+      "<description>BioWorld books, open textbooks and article audio.</description>"
+      +"".join(body)+"</channel></rss>\n")
+    fp=os.path.join(ROOT,"feeds","audiobooks.xml")
+    if not os.path.exists(fp) or open(fp,encoding="utf-8").read()!=xml:
+        open(fp,"w",encoding="utf-8").write(xml)
+    idx={"v":1,"kind":"books","shelves":["BioWorld Books"],
+      "items":[[it["guid"],it["title"],"",0,"","#"+it["guid"].replace("bw-mv-",""),
+                "BioWorld",len(it["tracks"])] for it in items]}
+    ip=os.path.join(ROOT,"player","index-books.json")
+    txt=json.dumps(idx,ensure_ascii=False)
+    if not os.path.exists(ip) or open(ip,encoding="utf-8").read()!=txt:
+        open(ip,"w",encoding="utf-8").write(txt)
+    return len(items)
+
 def main():
     art=load("data/articles.json")["articles"]; tr=tracks()
     for t in tr:
@@ -250,5 +301,5 @@ def main():
     items=[{"title":t["title"],"link":t["page"],"guid":"bw-"+t["id"],"desc":t["desc"],
             "enclosure":{"url":t["url"],"bytes":t["bytes"]}} for t in tr]
     write("audio-all.xml",rss("Bio World Audio — EN + VI","All Big History audio lessons, English and Vietnamese.",BASE+"/player/",items,"en","audio-all.xml"))
-    print(f"tracks={len(tr)} articles={len(art)} feeds=9")
+    print(f"tracks={len(tr)} articles={len(art)} feeds=9 mv_items={mv_audiobooks_feed(tr)}")
 if __name__=="__main__": main()
