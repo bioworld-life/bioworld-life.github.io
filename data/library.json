@@ -1563,6 +1563,16 @@
    "time": "Today → tomorrow",
    "time_vi": "Hôm nay → ngày mai",
    "chapter": "chapter-5-modern-revolution-future.html"
+  },
+  {
+   "id": "ai-revolution",
+   "n": 9,
+   "icon": "🤖",
+   "en": "The AI Revolution",
+   "vi": "Cách Mạng Trí Tuệ Nhân Tạo",
+   "time": "2012 → today → tomorrow",
+   "time_vi": "2012 → nay → mai sau",
+   "chapter": "chapter-5-modern-revolution-future.html"
   }
  ]
 }

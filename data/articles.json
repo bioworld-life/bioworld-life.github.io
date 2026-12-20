@@ -582,6 +582,16 @@
    "time": "Today → tomorrow",
    "time_vi": "Hôm nay → ngày mai",
    "chapter": "chapter-5-modern-revolution-future.html"
+  },
+  {
+   "id": "ai-revolution",
+   "n": 9,
+   "icon": "🤖",
+   "en": "The AI Revolution",
+   "vi": "Cách Mạng Trí Tuệ Nhân Tạo",
+   "time": "2012 → today → tomorrow",
+   "time_vi": "2012 → nay → mai sau",
+   "chapter": "chapter-5-modern-revolution-future.html"
   }
  ],
  "articles": [
@@ -5870,6 +5880,47 @@
    "updated": "2026-12-19",
    "path_order": 8,
    "trending": true,
+   "subcategory": "",
+   "subcategory_label": {
+    "en": "",
+    "vi": ""
+   }
+  },
+  {
+   "id": "threshold-ai-revolution",
+   "type": "threshold",
+   "icon": "🤖",
+   "color": "#14532d",
+   "category": "history-society",
+   "category_label": {
+    "en": "History & Society",
+    "vi": "Lịch Sử & Xã Hội"
+   },
+   "threshold": "ai-revolution",
+   "threshold_label": {
+    "en": "The AI Revolution",
+    "vi": "Cách Mạng Trí Tuệ Nhân Tạo"
+   },
+   "fields": [
+    "Big History"
+   ],
+   "en": {
+    "title": "9. The AI Revolution",
+    "author": "Big History · Henry Phạm Đức Hải",
+    "summary": "Threshold 9 · 2012 → today → tomorrow. Books, audio, video and learning path in one place."
+   },
+   "vi": {
+    "title": "9. Cách Mạng Trí Tuệ Nhân Tạo",
+    "author": "Lịch Sử Vĩ Đại · Henry Phạm Đức Hải",
+    "summary": "Ngưỡng 9 · 2012 → nay → mai sau. Sách, âm thanh, video và lộ trình học trong một nơi."
+   },
+   "url": {
+    "en": "/journey/ai-revolution/",
+    "vi": "/vi/journey/ai-revolution/"
+   },
+   "updated": "2026-12-19",
+   "path_order": 9,
+   "trending": false,
    "subcategory": "",
    "subcategory_label": {
     "en": "",
