@@ -38,5 +38,6 @@ async function dailyInit(){
  const tr=document.getElementById('trending');if(tr)tr.innerHTML=d.articles.filter(x=>x.trending).slice(0,5).map(a=>`<a href="${a.url[lang]}"><span class="eyebrow">${a.category_label[lang]}</span><b>${a[lang].title}</b><span>${a[lang].summary}</span></a>`).join('');
  const rec=document.getElementById('recent');if(rec)rec.innerHTML=[...d.articles].sort((a,b)=>(b.updated||'').localeCompare(a.updated||'')).slice(0,6).map(card).join('');
 }
-document.addEventListener('DOMContentLoaded',()=>{searchInit();browseInit();dailyInit()});
+async function todayInit(){const t=document.getElementById('today-title');if(!t)return;const d=await (await fetch('/data/events.json')).json();const now=new Date(),key=String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');const ev=d.events.find(x=>x.date===key)||d.events[now.getDate()%d.events.length];t.textContent=ev[lang];document.getElementById('today-text').textContent=lang==='vi'?ev.text_vi:ev.text_en}
+document.addEventListener('DOMContentLoaded',()=>{searchInit();browseInit();dailyInit();todayInit()});
 })();

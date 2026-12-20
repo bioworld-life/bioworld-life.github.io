@@ -1,0 +1,100 @@
+{
+ "events": [
+  {
+   "date": "01-01",
+   "en": "Universe",
+   "vi": "Vũ Trụ",
+   "text_en": "A new year begins — start at the Big Bang, 13.8 billion years ago.",
+   "text_vi": "Năm mới bắt đầu — khởi đầu từ Vụ Nổ Lớn, 13,8 tỉ năm trước.",
+   "threshold": "universe"
+  },
+  {
+   "date": "02-12",
+   "en": "Darwin Day",
+   "vi": "Ngày Darwin",
+   "text_en": "Charles Darwin was born in 1809; evolution unifies biology.",
+   "text_vi": "Charles Darwin sinh năm 1809; tiến hóa thống nhất sinh học.",
+   "threshold": "life"
+  },
+  {
+   "date": "03-20",
+   "en": "Equinox",
+   "vi": "Xuân Phân",
+   "text_en": "Earth’s tilt makes the seasons; ecology follows light.",
+   "text_vi": "Độ nghiêng Trái Đất tạo mùa; sinh thái theo ánh sáng.",
+   "threshold": "earth"
+  },
+  {
+   "date": "04-22",
+   "en": "Earth Day",
+   "vi": "Ngày Trái Đất",
+   "text_en": "Planetary stewardship: ecosystems, climate and collective learning.",
+   "text_vi": "Chăm sóc hành tinh: hệ sinh thái, khí hậu và học tập thể.",
+   "threshold": "earth"
+  },
+  {
+   "date": "05-22",
+   "en": "Biodiversity Day",
+   "vi": "Ngày Đa Dạng Sinh Học",
+   "text_en": "Life’s variety is evolution’s living archive.",
+   "text_vi": "Đa dạng sự sống là kho lưu trữ sống của tiến hóa.",
+   "threshold": "life"
+  },
+  {
+   "date": "06-21",
+   "en": "Solstice",
+   "vi": "Hạ Chí",
+   "text_en": "Solar energy drives photosynthesis and food webs.",
+   "text_vi": "Năng lượng mặt trời nuôi quang hợp và lưới thức ăn.",
+   "threshold": "life"
+  },
+  {
+   "date": "07-20",
+   "en": "Moon Landing",
+   "vi": "Đặt Chân Lên Mặt Trăng",
+   "text_en": "Apollo 11 landed in 1969 — collective learning leaves Earth.",
+   "text_vi": "Apollo 11 hạ cánh năm 1969 — học tập thể rời Trái Đất.",
+   "threshold": "modern"
+  },
+  {
+   "date": "08-12",
+   "en": "Youth Day",
+   "vi": "Ngày Thanh Niên",
+   "text_en": "Young learners inherit the future threshold.",
+   "text_vi": "Người trẻ thừa hưởng ngưỡng tương lai.",
+   "threshold": "future"
+  },
+  {
+   "date": "09-21",
+   "en": "Peace Day",
+   "vi": "Ngày Hòa Bình",
+   "text_en": "Institutions and empathy shape civilization.",
+   "text_vi": "Thể chế và đồng cảm định hình văn minh.",
+   "threshold": "agriculture"
+  },
+  {
+   "date": "10-04",
+   "en": "Space Week",
+   "vi": "Tuần Lễ Vũ Trụ",
+   "text_en": "Sputnik launched in 1957; the Modern Revolution accelerates.",
+   "text_vi": "Sputnik phóng năm 1957; Cách Mạng Hiện Đại tăng tốc.",
+   "threshold": "modern"
+  },
+  {
+   "date": "11-24",
+   "en": "Origin of Species",
+   "vi": "Nguồn Gốc Các Loài",
+   "text_en": "Darwin published in 1859.",
+   "text_vi": "Darwin xuất bản năm 1859.",
+   "threshold": "life"
+  },
+  {
+   "date": "12-19",
+   "en": "Bio World",
+   "vi": "Bio World",
+   "text_en": "Henry’s bilingual Big History encyclopedia grows.",
+   "text_vi": "Bách khoa Lịch Sử Vĩ Đại song ngữ của Henry lớn lên.",
+   "threshold": "future"
+  }
+ ]
+}

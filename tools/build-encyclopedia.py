@@ -128,6 +128,7 @@ def home_block(lang):
  <div class="feature"><a class="feature-main" id="daily-article" href="{root}browse/"><span class="eyebrow">{"Bài của ngày" if lang=="vi" else "Article of the day"}</span><h2>Bio World</h2></a><div class="rail" id="trending"></div></div>
  <h2>{"Duyệt theo chủ đề" if lang=="vi" else "Browse by category"}</h2><div class="catgrid">{cats}</div>
  <h2>{"Mới cập nhật" if lang=="vi" else "Recently updated"}</h2><div class="grid" id="recent"></div>
+ <section class="panel" id="today-history"><span class="eyebrow">{"Hôm Nay Trong Lịch Sử" if lang=="vi" else "Today in History"}</span><h2 id="today-title">Big History</h2><p id="today-text"></p><p><a href="{root}timeline/">{"Dòng thời gian sự kiện →" if lang=="vi" else "Significant events timeline →"}</a> · <a href="{root}educators/">{"Tài nguyên giáo viên →" if lang=="vi" else "Educator resources →"}</a></p><blockquote>“{"Chúng ta là cách vũ trụ tự biết chính mình." if lang=="vi" else "We are a way for the universe to know itself."}” — Carl Sagan</blockquote></section>
  <p><a class="chip" href="{root}browse/">{"Tìm & lọc toàn bộ →" if lang=="vi" else "Search & filter everything →"}</a> <a class="chip" href="{root}concepts/">💡 {len(concepts)} {"khái niệm" if lang=="vi" else "concepts"}</a> <a class="chip" href="{root}graph/">🕸️ {"Đồ thị tương tác" if lang=="vi" else "Interactive graph"}</a></p></section>'''
 # Patch homes: insert topbar+encyclopedia after hero, remove old static library shelves before Big History
 for lang,path in [('en','index.html'),('vi','vi/index.html')]:
@@ -136,10 +137,11 @@ for lang,path in [('en','index.html'),('vi','vi/index.html')]:
  if '/assets/encyclopedia.js' not in s:s=s.replace('</body>','<script src="/assets/encyclopedia.js" defer></script></body>')
  s=re.sub(r'<nav class="topbar">.*?</nav>','',s,flags=re.S)
  s=s.replace('<main class="wrap">',topbar(lang)+'<main class="wrap">',1)
- start=s.find('<div class="controls"><input id="askq"');end=s.find('<section id="big-history">')
- if start!=-1 and end!=-1:
-  ask=s[start:s.find('<section class="panel"><h2>🌌',start)] if '<section class="panel"><h2>🌌' in s[start:end] else ''
-  s=s[:start]+home_block(lang)+ask+s[end:]
+ end=s.find('<section id="big-history">')
+ starts=[x for x in [s.find('<section id="encyclopedia">'),s.find('<div class="controls"><input id="askq"')] if x!=-1]
+ if starts and end!=-1:
+  ask=f'<div class="controls"><input id="askq" placeholder="{"Hỏi: ví dụ tế bào tạo năng lượng thế nào?" if lang=="vi" else "Ask: e.g. how do cells make energy?"}"><button class="chip on" id="askbtn">{"Hỏi" if lang=="vi" else "Ask"}</button></div><div id="answer"></div>'
+  s=s[:min(starts)]+home_block(lang)+ask+s[end:]
  open(os.path.join(ROOT,path),'w').write(s)
 # Browse + category pages
 for lang in ('en','vi'):
@@ -198,11 +200,33 @@ for lang in ('en','vi'):
   if '/assets/encyclopedia.css' not in s:s=s.replace('</style>','</style><link rel="stylesheet" href="/assets/encyclopedia.css">',1)
   s=s.replace('<main class="wrap">',topbar(lang)+'<main class="wrap">',1)
   open(p,'w').write(s)
+# Canadian Encyclopedia patterns: Today in History, events, educators
+EVENTS=[
+('01-01','Universe','Vũ Trụ','A new year begins — start at the Big Bang, 13.8 billion years ago.','Năm mới bắt đầu — khởi đầu từ Vụ Nổ Lớn, 13,8 tỉ năm trước.','universe'),
+('02-12','Darwin Day','Ngày Darwin','Charles Darwin was born in 1809; evolution unifies biology.','Charles Darwin sinh năm 1809; tiến hóa thống nhất sinh học.','life'),
+('03-20','Equinox','Xuân Phân','Earth’s tilt makes the seasons; ecology follows light.','Độ nghiêng Trái Đất tạo mùa; sinh thái theo ánh sáng.','earth'),
+('04-22','Earth Day','Ngày Trái Đất','Planetary stewardship: ecosystems, climate and collective learning.','Chăm sóc hành tinh: hệ sinh thái, khí hậu và học tập thể.','earth'),
+('05-22','Biodiversity Day','Ngày Đa Dạng Sinh Học','Life’s variety is evolution’s living archive.','Đa dạng sự sống là kho lưu trữ sống của tiến hóa.','life'),
+('06-21','Solstice','Hạ Chí','Solar energy drives photosynthesis and food webs.','Năng lượng mặt trời nuôi quang hợp và lưới thức ăn.','life'),
+('07-20','Moon Landing','Đặt Chân Lên Mặt Trăng','Apollo 11 landed in 1969 — collective learning leaves Earth.','Apollo 11 hạ cánh năm 1969 — học tập thể rời Trái Đất.','modern'),
+('08-12','Youth Day','Ngày Thanh Niên','Young learners inherit the future threshold.','Người trẻ thừa hưởng ngưỡng tương lai.','future'),
+('09-21','Peace Day','Ngày Hòa Bình','Institutions and empathy shape civilization.','Thể chế và đồng cảm định hình văn minh.','agriculture'),
+('10-04','Space Week','Tuần Lễ Vũ Trụ','Sputnik launched in 1957; the Modern Revolution accelerates.','Sputnik phóng năm 1957; Cách Mạng Hiện Đại tăng tốc.','modern'),
+('11-24','Origin of Species','Nguồn Gốc Các Loài','Darwin published in 1859.','Darwin xuất bản năm 1859.','life'),
+('12-19','Bio World','Bio World','Henry’s bilingual Big History encyclopedia grows.','Bách khoa Lịch Sử Vĩ Đại song ngữ của Henry lớn lên.','future')]
+json.dump({'events':[{'date':d,'en':en,'vi':vi,'text_en':te,'text_vi':tv,'threshold':th} for d,en,vi,te,tv,th in EVENTS]},open(os.path.join(ROOT,'data/events.json'),'w'),ensure_ascii=False,indent=1)
+for lang in ('en','vi'):
+ root='/vi/' if lang=='vi' else '/';base='vi/' if lang=='vi' else ''
+ items=''.join(f'<section class="panel"><span class="eyebrow">{d}</span><h2>{e(vi if lang=="vi" else en)}</h2><p>{e(tv if lang=="vi" else te)}</p><a href="{root}journey/{th}/">{THM[th]["icon"]} {e(THM[th][lang])} →</a></section>' for d,en,vi,te,tv,th in EVENTS)
+ write(os.path.join(ROOT,base+'timeline/index.html'),page(lang,'Timeline',f'<main class="wrap"><h1>⏳ {"Dòng Thời Gian Sự Kiện" if lang=="vi" else "Significant Events Timeline"}</h1>{searchbox(lang)}{items}</main>'))
+ edu=f'''<main class="wrap"><h1>🍎 {"Tài Nguyên Giáo Viên" if lang=="vi" else "Educator Resources"}</h1>{searchbox(lang)}<section class="panel"><h2>{"Kế hoạch bài học" if lang=="vi" else "Lesson plans"}</h2><ol><li>{"Chọn một ngưỡng và một khái niệm." if lang=="vi" else "Choose one threshold and one concept."}</li><li>{"Đọc bài, nghe âm thanh, xem sơ đồ." if lang=="vi" else "Read the article, listen, view the diagram."}</li><li>{"Làm trắc nghiệm và nối với đời sống." if lang=="vi" else "Take the quiz and connect it to daily life."}</li></ol></section><section class="panel"><h2>{"Lộ trình theo lớp" if lang=="vi" else "Classroom paths"}</h2><p>{' · '.join(f'<a href="{root}journey/{t["id"]}/">{t["icon"]} {e(t[lang])}</a>' for t in TH)}</p></section><section class="panel"><h2>{"Thảo luận & đánh giá" if lang=="vi" else "Discussion & assessment"}</h2><ul><li>{"Bằng chứng nào mạnh nhất?" if lang=="vi" else "What is the strongest evidence?"}</li><li>{"Điều gì thay đổi ở ngưỡng này?" if lang=="vi" else "What changed at this threshold?"}</li></ul><p><a href="{root}category/games-quizzes/">🎮 {"Trắc nghiệm →" if lang=="vi" else "Quizzes →"}</a> · <a href="{root}graph/">🕸️ {"Đồ thị lớp học →" if lang=="vi" else "Classroom graph →"}</a></p></section></main>'''
+ write(os.path.join(ROOT,base+'educators/index.html'),page(lang,'Educators',edu))
+
 # Sitemap additions
 urls=[]
 for lang,base in [('en',''),('vi','vi/')]:
  urls += [f'https://bioworld-life.github.io/{base}browse/',f'https://bioworld-life.github.io/{base}concepts/',f'https://bioworld-life.github.io/{base}graph/']
- urls += [f'https://bioworld-life.github.io/{base}category/{c[0]}/' for c in CATS]
+ urls += [f'https://bioworld-life.github.io/{base}category/{c[0]}/' for c in CATS]+[f'https://bioworld-life.github.io/{base}timeline/',f'https://bioworld-life.github.io/{base}educators/']
  urls += [f'https://bioworld-life.github.io/{base}concepts/{c["slug"]}/' for c in concepts]
 s=open(os.path.join(ROOT,'sitemap.xml')).read();old=re.findall(r'<loc>(.*?)</loc>',s)
 allurls=old+[u for u in urls if u not in old]
