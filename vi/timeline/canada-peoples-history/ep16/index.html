@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Canada: Lịch Sử Của Một Dân Tộc — bản lồng tiếng Việt — Bio World</title><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/encyclopedia.css?v=20261219f"><style>.vid{aspect-ratio:4/3;background:#000;border:1px solid #22c55e44;border-radius:14px;overflow:hidden}.vid video{width:100%;height:100%;display:block;object-fit:contain}</style><style>body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#07130c;color:#e7f5ec;line-height:1.65}.wrap{max-width:980px;margin:auto;padding:24px 18px 64px}a{color:#86efac}</style></head><body><main class="wrap"><p><a href="/vi/timeline/canada-peoples-history/">← Canada: A People's History</a></p><h1>🍁 Tập 16 — Những Năm Hy Vọng và Giận Dữ (lồng tiếng &amp; phụ đề tiếng Việt)</h1><p>Chọn âm thanh và phụ đề: <b>Âm thanh</b> tiếng Anh gốc hoặc lồng tiếng Việt, <b>Phụ đề</b> Tắt / English / Tiếng Việt. Toàn bộ tập phim. Video từ Internet Archive; nguồn CBC / Mark Starowicz. Giọng đọc tiếng Việt trên nền âm thanh gốc đã giảm nhỏ.</p><!-- Audio/subtitle selector: HTML5 video (archive.org MP4, CORS *) +
+     <track> WebVTT EN/VI + JS-synced alternate <audio> VI dub.
+     Why not HLS/multi-audio MP4: Chrome/Firefox expose no audioTracks
+     for MP4; HLS alternate renditions need repackaging CBC video into
+     segments (copyright + ~28h storage). JS clock sync: drift correct
+     >0.25s, seek/play/pause/rate mirrored. -->
+<div class="nfx">
+ <div class="vid"><video id="nfxv" controls playsinline
+   preload="none" poster="/assets/canada-vi/posters/ep01.jpg">
+  <source src="https://archive.org/download/CanadaAPeoplesHistory/16YearsOfHopeAndAnger1964To1976.mp4" type="video/mp4">
+  <track id="trk-en" kind="subtitles" srclang="en" label="English" src="/assets/canada-vi/ep16-en.vtt">
+  <track id="trk-vi" kind="subtitles" srclang="vi" label="Tiếng Việt" src="/assets/canada-vi/ep16-vi.vtt">
+ </video></div>
+ <audio id="nfxa" preload="metadata" src="https://archive.org/download/canada-peoples-history-vi/ep16-vi.mp3"></audio>
+ <div class="nfx-bar">
+  <label>🎧 Âm thanh <select id="nfx-audio">
+   <option value="en">English (original)</option>
+   <option value="vi">Tiếng Việt (lồng tiếng)</option></select></label>
+  <label>💬 Phụ đề <select id="nfx-subs">
+   <option value="off">Off / Tắt</option>
+   <option value="en">English</option>
+   <option value="vi" selected>Tiếng Việt</option></select></label>
+  <span id="nfx-note"></span>
+ </div>
+</div>
+<style>.nfx-bar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.nfx-bar select{background:#0c2416;color:#fff;border:1px solid #22c55e55;border-radius:10px;padding:8px 12px;font-size:16px}
+video::cue{background:rgba(0,0,0,.75);color:#fff;font-size:1.05em}</style>
+<script>
+(function(){var v=document.getElementById('nfxv'),a=document.getElementById('nfxa'),
+selA=document.getElementById('nfx-audio'),selS=document.getElementById('nfx-subs'),
+note=document.getElementById('nfx-note'),mode='en';
+function subs(){for(var i=0;i<v.textTracks.length;i++){var t=v.textTracks[i];
+ t.mode=(selS.value===t.language)?'showing':'disabled';}}
+selS.onchange=subs; v.addEventListener('loadedmetadata',subs);
+function sync(force){if(mode!=='vi')return;
+ if(force||Math.abs(a.currentTime-v.currentTime)>0.25)a.currentTime=v.currentTime;
+ a.playbackRate=v.playbackRate;}
+selA.onchange=function(){mode=selA.value;
+ if(mode==='vi'){v.muted=true;sync(true);if(!v.paused)a.play().catch(function(){});}
+ else{a.pause();v.muted=false;}};
+v.addEventListener('play',function(){if(mode==='vi'){sync(true);a.play().catch(function(){});}});
+v.addEventListener('pause',function(){a.pause();});
+v.addEventListener('seeking',function(){sync(true);});
+v.addEventListener('ratechange',function(){a.playbackRate=v.playbackRate;});
+v.addEventListener('timeupdate',function(){sync(false);
+ if(mode==='vi')note.textContent='sync Δ '+Math.abs(a.currentTime-v.currentTime).toFixed(2)+'s';});
+if(selA.value==='vi'){mode='vi';v.muted=true;} subs();
+})();
+</script>
+<p class="credit">Pilot assets: <a href="https://archive.org/details/canada-peoples-history-vi" target="_blank" rel="noopener">archive.org/details/canada-peoples-history-vi</a> · <a href="https://archive.org/details/CanadaAPeoplesHistory" target="_blank" rel="noopener">original series item</a> · Ảnh bìa là khung hình trích từ chính tập này (CBC, qua Internet Archive).</p><p><a class="lang" href="../ep01/">▶ Xem toàn bộ Tập 1 lồng tiếng Việt</a></p></main></body></html>
