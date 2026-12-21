@@ -1032,13 +1032,13 @@
     "title": "Why Nations Fail",
     "author": "Daron Acemoglu & James A. Robinson",
     "summary": "Inclusive institutions spread opportunity and innovation; extractive institutions concentrate power and stall prosperity.",
-    "chapters": "Audio companion EN+VI: preface + chapters 1-9 done · Institutions · Critical junctures · The turning point · Reversing development"
+    "chapters": "Audio companion EN+VI: preface + chapters 1-12 done · Institutions · Critical junctures · The turning point · Reversing development"
    },
    "vi": {
     "title": "Vì Sao Các Quốc Gia Thất Bại",
     "author": "Daron Acemoglu & James A. Robinson",
     "summary": "Thể chế bao trùm lan tỏa cơ hội và đổi mới; thể chế chiếm đoạt tập trung quyền lực và kìm hãm thịnh vượng.",
-    "chapters": "Bản âm thanh đồng hành EN+VI: lời nói đầu + chương 1-9 đã xong · Thể chế · Bước ngoặt lịch sử · Đảo ngược sự phát triển"
+    "chapters": "Bản âm thanh đồng hành EN+VI: lời nói đầu + chương 1-12 đã xong · Thể chế · Bước ngoặt lịch sử · Đảo ngược sự phát triển"
    },
    "threshold": "agriculture",
    "cross": [
@@ -1117,20 +1117,20 @@
     "Society"
    ],
    "source_url": "",
-   "license": "CC BY 4.0 · University System of Georgia · public audio EN+VI chapters 1-4 on archive.org",
+   "license": "CC BY 4.0 · University System of Georgia · public audio EN+VI chapters 1-5 on archive.org",
    "access": "open",
    "status": "available",
    "en": {
     "title": "Introduction to Human Geography",
     "author": "David Dorrell & Joseph P. Henderson (eds.)",
     "summary": "Place, migration, cities, culture and globalization: how people make landscapes and landscapes remake people.",
-    "chapters": "Public audio EN+VI: chapters 1-4 done · Place and space · Population and health · Migration · Folk and popular culture"
+    "chapters": "Public audio EN+VI: chapters 1-5 done · Place and space · Population and health · Migration · Folk and popular culture · Geography of language"
    },
    "vi": {
     "title": "Nhập Môn Địa Lý Nhân Văn",
     "author": "David Dorrell & Joseph P. Henderson (biên tập)",
     "summary": "Địa điểm, di cư, đô thị, văn hóa và toàn cầu hóa: con người tạo cảnh quan và cảnh quan tái tạo con người.",
-    "chapters": "Âm thanh công khai EN+VI: chương 1-4 đã xong · Địa điểm và không gian · Dân số và sức khỏe · Di cư · Văn hóa dân gian và đại chúng"
+    "chapters": "Âm thanh công khai EN+VI: chương 1-5 đã xong · Địa điểm và không gian · Dân số và sức khỏe · Di cư · Văn hóa dân gian và đại chúng · Địa lý ngôn ngữ"
    },
    "threshold": "agriculture",
    "cross": [
@@ -1138,7 +1138,7 @@
     "society"
    ],
    "path_order": 37,
-   "audio_url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch4-en-final.mp3"
+   "audio_url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch5-en-final.mp3"
   },
   {
    "slug": "atomic-habits",
@@ -1157,13 +1157,13 @@
     "title": "Atomic Habits",
     "author": "James Clear",
     "summary": "Tiny improvements compound: make good habits obvious, attractive, easy and satisfying.",
-    "chapters": "Audio companion EN+VI: intro + chapters 1-11 done · Make it obvious · Make it attractive · Make it easy"
+    "chapters": "Audio companion EN+VI: intro + chapters 1-15 done · Make it obvious · Make it attractive · Make it easy"
    },
    "vi": {
     "title": "Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ",
     "author": "James Clear",
     "summary": "Cải thiện nhỏ tích lũy thành kết quả lớn: làm thói quen tốt rõ ràng, hấp dẫn, dễ dàng và thỏa mãn.",
-    "chapters": "Bản âm thanh đồng hành EN+VI: mở đầu + chương 1-11 đã xong · Làm cho rõ ràng · Làm cho hấp dẫn · Làm cho dễ dàng"
+    "chapters": "Bản âm thanh đồng hành EN+VI: mở đầu + chương 1-15 đã xong · Làm cho rõ ràng · Làm cho hấp dẫn · Làm cho dễ dàng"
    },
    "threshold": "humans",
    "cross": [
