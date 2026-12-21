@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:25:40.096606+00:00",
+ "generated": "2026-12-21T01:55:54.770552+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -3031,6 +3031,62 @@
    "bytes": 13634891,
    "duration": 339.6,
    "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch4-en"
+  },
+  {
+   "id": "article-cosmic-scale-number-line-game-en",
+   "kind": "article",
+   "article": "cosmic-scale-number-line-game",
+   "chapter": "article",
+   "lang": "en",
+   "threshold": "universe",
+   "title": "Cosmic Scale Number Line: Place It in 13.8 Billion Years",
+   "desc": "A playable ordering game that squeezes 13.8 billion years onto one line, exposing how recent Earth, life and humans really are.",
+   "url": "https://archive.org/download/bioworld-article-audio/cosmic-scale-number-line-game-en.mp3",
+   "bytes": 5038125,
+   "duration": 125.93,
+   "page": "https://bioworld-life.github.io/articles/cosmic-scale-number-line-game/"
+  },
+  {
+   "id": "article-cosmic-scale-number-line-game-vi",
+   "kind": "article",
+   "article": "cosmic-scale-number-line-game",
+   "chapter": "article",
+   "lang": "vi",
+   "threshold": "universe",
+   "title": "Trục số vũ trụ: đặt đúng vị trí trong 13,8 tỉ năm",
+   "desc": "Trò chơi sắp xếp chơi được, nén 13,8 tỉ năm lên một đường thẳng, phơi bày Trái Đất, sự sống và con người thật ra mới đến thế nào.",
+   "url": "https://archive.org/download/bioworld-article-audio/cosmic-scale-number-line-game-vi.mp3",
+   "bytes": 4519725,
+   "duration": 112.97,
+   "page": "https://bioworld-life.github.io/vi/articles/cosmic-scale-number-line-game/"
+  },
+  {
+   "id": "article-remittances-financial-inclusion-en",
+   "kind": "article",
+   "article": "remittances-financial-inclusion",
+   "chapter": "article",
+   "lang": "en",
+   "threshold": "future",
+   "title": "Remittances and Financial Inclusion: Money That Travels Home",
+   "desc": "Migrants sending money home move sums that rival foreign aid, and whether that money lands in cash or in an account shapes savings, credit and resilience.",
+   "url": "https://archive.org/download/bioworld-article-audio/remittances-financial-inclusion-en.mp3",
+   "bytes": 5383725,
+   "duration": 134.57,
+   "page": "https://bioworld-life.github.io/articles/remittances-financial-inclusion/"
+  },
+  {
+   "id": "article-remittances-financial-inclusion-vi",
+   "kind": "article",
+   "article": "remittances-financial-inclusion",
+   "chapter": "article",
+   "lang": "vi",
+   "threshold": "future",
+   "title": "Kiều hối và hòa nhập tài chính: tiền gửi về nhà",
+   "desc": "Người di cư gửi tiền về nhà chuyển những khoản lớn ngang viện trợ nước ngoài, và việc tiền ấy đến bằng tiền mặt hay vào tài khoản định hình tiết kiệm, tín dụng và sức chống chịu.",
+   "url": "https://archive.org/download/bioworld-article-audio/remittances-financial-inclusion-vi.mp3",
+   "bytes": 4819245,
+   "duration": 120.46,
+   "page": "https://bioworld-life.github.io/vi/articles/remittances-financial-inclusion/"
   },
   {
    "id": "book-openculture-animals-and-ethics-101-vi",
