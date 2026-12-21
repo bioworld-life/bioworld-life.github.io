@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:28:30.096613+00:00",
+ "generated": "2026-12-21T18:56:22.910353+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -11506,6 +11506,19 @@
    "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-4-vi"
   },
   {
+   "id": "book-dia-ly-nhan-van-chuong-5-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Địa Lý Nhân Văn — Chương 5",
+   "desc": "Sách nói giáo trình mở.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/dia-ly-nhan-van-chuong-5-vi-final.mp3",
+   "bytes": 9526502,
+   "duration": 236.95,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-5-vi"
+  },
+  {
    "id": "book-human-geography-ch2-en",
    "kind": "book",
    "chapter": "book",
@@ -11543,6 +11556,19 @@
    "bytes": 13634891,
    "duration": 339.6,
    "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch4-en"
+  },
+  {
+   "id": "book-human-geography-ch5-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Introduction to Human Geography — Chapter 5",
+   "desc": "Open textbook audiobook.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch5-en-final.mp3",
+   "bytes": 9940191,
+   "duration": 247.3,
+   "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch5-en"
   },
   {
    "id": "book-openculture-animals-and-ethics-101-vi",
