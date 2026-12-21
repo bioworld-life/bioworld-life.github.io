@@ -1219,13 +1219,13 @@
     "title": "Braintrust",
     "author": "Patricia S. Churchland",
     "summary": "Morality grows from brain systems for care, attachment, reward and social learning.",
-    "chapters": "Care · Attachment · Conscience · Social learning"
+    "chapters": "Audio companion EN+VI: done · Care · Attachment · Conscience · Social learning"
    },
    "vi": {
     "title": "Braintrust: Não Bộ Và Đạo Đức",
     "author": "Patricia S. Churchland",
     "summary": "Đạo đức nảy sinh từ các hệ thống não về chăm sóc, gắn bó, phần thưởng và học tập xã hội.",
-    "chapters": "Chăm sóc · Gắn bó · Lương tâm · Học tập xã hội"
+    "chapters": "Bản âm thanh đồng hành EN+VI: đã xong · Chăm sóc · Gắn bó · Lương tâm · Học tập xã hội"
    },
    "threshold": "humans",
    "cross": [
@@ -1312,13 +1312,13 @@
     "title": "Rise of the Robots",
     "author": "Martin Ford",
     "summary": "Automation, artificial intelligence and the future of jobs, income and economic security.",
-    "chapters": "Automation wave · White-collar robots · Education · Policy responses"
+    "chapters": "Audio companion EN+VI: chapters 1-5 done · Automation wave · White-collar robots · Education · Policy responses"
    },
    "vi": {
     "title": "Sự Trỗi Dậy Của Robot",
     "author": "Martin Ford",
     "summary": "Tự động hóa, trí tuệ nhân tạo và tương lai việc làm, thu nhập cùng an ninh kinh tế.",
-    "chapters": "Làn sóng tự động hóa · Robot trí thức · Giáo dục · Phản ứng chính sách"
+    "chapters": "Bản âm thanh đồng hành EN+VI: đã xong · Làn sóng tự động hóa · Robot trí thức · Giáo dục · Phản ứng chính sách"
    },
    "threshold": "future",
    "cross": [
@@ -1375,13 +1375,13 @@
     "title": "The Tao of Physics",
     "author": "Fritjof Capra",
     "summary": "A dialogue between modern physics and Eastern thought on interconnection, change and unity.",
-    "chapters": "Ways of knowing · Eastern thought · New physics · Parallels"
+    "chapters": "Audio companion EN+VI: parts 1-3 done (part 3 critical) · Ways of knowing · Eastern thought · New physics · Parallels"
    },
    "vi": {
     "title": "Đạo Của Vật Lý",
     "author": "Fritjof Capra",
     "summary": "Đối thoại giữa vật lý hiện đại và tư tưởng phương Đông về liên kết, biến đổi và thống nhất.",
-    "chapters": "Cách nhận thức · Tư tưởng phương Đông · Vật lý mới · Những tương đồng"
+    "chapters": "Bản âm thanh đồng hành EN+VI: phần 1-3 đã xong (phần 3 phê phán) · Cách nhận biết · Tư tưởng phương Đông · Vật lý mới · Những tương đồng"
    },
    "threshold": "universe",
    "cross": [
