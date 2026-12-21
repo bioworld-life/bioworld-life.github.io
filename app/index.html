@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BioWorld Reader &amp; Player</title>
+<meta name="description" content="Installable BioWorld app: read 375 articles and 59 books, listen to audio, watch videos. English and Vietnamese, works offline.">
+<meta name="theme-color" content="#07130c">
+<link rel="manifest" href="/app/manifest.webmanifest">
+<link rel="icon" href="/app/icon-192.png">
+<link rel="apple-touch-icon" href="/app/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BioWorld">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#07130c;color:#e7f5ec;padding-bottom:118px}
+a{color:#86efac}button{font:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:40;background:#0a1f12f2;backdrop-filter:blur(8px);border-bottom:1px solid #22c55e33;padding:10px 14px}
+.hrow{max-width:1180px;margin:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:20px;margin-right:auto}.brand span{color:#86efac}
+.pill{border:1px solid #22c55e66;background:transparent;color:#d1fae5;border-radius:99px;padding:8px 14px}
+.pill.on{background:#22c55e;color:#04150a;font-weight:800}
+#installBtn{display:none;background:#fde68a;color:#3a2a00;border:0;font-weight:800}
+nav.tabs{max-width:1180px;margin:10px auto 0;display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+nav.tabs button{flex:0 0 auto;border:0;border-radius:12px;padding:10px 16px;background:#0c2416;color:#d1fae5}
+nav.tabs button.on{background:#22c55e;color:#04150a;font-weight:800}
+main{max-width:1180px;margin:auto;padding:18px 14px 40px}
+.hero{text-align:center;padding:28px 10px 8px}.hero h1{font-size:clamp(30px,6vw,54px);margin:0;background:linear-gradient(90deg,#86efac,#fde68a,#7dd3fc);-webkit-background-clip:text;color:transparent}
+.hero p{color:#bbf7d0;max-width:720px;margin:12px auto;line-height:1.65}
+.search{width:100%;padding:14px 16px;border-radius:14px;border:1px solid #22c55e55;background:#0c2416;color:#e7f5ec;font-size:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{border:1px solid #22c55e33;border-radius:16px;padding:16px;background:#0c2416;text-align:left;color:inherit;width:100%}
+.card h3{margin:6px 0;font-size:17px;line-height:1.4}.card p{color:#a7d7b8;font-size:14px;line-height:1.55;margin:6px 0}
+.tag{display:inline-block;font-size:12px;border:1px solid #22c55e55;border-radius:99px;padding:2px 9px;color:#86efac;margin-right:5px}
+h2.sec{margin:26px 0 12px}
+#reader{display:none;max-width:780px;margin:auto}
+#reader .bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+#reader article{line-height:1.85;font-size:18px}#reader article img{max-width:100%;height:auto;border-radius:12px}
+#reader article h1{line-height:1.3}
+body.light{background:#faf7ef;color:#1c2a20}body.light .card{background:#fff;border-color:#16a34a33}body.light .card p{color:#3f5a48}
+body.light header{background:#ffffffee}body.light nav.tabs button{background:#e8f3ea;color:#14532d}body.light nav.tabs button.on{background:#16a34a;color:#fff}
+body.light .search{background:#fff;color:#1c2a20}
+#player{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0a1f12f5;border-top:1px solid #22c55e44;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.prow{max-width:1180px;margin:auto;display:flex;align-items:center;gap:10px}
+#nowTitle{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.pbtn{width:46px;height:46px;border-radius:50%;border:0;background:#22c55e;color:#04150a;font-size:19px;flex:0 0 auto}
+.pbtn.alt{background:#14532d;color:#d1fae5;width:40px;height:40px;font-size:15px}
+#seek{width:100%;accent-color:#22c55e;margin:6px 0 0}
+video{width:100%;border-radius:14px;background:#000}
+.muted{color:#8fc7a2;font-size:14px}
+@media(max-width:640px){.brand{font-size:18px}#nowTitle{font-size:14px}}
+</style></head><body>
+<header><div class="hrow">
+<div class="brand">Bio<span>World</span></div>
+<button class="pill" id="installBtn">⬇ Install app</button>
+<button class="pill" id="langEn">English</button>
+<button class="pill" id="langVi">Tiếng Việt</button>
+<button class="pill" id="themeBtn">☀️</button>
+</div>
+<nav class="tabs" id="tabs"></nav></header>
+<main>
+<section class="hero"><h1 id="heroTitle">Read. Listen. Watch.</h1><p id="heroText"></p></section>
+<input class="search" id="q" type="search" autocomplete="off">
+<div id="view"></div>
+<div id="reader"><div class="bar">
+<button class="pill" id="backBtn">←</button>
+<button class="pill" id="fontDown">A−</button><button class="pill" id="fontUp">A+</button>
+<button class="pill" id="bmBtn">🔖</button>
+<button class="pill" id="listenBtn" style="display:none">🎧</button>
+<a class="pill" id="fullBtn" target="_blank" rel="noopener" style="text-decoration:none">↗</a>
+</div><article id="readerBody"></article></div>
+<p class="muted" id="status"></p>
+</main>
+<div id="player"><div class="prow">
+<button class="pbtn alt" id="prevBtn">⏮</button>
+<button class="pbtn" id="playBtn">▶</button>
+<button class="pbtn alt" id="nextBtn">⏭</button>
+<div id="nowTitle">—</div>
+<button class="pill" id="speedBtn">1×</button>
+</div><input type="range" id="seek" min="0" max="1000" value="0"></div>
+<audio id="audio" preload="none"></audio>
+<script>
+const $=s=>document.querySelector(s);
+let lang=localStorage.getItem('bw-lang')||(location.pathname.startsWith('/vi/')?'vi':'en');
+let tab=(location.hash||'#home').slice(1); if(!['home','read','books','listen','watch','saved'].includes(tab))tab='home';
+let DATA={articles:[],thresholds:[],categories:[],books:[],tracks:[]};
+let queue=[],qi=-1,curArticle=null,fontSize=+localStorage.getItem('bw-font')||18;
+const T={
+en:{hero:'Read. Listen. Watch.',heroText:'The whole BioWorld encyclopedia in one installable app — articles, books, audio and videos. Works offline after the first open.',search:'Search articles, books, audio, videos…',home:'Home',read:'Read',books:'Books',listen:'Listen',watch:'Watch',saved:'Saved',thresholds:'Nine thresholds',articles:'articles',audio:'audio tracks',videos:'videos',install:'Install app',installed:'App installed ✓',offline:'Offline — showing saved library',loading:'Loading library…',noSaved:'No bookmarks yet. Tap 🔖 while reading.',canada:'Canada: A People’s History (17 episodes)',explainer:'Bio World explainer videos',allAudio:'All audio',bookAudio:'Audiobooks',articleAudio:'Article audio',lessons:'Big History lessons'},
+vi:{hero:'Đọc. Nghe. Xem.',heroText:'Toàn bộ bách khoa BioWorld trong một ứng dụng cài được — bài viết, sách, âm thanh và video. Dùng được ngoại tuyến sau lần mở đầu.',search:'Tìm bài viết, sách, âm thanh, video…',home:'Trang chủ',read:'Đọc',books:'Sách',listen:'Nghe',watch:'Xem',saved:'Đã lưu',thresholds:'Chín ngưỡng',articles:'bài viết',audio:'bản ghi âm',videos:'video',install:'Cài ứng dụng',installed:'Đã cài ứng dụng ✓',offline:'Ngoại tuyến — đang hiện thư viện đã lưu',loading:'Đang tải thư viện…',noSaved:'Chưa có dấu trang. Chạm 🔖 khi đọc.',canada:'Canada: Lịch Sử Của Một Dân Tộc (17 tập)',explainer:'Video giải thích Bio World',allAudio:'Tất cả âm thanh',bookAudio:'Sách nói',articleAudio:'Âm thanh bài viết',lessons:'Bài học Lịch Sử Vĩ Đại'}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const CANADA=[["When the World Began","01WhenTheWorldBegan15000BcTo1800Ad"],["Adventurers and Mystics","02AdventurersAndMystics1540To1670"],["Claiming the Wilderness","03ClaimingTheWilderness1670To1755"],["Battle for a Continent","04BattleForAContinent1754To1775"],["A Question of Loyalties","05AQuestionOfLoyalties1775To1815"],["The Pathfinders","06ThePathfinders1670To1850"],["Rebellion and Reform","07RebellionAndReform1815To1850"],["The Great Enterprise","08TheGreatEnterprise1850To1867"],["From Sea to Sea","09FromSeaToSea1867To1873"],["Taking the West","10TakingTheWest1873To1896"],["The Great Transformation","11TheGreatTransformation1873To1896"],["Ordeal by Fire","12OrdealByFire1915To1929"],["Hard Times","13HardTimes1929To1940"],["The Crucible","14TheCrucible1940To1946"],["Comfort and Fear","15ComfortAndFear1946To1964"],["Years of Hope and Anger","16YearsOfHopeAndAnger1964To1976"],["In an Uncertain World","17InAnUncertainWorld1976To1990"]];
+function canadaVideos(){return CANADA.map((c,i)=>({title:(i+1)+'. '+c[0],url:'https://archive.org/download/CanadaAPeoplesHistory/'+c[1]+'.mp4',shelf:'canada'}))}
+async function load(){
+ $('#status').textContent=T[lang].loading;
+ try{
+  const [a,l,p]=await Promise.all(['/data/articles.json','/data/library.json','/data/player.json'].map(u=>fetch(u).then(r=>r.json())));
+  DATA={articles:a.articles||[],thresholds:a.thresholds||[],categories:a.categories||[],books:l.books||[],tracks:(p.tracks||[]).filter(t=>t.url)};
+  localStorage.setItem('bw-snapshot',JSON.stringify({n:DATA.articles.length,b:DATA.books.length,t:DATA.tracks.length}));
+ }catch(e){ $('#status').textContent=T[lang].offline; }
+ render();
+}
+function tabs(){
+ const names=['home','read','books','listen','watch','saved'];
+ const icons={home:'🏠',read:'📖',books:'📚',listen:'🎧',watch:'🎥',saved:'🔖'};
+ $('#tabs').innerHTML=names.map(n=>`<button data-tab="${n}" class="${tab===n?'on':''}">${icons[n]} ${T[lang][n]}</button>`).join('');
+ document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;location.hash=tab;closeReader();render()});
+ $('#langEn').classList.toggle('on',lang==='en');$('#langVi').classList.toggle('on',lang==='vi');
+ $('#heroTitle').textContent=T[lang].hero;$('#heroText').textContent=T[lang].heroText;
+ $('#q').placeholder=T[lang].search;$('#installBtn').textContent='⬇ '+T[lang].install;
+ document.documentElement.lang=lang;
+}
+function cardArticle(a){
+ const d=a[lang]||a.en||{};
+ return `<button class="card" onclick="openArticle('${a.id}')"><span class="tag">${esc(a.icon||'📄')} ${esc((a.category_label||{})[lang]||a.type)}</span><h3>${esc(d.title||a.id)}</h3><p>${esc(d.summary||'')}</p></button>`;
+}
+function render(){
+ tabs();
+ const q=($('#q').value||'').toLowerCase().trim();
+ const match=s=>!q||String(s).toLowerCase().includes(q);
+ const arts=DATA.articles.filter(a=>match(((a[lang]||{}).title||'')+' '+((a[lang]||{}).summary||'')));
+ const tracks=DATA.tracks.filter(t=>t.lang===lang&&match(t.title+' '+(t.desc||'')));
+ let h='';
+ if(tab==='home'){
+  h+=`<p class="muted">${DATA.articles.length} ${T[lang].articles} · ${DATA.books.length} ${T[lang].books} · ${tracks.length} ${T[lang].audio} · ${canadaVideos().length} ${T[lang].videos}</p>`;
+  h+=`<h2 class="sec">${T[lang].thresholds}</h2><div class="grid">`+DATA.thresholds.map(t=>`<button class="card" onclick="filterThreshold('${t.id}')"><div style="font-size:34px">${esc(t.icon||'🌍')}</div><h3>${t.n}. ${esc(t[lang]||t.en)}</h3><p>${esc(lang==='vi'?(t.time_vi||t.time):t.time)}</p></button>`).join('')+'</div>';
+  h+=`<h2 class="sec">${T[lang].read}</h2><div class="grid">`+arts.slice(0,12).map(cardArticle).join('')+'</div>';
+ }else if(tab==='read'){
+  h=`<div class="grid">`+arts.slice(0,300).map(cardArticle).join('')+'</div>';
+ }else if(tab==='books'){
+  const books=DATA.books.filter(b=>match(((b[lang]||{}).title||'')+' '+((b[lang]||{}).summary||'')));
+  h=`<div class="grid">`+books.map(b=>{const d=b[lang]||b.en;return `<button class="card" onclick="openUrl('/${lang==='vi'?'vi/':''}books/${b.slug}/','${esc(d.title)}')"><span class="tag">${esc(b.icon||'📚')} ${esc(b.license||'')}</span><h3>${esc(d.title)}</h3><p>${esc(d.author||'')}</p><p>${esc(d.summary||'')}</p></button>`}).join('')+'</div>';
+ }else if(tab==='listen'){
+  const groups=[[T[lang].bookAudio,tracks.filter(t=>t.kind==='book')],[T[lang].articleAudio,tracks.filter(t=>t.kind==='article')],[T[lang].lessons,tracks.filter(t=>t.kind!=='book'&&t.kind!=='article')]];
+  h=groups.filter(g=>g[1].length).map(g=>`<h2 class="sec">${g[0]} (${g[1].length})</h2><div class="grid">`+g[1].slice(0,200).map(t=>`<button class="card" onclick="playTrack('${t.id}')"><span class="tag">🎧 ${t.duration?Math.round(t.duration/60)+' min':''}</span><h3>${esc(t.title)}</h3><p>${esc(t.desc||'')}</p></button>`).join('')+'</div>').join('');
+ }else if(tab==='watch'){
+  h=`<h2 class="sec">${T[lang].canada}</h2><div id="stage"></div><div class="grid">`+canadaVideos().filter(v=>match(v.title)).map((v,i)=>`<button class="card" onclick="playVideo(${i})"><span class="tag">🎥</span><h3>${esc(v.title)}</h3></button>`).join('')+'</div>';
+  h+=`<p class="muted"><a href="/${lang==='vi'?'vi/':''}timeline/canada-peoples-history/pilot/" target="_blank" rel="noopener">${lang==='vi'?'Tập 1: chọn âm thanh và phụ đề tiếng Việt':'Episode 1: Vietnamese audio and subtitles'} ↗</a></p>`;
+ }else if(tab==='saved'){
+  const bm=JSON.parse(localStorage.getItem('bw-bookmarks')||'[]');
+  const saved=DATA.articles.filter(a=>bm.includes(a.id));
+  h=saved.length?`<div class="grid">${saved.map(cardArticle).join('')}</div>`:`<p class="muted">${T[lang].noSaved}</p>`;
+ }
+ $('#view').innerHTML=h;
+}
+window.filterThreshold=id=>{tab='read';const arts=DATA.articles.filter(a=>a.threshold===id);tabs();$('#view').innerHTML=`<div class="grid">${arts.map(cardArticle).join('')}</div>`};
+async function openUrl(url,title){
+ $('#view').style.display='none';$('#reader').style.display='block';curArticle=null;
+ $('#fullBtn').href=url;$('#listenBtn').style.display='none';
+ $('#readerBody').innerHTML=`<h1>${esc(title)}</h1><p class="muted">${T[lang].loading}</p>`;
+ try{
+  const html=await fetch(url).then(r=>r.text());
+  const doc=new DOMParser().parseFromString(html,'text/html');
+  doc.querySelectorAll('script,style,nav,header,footer,iframe,form,button').forEach(e=>e.remove());
+  const main=doc.querySelector('main')||doc.body;
+  main.querySelectorAll('*').forEach(e=>{[...e.attributes].forEach(at=>{if(/^on/i.test(at.name)||(at.name==='href'&&/^javascript:/i.test(at.value)))e.removeAttribute(at.name)})});
+  $('#readerBody').innerHTML=main.innerHTML;
+ }catch(e){$('#readerBody').innerHTML=`<h1>${esc(title)}</h1><p><a href="${url}" target="_blank" rel="noopener">${url}</a></p>`}
+ $('#readerBody').style.fontSize=fontSize+'px';window.scrollTo(0,0);
+}
+window.openArticle=id=>{
+ const a=DATA.articles.find(x=>x.id===id);if(!a)return;curArticle=a;
+ const url=(a.url||{})[lang]||(a.url||{}).en;
+ openUrl(url,(a[lang]||a.en).title);
+ const tr=DATA.tracks.find(t=>t.lang===lang&&t.article===id);
+ const lb=$('#listenBtn');lb.style.display=tr?'':'none';lb.onclick=()=>tr&&playTrack(tr.id);
+};
+function closeReader(){$('#reader').style.display='none';$('#view').style.display=''}
+$('#backBtn').onclick=()=>{closeReader();render()};
+$('#fontUp').onclick=()=>{fontSize=Math.min(26,fontSize+1);localStorage.setItem('bw-font',fontSize);$('#readerBody').style.fontSize=fontSize+'px'};
+$('#fontDown').onclick=()=>{fontSize=Math.max(14,fontSize-1);localStorage.setItem('bw-font',fontSize);$('#readerBody').style.fontSize=fontSize+'px'};
+$('#bmBtn').onclick=()=>{if(!curArticle)return;let bm=JSON.parse(localStorage.getItem('bw-bookmarks')||'[]');bm=bm.includes(curArticle.id)?bm.filter(x=>x!==curArticle.id):[...bm,curArticle.id];localStorage.setItem('bw-bookmarks',JSON.stringify(bm));$('#bmBtn').textContent=bm.includes(curArticle.id)?'✅':'🔖'};
+// Audio
+const audio=$('#audio');
+window.playTrack=id=>{
+ queue=DATA.tracks.filter(t=>t.lang===lang);qi=queue.findIndex(t=>t.id===id);playCurrent();
+};
+function playCurrent(){
+ const t=queue[qi];if(!t)return;
+ audio.src=t.url;audio.play().catch(()=>{});
+ $('#nowTitle').textContent=t.title;$('#playBtn').textContent='⏸';
+ if('mediaSession' in navigator){navigator.mediaSession.metadata=new MediaMetadata({title:t.title,artist:'BioWorld',artwork:[{src:'/app/icon-512.png',sizes:'512x512',type:'image/png'}]});
+  navigator.mediaSession.setActionHandler('play',()=>audio.play());navigator.mediaSession.setActionHandler('pause',()=>audio.pause());
+  navigator.mediaSession.setActionHandler('nexttrack',()=>step(1));navigator.mediaSession.setActionHandler('previoustrack',()=>step(-1));}
+}
+function step(d){if(!queue.length)return;qi=(qi+d+queue.length)%queue.length;playCurrent()}
+$('#playBtn').onclick=()=>{if(!audio.src&&DATA.tracks.length){playTrack(DATA.tracks.find(t=>t.lang===lang).id);return}audio.paused?audio.play():audio.pause()};
+$('#nextBtn').onclick=()=>step(1);$('#prevBtn').onclick=()=>step(-1);
+audio.onplay=()=>$('#playBtn').textContent='⏸';audio.onpause=()=>$('#playBtn').textContent='▶';
+audio.onended=()=>step(1);audio.onerror=()=>{if(queue.length>1)setTimeout(()=>step(1),800)};
+audio.ontimeupdate=()=>{if(audio.duration)$('#seek').value=audio.currentTime/audio.duration*1000};
+$('#seek').oninput=e=>{if(audio.duration)audio.currentTime=e.target.value/1000*audio.duration};
+const speeds=[1,1.25,1.5,2,0.75];let si=0;
+$('#speedBtn').onclick=()=>{si=(si+1)%speeds.length;audio.playbackRate=speeds[si];$('#speedBtn').textContent=speeds[si]+'×'};
+// Video
+window.playVideo=i=>{
+ const v=canadaVideos()[i];const st=$('#stage');if(!st)return;
+ st.innerHTML=`<h3>${esc(v.title)}</h3><video controls playsinline autoplay src="${v.url}"></video>`;
+ st.scrollIntoView({behavior:'smooth'});
+};
+// Language / theme / search
+function setLang(l){lang=l;localStorage.setItem('bw-lang',l);closeReader();render()}
+$('#langEn').onclick=()=>setLang('en');$('#langVi').onclick=()=>setLang('vi');
+$('#themeBtn').onclick=()=>{document.body.classList.toggle('light');localStorage.setItem('bw-theme',document.body.classList.contains('light')?'light':'dark')};
+if(localStorage.getItem('bw-theme')==='light')document.body.classList.add('light');
+$('#q').oninput=()=>{closeReader();render()};
+// Install prompt
+let deferred=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;$('#installBtn').style.display=''});
+$('#installBtn').onclick=async()=>{if(!deferred)return;deferred.prompt();const r=await deferred.userChoice;if(r.outcome==='accepted')$('#status').textContent=T[lang].installed;deferred=null;$('#installBtn').style.display='none'};
+addEventListener('appinstalled',()=>{$('#status').textContent=T[lang].installed;$('#installBtn').style.display='none'});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/app/sw.js',{scope:'/app/'}).catch(()=>{});
+load();
+</script></body></html>
