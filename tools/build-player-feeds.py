@@ -6,7 +6,7 @@ audiophile/music/CD/karaoke content. Reads data/articles.json,
 data/concepts.json, data/library.json and assets/audio/*.mp3.
 Run hourly by cron; player app also fetches live JSON at runtime.
 """
-import json, os, re, html, urllib.request
+import json, os, re, html, urllib.request, subprocess
 from datetime import datetime, timezone
 from email.utils import format_datetime, parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -37,9 +37,13 @@ def tracks():
         for lang,title,desc in (("en",en,den),("vi",vi,dvi)):
             fn=f"{slug}-{lang}.mp3"; p=os.path.join(ROOT,"assets/audio",fn)
             if not os.path.exists(p): continue
+            try:
+                dur=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p],text=True).strip())
+            except Exception:
+                dur=0
             out.append({"id":f"{cid}-{lang}","chapter":cid,"lang":lang,"threshold":thr,
               "title":title,"desc":desc,"url":f"{BASE}/assets/audio/{fn}",
-              "bytes":os.path.getsize(p),"page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={cid}-{lang}"})
+              "bytes":os.path.getsize(p),"duration":round(dur,2),"page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={cid}-{lang}"})
     # Full-article audio (Henry Dec 20): data/article-audio.json registry
     reg_path=os.path.join(ROOT,"data/article-audio.json")
     if os.path.exists(reg_path):
@@ -79,6 +83,46 @@ def archive_files(ident):
 def humanize(stem):
     stem=re.sub(r"^\d+-","",stem); stem=stem.replace("-final","")
     return " ".join(w if w.isupper() else w.capitalize() for w in stem.split("-"))
+VI_BOOK_TITLES={
+ "an-introduction-to-biological-aging-theory":"Nhập Môn Lý Thuyết Lão Hóa Sinh Học",
+ "anatomy-and-physiology-2e":"Giải Phẫu và Sinh Lý Học (Ấn Bản 2)",
+ "behaviour-development-and-evolution":"Hành Vi, Phát Triển và Tiến Hóa",
+ "biology-2e":"Sinh Học (Ấn Bản 2)",
+ "biology-and-its-makers":"Sinh Học và Những Người Tạo Nên Nó",
+ "biology-answering-the-big-questions-of-life":"Sinh Học Trả Lời Những Câu Hỏi Lớn Của Sự Sống",
+ "biology-for-beginners":"Sinh Học Cho Người Mới Bắt Đầu",
+ "bone-wars":"Cuộc Chiến Xương",
+ "boundless-biology":"Sinh Học Không Giới Hạn",
+ "ck-12-biology":"Sinh Học CK-12",
+ "ck-12-life-science":"Khoa Học Sự Sống CK-12",
+ "concepts-of-biology-1st-canadian-edition":"Khái Niệm Sinh Học — Ấn Bản Canada Thứ Nhất",
+ "concepts-of-biology":"Khái Niệm Sinh Học",
+ "freebookcentre-biology-books-online":"Sách Sinh Học Trực Tuyến FreeBookCentre",
+ "fundamentals-of-cell-biology":"Nền Tảng Sinh Học Tế Bào",
+ "general-biology-wikibooks":"Sinh Học Đại Cương Wikibooks",
+ "guide-to-life-science-careers":"Hướng Dẫn Nghề Nghiệp Khoa Học Sự Sống",
+ "ibiology":"iBiology",
+ "introduction-to-cancer-biology":"Nhập Môn Sinh Học Ung Thư",
+ "introduction-to-systems-biology":"Nhập Môn Sinh Học Hệ Thống",
+ "kimball-s-biology-pages":"Trang Sinh Học Kimball",
+ "mathematical-biology":"Sinh Học Toán Học",
+ "open-library-biology":"Thư Viện Mở — Sinh Học",
+ "open-textbook-library-biology":"Thư Viện Giáo Trình Mở — Sinh Học",
+ "practical-biology":"Sinh Học Thực Hành",
+ "proteomics":"Hệ Protein Học",
+ "radiobiology-textbook":"Giáo Trình Sinh Học Phóng Xạ",
+ "rediscovering-biology":"Khám Phá Lại Sinh Học",
+ "sensory-systems":"Hệ Giác Quan",
+ "tissue-engineering":"Kỹ Thuật Mô",
+ "u-of-alberta-biological-sciences-guide":"Hướng Dẫn Khoa Học Sinh Học Đại Học Alberta",
+ "astronomy-2e":"Thiên Văn Học (Ấn Bản 2)",
+ "college-physics-2e":"Vật Lý Đại Học (Ấn Bản 2)",
+ "college-physics-ap-courses-2e":"Vật Lý Đại Học Cho Khóa AP (Ấn Bản 2)",
+ "physics-high-school":"Vật Lý Trung Học",
+ "university-physics-volume-1":"Vật Lý Đại Học — Tập 1",
+ "university-physics-volume-2":"Vật Lý Đại Học — Tập 2",
+ "university-physics-volume-3":"Vật Lý Đại Học — Tập 3",
+}
 def book_tracks(existing_ids, arts):
     out=[]
     for ident,kind in ARCHIVE_ITEMS:
@@ -101,7 +145,7 @@ def book_tracks(existing_ids, arts):
             else:
                 tid=f"book-{base}-{lang}"
                 if tid in existing_ids: continue
-                title=humanize(base)
+                title=VI_BOOK_TITLES.get(base,humanize(base)) if lang=="vi" else humanize(base)
                 if "human-geography" in base or "dia-ly-nhan-van" in base:
                     ch=re.search(r"(?:ch|chuong-)(\d+)",base)
                     n=ch.group(1) if ch else ""
@@ -114,36 +158,41 @@ def book_tracks(existing_ids, arts):
                   "bytes":int(f.get("size",0)),"duration":float(f.get("length",0) or 0),
                   "page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={tid}"})
             existing_ids.add(out[-1]["id"])
-    # Open Culture 9: VI abridged in Drive (direct stream), auto-parsed
-    # from the lane manifest so new EN/VI uploads wire themselves in.
-    oc_titles={"Animals":("Animals and Ethics 101","Động Vật và Đạo Đức"),
-      "Create":("Create or Perish","Sáng Tạo Hay Lụi Tàn"),
-      "Sound":("Sound Reasoning","Lập Luận Vững Chắc"),
-      "Music":("Understanding Basic Music Theory","Lý Thuyết Âm Nhạc Căn Bản"),
-      "Business Ethics":("Business Ethics","Đạo Đức Kinh Doanh"),
-      "Marketing":("Core Concepts of Marketing","Khái Niệm Cốt Lõi Marketing"),
-      "Fundamentals":("Business Fundamentals","Nền Tảng Kinh Doanh"),
-      "Ed Psychology":("Educational Psychology","Tâm Lý Học Giáo Dục"),
-      "Sociology":("Introduction to Sociology","Nhập Môn Xã Hội Học")}
-    man=os.path.expanduser("~/workspace/openculture-textbooks/conversion/MANIFEST.md")
-    if os.path.exists(man):
-        text=open(man,encoding="utf-8",errors="ignore").read()
-        for key,(en_t,vi_t) in oc_titles.items():
-            slug=re.sub(r"[^a-z0-9]+","-",en_t.lower()).strip("-")
-            tid=f"book-openculture-{slug}-vi"
-            if tid in existing_ids: continue
-            m=re.search(re.escape(key)+r" acct\d [^;\n]*?mp3 ([\d,]+) B \(([A-Za-z0-9_-]{20,})\)",text)
-            if not m and key=="Animals":
-                m=re.search(r"Animals VI Drive verified exact size ([\d,]+) bytes \(([A-Za-z0-9_-]{20,})\)",text)
-            if not m and key=="Create":
-                m=re.search(r"Create or Perish VI abridged DONE.*?exact size ([\d,]+) bytes \(file ([A-Za-z0-9_-]{20,})\)",text,re.S)
-            if not m: continue
-            out.append({"id":tid,"kind":"book","chapter":"book","lang":"vi","threshold":"",
-              "title":vi_t+" (bản rút gọn)","desc":"Sách nói giáo trình mở.",
-              "url":"https://drive.google.com/uc?export=download&id="+m.group(2),
-              "bytes":int(m.group(1).replace(",","")),"duration":0,
-              "page":f"{BASE}/vi/player/#track={tid}"})
-            existing_ids.add(tid)
+    # Open Culture 9 (verified 2026-12-22): full EN hosted in Drive for 6
+    # (Marketing/Educational Psychology/Sociology EN MP3 uploads failed -
+    # local only, NOT listed until hosted); full VI replaces the condensed
+    # VI for 5; condensed VI kept (with real duration) for the other 4.
+    # All Whisper spot PASS per conversion MANIFEST/logs. Drive ids/sizes
+    # re-measured in Drive folder listing 2026-12-22; durations from the
+    # render json sidecars. Pure EN titles / pure VI titles.
+    oc=[
+     # slug, lang, title, drive_id, bytes, duration
+     ("animals-and-ethics-101","en","Animals and Ethics 101","16eTg0BPSwtzZaebr_zX9D_1XIdQsKujm",167076525,10442.19),
+     ("create-or-perish","en","Create or Perish","1Fl-EY68ecaHvdVRsFd3IbT3uQV0z1oi7",900489645,22512.19),
+     ("sound-reasoning","en","Sound Reasoning","1dUK0BpteP8wuiiBTtCQi5a8CIYpZzYNy",772812525,19320.25),
+     ("understanding-basic-music-theory","en","Understanding Basic Music Theory","1_hGEr4lyKgKXEYqmQvA8jPs88r3NYe1N",905744685,22643.55),
+     ("business-ethics","en","Business Ethics","1afEy2bHVtmwjy9ym8Lq0OIjQfJd9sMEO",982499565,24562.42),
+     ("business-fundamentals","en","Business Fundamentals","1i6tllKzGJ4dwdYx80HDnROrtqmtTlV0B",2170945005,54273.57),
+     ("animals-and-ethics-101","vi","Động Vật và Đạo Đức","1vugpf8M9bkLT1zCXKbZRx4z8MmavAPFo",425893485,10647.27),
+     ("create-or-perish","vi","Sáng Tạo Hay Lụi Tàn","1ivGZd9mZXz9bZEkSTOi1JC43maODmgrv",860512365,21512.74),
+     ("sound-reasoning","vi","Lập Luận Vững Chắc","1sVJ9T3stToPBlSYh1tpFe5ICvmWqBRMS",769627245,19240.62),
+     ("understanding-basic-music-theory","vi","Lý Thuyết Âm Nhạc Căn Bản","19aM8n-5eYmfVEQ4tqkqbh2Mw1ag9hxDo",923525805,23088.08),
+     ("business-ethics","vi","Đạo Đức Kinh Doanh","19Hrfm9KvxGKKjSKg6v4rPruouclxIkEc",993844845,24846.05),
+     ("core-concepts-of-marketing","vi","Khái Niệm Cốt Lõi Marketing (bản rút gọn)","1i98UM6BS8-F3gQkDuAoEOGEJrA6wgYdx",12183405,304.51),
+     ("business-fundamentals","vi","Nền Tảng Kinh Doanh (bản rút gọn)","1L2Qtawk7A4SdRsIPVplTEVeo4H0Cp0lc",12363885,309.04),
+     ("educational-psychology","vi","Tâm Lý Học Giáo Dục (bản rút gọn)","1EvITYkdsldcuECE4qO5mxh8Q3nHBkGAH",11676525,291.86),
+     ("introduction-to-sociology","vi","Nhập Môn Xã Hội Học (bản rút gọn)","1XIb-rVRy5YFWL5Q27sebsDf-Fp2vum5G",11221485,280.48),
+    ]
+    for slug,lang,title,drive_id,nbytes,dur in oc:
+        tid=f"book-openculture-{slug}-{lang}"
+        if tid in existing_ids: continue
+        out.append({"id":tid,"kind":"book","chapter":"book","lang":lang,"threshold":"",
+          "title":title,
+          "desc":"Open textbook audiobook." if lang=="en" else "Sách nói giáo trình mở.",
+          "url":"https://drive.google.com/uc?export=download&id="+drive_id,
+          "bytes":nbytes,"duration":dur,
+          "page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={tid}"})
+        existing_ids.add(tid)
     return out
 def private_counts():
     # Counts only — no private URLs in public data.
@@ -285,7 +334,8 @@ def main():
                 reg=load("data/article-audio.json").get("articles",{})
             items=[]
             for a in sel:
-                it={"title":a[lang]["title"],"link":BASE+a["url"][lang],"guid":f"bw-{a['type']}-{a['id']}-{lang}",
+                it={"title":a[lang]["title"],"link":BASE+a["url"][lang],
+                    "guid":(f"bw-booksummary-{a['id']}-{lang}" if typ=="book" else f"bw-{a['type']}-{a['id']}-{lang}"),
                     "desc":a[lang].get("summary") or a[lang].get("definition") or ""}
                 info=reg.get(a["id"],{}).get(lang)
                 if info: it["enclosure"]={"url":info["url"],"bytes":info.get("bytes",0)}
