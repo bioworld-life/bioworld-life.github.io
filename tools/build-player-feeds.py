@@ -189,7 +189,7 @@ def book_tracks(existing_ids, arts):
         out.append({"id":tid,"kind":"book","chapter":"book","lang":lang,"threshold":"",
           "title":title,
           "desc":"Open textbook audiobook." if lang=="en" else "Sách nói giáo trình mở.",
-          "url":"https://drive.google.com/uc?export=download&id="+drive_id,
+          "url":"https://drive.usercontent.google.com/download?export=download&confirm=t&id="+drive_id,
           "bytes":nbytes,"duration":dur,
           "page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={tid}"})
         existing_ids.add(tid)
