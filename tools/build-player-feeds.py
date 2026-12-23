@@ -72,14 +72,20 @@ ARCHIVE_ITEMS=[("bio-world-companion-audiobooks","book"),
  ("introduction-to-human-geography-chapter-1-en-vi","book"),
  ("bioworld-article-audio","article")]
 def archive_files(ident):
+    # Fail loud (Dec 22 regression): a transient archive.org metadata
+    # failure must never silently drop book tracks (866 -> 797).
+    # Abort non-zero before anything is written/published.
     try:
         req=urllib.request.Request("https://archive.org/metadata/"+ident,
             headers={"User-Agent":"bioworld-player-builder"})
         with urllib.request.urlopen(req,timeout=25) as r:
             d=json.load(r)
-        return [f for f in d.get("files",[]) if f["name"].lower().endswith(".mp3")]
-    except Exception:
-        return []
+    except Exception as e:
+        raise SystemExit(f"ABORT: archive.org metadata fetch failed for {ident}: {e!r} — publishing nothing")
+    files=[f for f in d.get("files",[]) if f["name"].lower().endswith(".mp3")]
+    if not files:
+        raise SystemExit(f"ABORT: archive.org item {ident} returned no MP3 files — publishing nothing")
+    return files
 def humanize(stem):
     stem=re.sub(r"^\d+-","",stem); stem=stem.replace("-final","")
     return " ".join(w if w.isupper() else w.capitalize() for w in stem.split("-"))
@@ -287,6 +293,17 @@ def mv_audiobooks_feed(tr):
 
 def main():
     art=load("data/articles.json")["articles"]; tr=tracks()
+    # Fail-loud regression guard: never publish a track-count drop vs
+    # the existing data/player.json (transient upstream failure once
+    # silently dropped 69 book tracks, 866 -> 797). Abort before writes.
+    pj_guard=os.path.join(ROOT,"data/player.json")
+    if os.path.exists(pj_guard):
+        try:
+            prev_count=len(json.load(open(pj_guard,encoding="utf-8")).get("tracks",[]))
+        except Exception as e:
+            raise SystemExit(f"ABORT: existing data/player.json unreadable: {e!r} — publishing nothing")
+        if len(tr)<prev_count:
+            raise SystemExit(f"ABORT: track count would drop {prev_count} -> {len(tr)} — publishing nothing")
     for t in tr:
         assert not BANNED.search(t["title"]+t["url"]), t
     data={"generated":datetime.now(timezone.utc).isoformat(),"scope":"BioWorld/Big History only — no audiophile, music, CD or karaoke",
