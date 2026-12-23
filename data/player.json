@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:56:46.157237+00:00",
+ "generated": "2026-12-23T00:55:57.323272+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -11570,6 +11570,19 @@
    "page": "https://bioworld-life.github.io/player/#track=book-10-human-geography-ch1-en"
   },
   {
+   "id": "book-dia-ly-nhan-van-chuong-10-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Địa Lý Nhân Văn — Chương 10",
+   "desc": "Sách nói giáo trình mở.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/dia-ly-nhan-van-chuong-10-vi-final.mp3",
+   "bytes": 5699185,
+   "duration": 141.17,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-10-vi"
+  },
+  {
    "id": "book-dia-ly-nhan-van-chuong-2-vi",
    "kind": "book",
    "chapter": "book",
@@ -11661,6 +11674,32 @@
    "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-8-vi"
   },
   {
+   "id": "book-dia-ly-nhan-van-chuong-9-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Địa Lý Nhân Văn — Chương 9",
+   "desc": "Sách nói giáo trình mở.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/dia-ly-nhan-van-chuong-9-vi-final.mp3",
+   "bytes": 5950199,
+   "duration": 147.05,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-9-vi"
+  },
+  {
+   "id": "book-human-geography-ch10-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Introduction to Human Geography — Chapter 10",
+   "desc": "Open textbook audiobook.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch10-en-final.mp3",
+   "bytes": 6197039,
+   "duration": 153.62,
+   "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch10-en"
+  },
+  {
    "id": "book-human-geography-ch2-en",
    "kind": "book",
    "chapter": "book",
@@ -11750,6 +11789,19 @@
    "bytes": 7487165,
    "duration": 185.95,
    "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch8-en"
+  },
+  {
+   "id": "book-human-geography-ch9-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Introduction to Human Geography — Chapter 9",
+   "desc": "Open textbook audiobook.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch9-en-final.mp3",
+   "bytes": 6227184,
+   "duration": 153.86,
+   "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch9-en"
   },
   {
    "id": "book-openculture-animals-and-ethics-101-en",
