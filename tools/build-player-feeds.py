@@ -248,8 +248,16 @@ def mv_audiobooks_feed(tr):
     groups={}
     for t in tr:
         if t.get("kind")=="book":
-            key=re.sub(r"-(en|vi)$","",t["id"]); title=t["title"]
-            title=re.sub(r" — (Chapter|Chương) \d+$","",title)
+            # All audiobooks in feed -> player (Henry Dec 22): chapter
+            # tracks group into ONE book item per language (Human
+            # Geography was 20 one-track items), sorted by chapter.
+            if "human-geography" in t["id"] or "dia-ly-nhan-van" in t["id"]:
+                key="book-human-geography-"+t["lang"]
+                title=("Introduction to Human Geography" if t["lang"]=="en"
+                       else "Địa Lý Nhân Văn")
+            else:
+                key=re.sub(r"-(en|vi)$","",t["id"]); title=t["title"]
+                title=re.sub(r" — (Chapter|Chương) \d+$","",title)
         elif t.get("kind")=="article":
             key="article-audio-"+t["lang"]
             title="Article Audio — English" if t["lang"]=="en" else "Âm Thanh Bài Viết — Tiếng Việt"
@@ -261,6 +269,10 @@ def mv_audiobooks_feed(tr):
         g["tracks"].append([t["title"],t["url"]])
     items=[]
     for key,g in groups.items():
+        def _chap(trk):
+            m=re.search(r"(?:Chapter|Chương) (\d+)",trk[0])
+            return int(m.group(1)) if m else 0
+        g["tracks"].sort(key=_chap)
         items.append({"title":g["title"],"link":BASE+"/player/#"+key,"guid":"bw-mv-"+key,
           "desc":"BioWorld audiobook / audio series.","tracks":g["tracks"]})
     items.append({"title":"Harari Trilogy — Private Library","link":BASE+"/harari/",
