@@ -6,7 +6,7 @@
      >0.25s, seek/play/pause/rate mirrored. -->
 <div class="nfx">
  <div class="vid"><video id="nfxv" controls playsinline
-   preload="none" poster="/assets/canada-vi/posters/ep01.jpg">
+   preload="none" poster="/assets/canada-vi/posters/ep08.jpg">
   <source src="https://archive.org/download/CanadaAPeoplesHistory/08TheGreatEnterprise1850To1867.mp4" type="video/mp4">
   <track id="trk-en" kind="subtitles" srclang="en" label="English" src="/assets/canada-vi/ep08-en.vtt">
   <track id="trk-vi" kind="subtitles" srclang="vi" label="Tiếng Việt" src="/assets/canada-vi/ep08-vi.vtt">
@@ -14,8 +14,8 @@
  <audio id="nfxa" preload="metadata" src="https://archive.org/download/canada-peoples-history-vi/ep08-vi.mp3"></audio>
  <div class="nfx-bar">
   <label>🎧 Âm thanh <select id="nfx-audio">
-   <option value="en">English (original)</option>
-   <option value="vi">Tiếng Việt (lồng tiếng)</option></select></label>
+   <option value="en">English (gốc)</option>
+   <option value="vi" selected>Tiếng Việt (lồng tiếng)</option></select></label>
   <label>💬 Phụ đề <select id="nfx-subs">
    <option value="off">Off / Tắt</option>
    <option value="en">English</option>
@@ -48,4 +48,19 @@ v.addEventListener('timeupdate',function(){sync(false);
 if(selA.value==='vi'){mode='vi';v.muted=true;} subs();
 })();
 </script>
-<p class="credit">Pilot assets: <a href="https://archive.org/details/canada-peoples-history-vi" target="_blank" rel="noopener">archive.org/details/canada-peoples-history-vi</a> · <a href="https://archive.org/details/CanadaAPeoplesHistory" target="_blank" rel="noopener">original series item</a> · Ảnh bìa là khung hình trích từ chính tập này (CBC, qua Internet Archive).</p><p><a class="lang" href="../ep01/">▶ Xem toàn bộ Tập 1 lồng tiếng Việt</a></p></main></body></html>
+<p class="credit">Assets: <a href="https://archive.org/details/canada-peoples-history-vi" target="_blank" rel="noopener">archive.org/details/canada-peoples-history-vi</a> · <a href="https://archive.org/details/CanadaAPeoplesHistory" target="_blank" rel="noopener">original series item</a> · Ảnh bìa là khung hình trích từ chính tập này (CBC, qua Internet Archive).</p>
+<section><h2>Bản ghi cuộn</h2><label>Bản ghi cuộn <select id="tx-lang"><option value="off">Tắt</option><option value="en">English</option><option value="vi" selected>Tiếng Việt</option></select></label>
+<div id="tx" style="max-height:420px;overflow:auto;border:1px solid #22c55e44;border-radius:14px;padding:14px;margin-top:10px"></div></section>
+<nav style="display:flex;justify-content:space-between;margin:24px 0"><a href="../ep07/">← Tập 7</a><a href="../ep09/">Tập 9 →</a></nav>
+<style>#tx p{margin:6px 0;cursor:pointer;opacity:.75}#tx p.on{opacity:1;background:#14532d;border-radius:8px;padding:4px 8px}#tx time{color:#86efac;font-size:13px;margin-right:8px}</style>
+<script>
+(function(){var v=document.getElementById('nfxv'),box=document.getElementById('tx'),sel=document.getElementById('tx-lang'),cues={},cur=-1;
+function parse(t){return t.split(/\n\n+/).map(function(b){var m=b.match(/(\d+):(\d+):([\d.]+) -->/);if(!m)return null;var lines=b.split('\n').filter(function(l){return l&&l.indexOf('-->')<0&&!/^\d+$/.test(l)&&l!=='WEBVTT'});return{t:+m[1]*3600+ +m[2]*60+ +m[3],x:lines.join(' ')}}).filter(Boolean)}
+function fmt(t){var m=Math.floor(t/60),s=Math.floor(t%60);return m+':'+('0'+s).slice(-2)}
+function render(){cur=-1;if(sel.value==='off'){box.innerHTML='';box.style.display='none';return}box.style.display='';var c=cues[sel.value]||[];box.innerHTML=c.map(function(q,i){return '<p data-i="'+i+'" data-t="'+q.t+'"><time>'+fmt(q.t)+'</time>'+q.x.replace(/</g,'&lt;')+'</p>'}).join('');box.querySelectorAll('p').forEach(function(p){p.onclick=function(){v.currentTime=+p.dataset.t;v.play()}})}
+['en','vi'].forEach(function(l){fetch('/assets/canada-vi/ep08-'+l+'.vtt').then(function(r){return r.text()}).then(function(t){cues[l]=parse(t);if(sel.value===l)render()})});
+sel.onchange=render;
+v.addEventListener('timeupdate',function(){var c=cues[sel.value]||[];var i=c.findIndex(function(q,j){return v.currentTime>=q.t&&(j===c.length-1||v.currentTime<c[j+1].t)});if(i!==cur&&i>=0){cur=i;box.querySelectorAll('p').forEach(function(p,j){p.classList.toggle('on',j===i)});var el=box.children[i];if(el)box.scrollTop=el.offsetTop-box.offsetTop-120}});
+})();
+</script>
+</main></body></html>
