@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:55:57.323272+00:00",
+ "generated": "2026-12-23T18:09:14.926400+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -11583,6 +11583,45 @@
    "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-10-vi"
   },
   {
+   "id": "book-dia-ly-nhan-van-chuong-11-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Địa Lý Nhân Văn — Chương 11",
+   "desc": "Sách nói giáo trình mở.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/dia-ly-nhan-van-chuong-11-vi-final.mp3",
+   "bytes": 5576035,
+   "duration": 137.64,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-11-vi"
+  },
+  {
+   "id": "book-dia-ly-nhan-van-chuong-12-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Địa Lý Nhân Văn — Chương 12",
+   "desc": "Sách nói giáo trình mở.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/dia-ly-nhan-van-chuong-12-vi-final.mp3",
+   "bytes": 5343515,
+   "duration": 132.38,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-12-vi"
+  },
+  {
+   "id": "book-dia-ly-nhan-van-chuong-13-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Địa Lý Nhân Văn — Chương 13",
+   "desc": "Sách nói giáo trình mở.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/dia-ly-nhan-van-chuong-13-vi-final.mp3",
+   "bytes": 5494936,
+   "duration": 135.67,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-dia-ly-nhan-van-chuong-13-vi"
+  },
+  {
    "id": "book-dia-ly-nhan-van-chuong-2-vi",
    "kind": "book",
    "chapter": "book",
@@ -11698,6 +11737,45 @@
    "bytes": 6197039,
    "duration": 153.62,
    "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch10-en"
+  },
+  {
+   "id": "book-human-geography-ch11-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Introduction to Human Geography — Chapter 11",
+   "desc": "Open textbook audiobook.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch11-en-final.mp3",
+   "bytes": 6331076,
+   "duration": 156.53,
+   "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch11-en"
+  },
+  {
+   "id": "book-human-geography-ch12-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Introduction to Human Geography — Chapter 12",
+   "desc": "Open textbook audiobook.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch12-en-final.mp3",
+   "bytes": 5970991,
+   "duration": 147.96,
+   "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch12-en"
+  },
+  {
+   "id": "book-human-geography-ch13-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Introduction to Human Geography — Chapter 13",
+   "desc": "Open textbook audiobook.",
+   "url": "https://archive.org/download/introduction-to-human-geography-chapter-1-en-vi/human-geography-ch13-en-final.mp3",
+   "bytes": 5911526,
+   "duration": 146.04,
+   "page": "https://bioworld-life.github.io/player/#track=book-human-geography-ch13-en"
   },
   {
    "id": "book-human-geography-ch2-en",
