@@ -224,6 +224,9 @@
     function currentPdfUrl() {
       return chapter().pdfUrl || config.pdfUrl || '';
     }
+    function currentPdfEmbedUrl() {
+      return chapter().pdfEmbedUrl || config.pdfEmbedUrl || '';
+    }
     function canDownload() { return rightsAllow && !privateMode; }
 
     /* ----- DOM skeleton ----- */
@@ -373,6 +376,7 @@
     transcriptWrap.appendChild(transcriptHeader);
     transcriptWrap.appendChild(transcriptList);
     transcriptWrap.appendChild(transcriptEmpty);
+    if (config.hideTranscript) transcriptWrap.hidden = true;
     main.appendChild(transcriptWrap);
 
     // Playlist.
@@ -599,6 +603,23 @@
     /* ----- PDF ----- */
 
     function renderPdf() {
+      var embedUrl = currentPdfEmbedUrl();
+      if (embedUrl) {
+        pdfControls.hidden = true;
+        searchNote.hidden = true;
+        downloadLink.hidden = true;
+        pdfFileLabel.hidden = true;
+        pdfViewer.innerHTML = '';
+        var frame = document.createElement('iframe');
+        frame.className = 'bwpr-pdf-embed-frame';
+        frame.src = embedUrl;
+        frame.title = t().pdf + ': ' + (chapter().title || '');
+        frame.setAttribute('allow', 'autoplay');
+        pdfViewer.appendChild(frame);
+        return;
+      }
+      pdfControls.hidden = false;
+      searchNote.hidden = false;
       var url = currentPdfUrl();
       pageInput.value = String(state.pdfPage);
       prevPageBtn.disabled = state.pdfPage <= 1 || !url;

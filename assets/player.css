@@ -345,3 +345,5 @@
   .bwpr-controls, .bwpr-seek-row, .bwpr-lang-toggle, .bwpr-help,
   .bwpr-pdf-controls, .bwpr-search-note { display: none !important; }
 }
+
+.bwpr-pdf-embed-frame{width:100%;height:min(82vh,900px);min-height:520px;border:0;border-radius:12px;background:#fff}
