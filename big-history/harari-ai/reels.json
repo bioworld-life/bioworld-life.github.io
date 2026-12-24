@@ -172,5 +172,6 @@
   ],
   "rule": "Insert every new reel by publication date descending, newest at top of all four pages, nav menus (top+bottom) and BioWorld home section; update this registry in the same run. Never duplicate a reel_id already listed. One video at a time: finish, publish and verify one video completely before starting the next; immediately after each video, free space — delete that video's downloaded source, extracted audio, transcription intermediates and temp files (keep only transcript/registry/page assets), then record free GB. Never delete unverified masters.",
   "cleanup_rule": "free-space-after-each-video, one-by-one (Henry 2026-12-24)",
-  "total_videos": 20
+  "total_videos": 20,
+  "list_design": "Scalable (2026-12-24): home EN/VI shows latest 3 compact rows + count + View-all; series pages slim nav (no per-video pills) + searchable month-grouped index (#index, current month open) + lazy iframes. New reel: prepend registry, insert video at top, rerun ~/workspace/harari-scalable-redesign.py to rebuild home latest-3 + index counts/groups. Never restore full-width green button list or per-date nav pills."
 }
