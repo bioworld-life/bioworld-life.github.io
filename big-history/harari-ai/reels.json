@@ -1,0 +1,30 @@
+{
+  "series": "Harari on AI — video series",
+  "order": "newest-first",
+  "watch_source": "https://www.facebook.com/watch/Prof.Yuval.Noah.Harari/",
+  "pages": {
+    "bioworld_en": "https://bioworld-life.github.io/big-history/harari-ai/",
+    "bioworld_vi": "https://bioworld-life.github.io/vi/big-history/harari-ai/",
+    "private_en": "https://henryphamduc.github.io/private-notes/harari-ai/en/",
+    "private_vi": "https://henryphamduc.github.io/private-notes/harari-ai/vi/"
+  },
+  "reels": [
+    {
+      "date": "2026-12-24",
+      "reel_id": "1570691384886128",
+      "anchor": "video-1",
+      "title_en": "What a 19th-Century Monk Can Teach Us",
+      "title_vi": "Bài học từ một vị thiền sư thế kỷ 19",
+      "source": "https://www.facebook.com/reel/1570691384886128/"
+    },
+    {
+      "date": "2026-12-22",
+      "reel_id": "1838913677209450",
+      "anchor": "video-2",
+      "title_en": "When AI Starts Designing AI",
+      "title_vi": "Khi trí tuệ nhân tạo bắt đầu thiết kế trí tuệ nhân tạo",
+      "source": "https://www.facebook.com/reel/1838913677209450/"
+    }
+  ],
+  "rule": "Insert every new reel by publication date descending, newest at top of all four pages, nav menus (top+bottom) and BioWorld home section; update this registry in the same run. Never duplicate a reel_id already listed."
+}
