@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>AI Monitor — Daily Podcast</title><link>https://bioworld-life.github.io/big-history/ai-monitor/</link><description>One core AI concept a day, concrete and factual, with three signals to monitor.</description><language>en</language>
+<itunes:image href="https://bioworld-life.github.io/big-history/ai-monitor/cover.jpg"/>
+<item><title>Day 1 — What AI Actually Is: A Pattern Machine, Not a Mind</title><description>An AI system is a pattern machine, not a mind. Spam filter and language model examples, LeCun and Hinton lens, and three monitor signals: capability, deployment, error cost.</description><link>https://bioworld-life.github.io/big-history/ai-monitor/#day-1</link><guid isPermaLink="false">ai-monitor-day01-en</guid><pubDate>Thu, 24 Dec 2026 14:45:00 -0700</pubDate><enclosure url="https://bioworld-life.github.io/big-history/ai-monitor/media/day01-en.mp3" length="8926125" type="audio/mpeg"/><itunes:duration>223</itunes:duration><itunes:image href="https://bioworld-life.github.io/big-history/ai-monitor/cover.jpg"/></item>
+</channel></rss>
