@@ -1817,6 +1817,706 @@
     "stars"
    ],
    "path_order": 5
+  },
+  {
+   "slug": "neuroscience-purves",
+   "category": "mind",
+   "icon": "🧠",
+   "color": "#7c3aed",
+   "fields": [
+    "Brain",
+    "Circuits",
+    "Cognition"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Neuroscience",
+    "author": "Dale Purves et al.",
+    "summary": "Flagship systems neuroscience: neurons, circuits, sensation, movement, development and cognition."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh",
+    "author": "Dale Purves và cộng sự",
+    "summary": "Giáo trình thần kinh hệ thống: tế bào thần kinh, mạch, cảm giác, vận động, phát triển và nhận thức."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 59
+  },
+  {
+   "slug": "principles-of-neurobiology",
+   "category": "mind",
+   "icon": "🧬",
+   "color": "#6d28d9",
+   "fields": [
+    "Neurobiology",
+    "Circuits",
+    "Genes"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Principles of Neurobiology",
+    "author": "Liqun Luo",
+    "summary": "Molecular and cellular neurobiology, from ion channels to circuit assembly and behavior."
+   },
+   "vi": {
+    "title": "Nguyên Lý Sinh Học Thần Kinh",
+    "author": "Liqun Luo",
+    "summary": "Sinh học thần kinh phân tử và tế bào, từ kênh ion đến lắp ráp mạch và hành vi."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 60
+  },
+  {
+   "slug": "neuroscience-exploring-the-brain",
+   "category": "mind",
+   "icon": "🧠",
+   "color": "#2563eb",
+   "fields": [
+    "Brain",
+    "Perception",
+    "Learning"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Neuroscience: Exploring the Brain",
+    "author": "Mark F. Bear et al.",
+    "summary": "Accessible tour of brain structure, signaling, perception, movement and mental life."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh: Khám Phá Bộ Não",
+    "author": "Mark F. Bear và cộng sự",
+    "summary": "Hành trình dễ tiếp cận về cấu trúc não, tín hiệu, tri giác, vận động và đời sống tinh thần."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 61
+  },
+  {
+   "slug": "cognitive-neuroscience-gazzaniga",
+   "category": "mind",
+   "icon": "💭",
+   "color": "#0891b2",
+   "fields": [
+    "Cognition",
+    "Memory",
+    "Consciousness"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Cognitive Neuroscience",
+    "author": "Michael S. Gazzaniga et al.",
+    "summary": "How brain systems produce perception, attention, memory, language and consciousness."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Nhận Thức",
+    "author": "Michael S. Gazzaniga và cộng sự",
+    "summary": "Cách các hệ não tạo tri giác, chú ý, trí nhớ, ngôn ngữ và ý thức."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 62
+  },
+  {
+   "slug": "neuroscience-of-emotion",
+   "category": "mind",
+   "icon": "❤️",
+   "color": "#dc2626",
+   "fields": [
+    "Emotion",
+    "Brain",
+    "Behavior"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Neuroscience of Emotion",
+    "author": "Ralph Adolphs & David J. Anderson",
+    "summary": "Emotion as brain states that organize perception, action and social life across species."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Về Cảm Xúc",
+    "author": "Ralph Adolphs & David J. Anderson",
+    "summary": "Cảm xúc là trạng thái não tổ chức tri giác, hành động và đời sống xã hội ở nhiều loài."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 63
+  },
+  {
+   "slug": "students-guide-cognitive-neuroscience",
+   "category": "mind",
+   "icon": "🎓",
+   "color": "#0ea5e9",
+   "fields": [
+    "Cognition",
+    "Methods",
+    "Students"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Student's Guide to Cognitive Neuroscience",
+    "author": "Jamie Ward",
+    "summary": "Clear undergraduate map of methods, perception, memory, language and social cognition."
+   },
+   "vi": {
+    "title": "Cẩm Nang Sinh Viên Về Khoa Học Thần Kinh Nhận Thức",
+    "author": "Jamie Ward",
+    "summary": "Bản đồ rõ ràng cho sinh viên về phương pháp, tri giác, trí nhớ, ngôn ngữ và nhận thức xã hội."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 64
+  },
+  {
+   "slug": "brain-very-short-introduction",
+   "category": "mind",
+   "icon": "🧠",
+   "color": "#7c3aed",
+   "fields": [
+    "Brain",
+    "Plasticity",
+    "Mind"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Brain: A Very Short Introduction",
+    "author": "Michael O'Shea",
+    "summary": "Compact introduction to neurons, brain organization, plasticity and mind."
+   },
+   "vi": {
+    "title": "Bộ Não: Giới Thiệu Ngắn",
+    "author": "Michael O'Shea",
+    "summary": "Giới thiệu ngắn gọn về tế bào thần kinh, tổ chức não, tính dẻo và tâm trí."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 65
+  },
+  {
+   "slug": "neuroplasticity-costandi",
+   "category": "mind",
+   "icon": "🔀",
+   "color": "#9333ea",
+   "fields": [
+    "Plasticity",
+    "Learning",
+    "Recovery"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Neuroplasticity",
+    "author": "Moheb Costandi",
+    "summary": "How experience rewires synapses and circuits across the lifespan."
+   },
+   "vi": {
+    "title": "Tính Dẻo Thần Kinh",
+    "author": "Moheb Costandi",
+    "summary": "Cách trải nghiệm tái nối khớp thần kinh và mạch não suốt đời."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 66
+  },
+  {
+   "slug": "social-neuroscience",
+   "category": "mind",
+   "icon": "👥",
+   "color": "#db2777",
+   "fields": [
+    "Social",
+    "Empathy",
+    "Brain"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Social Neuroscience",
+    "author": "Russell K. Schutt et al.",
+    "summary": "Brain mechanisms behind empathy, status, cooperation, prejudice and social bonds."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Xã Hội",
+    "author": "Russell K. Schutt và cộng sự",
+    "summary": "Cơ chế não đằng sau đồng cảm, địa vị, hợp tác, định kiến và gắn kết xã hội."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 67
+  },
+  {
+   "slug": "neuroeconomics",
+   "category": "mind",
+   "icon": "⚖️",
+   "color": "#d97706",
+   "fields": [
+    "Choice",
+    "Value",
+    "Reward"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Neuroeconomics",
+    "author": "Paul W. Glimcher",
+    "summary": "Choice, value and reward studied where economics meets neuroscience."
+   },
+   "vi": {
+    "title": "Kinh Tế Học Thần Kinh",
+    "author": "Paul W. Glimcher",
+    "summary": "Lựa chọn, giá trị và phần thưởng ở giao điểm kinh tế học và khoa học thần kinh."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 68
+  },
+  {
+   "slug": "neuroscience-of-creativity",
+   "category": "mind",
+   "icon": "🎨",
+   "color": "#e11d48",
+   "fields": [
+    "Creativity",
+    "Imagination",
+    "Art"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Neuroscience of Creativity",
+    "author": "Oshin Vartanian et al.",
+    "summary": "Brain networks for imagination, insight, art and original problem solving."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Về Sáng Tạo",
+    "author": "Oshin Vartanian và cộng sự",
+    "summary": "Mạng lưới não cho tưởng tượng, ngộ ra, nghệ thuật và giải quyết vấn đề sáng tạo."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 69
+  },
+  {
+   "slug": "lectures-in-neuroscience",
+   "category": "mind",
+   "icon": "🔬",
+   "color": "#4f46e5",
+   "fields": [
+    "Ensembles",
+    "Tools",
+    "Brain"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Lectures in Neuroscience",
+    "author": "Rafael Yuste",
+    "summary": "Neuronal ensembles and modern tools for recording and understanding brain activity."
+   },
+   "vi": {
+    "title": "Bài Giảng Khoa Học Thần Kinh",
+    "author": "Rafael Yuste",
+    "summary": "Quần thể tế bào thần kinh và công cụ hiện đại ghi, hiểu hoạt động não."
+   },
+   "threshold": "future",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 70
+  },
+  {
+   "slug": "fundamentals-human-neuropsychology",
+   "category": "mind",
+   "icon": "🧩",
+   "color": "#0284c7",
+   "fields": [
+    "Neuropsychology",
+    "Recovery",
+    "Cognition"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Fundamentals of Human Neuropsychology",
+    "author": "Bryan Kolb & Ian Q. Whishaw",
+    "summary": "Brain-behavior relations, assessment, recovery and disorders of cognition."
+   },
+   "vi": {
+    "title": "Nền Tảng Tâm Lý Thần Kinh Người",
+    "author": "Bryan Kolb & Ian Q. Whishaw",
+    "summary": "Quan hệ não-hành vi, đánh giá, hồi phục và rối loạn nhận thức."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 71
+  },
+  {
+   "slug": "behavioral-neuroscience-essentials",
+   "category": "mind",
+   "icon": "🐭",
+   "color": "#059669",
+   "fields": [
+    "Behavior",
+    "Learning",
+    "Sleep"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Behavioral Neuroscience: Essentials and Beyond",
+    "author": "Stephane Gaskin",
+    "summary": "Biological bases of learning, motivation, emotion, sleep and mental health."
+   },
+   "vi": {
+    "title": "Khoa Học Thần Kinh Hành Vi: Nền Tảng Và Hơn Nữa",
+    "author": "Stephane Gaskin",
+    "summary": "Cơ sở sinh học của học tập, động lực, cảm xúc, giấc ngủ và sức khỏe tinh thần."
+   },
+   "threshold": "humans",
+   "cross": [
+    "mind"
+   ],
+   "path_order": 72
+  },
+  {
+   "slug": "developmental-neurobiology",
+   "category": "biology",
+   "icon": "🌱",
+   "color": "#16a34a",
+   "fields": [
+    "Development",
+    "Stem Cells",
+    "Repair"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Developmental Neurobiology",
+    "author": "Mahendra S. Rao et al.",
+    "summary": "How the nervous system is built: stem cells, migration, axons, synapses and repair."
+   },
+   "vi": {
+    "title": "Sinh Học Thần Kinh Phát Triển",
+    "author": "Mahendra S. Rao và cộng sự",
+    "summary": "Cách hệ thần kinh được xây dựng: tế bào gốc, di cư, sợi trục, khớp thần kinh và sửa chữa."
+   },
+   "threshold": "life",
+   "cross": [],
+   "path_order": 73
+  },
+  {
+   "slug": "adult-neurogenesis",
+   "category": "biology",
+   "icon": "🌿",
+   "color": "#65a30d",
+   "fields": [
+    "Neurogenesis",
+    "Aging",
+    "Hippocampus"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Adult Neurogenesis",
+    "author": "Gerd Kempermann",
+    "summary": "New neurons in the adult hippocampus, plasticity, aging and disease."
+   },
+   "vi": {
+    "title": "Sinh Tế Bào Thần Kinh Ở Người Trưởng Thành",
+    "author": "Gerd Kempermann",
+    "summary": "Tế bào thần kinh mới ở hồi hải mã trưởng thành, tính dẻo, lão hóa và bệnh."
+   },
+   "threshold": "life",
+   "cross": [],
+   "path_order": 74
+  },
+  {
+   "slug": "descent-of-man",
+   "category": "human",
+   "icon": "🦍",
+   "color": "#92400e",
+   "fields": [
+    "Evolution",
+    "Humans",
+    "Selection"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Descent of Man",
+    "author": "Charles Darwin",
+    "summary": "Darwin on human evolution, sexual selection and the moral sense."
+   },
+   "vi": {
+    "title": "Nguồn Gốc Con Người",
+    "author": "Charles Darwin",
+    "summary": "Darwin về tiến hóa con người, chọn lọc giới tính và cảm thức đạo đức."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 75
+  },
+  {
+   "slug": "brief-history-of-time",
+   "category": "philosophy",
+   "icon": "🌌",
+   "color": "#1e40af",
+   "fields": [
+    "Universe",
+    "Black Holes",
+    "Time"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "summary": "Universe, black holes, relativity and quantum theory for general readers; Vietnamese edition in Drive."
+   },
+   "vi": {
+    "title": "Lược Sử Thời Gian",
+    "author": "Stephen Hawking",
+    "summary": "Vũ trụ, lỗ đen, tương đối và lượng tử cho độc giả phổ thông; bản tiếng Việt trong Drive."
+   },
+   "threshold": "universe",
+   "cross": [],
+   "path_order": 76
+  },
+  {
+   "slug": "classic-human-anatomy-in-motion",
+   "category": "biology",
+   "icon": "🏃",
+   "color": "#b91c1c",
+   "fields": [
+    "Anatomy",
+    "Movement",
+    "Art"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Classic Human Anatomy in Motion",
+    "author": "Valerie L. Winslow",
+    "summary": "Anatomy through movement: muscles, joints and the dynamics of figure drawing."
+   },
+   "vi": {
+    "title": "Giải Phẫu Người Trong Vận Động",
+    "author": "Valerie L. Winslow",
+    "summary": "Giải phẫu qua vận động: cơ, khớp và động lực học vẽ hình người."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 77
+  },
+  {
+   "slug": "how-to-live-longer-feel-better",
+   "category": "biology",
+   "icon": "⏳",
+   "color": "#ca8a04",
+   "fields": [
+    "Longevity",
+    "Nutrition",
+    "Health"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "How to Live Longer and Feel Better",
+    "author": "Linus Pauling",
+    "summary": "Nutrition, vitamins and longevity argued by a Nobel laureate; read critically with modern evidence."
+   },
+   "vi": {
+    "title": "Sống Lâu Hơn Và Khỏe Hơn",
+    "author": "Linus Pauling",
+    "summary": "Dinh dưỡng, vitamin và trường thọ theo một Nobel; đọc phản biện với bằng chứng hiện đại."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 78
+  },
+  {
+   "slug": "yellow-emperors-canon",
+   "category": "philosophy",
+   "icon": "☯️",
+   "color": "#b45309",
+   "fields": [
+    "TCM",
+    "Qi",
+    "Prevention"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Yellow Emperor's Canon of Medicine",
+    "author": "Traditional Chinese medicine classic",
+    "summary": "Foundational dialogue on qi, yin-yang, organs, seasons and preventive health."
+   },
+   "vi": {
+    "title": "Hoàng Đế Nội Kinh",
+    "author": "Kinh điển y học cổ truyền Trung Hoa",
+    "summary": "Đối thoại nền tảng về khí, âm dương, tạng phủ, mùa và phòng bệnh."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 79
+  },
+  {
+   "slug": "three-adjustments-qigong",
+   "category": "philosophy",
+   "icon": "🧘",
+   "color": "#0f766e",
+   "fields": [
+    "Qigong",
+    "Breath",
+    "Meditation"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Three Adjustments of Body, Breath, and Mind",
+    "author": "Tianjun Liu",
+    "summary": "Qigong and meditation through posture, breathing and mental regulation."
+   },
+   "vi": {
+    "title": "Ba Điều Chỉnh Thân, Hơi Thở Và Tâm",
+    "author": "Tianjun Liu",
+    "summary": "Khí công và thiền qua tư thế, hơi thở và điều tâm."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 80
+  },
+  {
+   "slug": "ikigai",
+   "category": "philosophy",
+   "icon": "🌸",
+   "color": "#e11d48",
+   "fields": [
+    "Purpose",
+    "Longevity",
+    "Japan"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "Ikigai",
+    "author": "Héctor García & Francesc Miralles",
+    "summary": "Japanese purpose, community, movement and diet in long-lived Okinawa."
+   },
+   "vi": {
+    "title": "Ikigai: Bí Quyết Sống Lâu Hạnh Phúc",
+    "author": "Héctor García & Francesc Miralles",
+    "summary": "Mục đích sống, cộng đồng, vận động và ăn uống ở Okinawa trường thọ."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 81
+  },
+  {
+   "slug": "power-of-now",
+   "category": "philosophy",
+   "icon": "🕊️",
+   "color": "#0369a1",
+   "fields": [
+    "Presence",
+    "Mind",
+    "Meaning"
+   ],
+   "source_url": "",
+   "license": "Commercial title · private study audio; public original summary only",
+   "access": "private",
+   "status": "in-production",
+   "en": {
+    "title": "The Power of Now",
+    "author": "Eckhart Tolle",
+    "summary": "Presence, ego and freedom from compulsive thought; Senior Wisdom anchor, now in BioWorld mind shelf."
+   },
+   "vi": {
+    "title": "Sức Mạnh Của Hiện Tại",
+    "author": "Eckhart Tolle",
+    "summary": "Hiện diện, bản ngã và tự do khỏi suy nghĩ cưỡng bức; sách neo của Senior Wisdom."
+   },
+   "threshold": "humans",
+   "cross": [],
+   "path_order": 82
   }
  ],
  "thresholds": [
