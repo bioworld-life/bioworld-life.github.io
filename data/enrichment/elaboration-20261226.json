@@ -1,0 +1,1589 @@
+{
+ "generated": "2026-12-26",
+ "taxonomy": {
+  "biographies": [
+   {
+    "id": "astronomers-cosmologists",
+    "en": "Astronomers and Cosmologists",
+    "vi": "Nhà thiên văn và vũ trụ học",
+    "desc_en": "Observers who measured the size, expansion and contents of the universe.",
+    "desc_vi": "Những người quan sát đo kích thước, sự giãn nở và thành phần của vũ trụ."
+   }
+  ],
+  "animals-nature": [
+   {
+    "id": "birds-and-flight",
+    "en": "Birds and Flight",
+    "vi": "Chim và khả năng bay",
+    "desc_en": "Feathered travellers: migration, navigation and the physics of wings.",
+    "desc_vi": "Những lữ khách lông vũ: di cư, định hướng và vật lý của đôi cánh."
+   }
+  ],
+  "history-society": [
+   {
+    "id": "food-and-farming-history",
+    "en": "Food and Farming History",
+    "vi": "Lịch sử lương thực và nông nghiệp",
+    "desc_en": "How crops, irrigation and storage reshaped settlement and power.",
+    "desc_vi": "Cách cây trồng, thủy lợi và dự trữ làm thay đổi cư trú và quyền lực."
+   }
+  ],
+  "science-tech": [
+   {
+    "id": "materials-and-matter",
+    "en": "Materials and Matter",
+    "vi": "Vật liệu và vật chất",
+    "desc_en": "New substances and structures, from single-atom sheets to smart alloys.",
+    "desc_vi": "Chất và cấu trúc mới, từ tấm dày một nguyên tử đến hợp kim thông minh."
+   }
+  ],
+  "geography-travel": [
+   {
+    "id": "rivers-and-deltas",
+    "en": "Rivers and Deltas",
+    "vi": "Sông và đồng bằng châu thổ",
+    "desc_en": "Great rivers that build land, feed cities and carry sediment to the sea.",
+    "desc_vi": "Những dòng sông lớn bồi đắp đất, nuôi thành phố và chở phù sa ra biển."
+   }
+  ],
+  "arts-culture": [
+   {
+    "id": "architecture-and-space",
+    "en": "Architecture and Space",
+    "vi": "Kiến trúc và không gian",
+    "desc_en": "Buildings as arguments in stone, timber, light and proportion.",
+    "desc_vi": "Công trình như lập luận bằng đá, gỗ, ánh sáng và tỉ lệ."
+   }
+  ],
+  "procon": [
+   {
+    "id": "health-and-mandates",
+    "en": "Health and Mandates",
+    "vi": "Sức khỏe và quy định bắt buộc",
+    "desc_en": "When may society require a health measure for the common good?",
+    "desc_vi": "Khi nào xã hội được yêu cầu một biện pháp sức khỏe vì lợi ích chung?"
+   }
+  ],
+  "money": [
+   {
+    "id": "cooperatives-and-commons",
+    "en": "Cooperatives and Commons",
+    "vi": "Hợp tác xã và tài sản chung",
+    "desc_en": "Member-owned banks, shared resources and governing what everyone uses.",
+    "desc_vi": "Ngân hàng do thành viên sở hữu, tài nguyên dùng chung và quản trị của chung."
+   }
+  ],
+  "games-quizzes": [
+   {
+    "id": "word-and-language-games",
+    "en": "Word and Language Games",
+    "vi": "Trò chơi chữ và ngôn ngữ",
+    "desc_en": "Roots, cognates and sound shifts: language history you can play.",
+    "desc_vi": "Gốc từ, từ cùng nguồn và biến âm: lịch sử ngôn ngữ chơi được."
+   }
+  ],
+  "videos": [
+   {
+    "id": "ocean-and-climate-films",
+    "en": "Ocean and Climate Films",
+    "vi": "Phim đại dương và khí hậu",
+    "desc_en": "Films that defend the blue heart of the planet and read its signals.",
+    "desc_vi": "Phim bảo vệ trái tim xanh của hành tinh và đọc các tín hiệu của nó."
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "chien-shiung-wu-parity",
+   "type": "article",
+   "category": "biographies",
+   "subcategory": "women-in-science",
+   "icon": "⚛️",
+   "threshold": "modern",
+   "fields": [
+    "physics",
+    "parity",
+    "experiment"
+   ],
+   "related": [
+    "concept-science",
+    "marie-curie",
+    "concept-scientific-method"
+   ],
+   "sources": [
+    {
+     "label": "Britannica — Chien-Shiung Wu",
+     "url": "https://www.britannica.com/biography/Chien-Shiung-Wu"
+    },
+    {
+     "label": "National Science Foundation — Chien-Shiung Wu",
+     "url": "https://www.nsf.gov/news/news_summ.jsp?cntn_id=100376"
+    }
+   ],
+   "en": {
+    "title": "Chien-Shiung Wu and the Experiment That Broke a Mirror",
+    "summary": "In 1956–57 Chien-Shiung Wu's cobalt-60 experiment showed that nature is not mirror-symmetric in weak interactions, overturning a cherished law of physics.",
+    "body": [
+     "Chien-Shiung Wu (1912–1997) was born near Shanghai, studied physics at Nanjing, and earned her doctorate at the University of California, Berkeley, in 1940. During the Second World War she worked on uranium enrichment for the Manhattan Project at Columbia University, then became one of the world's leading experimental physicists, famous for precision measurements of beta decay.",
+     "In 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, questioned whether parity — the idea that physics behaves identically in a mirror — actually holds for the weak nuclear force. Wu designed the decisive test: she cooled cobalt-60 nuclei to near absolute zero and aligned their spins in a magnetic field. If parity held, the electrons emitted in beta decay should fly equally along and against the spin direction.",
+     "They did not. Electrons preferred one direction, so the mirror image of the process is not a process nature performs. Parity violation was confirmed within months by other groups, and Lee and Yang received the 1957 Nobel Prize; Wu, whose experiment settled the question, did not — an omission still debated. Her result reshaped particle physics and remains a model of experimental design."
+    ],
+    "example": "Imagine a spinning top that always throws sparks downward, never upward: the mirror image would throw them upward, so the mirror world runs different rules. Wu found exactly such an asymmetry in atomic nuclei.",
+    "misconception": "Wu was not a junior assistant on someone else's experiment; she conceived and led the parity test, and Lee and Yang came to her because of her unmatched expertise in beta decay.",
+    "quiz": {
+     "q": "What did Wu's cobalt-60 experiment demonstrate?",
+     "options": [
+      "That electrons have no charge",
+      "That weak interactions violate mirror symmetry (parity)",
+      "That cobalt is radioactive",
+      "That absolute zero is reachable"
+     ],
+     "answer_index": 1,
+     "explain": "Electrons were emitted preferentially in one direction relative to nuclear spin, proving parity is not conserved in weak interactions."
+    },
+    "audio_script": "Chien-Shiung Wu and the experiment that broke a mirror. In 1956, theorists asked whether nature is mirror-symmetric in weak nuclear interactions. Wu cooled cobalt-60 almost to absolute zero, aligned its nuclei, and watched the electrons from beta decay. They preferred one direction. The mirror image of that process simply does not happen in nature. Parity had fallen, particle physics changed, and the experiment remains a lesson in how a precise question, asked of cold atoms, can overturn a law everyone assumed."
+   },
+   "vi": {
+    "title": "Ngô Kiện Hùng và thí nghiệm phá vỡ tấm gương",
+    "summary": "Năm 1956–57, thí nghiệm cobalt-60 của Ngô Kiện Hùng cho thấy tự nhiên không đối xứng gương trong tương tác yếu, lật đổ một định luật vật lý được trân trọng.",
+    "body": [
+     "Ngô Kiện Hùng (1912–1997) sinh gần Thượng Hải, học vật lý tại Nam Kinh và nhận bằng tiến sĩ tại Đại học California, Berkeley năm 1940. Trong Chiến tranh thế giới thứ hai, bà làm việc về làm giàu uranium cho Dự án Manhattan tại Đại học Columbia, rồi trở thành một trong những nhà vật lý thực nghiệm hàng đầu thế giới, nổi tiếng với các phép đo chính xác về phân rã beta.",
+     "Năm 1956, hai nhà lý thuyết Lý Chính Đạo và Dương Chấn Ninh đặt câu hỏi liệu tính chẵn lẻ — ý tưởng rằng vật lý hành xử giống hệt trong gương — có thật sự đúng với lực hạt nhân yếu hay không. Ngô Kiện Hùng thiết kế phép thử quyết định: bà làm lạnh hạt nhân cobalt-60 gần độ không tuyệt đối và xếp thẳng spin của chúng trong từ trường. Nếu tính chẵn lẻ đúng, electron phát ra trong phân rã beta phải bay đều theo và ngược hướng spin.",
+     "Chúng không bay đều. Electron ưa một hướng, nên ảnh gương của quá trình không phải quá trình tự nhiên thực hiện. Vi phạm chẵn lẻ được các nhóm khác xác nhận trong vài tháng, Lý và Dương nhận giải Nobel 1957; Ngô Kiện Hùng, người có thí nghiệm giải quyết câu hỏi, thì không — một thiếu sót còn được tranh luận. Kết quả của bà định hình lại vật lý hạt và vẫn là mẫu mực thiết kế thí nghiệm."
+    ],
+    "example": "Hãy tưởng tượng con quay luôn ném tia lửa xuống dưới, không bao giờ lên trên: ảnh gương sẽ ném lên trên, nên thế giới gương chạy theo luật khác. Ngô Kiện Hùng tìm thấy đúng bất đối xứng như vậy trong hạt nhân nguyên tử.",
+    "misconception": "Ngô Kiện Hùng không phải trợ lý cấp dưới trong thí nghiệm của người khác; bà nghĩ ra và lãnh đạo phép thử chẵn lẻ, và Lý cùng Dương tìm đến bà vì chuyên môn vô song về phân rã beta.",
+    "quiz": {
+     "q": "Thí nghiệm cobalt-60 của Ngô Kiện Hùng chứng minh điều gì?",
+     "options": [
+      "Electron không có điện tích",
+      "Tương tác yếu vi phạm đối xứng gương (chẵn lẻ)",
+      "Cobalt có tính phóng xạ",
+      "Đạt được độ không tuyệt đối"
+     ],
+     "answer_index": 1,
+     "explain": "Electron phát ra ưu tiên theo một hướng so với spin hạt nhân, chứng minh chẵn lẻ không bảo toàn trong tương tác yếu."
+    },
+    "audio_script": "Ngô Kiện Hùng và thí nghiệm phá vỡ tấm gương. Năm 1956, các nhà lý thuyết hỏi liệu tự nhiên có đối xứng gương trong tương tác hạt nhân yếu không. Bà làm lạnh cobalt-60 gần độ không tuyệt đối, xếp thẳng hạt nhân và quan sát electron từ phân rã beta. Chúng ưa một hướng. Ảnh gương của quá trình ấy đơn giản là không xảy ra trong tự nhiên. Tính chẵn lẻ sụp đổ, vật lý hạt thay đổi, và thí nghiệm vẫn là bài học về cách một câu hỏi chính xác, đặt cho nguyên tử lạnh, có thể lật đổ định luật mọi người tưởng hiển nhiên."
+   }
+  },
+  {
+   "id": "edwin-hubble-expanding-universe",
+   "type": "article",
+   "category": "biographies",
+   "subcategory": "astronomers-cosmologists",
+   "icon": "🔭",
+   "threshold": "universe",
+   "fields": [
+    "astronomy",
+    "cosmology",
+    "galaxies"
+   ],
+   "related": [
+    "concept-universe",
+    "concept-big-bang",
+    "stephen-hawking-black-holes"
+   ],
+   "sources": [
+    {
+     "label": "NASA Science — Edwin Hubble",
+     "url": "https://science.nasa.gov/people/edwin-hubble/"
+    },
+    {
+     "label": "Britannica — Edwin Hubble",
+     "url": "https://www.britannica.com/biography/Edwin-Hubble"
+    }
+   ],
+   "en": {
+    "title": "Edwin Hubble and the Universe That Would Not Sit Still",
+    "summary": "With the great Hooker telescope, Edwin Hubble showed that spiral nebulae are other galaxies, then that galaxies recede faster the farther away they are — the expanding universe.",
+    "body": [
+     "Edwin Hubble (1889–1953) arrived at Mount Wilson Observatory in California just as its 100-inch Hooker telescope, then the world's largest, entered service. Astronomers were arguing whether spiral nebulae lay inside our Milky Way or far beyond it. In 1923 Hubble found Cepheid variable stars in the Andromeda nebula; their period–luminosity relation, calibrated by Henrietta Leavitt, placed Andromeda roughly a million light-years away — a separate galaxy.",
+     "Hubble then combined distances to dozens of galaxies with redshifts measured largely by Vesto Slipher and Milton Humason. In 1929 he published the pattern now called the Hubble–Lemaître law: a galaxy's recession speed grows in proportion to its distance. Georges Lemaître had derived the same relation from theory in 1927 and predicted expansion; Hubble's data made it observational fact.",
+     "Expansion run backward implies a hotter, denser beginning — the Big Bang. Hubble himself stayed cautious about interpretation, but his two results, island universes and the distance–velocity relation, transformed cosmology from philosophy into measurement. The Hubble Space Telescope, launched in 1990, carries his name and refined the expansion rate he first estimated."
+    ],
+    "example": "Dots painted on an inflating balloon all move apart, and dots twice as far apart separate twice as fast — the same proportionality Hubble found among galaxies, with no centre on the surface.",
+    "misconception": "Hubble did not discover redshift, nor did he work alone: Slipher measured most early redshifts, Leavitt supplied the distance yardstick, and Lemaître published the expanding-universe relation first.",
+    "quiz": {
+     "q": "What does the Hubble–Lemaître law state?",
+     "options": [
+      "Galaxies rotate faster when larger",
+      "Recession speed grows in proportion to distance",
+      "The universe is shrinking",
+      "Stars brighten with age"
+     ],
+     "answer_index": 1,
+     "explain": "More distant galaxies recede faster, in direct proportion to distance — the signature of expanding space."
+    },
+    "audio_script": "Edwin Hubble and the universe that would not sit still. In 1923, variable stars in Andromeda proved it is a galaxy far beyond our own. By 1929, Hubble showed galaxies recede faster the farther away they are. Run that expansion backward and the universe was once hot and dense: the Big Bang. Hubble turned cosmology from philosophy into measurement, one galaxy distance at a time."
+   },
+   "vi": {
+    "title": "Edwin Hubble và vũ trụ không chịu đứng yên",
+    "summary": "Với kính thiên văn Hooker vĩ đại, Edwin Hubble chứng minh tinh vân xoắn ốc là các thiên hà khác, rồi thiên hà càng xa càng lùi nhanh — vũ trụ giãn nở.",
+    "body": [
+     "Edwin Hubble (1889–1953) đến Đài quan sát Mount Wilson ở California đúng lúc kính Hooker 100 inch, khi ấy lớn nhất thế giới, đi vào hoạt động. Các nhà thiên văn tranh cãi tinh vân xoắn ốc nằm trong Dải Ngân Hà hay xa hơn nhiều. Năm 1923, Hubble tìm thấy sao biến quang Cepheid trong tinh vân Andromeda; quan hệ chu kỳ–độ sáng của chúng, do Henrietta Leavitt hiệu chuẩn, đặt Andromeda cách khoảng một triệu năm ánh sáng — một thiên hà riêng.",
+     "Hubble rồi kết hợp khoảng cách tới hàng chục thiên hà với dịch chuyển đỏ do chủ yếu Vesto Slipher và Milton Humason đo. Năm 1929 ông công bố quy luật nay gọi là định luật Hubble–Lemaître: tốc độ lùi xa của thiên hà tăng tỉ lệ với khoảng cách. Georges Lemaître đã suy ra cùng quan hệ từ lý thuyết năm 1927 và dự đoán giãn nở; dữ liệu của Hubble biến nó thành sự thật quan trắc.",
+     "Giãn nở chạy ngược hàm ý một khởi đầu nóng và đặc hơn — Vụ Nổ Lớn. Hubble thận trọng về diễn giải, nhưng hai kết quả của ông, các vũ trụ đảo và quan hệ khoảng cách–vận tốc, biến vũ trụ học từ triết học thành đo lường. Kính thiên văn vũ trụ Hubble, phóng năm 1990, mang tên ông và tinh chỉnh tốc độ giãn nở ông ước lượng đầu tiên."
+    ],
+    "example": "Chấm sơn trên quả bóng đang thổi phồng đều rời xa nhau, và chấm cách nhau gấp đôi tách ra nhanh gấp đôi — cùng tỉ lệ Hubble tìm thấy giữa các thiên hà, không có tâm trên bề mặt.",
+    "misconception": "Hubble không khám phá dịch chuyển đỏ, cũng không làm một mình: Slipher đo hầu hết dịch chuyển đỏ đầu tiên, Leavitt cung cấp thước khoảng cách, và Lemaître công bố quan hệ vũ trụ giãn nở trước.",
+    "quiz": {
+     "q": "Định luật Hubble–Lemaître nói gì?",
+     "options": [
+      "Thiên hà lớn quay nhanh hơn",
+      "Tốc độ lùi xa tăng tỉ lệ với khoảng cách",
+      "Vũ trụ đang co lại",
+      "Sao sáng lên theo tuổi"
+     ],
+     "answer_index": 1,
+     "explain": "Thiên hà càng xa lùi càng nhanh, tỉ lệ thuận với khoảng cách — dấu hiệu của không gian giãn nở."
+    },
+    "audio_script": "Edwin Hubble và vũ trụ không chịu đứng yên. Năm 1923, sao biến quang trong Andromeda chứng minh đó là thiên hà xa ngoài thiên hà ta. Đến 1929, Hubble cho thấy thiên hà càng xa càng lùi nhanh. Chạy ngược giãn nở ấy, vũ trụ từng nóng và đặc: Vụ Nổ Lớn. Hubble biến vũ trụ học từ triết học thành đo lường, từng khoảng cách thiên hà một."
+   }
+  },
+  {
+   "id": "arctic-tern-pole-to-pole",
+   "type": "article",
+   "category": "animals-nature",
+   "subcategory": "birds-and-flight",
+   "icon": "🪶",
+   "threshold": "life",
+   "fields": [
+    "migration",
+    "birds",
+    "navigation"
+   ],
+   "related": [
+    "monarch-butterfly-migration",
+    "concept-ecosystem",
+    "elephant-communication"
+   ],
+   "sources": [
+    {
+     "label": "National Geographic — Arctic tern",
+     "url": "https://www.nationalgeographic.com/animals/birds/facts/arctic-tern"
+    },
+    {
+     "label": "Cornell Lab of Ornithology — Arctic Tern",
+     "url": "https://www.allaboutbirds.org/guide/Arctic_Tern/overview"
+    }
+   ],
+   "en": {
+    "title": "The Arctic Tern: A Commute Between Two Summers",
+    "summary": "The Arctic tern flies from Arctic breeding grounds to Antarctic waters and back each year — about 70,000 kilometres, the longest migration of any animal.",
+    "body": [
+     "The Arctic tern is a small, elegant seabird, barely 100 grams, that breeds on tundra and coasts around the Arctic and winters in the Southern Ocean near Antarctica. Tracking studies with light-level geolocators revealed the true scale: individuals cover roughly 70,000 kilometres a year, some over 90,000, following winding routes that exploit prevailing winds rather than straight lines.",
+     "The reward is light. By chasing summer in both hemispheres, the tern experiences two summers a year and more daylight than any other animal — useful for a bird that feeds by sight, plunge-diving for fish and crustaceans. Over a lifespan that can exceed 30 years, one tern may fly the equivalent of three round trips to the Moon.",
+     "Navigation combines a magnetic compass, the Sun's position, stars and learned landmarks; young birds refine the route over their first journeys. The migration also links polar ecosystems: terns carry nutrients between hemispheres, and their fortunes reflect krill and fish stocks at both ends of the Earth. Protecting one breeding beach is not enough for a bird whose home is the whole planet."
+    ],
+    "example": "A tern leaving Greenland in August may pause off West Africa, cross the Atlantic, and reach Antarctic pack ice by December — then turn around and do it again.",
+    "misconception": "The tern does not fly a straight line pole to pole; tracked birds take S-shaped detours that ride wind systems, saving energy over the immense journey.",
+    "quiz": {
+     "q": "About how far does an Arctic tern migrate in a year?",
+     "options": [
+      "700 kilometres",
+      "7,000 kilometres",
+      "70,000 kilometres",
+      "700,000 kilometres"
+     ],
+     "answer_index": 2,
+     "explain": "Geolocator tracking shows roughly 70,000 kilometres annually, the longest known animal migration."
+    },
+    "audio_script": "The Arctic tern: a commute between two summers. This hundred-gram seabird breeds in the Arctic, winters near Antarctica, and flies about seventy thousand kilometres a year — the longest migration of any animal. It chases daylight, feeding in two summers, riding wind systems on winding routes. Over thirty years it may cover three round trips to the Moon. Its home is not a place; it is the whole planet, twice a year."
+   },
+   "vi": {
+    "title": "Nhạn biển Bắc Cực: chuyến đi giữa hai mùa hè",
+    "summary": "Nhạn biển Bắc Cực bay từ bãi sinh sản Bắc Cực tới vùng nước Nam Cực và quay lại mỗi năm — khoảng 70.000 kilômét, chuyến di cư dài nhất của mọi loài vật.",
+    "body": [
+     "Nhạn biển Bắc Cực là chim biển nhỏ thanh nhã, nặng chỉ khoảng 100 gam, sinh sản trên lãnh nguyên và bờ biển quanh Bắc Cực và trú đông ở Nam Đại Dương gần Nam Cực. Nghiên cứu gắn thiết bị định vị ánh sáng hé lộ quy mô thật: cá thể bay khoảng 70.000 kilômét mỗi năm, một số trên 90.000, theo tuyến uốn lượn tận dụng gió thịnh hành thay vì đường thẳng.",
+     "Phần thưởng là ánh sáng. Đuổi theo mùa hè ở cả hai bán cầu, nhạn trải qua hai mùa hè mỗi năm và nhiều ánh sáng ban ngày hơn mọi loài vật — hữu ích cho chim kiếm ăn bằng mắt, lao xuống bắt cá và giáp xác. Trong đời sống có thể trên 30 năm, một con nhạn bay quãng đường tương đương ba chuyến khứ hồi tới Mặt Trăng.",
+     "Định hướng kết hợp la bàn từ, vị trí Mặt Trời, các sao và mốc học được; chim non tinh chỉnh tuyến đường qua những chuyến đầu. Di cư cũng nối các hệ sinh thái cực: nhạn chở chất dinh dưỡng giữa hai bán cầu, và số phận của chúng phản ánh trữ lượng nhuyễn thể và cá ở hai đầu Trái Đất. Bảo vệ một bãi sinh sản không đủ cho chim mà nhà là cả hành tinh."
+    ],
+    "example": "Nhạn rời Greenland tháng Tám có thể dừng ngoài khơi Tây Phi, vượt Đại Tây Dương và tới băng biển Nam Cực vào tháng Mười Hai — rồi quay lại làm lại từ đầu.",
+    "misconception": "Nhạn không bay thẳng cực tới cực; chim được theo dõi đi đường vòng chữ S cưỡi hệ thống gió, tiết kiệm năng lượng trên hành trình mênh mông.",
+    "quiz": {
+     "q": "Nhạn biển Bắc Cực di cư khoảng bao xa mỗi năm?",
+     "options": [
+      "700 kilômét",
+      "7.000 kilômét",
+      "70.000 kilômét",
+      "700.000 kilômét"
+     ],
+     "answer_index": 2,
+     "explain": "Theo dõi định vị cho thấy khoảng 70.000 kilômét mỗi năm, chuyến di cư động vật dài nhất được biết."
+    },
+    "audio_script": "Nhạn biển Bắc Cực: chuyến đi giữa hai mùa hè. Chim biển trăm gam này sinh sản ở Bắc Cực, trú đông gần Nam Cực, và bay khoảng bảy mươi nghìn kilômét mỗi năm — chuyến di cư dài nhất của mọi loài vật. Nó đuổi theo ánh sáng ban ngày, kiếm ăn trong hai mùa hè, cưỡi hệ thống gió trên tuyến uốn lượn. Trong ba mươi năm nó có thể bay ba chuyến khứ hồi tới Mặt Trăng. Nhà của nó không phải một nơi; đó là cả hành tinh, hai lần mỗi năm."
+   }
+  },
+  {
+   "id": "sea-otters-kelp-forests",
+   "type": "article",
+   "category": "animals-nature",
+   "subcategory": "conservation",
+   "icon": "🦦",
+   "threshold": "life",
+   "fields": [
+    "keystone species",
+    "kelp",
+    "predators"
+   ],
+   "related": [
+    "yellowstone-wolves-recovery",
+    "concept-food-web",
+    "coral-reef-symbiosis"
+   ],
+   "sources": [
+    {
+     "label": "Monterey Bay Aquarium — Sea otter",
+     "url": "https://www.montereybayaquarium.org/animals/animals-a-to-z/sea-otter"
+    },
+    {
+     "label": "U.S. Fish and Wildlife Service — Southern sea otter",
+     "url": "https://www.fws.gov/species/southern-sea-otter-enhydra-lutris-nereis"
+    }
+   ],
+   "en": {
+    "title": "Sea Otters: The Predator That Guards the Kelp Forest",
+    "summary": "By eating sea urchins, sea otters keep kelp forests standing; remove the otters and urchins mow the forest into barren rock — a textbook keystone effect.",
+    "body": [
+     "Sea otters are the smallest marine mammals, kept warm not by blubber but by the densest fur of any animal. They eat abalone, crabs, clams and, crucially, sea urchins. Urchins graze on kelp, the giant brown algae whose forests shelter fish, snails and young abalone and absorb carbon along cold coasts of the North Pacific.",
+     "When fur traders hunted otters nearly to extinction in the 1800s, urchin populations exploded and devoured kelp forests, leaving 'urchin barrens' of bare rock. Where otters were protected and returned — parts of California, Alaska and British Columbia — urchins shrank back into crevices, kelp regrew, and fish and invertebrate diversity rose. Ecologists call the otter a keystone species: its effect is far larger than its numbers suggest.",
+     "The recovery is fragile. Oil spills, shark bites, disease and food limits keep southern sea otters endangered, and warming seas stress kelp itself. Still, the otter–urchin–kelp triangle remains one of the clearest demonstrations that protecting a single predator can rebuild an entire habitat — and that ecosystems are held together by appetites."
+    ],
+    "example": "One otter eats about a quarter of its body weight daily; a raft of otters can clear urchins from a cove, and within a few seasons kelp fronds tower from the same rocks.",
+    "misconception": "Otters do not plant kelp; they change urchin behaviour and numbers so kelp can survive. The forest returns because grazing pressure falls, not because otters garden.",
+    "quiz": {
+     "q": "Why are sea otters called a keystone species?",
+     "options": [
+      "They build dens from stone",
+      "Their predation on urchins lets whole kelp forests persist",
+      "They are the largest marine mammal",
+      "They migrate farthest"
+     ],
+     "answer_index": 1,
+     "explain": "By controlling urchins, otters maintain kelp forests and all the life they shelter."
+    },
+    "audio_script": "Sea otters: the predator that guards the kelp forest. Otters eat sea urchins; urchins eat kelp. Hunt the otters away and urchins mow the forest into barren rock. Protect the otters and kelp towers again, sheltering fish and absorbing carbon. One small mammal with dense fur holds up an entire underwater forest — the keystone effect, written in appetites."
+   },
+   "vi": {
+    "title": "Rái cá biển: kẻ săn mồi canh giữ rừng tảo bẹ",
+    "summary": "Bằng cách ăn nhím biển, rái cá biển giữ rừng tảo bẹ đứng vững; mất rái cá, nhím biển gặm rừng thành đá trơ — hiệu ứng loài then chốt trong sách giáo khoa.",
+    "body": [
+     "Rái cá biển là động vật có vú biển nhỏ nhất, giữ ấm không bằng mỡ mà bằng bộ lông dày nhất mọi loài vật. Chúng ăn bào ngư, cua, nghêu và quan trọng là nhím biển. Nhím biển gặm tảo bẹ, loài tảo nâu khổng lồ mà rừng của chúng che chở cá, ốc và bào ngư non, đồng thời hấp thụ các-bon dọc bờ biển lạnh Bắc Thái Bình Dương.",
+     "Khi thương nhân lông thú săn rái cá gần tuyệt chủng những năm 1800, quần thể nhím biển bùng nổ và ăn sạch rừng tảo bẹ, để lại 'bãi trơ nhím biển' đá trần. Nơi rái cá được bảo vệ và trở lại — một phần California, Alaska và British Columbia — nhím biển rút vào khe đá, tảo bẹ mọc lại, đa dạng cá và động vật không xương sống tăng. Nhà sinh thái gọi rái cá là loài then chốt: tác động của nó lớn hơn nhiều so với số lượng.",
+     "Phục hồi mong manh. Tràn dầu, cá mập cắn, bệnh và giới hạn thức ăn giữ rái cá biển phương nam trong nguy cấp, và biển ấm lên gây áp lực cho chính tảo bẹ. Tuy vậy, tam giác rái cá–nhím biển–tảo bẹ vẫn là một trong những minh chứng rõ nhất rằng bảo vệ một kẻ săn mồi có thể dựng lại cả môi trường sống — và hệ sinh thái gắn kết bằng khẩu vị."
+    ],
+    "example": "Một con rái cá ăn khoảng một phần tư trọng lượng cơ thể mỗi ngày; một đàn rái cá có thể dọn sạch nhím biển khỏi một vịnh nhỏ, và trong vài mùa, tảo bẹ vươn cao từ cùng những tảng đá.",
+    "misconception": "Rái cá không trồng tảo bẹ; chúng thay đổi hành vi và số lượng nhím biển để tảo bẹ sống sót. Rừng trở lại vì áp lực gặm giảm, không phải vì rái cá làm vườn.",
+    "quiz": {
+     "q": "Vì sao rái cá biển được gọi là loài then chốt?",
+     "options": [
+      "Chúng xây hang bằng đá",
+      "Săn nhím biển của chúng giúp cả rừng tảo bẹ tồn tại",
+      "Chúng là động vật có vú biển lớn nhất",
+      "Chúng di cư xa nhất"
+     ],
+     "answer_index": 1,
+     "explain": "Bằng cách kiểm soát nhím biển, rái cá duy trì rừng tảo bẹ và mọi sự sống chúng che chở."
+    },
+    "audio_script": "Rái cá biển: kẻ săn mồi canh giữ rừng tảo bẹ. Rái cá ăn nhím biển; nhím biển ăn tảo bẹ. Săn hết rái cá, nhím biển gặm rừng thành đá trơ. Bảo vệ rái cá, tảo bẹ lại vươn cao, che chở cá và hấp thụ các-bon. Một động vật có vú nhỏ lông dày nâng đỡ cả rừng dưới nước — hiệu ứng then chốt, viết bằng khẩu vị."
+   }
+  },
+  {
+   "id": "rice-domestication-wet-fields",
+   "type": "article",
+   "category": "history-society",
+   "subcategory": "food-and-farming-history",
+   "icon": "🌾",
+   "threshold": "agriculture",
+   "fields": [
+    "rice",
+    "domestication",
+    "irrigation"
+   ],
+   "related": [
+    "concept-agriculture",
+    "concept-civilization",
+    "crop-origins-map-quiz"
+   ],
+   "sources": [
+    {
+     "label": "Britannica — Rice",
+     "url": "https://www.britannica.com/plant/rice"
+    },
+    {
+     "label": "FAO — International Year of Rice background",
+     "url": "https://www.fao.org/4/Y5167E/y5167e02.htm"
+    }
+   ],
+   "en": {
+    "title": "Rice: The Grass That Learned to Live in Water",
+    "summary": "Domesticated in China's Yangtze valley some 9,000 years ago, rice became the staple of more than half of humanity — a plant, a landscape and a calendar in one.",
+    "body": [
+     "Wild rice grew in wetlands, shedding its seeds as soon as they ripened. Farmers in the Yangtze valley selected plants that held their grain, grew upright and ripened together — the domestication syndrome. By about 4000 BCE, paddy fields with bunds and channels appear in the archaeological record, and rice spread with migrating farmers across East and Southeast Asia, later reaching India, Africa, Europe and the Americas, where an African rice species was independently domesticated.",
+     "Flooded paddies are engineered ecosystems. Standing water suppresses weeds, fixes nitrogen through cyanobacteria and the water fern Azolla, and lets the same field produce harvest after harvest for centuries. The price is labour: transplanting, weeding and water control demand coordinated villages, shared irrigation rules and dense settlement — one reason rice regions built strong local institutions and large populations.",
+     "Today rice feeds more than half of humanity and provides about a fifth of global calories. Its challenges mirror its gifts: flooded fields emit methane, deltas face saltwater intrusion, and yields must rise as land shrinks. Breeding flood- and salt-tolerant varieties, and alternate wetting and drying, aim to keep the ancient partnership between grass, water and people working."
+    ],
+    "example": "In Vietnam's Mekong Delta, floating rice once rose with the annual flood, growing metres tall as water deepened — a variety tuned to a river's pulse rather than a pump.",
+    "misconception": "Rice was not domesticated once in one place and simply exported; evidence points to a long process in the Yangtze with later crossings to wild relatives, plus a separate African domestication.",
+    "quiz": {
+     "q": "Why do flooded paddy fields stay fertile for centuries?",
+     "options": [
+      "The water is salty",
+      "Cyanobacteria and Azolla fix nitrogen while water suppresses weeds",
+      "Rice needs no nutrients",
+      "Floods deposit gold"
+     ],
+     "answer_index": 1,
+     "explain": "Standing water controls weeds and hosts nitrogen-fixing organisms, renewing fertility each season."
+    },
+    "audio_script": "Rice: the grass that learned to live in water. Domesticated in China's Yangtze valley some nine thousand years ago, rice became the staple of more than half of humanity. Flooded paddies suppress weeds and host nitrogen-fixing partners, so fields yield for centuries — but demand coordinated villages and shared water rules. Today rice gives a fifth of global calories, and its future depends on breeding for flood, salt and a changing climate."
+   },
+   "vi": {
+    "title": "Lúa: loài cỏ học sống trong nước",
+    "summary": "Được thuần hóa ở thung lũng Trường Giang của Trung Quốc khoảng 9.000 năm trước, lúa thành lương thực chính của hơn nửa nhân loại — một cây trồng, một cảnh quan và một lịch trong một.",
+    "body": [
+     "Lúa hoang mọc ở vùng đất ngập nước, rụng hạt ngay khi chín. Nông dân thung lũng Trường Giang chọn cây giữ hạt, mọc thẳng và chín cùng lúc — hội chứng thuần hóa. Khoảng 4000 năm trước Công nguyên, ruộng lúa có bờ và kênh xuất hiện trong hồ sơ khảo cổ, và lúa lan theo nông dân di cư khắp Đông và Đông Nam Á, sau tới Ấn Độ, châu Phi, châu Âu và châu Mỹ, nơi một loài lúa châu Phi được thuần hóa độc lập.",
+     "Ruộng ngập nước là hệ sinh thái được thiết kế. Nước đọng ức chế cỏ dại, cố định đạm nhờ vi khuẩn lam và bèo hoa dâu Azolla, và cho cùng thửa ruộng thu hoạch mùa này qua mùa khác hàng thế kỷ. Giá phải trả là lao động: cấy, làm cỏ và điều tiết nước đòi hỏi làng phối hợp, quy tắc thủy lợi chung và cư trú dày đặc — một lý do vùng lúa xây thể chế địa phương mạnh và dân số lớn.",
+     "Ngày nay lúa nuôi hơn nửa nhân loại và cung cấp khoảng một phần năm calo toàn cầu. Thách thức phản chiếu món quà: ruộng ngập phát thải mê-tan, đồng bằng đối mặt xâm nhập mặn, và năng suất phải tăng khi đất thu hẹp. Lai giống chịu ngập và chịu mặn, cùng tưới khô xen kẽ, nhằm giữ quan hệ cổ xưa giữa cỏ, nước và con người tiếp tục vận hành."
+    ],
+    "example": "Ở Đồng bằng sông Cửu Long của Việt Nam, lúa nổi xưa vươn theo lũ hằng năm, cao hàng mét khi nước sâu — giống lúa hòa theo nhịp sông thay vì máy bơm.",
+    "misconception": "Lúa không được thuần hóa một lần ở một nơi rồi đơn giản xuất khẩu; bằng chứng chỉ quá trình dài ở Trường Giang với lai chéo sau này với họ hàng hoang, cộng thuần hóa riêng ở châu Phi.",
+    "quiz": {
+     "q": "Vì sao ruộng lúa ngập nước giữ màu mỡ hàng thế kỷ?",
+     "options": [
+      "Nước mặn",
+      "Vi khuẩn lam và Azolla cố định đạm trong khi nước ức chế cỏ dại",
+      "Lúa không cần dinh dưỡng",
+      "Lũ bồi vàng"
+     ],
+     "answer_index": 1,
+     "explain": "Nước đọng kiểm soát cỏ dại và chứa sinh vật cố định đạm, tái tạo độ màu mỡ mỗi mùa."
+    },
+    "audio_script": "Lúa: loài cỏ học sống trong nước. Thuần hóa ở thung lũng Trường Giang khoảng chín nghìn năm trước, lúa thành lương thực chính của hơn nửa nhân loại. Ruộng ngập ức chế cỏ dại và chứa đối tác cố định đạm, nên ruộng cho thu hoạch hàng thế kỷ — nhưng đòi hỏi làng phối hợp và quy tắc nước chung. Ngày nay lúa cho một phần năm calo toàn cầu, và tương lai của nó phụ thuộc lai giống chịu ngập, mặn và khí hậu đổi thay."
+   }
+  },
+  {
+   "id": "printing-press-gutenberg",
+   "type": "article",
+   "category": "history-society",
+   "subcategory": "memory-institutions",
+   "icon": "🖨️",
+   "threshold": "modern",
+   "fields": [
+    "printing",
+    "books",
+    "information"
+   ],
+   "related": [
+    "cuneiform-writing-mesopotamia",
+    "oral-history-archives",
+    "concept-collective-learning"
+   ],
+   "sources": [
+    {
+     "label": "Britannica — Johannes Gutenberg",
+     "url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+    },
+    {
+     "label": "Gutenberg Museum Mainz — Printing explained simply",
+     "url": "https://www.gutenberg-mainz.de/en/printing-explained-simply/"
+    }
+   ],
+   "en": {
+    "title": "Gutenberg's Press: When Books Stopped Being Rare",
+    "summary": "Around 1440 in Mainz, movable metal type, oil-based ink and a screw press combined to make books cheap, identical and everywhere — Europe's information revolution.",
+    "body": [
+     "Johannes Gutenberg, a Mainz goldsmith, fused existing ideas into a system: cast metal letters that could be rearranged, ink thick enough to stick to metal, paper, and a press adapted from wine-making. His great project, a Latin Bible finished around 1455, printed about 180 copies — each with 42 lines per page, so uniform that a reader could cite a passage by page and line.",
+     "The economics were revolutionary. A manuscript Bible took a scribe years; a press produced hundreds of copies in months, and within decades presses operated in hundreds of European towns, printing millions of books. Prices fell, literacy became worth acquiring, and identical texts let scholars, merchants and reformers argue from the same page — a precondition for the Reformation, the Scientific Revolution and newspapers.",
+     "Printing did not invent reading or ideas — China and Korea had printed centuries earlier, including metal movable type. Gutenberg's system spread because it met paper mills, urban markets and alphabetic script. Its lesson endures: revolutions come less from single inventions than from combinations that make knowledge cheap to copy and hard to suppress."
+    ],
+    "example": "By 1500, roughly fifty years after Gutenberg, European presses had produced an estimated ten million books — more than scribes had copied in the previous millennium.",
+    "misconception": "Gutenberg did not invent printing itself; woodblock and movable type existed in East Asia centuries before. His breakthrough was an integrated, scalable system for alphabetic text.",
+    "quiz": {
+     "q": "What made Gutenberg's system revolutionary?",
+     "options": [
+      "It printed in colour",
+      "Movable metal type plus press and ink made identical books cheap at scale",
+      "It used electricity",
+      "It translated languages automatically"
+     ],
+     "answer_index": 1,
+     "explain": "The combination cut the cost per copy enormously and made texts identical, enabling mass literacy and shared reference."
+    },
+    "audio_script": "Gutenberg's press: when books stopped being rare. Around 1440 in Mainz, movable metal type, oil ink and a screw press combined into a system. A Bible that took a scribe years now printed in hundreds of identical copies. Within decades, millions of books, falling prices and rising literacy followed. Printing existed earlier in East Asia; Gutenberg's lesson is that revolutions come from combinations that make knowledge cheap to copy."
+   },
+   "vi": {
+    "title": "Máy in Gutenberg: khi sách thôi hiếm",
+    "summary": "Khoảng 1440 tại Mainz, chữ kim loại di động, mực gốc dầu và máy ép vít kết hợp làm sách rẻ, giống hệt và khắp nơi — cuộc cách mạng thông tin của châu Âu.",
+    "body": [
+     "Johannes Gutenberg, thợ kim hoàn Mainz, hợp nhất các ý tưởng sẵn có thành hệ thống: chữ kim loại đúc sắp xếp lại được, mực đủ đặc bám kim loại, giấy, và máy ép cải tiến từ ép rượu. Dự án lớn của ông, Kinh Thánh Latin hoàn thành khoảng 1455, in khoảng 180 bản — mỗi bản 42 dòng một trang, đồng nhất đến mức người đọc trích dẫn theo trang và dòng.",
+     "Kinh tế học mang tính cách mạng. Kinh Thánh chép tay tốn của người chép nhiều năm; máy in cho hàng trăm bản trong vài tháng, và trong vài thập kỷ máy in hoạt động ở hàng trăm thị trấn châu Âu, in hàng triệu sách. Giá giảm, biết chữ đáng học, và văn bản giống hệt cho học giả, thương nhân và nhà cải cách tranh luận từ cùng một trang — điều kiện tiên quyết cho Cải cách tôn giáo, Cách mạng khoa học và báo chí.",
+     "In ấn không phát minh đọc hay ý tưởng — Trung Quốc và Triều Tiên đã in nhiều thế kỷ trước, gồm chữ kim loại di động. Hệ thống Gutenberg lan rộng vì gặp nhà máy giấy, thị trường đô thị và chữ cái. Bài học còn mãi: cách mạng đến ít từ phát minh đơn lẻ hơn từ kết hợp làm tri thức rẻ để sao chép và khó đàn áp."
+    ],
+    "example": "Đến 1500, khoảng năm mươi năm sau Gutenberg, máy in châu Âu sản xuất ước tính mười triệu sách — hơn người chép tay sao trong thiên niên kỷ trước.",
+    "misconception": "Gutenberg không phát minh chính in ấn; in khắc gỗ và chữ di động tồn tại ở Đông Á nhiều thế kỷ trước. Đột phá của ông là hệ thống tích hợp, mở rộng được cho văn bản chữ cái.",
+    "quiz": {
+     "q": "Điều gì làm hệ thống Gutenberg cách mạng?",
+     "options": [
+      "In màu",
+      "Chữ kim loại di động cộng máy ép và mực làm sách giống hệt rẻ ở quy mô lớn",
+      "Dùng điện",
+      "Tự dịch ngôn ngữ"
+     ],
+     "answer_index": 1,
+     "explain": "Kết hợp cắt chi phí mỗi bản cực lớn và làm văn bản giống hệt, cho phép biết chữ đại chúng và tham chiếu chung."
+    },
+    "audio_script": "Máy in Gutenberg: khi sách thôi hiếm. Khoảng 1440 tại Mainz, chữ kim loại di động, mực dầu và máy ép vít kết hợp thành hệ thống. Kinh Thánh tốn người chép nhiều năm nay in hàng trăm bản giống hệt. Trong vài thập kỷ, hàng triệu sách, giá giảm và biết chữ tăng theo sau. In ấn tồn tại sớm hơn ở Đông Á; bài học Gutenberg là cách mạng đến từ kết hợp làm tri thức rẻ để sao chép."
+   }
+  },
+  {
+   "id": "graphene-one-atom-thick",
+   "type": "article",
+   "category": "science-tech",
+   "subcategory": "materials-and-matter",
+   "icon": "⬡",
+   "threshold": "modern",
+   "fields": [
+    "graphene",
+    "carbon",
+    "nanomaterials"
+   ],
+   "related": [
+    "concept-elements",
+    "semiconductor-chips",
+    "concept-technology"
+   ],
+   "sources": [
+    {
+     "label": "Nobel Prize — Graphene",
+     "url": "https://www.nobelprize.org/prizes/physics/2010/press-release/"
+    },
+    {
+     "label": "Britannica — Graphene",
+     "url": "https://www.britannica.com/science/graphene"
+    }
+   ],
+   "en": {
+    "title": "Graphene: A Material One Atom Thick",
+    "summary": "Peeled from graphite with sticky tape in 2004, graphene is a single layer of carbon atoms — stronger than steel, superbly conductive, and a new playground for physics.",
+    "body": [
+     "Graphite, the 'lead' in pencils, is stacked sheets of carbon. In 2004 Andre Geim and Konstantin Novoselov at Manchester used adhesive tape to peel flakes thinner and thinner until one layer remained: graphene, a honeycomb of carbon atoms one atom thick. The work won the 2010 Nobel Prize in Physics, remarkably fast recognition for so simple a method.",
+     "A single layer behaves like no bulk material. Graphene is about 200 times stronger than steel by weight, conducts electricity and heat exceptionally, is nearly transparent yet impermeable even to helium, and its electrons move as if massless. It anchors a family of two-dimensional materials — hexagonal boron nitride, molybdenum disulfide and others — that can be stacked like atomic Lego into designer devices.",
+     "Turning wonder into products is slower: making large, defect-free sheets cheaply, and integrating them into electronics, batteries, membranes and composites. Graphene already appears in some sports gear, coatings and sensors, while water-filter membranes and flexible electronics advance in laboratories. Its deepest impact so far is scientific: a whole continent of flatland materials opened by sticky tape."
+    ],
+    "example": "A graphene sheet the size of a football field would weigh less than a gram, yet a cat could not poke through it — strength and lightness at the atomic limit.",
+    "misconception": "Graphene was not unknown before 2004; theorists had studied single layers for decades. The breakthrough was isolating and measuring a free-standing sheet.",
+    "quiz": {
+     "q": "How was graphene first isolated?",
+     "options": [
+      "By melting diamond",
+      "By peeling graphite with adhesive tape",
+      "By growing crystals in space",
+      "By freezing carbon dioxide"
+     ],
+     "answer_index": 1,
+     "explain": "Geim and Novoselov repeatedly peeled graphite with tape until a single atomic layer remained."
+    },
+    "audio_script": "Graphene: a material one atom thick. In 2004, researchers peeled graphite with sticky tape until a single layer of carbon remained. That honeycomb sheet is stronger than steel by weight, conducts superbly, and is nearly transparent. It opened a family of two-dimensional materials stacked like atomic Lego. Products come slowly, but a continent of flatland physics opened with a roll of tape."
+   },
+   "vi": {
+    "title": "Graphene: vật liệu dày một nguyên tử",
+    "summary": "Bóc từ than chì bằng băng dính năm 2004, graphene là một lớp nguyên tử các-bon — mạnh hơn thép, dẫn điện tuyệt vời, và sân chơi mới cho vật lý.",
+    "body": [
+     "Than chì, 'chì' trong bút chì, là các tấm các-bon xếp chồng. Năm 2004 Andre Geim và Konstantin Novoselov tại Manchester dùng băng dính bóc vảy mỏng dần tới khi còn một lớp: graphene, tổ ong nguyên tử các-bon dày một nguyên tử. Công trình nhận giải Nobel Vật lý 2010, ghi nhận nhanh đáng ngạc nhiên cho phương pháp đơn giản.",
+     "Một lớp đơn hành xử không như vật liệu khối nào. Graphene mạnh khoảng 200 lần thép theo trọng lượng, dẫn điện và nhiệt xuất sắc, gần trong suốt nhưng không thấm ngay cả heli, và electron của nó chuyển động như không khối lượng. Nó neo một họ vật liệu hai chiều — boron nitride lục giác, molybdenum disulfide và khác — xếp chồng như Lego nguyên tử thành thiết bị thiết kế.",
+     "Biến kỳ diệu thành sản phẩm chậm hơn: làm tấm lớn không khuyết tật rẻ, và tích hợp vào điện tử, pin, màng và vật liệu composite. Graphene đã xuất hiện trong một số đồ thể thao, lớp phủ và cảm biến, trong khi màng lọc nước và điện tử linh hoạt tiến trong phòng thí nghiệm. Tác động sâu nhất tới nay là khoa học: cả lục địa vật liệu phẳng mở ra bằng băng dính."
+    ],
+    "example": "Tấm graphene cỡ sân bóng đá nặng dưới một gam, nhưng mèo không chọc thủng được — sức mạnh và nhẹ ở giới hạn nguyên tử.",
+    "misconception": "Graphene không phải chưa biết trước 2004; nhà lý thuyết nghiên cứu lớp đơn nhiều thập kỷ. Đột phá là tách và đo tấm đứng tự do.",
+    "quiz": {
+     "q": "Graphene lần đầu được tách thế nào?",
+     "options": [
+      "Nấu chảy kim cương",
+      "Bóc than chì bằng băng dính",
+      "Nuôi tinh thể trong không gian",
+      "Đóng băng các-bon điôxít"
+     ],
+     "answer_index": 1,
+     "explain": "Geim và Novoselov bóc than chì bằng băng lặp lại tới khi còn một lớp nguyên tử."
+    },
+    "audio_script": "Graphene: vật liệu dày một nguyên tử. Năm 2004, nhà nghiên cứu bóc than chì bằng băng dính tới khi còn một lớp các-bon. Tấm tổ ong ấy mạnh hơn thép theo trọng lượng, dẫn điện tuyệt vời và gần trong suốt. Nó mở họ vật liệu hai chiều xếp như Lego nguyên tử. Sản phẩm đến chậm, nhưng lục địa vật lý phẳng mở ra bằng cuộn băng dính."
+   }
+  },
+  {
+   "id": "gravitational-waves-ligo",
+   "type": "article",
+   "category": "science-tech",
+   "subcategory": "evidence-and-models",
+   "icon": "🌊",
+   "threshold": "universe",
+   "fields": [
+    "gravitational waves",
+    "black holes",
+    "measurement"
+   ],
+   "related": [
+    "concept-universe",
+    "peer-review-and-replication",
+    "edwin-hubble-expanding-universe"
+   ],
+   "sources": [
+    {
+     "label": "LIGO Caltech — Gravitational waves detected",
+     "url": "https://www.ligo.caltech.edu/news/ligo20160211"
+    },
+    {
+     "label": "Nobel Prize — Gravitational waves",
+     "url": "https://www.nobelprize.org/prizes/physics/2017/press-release/"
+    }
+   ],
+   "en": {
+    "title": "Gravitational Waves: Listening to Colliding Black Holes",
+    "summary": "In 2015 LIGO recorded ripples in spacetime from two merging black holes — Einstein's century-old prediction, measured as a stretch smaller than a proton.",
+    "body": [
+     "Einstein's general relativity predicted that accelerating masses radiate gravitational waves, ripples in spacetime itself, but so faint that Einstein doubted they could ever be measured. The LIGO detectors in Louisiana and Washington are laser interferometers with 4-kilometre arms: a passing wave stretches one arm and squeezes the other by a fraction of a proton's width, shifting the interference of laser light.",
+     "On 14 September 2015, both detectors recorded the same chirp: two black holes of about 36 and 29 solar masses spiralling together 1.3 billion light-years away, merging in a final fraction of a second and converting three solar masses into gravitational-wave energy. The signal matched numerical relativity waveforms; the 2017 Nobel Prize honoured Rainer Weiss, Kip Thorne and Barry Barish.",
+     "Since then, dozens of black-hole and neutron-star mergers have opened gravitational-wave astronomy: a new sense organ for the universe, hearing events that emit no light. The 2017 neutron-star merger was seen in both waves and light, confirming that such collisions forge heavy elements like gold. Astronomy now listens as well as looks."
+    ],
+    "example": "The 2015 wave stretched LIGO's arms by about one-thousandth of a proton's diameter — yet two independent detectors, 3,000 kilometres apart, heard the same chirp within milliseconds.",
+    "misconception": "LIGO does not detect sound or gravity pulling; it measures spacetime itself alternately stretching and squeezing, which is why the arms must be kilometres long and exquisitely isolated.",
+    "quiz": {
+     "q": "What did LIGO detect in September 2015?",
+     "options": [
+      "A new planet",
+      "Gravitational waves from merging black holes",
+      "Solar wind",
+      "A supernova's light"
+     ],
+     "answer_index": 1,
+     "explain": "The chirp matched two black holes merging 1.3 billion light-years away, converting mass into spacetime ripples."
+    },
+    "audio_script": "Gravitational waves: listening to colliding black holes. Einstein predicted ripples in spacetime a century ago, too faint, he thought, to measure. In 2015, LIGO's four-kilometre laser arms felt a stretch smaller than a proton: two black holes merging over a billion light-years away. Astronomy gained a new sense. Now we listen to the universe as well as look at it."
+   },
+   "vi": {
+    "title": "Sóng hấp dẫn: lắng nghe hố đen va chạm",
+    "summary": "Năm 2015 LIGO ghi sóng gợn không-thời gian từ hai hố đen hợp nhất — dự đoán trăm năm của Einstein, đo như độ giãn nhỏ hơn proton.",
+    "body": [
+     "Thuyết tương đối rộng của Einstein dự đoán khối lượng gia tốc phát sóng hấp dẫn, gợn trong chính không-thời gian, nhưng mờ đến mức Einstein nghi ngờ đo được. Máy dò LIGO ở Louisiana và Washington là giao thoa kế laser cánh tay 4 kilômét: sóng đi qua giãn một cánh và nén cánh kia một phần bề rộng proton, dịch giao thoa ánh sáng laser.",
+     "Ngày 14 tháng 9 năm 2015, cả hai máy dò ghi cùng tiếng chirp: hai hố đen khoảng 36 và 29 khối lượng Mặt Trời xoáy vào nhau cách 1,3 tỷ năm ánh sáng, hợp nhất trong phần cuối của giây và biến ba khối lượng Mặt Trời thành năng lượng sóng hấp dẫn. Tín hiệu khớp dạng sóng tương đối số; giải Nobel 2017 vinh danh Rainer Weiss, Kip Thorne và Barry Barish.",
+     "Từ đó, hàng chục vụ hợp nhất hố đen và sao neutron mở thiên văn sóng hấp dẫn: cơ quan cảm giác mới cho vũ trụ, nghe sự kiện không phát ánh sáng. Vụ hợp nhất sao neutron 2017 được thấy cả sóng và ánh sáng, xác nhận va chạm như vậy rèn nguyên tố nặng như vàng. Thiên văn nay lắng nghe cũng như nhìn."
+    ],
+    "example": "Sóng 2015 giãn cánh tay LIGO khoảng một phần nghìn đường kính proton — nhưng hai máy dò độc lập, cách 3.000 kilômét, nghe cùng chirp trong mili giây.",
+    "misconception": "LIGO không dò âm thanh hay lực hấp dẫn kéo; nó đo chính không-thời gian giãn và nén luân phiên, vì vậy cánh tay phải dài hàng kilômét và cách ly tinh tế.",
+    "quiz": {
+     "q": "LIGO dò được gì tháng 9 năm 2015?",
+     "options": [
+      "Hành tinh mới",
+      "Sóng hấp dẫn từ hố đen hợp nhất",
+      "Gió Mặt Trời",
+      "Ánh sáng siêu tân tinh"
+     ],
+     "answer_index": 1,
+     "explain": "Chirp khớp hai hố đen hợp nhất cách 1,3 tỷ năm ánh sáng, biến khối lượng thành gợn không-thời gian."
+    },
+    "audio_script": "Sóng hấp dẫn: lắng nghe hố đen va chạm. Einstein dự đoán gợn không-thời gian một thế kỷ trước, quá mờ, ông nghĩ, để đo. Năm 2015, cánh tay laser bốn kilômét của LIGO cảm độ giãn nhỏ hơn proton: hai hố đen hợp nhất hơn một tỷ năm ánh sáng xa. Thiên văn có cảm giác mới. Nay ta lắng nghe vũ trụ cũng như nhìn nó."
+   }
+  },
+  {
+   "id": "mekong-delta-river-of-nine-dragons",
+   "type": "article",
+   "category": "geography-travel",
+   "subcategory": "rivers-and-deltas",
+   "icon": "🐉",
+   "threshold": "agriculture",
+   "fields": [
+    "Mekong",
+    "delta",
+    "sediment"
+   ],
+   "related": [
+    "rice-domestication-wet-fields",
+    "ha-long-bay-tower-karst",
+    "concept-ecosystem"
+   ],
+   "sources": [
+    {
+     "label": "Mekong River Commission — Mekong Delta",
+     "url": "https://www.mrcmekong.org/our-work/functions/basin-planning/"
+    },
+    {
+     "label": "Britannica — Mekong River",
+     "url": "https://www.britannica.com/place/Mekong-River"
+    }
+   ],
+   "en": {
+    "title": "The Mekong Delta: A Land Built by a River",
+    "summary": "Where the Mekong meets the sea in Vietnam, sediment from a 4,300-kilometre journey built one of Earth's great rice bowls — now squeezed by dams, sand mining and rising seas.",
+    "body": [
+     "The Mekong rises on the Tibetan Plateau and flows about 4,300 kilometres through China, Myanmar, Laos, Thailand, Cambodia and Vietnam. In its final reach it splits into distributaries — Vietnamese tradition calls it the River of Nine Dragons — dropping silt across a delta of some 40,000 square kilometres. Annual floods, the 'floating water season', once spread sediment and fish across fields and wetlands.",
+     "The delta is a food engine: Vietnam's Mekong Delta produces roughly half the country's rice and much of its aquaculture, feeding tens of millions. Its productivity rests on the flood pulse — sediment renewing soil, freshwater pushing back salt, fish migrating from Cambodia's Tonle Sap. Farmers tuned calendars and rice varieties to that pulse for centuries.",
+     "That pulse is weakening. Upstream dams trap sediment, sand mining deepens channels, groundwater pumping sinks land, and sea-level rise pushes salt inland. The delta now faces a choice between high dikes and triple rice crops, or room for flood, mangroves and diversified farming. A delta built by a river survives only if the river is allowed to keep building."
+    ],
+    "example": "During flood season, delta farmers historically welcomed water carrying fish and silt; the phrase 'floating water' treats the flood as a gift, not a disaster.",
+    "misconception": "The delta is not fixed land that merely floods; it is young, sinking sediment that must be continually rebuilt by the river to stay above the sea.",
+    "quiz": {
+     "q": "What most threatens the Mekong Delta's land-building?",
+     "options": [
+      "Too much sediment",
+      "Dams trapping sediment, sand mining, subsidence and sea-level rise",
+      "Excess rainfall only",
+      "Volcanoes"
+     ],
+     "answer_index": 1,
+     "explain": "Sediment starvation plus sinking land and rising seas erode a delta that depends on annual rebuilding."
+    },
+    "audio_script": "The Mekong Delta: a land built by a river. Silt from a forty-three-hundred-kilometre journey built one of Earth's great rice bowls in Vietnam. Its flood pulse renews soil, repels salt and brings fish. Now dams trap sediment, sand mining deepens channels, land sinks and seas rise. A delta built by a river survives only if the river keeps building."
+   },
+   "vi": {
+    "title": "Đồng bằng sông Cửu Long: vùng đất do sông bồi đắp",
+    "summary": "Nơi sông Mê Kông gặp biển ở Việt Nam, phù sa từ hành trình 4.300 kilômét bồi đắp một trong những vựa lúa lớn của Trái Đất — nay bị ép bởi đập, khai thác cát và biển dâng.",
+    "body": [
+     "Sông Mê Kông bắt nguồn trên cao nguyên Tây Tạng và chảy khoảng 4.300 kilômét qua Trung Quốc, Myanmar, Lào, Thái Lan, Campuchia và Việt Nam. Ở đoạn cuối nó chia thành các nhánh — truyền thống Việt gọi là sông Cửu Long, chín con rồng — thả phù sa khắp đồng bằng khoảng 40.000 kilômét vuông. Lũ hằng năm, 'mùa nước nổi', từng trải phù sa và cá khắp ruộng và đất ngập nước.",
+     "Đồng bằng là cỗ máy lương thực: Đồng bằng sông Cửu Long của Việt Nam sản xuất khoảng nửa lúa gạo cả nước và phần lớn nuôi trồng thủy sản, nuôi hàng chục triệu người. Năng suất dựa trên nhịp lũ — phù sa tái tạo đất, nước ngọt đẩy mặn, cá di cư từ Biển Hồ Tonle Sap của Campuchia. Nông dân điều chỉnh lịch và giống lúa theo nhịp ấy hàng thế kỷ.",
+     "Nhịp ấy đang yếu đi. Đập thượng nguồn giữ phù sa, khai thác cát làm sâu lòng sông, bơm nước ngầm làm sụt đất, và biển dâng đẩy mặn vào nội địa. Đồng bằng nay đối mặt lựa chọn giữa đê cao và lúa ba vụ, hay không gian cho lũ, rừng ngập mặn và nông nghiệp đa dạng. Đồng bằng do sông bồi chỉ sống sót nếu sông được tiếp tục bồi đắp."
+    ],
+    "example": "Mùa lũ, nông dân đồng bằng xưa đón nước mang cá và phù sa; cụm 'nước nổi' coi lũ là món quà, không phải thảm họa.",
+    "misconception": "Đồng bằng không phải đất cố định chỉ ngập; đó là phù sa trẻ, đang sụt, phải được sông liên tục bồi lại để ở trên mặt biển.",
+    "quiz": {
+     "q": "Điều gì đe dọa nhất việc bồi đắp đất của Đồng bằng sông Cửu Long?",
+     "options": [
+      "Quá nhiều phù sa",
+      "Đập giữ phù sa, khai thác cát, sụt lún và biển dâng",
+      "Chỉ mưa thừa",
+      "Núi lửa"
+     ],
+     "answer_index": 1,
+     "explain": "Đói phù sa cộng đất sụt và biển dâng xói mòn đồng bằng phụ thuộc bồi đắp hằng năm."
+    },
+    "audio_script": "Đồng bằng sông Cửu Long: vùng đất do sông bồi đắp. Phù sa từ hành trình bốn nghìn ba trăm kilômét bồi một trong những vựa lúa lớn của Trái Đất ở Việt Nam. Nhịp lũ tái tạo đất, đẩy mặn và mang cá. Nay đập giữ phù sa, khai thác cát làm sâu sông, đất sụt và biển dâng. Đồng bằng do sông bồi chỉ sống sót nếu sông tiếp tục bồi."
+   }
+  },
+  {
+   "id": "ring-of-fire-plate-boundaries",
+   "type": "article",
+   "category": "geography-travel",
+   "subcategory": "landforms-water",
+   "icon": "🌋",
+   "threshold": "earth",
+   "fields": [
+    "plate tectonics",
+    "volcanoes",
+    "earthquakes"
+   ],
+   "related": [
+    "concept-earth",
+    "karst-limestone-landscapes",
+    "glaciers-freshwater-store"
+   ],
+   "sources": [
+    {
+     "label": "USGS — Ring of Fire",
+     "url": "https://www.usgs.gov/programs/earthquake-hazards/science/ring-fire"
+    },
+    {
+     "label": "National Geographic — Ring of Fire",
+     "url": "https://education.nationalgeographic.org/resource/ring-fire/"
+    }
+   ],
+   "en": {
+    "title": "The Ring of Fire: Where the Pacific Plate Sinks",
+    "summary": "Around the Pacific Ocean runs a 40,000-kilometre belt of volcanoes and earthquakes, tracing where ocean floor dives beneath continents and island arcs.",
+    "body": [
+     "Earth's crust is broken into moving plates. Around much of the Pacific, dense oceanic plates slide beneath lighter continental or island plates — subduction. The sinking slab melts, magma rises, and volcanoes erupt; the locked boundary between plates stores strain that releases as great earthquakes. The result is the Ring of Fire: about 40,000 kilometres of arcs from New Zealand through Indonesia, Japan and Alaska to the Andes.",
+     "Roughly three-quarters of Earth's volcanoes and most of its largest earthquakes occur on this ring. The 2011 Tohoku earthquake in Japan, magnitude 9.1, and the 1960 Chile earthquake, magnitude 9.5 — the largest recorded — both ruptured subduction zones. Tsunamis, generated when the seafloor suddenly lifts or drops, are the ring's travelling hazard, crossing oceans in hours.",
+     "The ring also gives: volcanic soils are fertile, geothermal energy powers Iceland-like fields in Japan and New Zealand, and subduction concentrates copper and gold ores. Living on the ring means building for shaking, monitoring volcanoes, and respecting evacuation routes — geology as a daily neighbour rather than a distant science."
+    ],
+    "example": "Mount Fuji, Krakatau, Mount St. Helens and the Andes' peaks are all chapters of the same story: ocean floor sinking, magma rising.",
+    "misconception": "The Ring of Fire is not a single crack or fault; it is a chain of many plate boundaries of different types that happen to outline the Pacific.",
+    "quiz": {
+     "q": "What process creates most Ring of Fire volcanoes?",
+     "options": [
+      "Meteor impacts",
+      "Subduction of oceanic plates",
+      "River erosion",
+      "Glacial melting"
+     ],
+     "answer_index": 1,
+     "explain": "Sinking oceanic slabs melt and feed magma to volcanoes along the Pacific rim."
+    },
+    "audio_script": "The Ring of Fire: where the Pacific plate sinks. Around the Pacific, ocean floor dives beneath continents, melting into magma and locking into great earthquakes. Three-quarters of Earth's volcanoes line this forty-thousand-kilometre belt. It brings fertile soil and geothermal power, and demands respect: build for shaking, watch the volcanoes, know the way uphill."
+   },
+   "vi": {
+    "title": "Vành đai lửa: nơi mảng Thái Bình Dương chìm xuống",
+    "summary": "Quanh Thái Bình Dương chạy đai núi lửa và động đất 40.000 kilômét, vạch nơi đáy đại dương lặn dưới lục địa và cung đảo.",
+    "body": [
+     "Vỏ Trái Đất vỡ thành mảng chuyển động. Quanh phần lớn Thái Bình Dương, mảng đại dương đặc trượt dưới mảng lục địa hay đảo nhẹ hơn — hút chìm. Phiến chìm tan chảy, magma dâng, núi lửa phun; ranh giới khóa giữa mảng tích biến dạng giải phóng thành động đất lớn. Kết quả là Vành đai lửa: khoảng 40.000 kilômét cung từ New Zealand qua Indonesia, Nhật Bản và Alaska tới Andes.",
+     "Khoảng ba phần tư núi lửa Trái Đất và hầu hết động đất lớn nhất xảy ra trên vành đai này. Động đất Tohoku 2011 ở Nhật, độ lớn 9,1, và động đất Chile 1960, độ lớn 9,5 — lớn nhất ghi nhận — đều phá vỡ vùng hút chìm. Sóng thần, sinh khi đáy biển đột ngột nâng hay hạ, là hiểm họa di chuyển của vành đai, vượt đại dương trong vài giờ.",
+     "Vành đai cũng ban tặng: đất núi lửa màu mỡ, địa nhiệt cấp điện trường kiểu Iceland ở Nhật và New Zealand, và hút chìm tập trung quặng đồng và vàng. Sống trên vành đai nghĩa xây chống rung, giám sát núi lửa, và tôn trọng đường sơ tán — địa chất như hàng xóm hằng ngày thay vì khoa học xa."
+    ],
+    "example": "Núi Phú Sĩ, Krakatau, Mount St. Helens và đỉnh Andes đều là chương cùng câu chuyện: đáy đại dương chìm, magma dâng.",
+    "misconception": "Vành đai lửa không phải một vết nứt hay đứt gãy đơn; đó là chuỗi nhiều ranh giới mảng loại khác nhau tình cờ viền Thái Bình Dương.",
+    "quiz": {
+     "q": "Quá trình nào tạo hầu hết núi lửa Vành đai lửa?",
+     "options": [
+      "Va chạm thiên thạch",
+      "Hút chìm mảng đại dương",
+      "Xói mòn sông",
+      "Băng tan"
+     ],
+     "answer_index": 1,
+     "explain": "Phiến đại dương chìm tan chảy và cấp magma cho núi lửa dọc rìa Thái Bình Dương."
+    },
+    "audio_script": "Vành đai lửa: nơi mảng Thái Bình Dương chìm xuống. Quanh Thái Bình Dương, đáy đại dương lặn dưới lục địa, tan thành magma và khóa thành động đất lớn. Ba phần tư núi lửa Trái Đất xếp dọc đai bốn mươi nghìn kilômét này. Nó mang đất màu mỡ và địa nhiệt, và đòi tôn trọng: xây chống rung, trông núi lửa, biết đường lên cao."
+   }
+  },
+  {
+   "id": "gothic-cathedrals-flying-buttresses",
+   "type": "article",
+   "category": "arts-culture",
+   "subcategory": "architecture-and-space",
+   "icon": "⛪",
+   "threshold": "agriculture",
+   "fields": [
+    "architecture",
+    "Gothic",
+    "engineering"
+   ],
+   "related": [
+    "linear-perspective",
+    "weaving-warp-weft",
+    "concept-civilization"
+   ],
+   "sources": [
+    {
+     "label": "Britannica — Gothic architecture",
+     "url": "https://www.britannica.com/art/Gothic-architecture"
+    },
+    {
+     "label": "UNESCO — Chartres Cathedral",
+     "url": "https://whc.unesco.org/en/list/81/"
+    }
+   ],
+   "en": {
+    "title": "Gothic Cathedrals: Stone Skeletons Full of Light",
+    "summary": "Pointed arches, ribbed vaults and flying buttresses let medieval builders raise walls of stained glass — engineering in service of light.",
+    "body": [
+     "Romanesque churches had thick walls and small windows because stone vaults push outward as well as down. From about 1140, builders around Paris combined three devices: the pointed arch, which directs thrust more steeply; the ribbed vault, concentrating loads onto piers; and the flying buttress, an external stone arm that carries the vault's sideways push over the aisle to a heavy pier.",
+     "With structure moved outside, walls could dissolve into glass. Chartres Cathedral, rebuilt after 1194, holds over 150 stained-glass windows; Notre-Dame de Paris and Amiens pushed height toward 42 metres. Light itself became the building material — theology made visible, as Abbot Suger's writings at Saint-Denis suggest. The masons worked with geometry, templates and experience, not equations, yet their stone skeletons still stand after eight centuries.",
+     "Gothic spread across Europe and adapted to brick in the north, to civic halls and universities. Its revival in the 1800s built parliaments and campuses worldwide. The enduring lesson is structural honesty: show the forces, move them gracefully, and the wall is free to become window."
+    ],
+    "example": "Stand outside Chartres and read the flying buttresses like ribs: each arch lands exactly where the vault inside pushes hardest.",
+    "misconception": "Gothic was not a style of decoration added to buildings; its pointed arches and buttresses are a structural system, and the ornament follows the engineering.",
+    "quiz": {
+     "q": "What does a flying buttress do?",
+     "options": [
+      "Decorates the roof",
+      "Carries the vault's sideways thrust to an external pier",
+      "Rings the bells",
+      "Supports stained glass colour"
+     ],
+     "answer_index": 1,
+     "explain": "By moving thrust outside, buttresses free the wall to become tall windows."
+    },
+    "audio_script": "Gothic cathedrals: stone skeletons full of light. Pointed arches, ribbed vaults and flying buttresses moved structure outside, so walls dissolved into stained glass. Chartres holds over one hundred fifty windows; Amiens rises forty-two metres. Medieval masons, armed with geometry rather than equations, built skeletons that still stand after eight centuries — engineering in service of light."
+   },
+   "vi": {
+    "title": "Nhà thờ Gothic: bộ xương đá đầy ánh sáng",
+    "summary": "Vòm nhọn, vòm gân và trụ bay cho phép thợ xây trung cổ dựng tường kính màu — kỹ thuật phục vụ ánh sáng.",
+    "body": [
+     "Nhà thờ Romanesque có tường dày và cửa sổ nhỏ vì vòm đá đẩy ra ngoài cũng như xuống. Từ khoảng 1140, thợ xây quanh Paris kết hợp ba thiết bị: vòm nhọn, hướng lực đẩy dốc hơn; vòm gân, tập trung tải lên trụ; và trụ bay, cánh tay đá bên ngoài chở lực đẩy ngang của vòm qua hành lang tới trụ nặng.",
+     "Với kết cấu chuyển ra ngoài, tường tan thành kính. Nhà thờ Chartres, xây lại sau 1194, chứa trên 150 cửa sổ kính màu; Notre-Dame de Paris và Amiens đẩy chiều cao tới 42 mét. Chính ánh sáng thành vật liệu xây dựng — thần học hữu hình, như văn bản của Tu viện trưởng Suger tại Saint-Denis gợi ý. Thợ đá làm việc bằng hình học, khuôn mẫu và kinh nghiệm, không phương trình, nhưng bộ xương đá vẫn đứng sau tám thế kỷ.",
+     "Gothic lan khắp châu Âu và thích ứng gạch ở phía bắc, tòa thị chính và đại học. Hồi sinh thế kỷ 1800 xây nghị viện và khuôn viên khắp thế giới. Bài học bền vững là trung thực kết cấu: cho thấy lực, chuyển chúng duyên dáng, và tường tự do thành cửa sổ."
+    ],
+    "example": "Đứng ngoài Chartres đọc trụ bay như xương sườn: mỗi vòm đáp đúng nơi vòm bên trong đẩy mạnh nhất.",
+    "misconception": "Gothic không phải phong cách trang trí thêm vào công trình; vòm nhọn và trụ bay là hệ kết cấu, và trang trí theo kỹ thuật.",
+    "quiz": {
+     "q": "Trụ bay làm gì?",
+     "options": [
+      "Trang trí mái",
+      "Chở lực đẩy ngang của vòm tới trụ bên ngoài",
+      "Rung chuông",
+      "Nâng màu kính"
+     ],
+     "answer_index": 1,
+     "explain": "Chuyển lực đẩy ra ngoài, trụ bay giải phóng tường thành cửa sổ cao."
+    },
+    "audio_script": "Nhà thờ Gothic: bộ xương đá đầy ánh sáng. Vòm nhọn, vòm gân và trụ bay chuyển kết cấu ra ngoài, nên tường tan thành kính màu. Chartres chứa trên một trăm năm mươi cửa sổ; Amiens cao bốn mươi hai mét. Thợ đá trung cổ, trang bị hình học thay vì phương trình, xây bộ xương vẫn đứng sau tám thế kỷ — kỹ thuật phục vụ ánh sáng."
+   }
+  },
+  {
+   "id": "origami-mathematics-folding",
+   "type": "article",
+   "category": "arts-culture",
+   "subcategory": "design-craft",
+   "icon": "🦢",
+   "threshold": "modern",
+   "fields": [
+    "origami",
+    "geometry",
+    "design"
+   ],
+   "related": [
+    "weaving-warp-weft",
+    "ceramics-fire-clay",
+    "concept-technology"
+   ],
+   "sources": [
+    {
+     "label": "Britannica — Origami",
+     "url": "https://www.britannica.com/art/origami"
+    },
+    {
+     "label": "NASA JPL — Solar Power, Origami-Style",
+     "url": "https://www.jpl.nasa.gov/news/solar-power-origami-style"
+    }
+   ],
+   "en": {
+    "title": "Origami: Folding Paper, Unfolding Mathematics",
+    "summary": "From a square sheet and no cuts, origami builds cranes and dragons — and its folding rules now design solar arrays, stents and airbags.",
+    "body": [
+     "Origami, from Japanese oru (fold) and kami (paper), developed over centuries from ceremonial wrapping to the classic crane. In the twentieth century Akira Yoshizawa created a diagramming language of arrows and dashed lines, turning folk craft into a reproducible art. Modern folders design complex creatures from a single uncut square, planning crease patterns with the rigour of engineering drawings.",
+     "Folding is mathematics. A flat-foldable crease pattern obeys strict rules — around any interior point, alternating mountain and valley angles sum to 180 degrees — and origami constructions can solve angle trisection and cube doubling, problems impossible with straightedge and compass alone. Robert Lang's tree-theory algorithms compute crease patterns for arbitrary figures, treating paper as a computational medium.",
+     "Engineers borrowed the trick: a solar array that folds flat for launch and blooms in orbit, a heart stent that collapses for insertion and expands in an artery, airbags and deployable shelters. Origami teaches a design virtue — complexity from constraint. One sheet, no cuts, no glue: the limits are exactly what make the crane possible."
+    ],
+    "example": "The Miura fold, invented for space solar panels, collapses a large sheet into a small packet with one pull — and the same pattern appears in maps and stents.",
+    "misconception": "Traditional origami uses no cuts or glue; the single uncut square is a chosen constraint, and modern mathematical origami designs the crease pattern before folding begins.",
+    "quiz": {
+     "q": "What constraint defines classic origami?",
+     "options": [
+      "Paper must be coloured",
+      "One uncut square sheet, folded only",
+      "Glue at every joint",
+      "Metal foil only"
+     ],
+     "answer_index": 1,
+     "explain": "Folding alone, without cuts or glue, generates the form — constraint as creativity."
+    },
+    "audio_script": "Origami: folding paper, unfolding mathematics. From one uncut square, folders build cranes and dragons, planning crease patterns like engineering drawings. Folding obeys strict angle rules and can trisect angles that compass and straightedge cannot. Engineers borrowed it for solar arrays, stents and airbags. One sheet, no cuts, no glue: the limits make the crane possible."
+   },
+   "vi": {
+    "title": "Origami: gấp giấy, mở toán học",
+    "summary": "Từ tờ vuông không cắt, origami dựng sếu và rồng — và luật gấp của nó nay thiết kế mảng mặt trời, stent và túi khí.",
+    "body": [
+     "Origami, từ tiếng Nhật oru (gấp) và kami (giấy), phát triển qua nhiều thế kỷ từ gói lễ nghi tới sếu cổ điển. Thế kỷ hai mươi Akira Yoshizawa tạo ngôn ngữ sơ đồ mũi tên và nét đứt, biến nghề dân gian thành nghệ thuật tái tạo được. Người gấp hiện đại thiết kế sinh vật phức tạp từ một tờ vuông không cắt, hoạch định mẫu nếp gấp nghiêm ngặt như bản vẽ kỹ thuật.",
+     "Gấp là toán học. Mẫu nếp gấp phẳng tuân luật chặt — quanh mọi điểm trong, góc núi và thung lũng xen kẽ cộng 180 độ — và dựng origami giải chia ba góc và gấp đôi khối lập phương, bài toán không thể chỉ với thước thẳng và compa. Thuật toán lý thuyết cây của Robert Lang tính mẫu nếp gấp cho hình tùy ý, coi giấy là phương tiện tính toán.",
+     "Kỹ sư mượn mẹo: mảng mặt trời gấp phẳng phóng và nở trên quỹ đạo, stent tim xẹp khi đưa vào và giãn trong động mạch, túi khí và nơi trú triển khai. Origami dạy đức tính thiết kế — phức tạp từ ràng buộc. Một tờ, không cắt, không keo: giới hạn chính là điều làm sếu khả thi."
+    ],
+    "example": "Nếp Miura, phát minh cho tấm mặt trời vũ trụ, xẹp tấm lớn thành gói nhỏ một kéo — và cùng mẫu xuất hiện trong bản đồ và stent.",
+    "misconception": "Origami truyền thống không cắt hay keo; tờ vuông không cắt là ràng buộc chọn, và origami toán hiện đại thiết kế mẫu nếp gấp trước khi gấp bắt đầu.",
+    "quiz": {
+     "q": "Ràng buộc nào định nghĩa origami cổ điển?",
+     "options": [
+      "Giấy phải màu",
+      "Một tờ vuông không cắt, chỉ gấp",
+      "Keo mọi khớp",
+      "Chỉ lá kim loại"
+     ],
+     "answer_index": 1,
+     "explain": "Chỉ gấp, không cắt hay keo, sinh hình — ràng buộc thành sáng tạo."
+    },
+    "audio_script": "Origami: gấp giấy, mở toán học. Từ một tờ vuông không cắt, người gấp dựng sếu và rồng, hoạch định mẫu nếp gấp như bản vẽ kỹ thuật. Gấp tuân luật góc chặt và chia ba góc mà compa thước thẳng không thể. Kỹ sư mượn cho mảng mặt trời, stent và túi khí. Một tờ, không cắt, không keo: giới hạn làm sếu khả thi."
+   }
+  },
+  {
+   "id": "vaccine-mandates-public-good",
+   "type": "article",
+   "category": "procon",
+   "subcategory": "health-and-mandates",
+   "icon": "💉",
+   "threshold": "modern",
+   "fields": [
+    "vaccines",
+    "public health",
+    "liberty"
+   ],
+   "related": [
+    "mrna-vaccines",
+    "concept-immune-system",
+    "mandatory-voting"
+   ],
+   "sources": [
+    {
+     "label": "WHO — Vaccines and immunization",
+     "url": "https://www.who.int/health-topics/vaccines-and-immunization"
+    },
+    {
+     "label": "CDC — Vaccine information",
+     "url": "https://www.cdc.gov/vaccines/index.html"
+    }
+   ],
+   "en": {
+    "title": "Should Vaccination Ever Be Mandatory?",
+    "summary": "Vaccines protect the vaccinated and, at high coverage, those who cannot be vaccinated. When, if ever, may society require them? Arguments both ways.",
+    "body": [
+     "The case for mandates begins with externalities: my vaccination lowers your risk, especially for infants, transplant patients and others who cannot be vaccinated or respond poorly. Measles needs roughly 95 percent coverage to stop spreading; voluntary uptake often falls short in clusters, and outbreaks follow. Supporters note that societies already mandate seatbelts, food safety and school attendance, and that mandates with medical exemptions, applied to schools or healthcare work, have repeatedly raised coverage and prevented deaths.",
+     "The case against begins with bodily autonomy: medical interventions normally require informed consent, and compulsion can breed distrust that lowers uptake of other care. Critics argue mandates should be a last resort after access, reminders and trusted messengers fail; that risk varies by disease and age, so blanket rules misfire; and that penalties can fall hardest on the poor. Some propose incentives, default appointments or requirements only during outbreaks.",
+     "A middle path asks four questions: How severe and transmissible is the disease? How safe and effective is the vaccine, including at blocking transmission? Have voluntary measures genuinely been tried? Is the mandate narrow, exempting medical cases, with transparent review? Different answers for measles in schools and a mild seasonal virus show why the principle cannot be settled once for all vaccines."
+    ],
+    "example": "A hospital requiring staff influenza vaccination protects patients who cannot mount an immune response — the mandate's benefit falls mainly on third parties.",
+    "misconception": "Herd immunity is not a fixed magic number; the threshold depends on how contagious the disease is and how well the vaccine blocks transmission.",
+    "quiz": {
+     "q": "Which factor most strengthens the case for a mandate?",
+     "options": [
+      "The vaccine is new",
+      "High severity, high transmissibility and failure of voluntary measures",
+      "Celebrity endorsement",
+      "Low coverage in one classroom"
+     ],
+     "answer_index": 1,
+     "explain": "Mandates are easiest to justify when harm is grave, spread is easy and gentler measures have failed."
+    },
+    "audio_script": "Should vaccination ever be mandatory? For: my shot protects those who cannot be vaccinated, measles needs about ninety-five percent coverage, and school or hospital mandates have prevented deaths. Against: bodily autonomy, distrust, and penalties that hit the poor; mandates should be last resort. The middle path asks about severity, transmission, voluntary efforts and narrow design — case by case, not once for all."
+   },
+   "vi": {
+    "title": "Tiêm chủng có bao giờ nên bắt buộc?",
+    "summary": "Vắc-xin bảo vệ người tiêm và, ở độ bao phủ cao, người không thể tiêm. Khi nào, nếu có, xã hội được yêu cầu? Lập luận hai chiều.",
+    "body": [
+     "Lập luận ủng hộ bắt buộc bắt đầu với ngoại tác: tiêm của tôi giảm rủi ro của bạn, đặc biệt cho trẻ sơ sinh, bệnh nhân ghép tạng và người không thể tiêm hoặc đáp ứng kém. Sởi cần khoảng 95 phần trăm bao phủ để ngừng lây; tự nguyện thường thiếu ở các cụm, và bùng phát theo sau. Người ủng hộ lưu ý xã hội đã bắt buộc dây an toàn, an toàn thực phẩm và đi học, và bắt buộc có miễn trừ y tế, áp cho trường học hay nhân viên y tế, nhiều lần nâng bao phủ và ngăn tử vong.",
+     "Lập luận phản đối bắt đầu với tự chủ cơ thể: can thiệp y tế thường cần đồng thuận hiểu biết, và ép buộc sinh mất niềm tin làm giảm chăm sóc khác. Người phê bình cho rằng bắt buộc là biện pháp cuối sau khi tiếp cận, nhắc nhở và người truyền tin đáng tin thất bại; rủi ro khác theo bệnh và tuổi, nên quy tắc chung sai lệch; và phạt nặng nhất lên người nghèo. Một số đề xuất khuyến khích, lịch hẹn mặc định hoặc yêu cầu chỉ khi bùng phát.",
+     "Đường giữa hỏi bốn câu: Bệnh nặng và lây thế nào? Vắc-xin an toàn và hiệu quả ra sao, gồm chặn lây truyền? Biện pháp tự nguyện đã thật sự thử chưa? Bắt buộc có hẹp, miễn trừ y tế, rà soát minh bạch không? Đáp án khác nhau cho sởi ở trường và virus mùa nhẹ cho thấy nguyên tắc không thể quyết một lần cho mọi vắc-xin."
+    ],
+    "example": "Bệnh viện yêu cầu nhân viên tiêm cúm bảo vệ bệnh nhân không tạo đáp ứng miễn dịch — lợi ích bắt buộc chủ yếu thuộc bên thứ ba.",
+    "misconception": "Miễn dịch cộng đồng không phải con số ma thuật cố định; ngưỡng phụ thuộc bệnh lây thế nào và vắc-xin chặn lây truyền tốt ra sao.",
+    "quiz": {
+     "q": "Yếu tố nào tăng mạnh nhất lập luận bắt buộc?",
+     "options": [
+      "Vắc-xin mới",
+      "Nặng, lây cao và biện pháp tự nguyện thất bại",
+      "Người nổi tiếng ủng hộ",
+      "Bao phủ thấp một lớp"
+     ],
+     "answer_index": 1,
+     "explain": "Bắt buộc dễ biện minh nhất khi hại nghiêm trọng, lây dễ và biện pháp nhẹ hơn đã thất bại."
+    },
+    "audio_script": "Tiêm chủng có bao giờ nên bắt buộc? Ủng hộ: mũi tiêm của tôi bảo vệ người không thể tiêm, sởi cần khoảng chín mươi lăm phần trăm bao phủ, và bắt buộc ở trường hay bệnh viện đã ngăn tử vong. Phản đối: tự chủ cơ thể, mất niềm tin, và phạt nặng người nghèo; bắt buộc là biện pháp cuối. Đường giữa hỏi mức nặng, lây truyền, nỗ lực tự nguyện và thiết kế hẹp — từng trường hợp, không một lần cho tất cả."
+   }
+  },
+  {
+   "id": "gene-drive-mosquitoes-malaria",
+   "type": "article",
+   "category": "procon",
+   "subcategory": "science-health-ethics",
+   "icon": "🦟",
+   "threshold": "future",
+   "fields": [
+    "gene drive",
+    "malaria",
+    "ecology"
+   ],
+   "related": [
+    "crispr-gene-editing",
+    "concept-natural-selection",
+    "animal-testing-medicine"
+   ],
+   "sources": [
+    {
+     "label": "WHO — Malaria fact sheet",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+    },
+    {
+     "label": "National Academies — Gene drives report",
+     "url": "https://www.nationalacademies.org/our-work/gene-drive-research-in-non-human-organisms"
+    }
+   ],
+   "en": {
+    "title": "Should Gene Drives Be Released to Fight Malaria?",
+    "summary": "Gene drives could spread malaria resistance through mosquito populations — or irreversibly alter ecosystems. A debate at the edge of control.",
+    "body": [
+     "Malaria kills hundreds of thousands yearly, mostly African children, despite bed nets, spraying and vaccines. A gene drive copies itself into nearly all offspring, so a trait — infertility, or resistance to the malaria parasite — can sweep a mosquito population in generations. In laboratory cages, drives have crashed Anopheles populations; supporters argue that a self-spreading, species-specific tool could succeed where insecticides face resistance and funding falls short.",
+     "Opponents stress irreversibility and ecology. A released drive cannot be recalled; it may cross borders without consent, evolve resistance, or affect predators and pollination if the mosquito has unappreciated roles. Governance is thin: who decides for a continent, and who is liable if harm follows? Some communities near proposed trials demand decision power, not consultation theatre. Alternatives — better vaccines, housing, larval control — carry no such tail risk.",
+     "A cautious path separates contained research from release: staged trials on islands, molecular brakes and reversal drives, independent monitoring, and consent from affected regions with real veto. The question is not only whether gene drives work, but whether our institutions are worthy of a technology designed to spread beyond our control."
+    ],
+    "example": "Unlike a sprayed insecticide that fades in weeks, a successful drive is meant to persist and spread — its virtue and its danger are the same property.",
+    "misconception": "Gene drives are not ordinary genetic modification; ordinary traits dilute by half each generation, while drives copy themselves to nearly all offspring.",
+    "quiz": {
+     "q": "What makes gene drives ethically distinct?",
+     "options": [
+      "They are expensive",
+      "They spread themselves through wild populations and are hard to recall",
+      "They use computers",
+      "They only work in laboratories"
+     ],
+     "answer_index": 1,
+     "explain": "Self-propagation beyond the release site, with limited recall, raises consent and ecology questions other tools do not."
+    },
+    "audio_script": "Should gene drives be released to fight malaria? For: malaria kills hundreds of thousands, and a drive spreading infertility or parasite resistance through mosquitoes could succeed where sprays fail. Against: release is irreversible, crosses borders, and governance is thin. A cautious path demands staged trials, brakes, monitoring and real community consent. The question is whether our institutions deserve a technology designed to spread beyond control."
+   },
+   "vi": {
+    "title": "Có nên thả gene drive chống sốt rét?",
+    "summary": "Gene drive có thể lan kháng sốt rét qua quần thể muỗi — hoặc thay đổi hệ sinh thái không đảo ngược. Tranh luận ở bờ kiểm soát.",
+    "body": [
+     "Sốt rét giết hàng trăm nghìn người mỗi năm, chủ yếu trẻ em châu Phi, bất chấp màn, phun và vắc-xin. Gene drive sao chép vào gần mọi con, nên tính trạng — vô sinh, hay kháng ký sinh trùng sốt rét — quét quần thể muỗi trong vài thế hệ. Trong lồng phòng thí nghiệm, drive làm sụp quần thể Anopheles; người ủng hộ cho rằng công cụ tự lan, đặc hiệu loài có thể thành công nơi thuốc trừ sâu đối mặt kháng và kinh phí thiếu.",
+     "Người phản đối nhấn không đảo ngược và sinh thái. Drive thả không thu hồi được; nó vượt biên không đồng thuận, tiến hóa kháng, hoặc ảnh hưởng kẻ săn mồi và thụ phấn nếu muỗi có vai trò chưa đánh giá. Quản trị mỏng: ai quyết cho một lục địa, ai chịu trách nhiệm nếu hại theo sau? Một số cộng đồng gần thử nghiệm đề xuất đòi quyền quyết, không sân khấu tham vấn. Lựa chọn khác — vắc-xin tốt hơn, nhà ở, kiểm soát ấu trùng — không rủi ro đuôi như vậy.",
+     "Đường thận trọng tách nghiên cứu chứa đựng khỏi thả: thử nghiệm theo giai đoạn trên đảo, phanh phân tử và drive đảo ngược, giám sát độc lập, và đồng thuận từ vùng ảnh hưởng với quyền phủ quyết thật. Câu hỏi không chỉ gene drive có hiệu quả, mà thể chế của ta có xứng công nghệ thiết kế lan ngoài kiểm soát."
+    ],
+    "example": "Khác thuốc trừ sâu phun mờ trong vài tuần, drive thành công nhằm tồn tại và lan — đức tính và nguy hiểm là cùng tính chất.",
+    "misconception": "Gene drive không phải biến đổi gen thường; tính trạng thường loãng nửa mỗi thế hệ, trong khi drive sao chép tới gần mọi con.",
+    "quiz": {
+     "q": "Điều gì làm gene drive khác về đạo đức?",
+     "options": [
+      "Đắt",
+      "Tự lan qua quần thể hoang và khó thu hồi",
+      "Dùng máy tính",
+      "Chỉ hiệu quả phòng thí nghiệm"
+     ],
+     "answer_index": 1,
+     "explain": "Tự lan ngoài nơi thả, thu hồi hạn chế, đặt câu hỏi đồng thuận và sinh thái công cụ khác không có."
+    },
+    "audio_script": "Có nên thả gene drive chống sốt rét? Ủng hộ: sốt rét giết hàng trăm nghìn, và drive lan vô sinh hay kháng ký sinh qua muỗi có thể thành công nơi phun thất bại. Phản đối: thả không đảo ngược, vượt biên, và quản trị mỏng. Đường thận trọng đòi thử nghiệm giai đoạn, phanh, giám sát và đồng thuận cộng đồng thật. Câu hỏi là thể chế có xứng công nghệ thiết kế lan ngoài kiểm soát."
+   }
+  },
+  {
+   "id": "credit-unions-cooperative-banking",
+   "type": "article",
+   "category": "money",
+   "subcategory": "cooperatives-and-commons",
+   "icon": "🤝",
+   "threshold": "modern",
+   "fields": [
+    "credit unions",
+    "cooperatives",
+    "banking"
+   ],
+   "related": [
+    "how-banks-create-deposits",
+    "concept-institutions",
+    "emergency-fund-insurance"
+   ],
+   "sources": [
+    {
+     "label": "World Council of Credit Unions — About",
+     "url": "https://www.woccu.org/about"
+    },
+    {
+     "label": "NCUA — Credit union basics",
+     "url": "https://mycreditunion.gov/about-credit-unions"
+    }
+   ],
+   "en": {
+    "title": "Credit Unions: Banking Owned by the Customers",
+    "summary": "A credit union is a cooperative bank: members own it, elect its board, and share surpluses as lower fees and better rates instead of shareholder profit.",
+    "body": [
+     "The cooperative idea spread from nineteenth-century Germany, where Friedrich Raiffeisen organized village credit societies so farmers could borrow without moneylenders. The model is simple: people with a common bond — a town, employer, union or faith — pool savings, lend to each other, and govern democratically, one member one vote regardless of deposit size.",
+     "Because there are no outside shareholders, surpluses return as lower loan rates, higher deposit rates or fewer fees. Credit unions often serve communities banks overlook, and their local knowledge can judge a borrower beyond a credit score. The trade-offs are scale and technology: smaller unions may offer fewer branches and slower apps, and all must still manage risk, regulation and deposit insurance like any bank.",
+     "Globally, hundreds of millions belong to credit unions, from village savings groups to large institutions in Canada, the United States and Australia. They embody a different answer to a basic question: whom is a bank for? In a cooperative, the answer is written into ownership — the customers themselves."
+    ],
+    "example": "A member with a small savings account and a member with a large mortgage each cast one vote for the board — ownership by person, not by dollar.",
+    "misconception": "Credit unions are not charities or informal clubs; they are regulated, insured financial institutions whose difference lies in cooperative ownership.",
+    "quiz": {
+     "q": "What distinguishes a credit union from a commercial bank?",
+     "options": [
+      "It charges no interest",
+      "Members own it cooperatively and vote one-member-one-vote",
+      "It holds no deposits",
+      "It is unregulated"
+     ],
+     "answer_index": 1,
+     "explain": "Cooperative ownership returns surpluses to members and gives each an equal vote."
+    },
+    "audio_script": "Credit unions: banking owned by the customers. Members pool savings, lend to each other, and elect the board one member, one vote. Without outside shareholders, surpluses return as lower fees and better rates. From Raiffeisen's village societies to hundreds of millions of members today, the cooperative answers a basic question — whom is a bank for? The customers themselves."
+   },
+   "vi": {
+    "title": "Liên minh tín dụng: ngân hàng do khách hàng sở hữu",
+    "summary": "Liên minh tín dụng là ngân hàng hợp tác: thành viên sở hữu, bầu ban điều hành, và chia thặng dư thành phí thấp và lãi tốt thay vì lợi nhuận cổ đông.",
+    "body": [
+     "Ý tưởng hợp tác lan từ Đức thế kỷ mười chín, nơi Friedrich Raiffeisen tổ chức hội tín dụng làng để nông dân vay không cần cho vay nặng lãi. Mô hình đơn giản: người có liên kết chung — thị trấn, chủ lao động, công đoàn hay tín ngưỡng — góp tiết kiệm, cho nhau vay, và quản trị dân chủ, một thành viên một phiếu bất kể tiền gửi.",
+     "Vì không cổ đông ngoài, thặng dư trở lại thành lãi vay thấp, lãi gửi cao hay phí ít. Liên minh tín dụng thường phục vụ cộng đồng ngân hàng bỏ qua, và kiến thức địa phương đánh giá người vay vượt ngoài điểm tín dụng. Đánh đổi là quy mô và công nghệ: liên minh nhỏ ít chi nhánh và ứng dụng chậm hơn, và mọi liên minh vẫn quản rủi ro, quy định và bảo hiểm tiền gửi như ngân hàng.",
+     "Toàn cầu, hàng trăm triệu người thuộc liên minh tín dụng, từ nhóm tiết kiệm làng tới tổ chức lớn ở Canada, Hoa Kỳ và Australia. Chúng thể hiện đáp án khác cho câu hỏi cơ bản: ngân hàng vì ai? Trong hợp tác xã, đáp án viết vào sở hữu — chính khách hàng."
+    ],
+    "example": "Thành viên tiết kiệm nhỏ và thành viên thế chấp lớn mỗi người một phiếu bầu ban — sở hữu theo người, không theo đô-la.",
+    "misconception": "Liên minh tín dụng không phải từ thiện hay câu lạc bộ không chính thức; chúng là tổ chức tài chính được quản lý, bảo hiểm, khác biệt ở sở hữu hợp tác.",
+    "quiz": {
+     "q": "Điều gì phân biệt liên minh tín dụng với ngân hàng thương mại?",
+     "options": [
+      "Không tính lãi",
+      "Thành viên sở hữu hợp tác và bầu một-thành-viên-một-phiếu",
+      "Không giữ tiền gửi",
+      "Không quản lý"
+     ],
+     "answer_index": 1,
+     "explain": "Sở hữu hợp tác trả thặng dư cho thành viên và cho mỗi người phiếu bằng nhau."
+    },
+    "audio_script": "Liên minh tín dụng: ngân hàng do khách hàng sở hữu. Thành viên góp tiết kiệm, cho nhau vay, và bầu ban một thành viên một phiếu. Không cổ đông ngoài, thặng dư trở lại phí thấp và lãi tốt. Từ hội làng Raiffeisen tới hàng trăm triệu thành viên ngày nay, hợp tác xã đáp câu hỏi cơ bản — ngân hàng vì ai? Chính khách hàng."
+   }
+  },
+  {
+   "id": "sovereign-wealth-funds-saving-windfalls",
+   "type": "article",
+   "category": "money",
+   "subcategory": "macroeconomics-policy",
+   "icon": "🏦",
+   "threshold": "modern",
+   "fields": [
+    "sovereign wealth funds",
+    "oil",
+    "savings"
+   ],
+   "related": [
+    "gdp-what-it-misses",
+    "gold-standard-bretton-woods",
+    "concept-economics"
+   ],
+   "sources": [
+    {
+     "label": "IMF — Sovereign wealth funds",
+     "url": "https://www.imf.org/external/pubs/ft/fandd/2010/09/basics.htm"
+    },
+    {
+     "label": "Norges Bank Investment Management — The fund",
+     "url": "https://www.nbim.no/en/the-fund/"
+    }
+   ],
+   "en": {
+    "title": "Sovereign Wealth Funds: Saving a Windfall for Grandchildren",
+    "summary": "Norway turned North Sea oil into the world's largest sovereign wealth fund. How states save resource windfalls — and the temptations they must resist.",
+    "body": [
+     "When oil, gas or mineral revenue floods a government, spending it all at once overheats the economy, inflates the currency and leaves nothing when prices crash — the resource curse. A sovereign wealth fund separates earning from spending: windfall revenue is invested, often abroad, and only a sustainable return enters the budget.",
+     "Norway's fund, built from North Sea petroleum since 1996, now exceeds a trillion dollars and owns a slice of thousands of companies worldwide; a fiscal rule limits annual spending to about three percent, the expected real return. Other funds stabilize budgets in Chile and Botswana, or pursue development and strategic goals in Singapore, Abu Dhabi and Saudi Arabia — with varying transparency.",
+     "Design decides outcomes: clear rules, independent management, published holdings and protection from political raids. Funds can also entrench state power or risky bets. The core idea is intergenerational: resources under the ground belong partly to citizens not yet born, and a fund converts a depleting asset into a permanent financial one."
+    ],
+    "example": "Norway's rule is often summarised as: spend the return, not the oil. Each generation may use the earnings while the capital stays invested.",
+    "misconception": "A sovereign wealth fund is not a central bank's reserves; reserves defend the currency, while the fund invests national savings for the long term.",
+    "quiz": {
+     "q": "What is the main purpose of Norway's fiscal rule?",
+     "options": [
+      "To spend oil revenue quickly",
+      "To limit spending to the fund's expected return, preserving capital",
+      "To ban foreign investment",
+      "To fix the exchange rate"
+     ],
+     "answer_index": 1,
+     "explain": "Spending only the expected real return keeps the capital intact for future generations."
+    },
+    "audio_script": "Sovereign wealth funds: saving a windfall for grandchildren. Resource booms tempt governments to spend, overheat and crash. Norway instead invested North Sea oil revenue abroad and spends only the expected return. The fund now exceeds a trillion dollars. Clear rules and transparency decide whether a windfall becomes permanent wealth or a curse with better branding."
+   },
+   "vi": {
+    "title": "Quỹ tài sản quốc gia: tiết kiệm của trời cho cho cháu chắt",
+    "summary": "Na Uy biến dầu Biển Bắc thành quỹ tài sản quốc gia lớn nhất thế giới. Cách nhà nước tiết kiệm của trời cho tài nguyên — và cám dỗ phải chống.",
+    "body": [
+     "Khi doanh thu dầu, khí hay khoáng sản tràn vào chính phủ, chi tất cả một lúc làm kinh tế quá nóng, thổi tiền tệ và không còn gì khi giá sụp — lời nguyền tài nguyên. Quỹ tài sản quốc gia tách kiếm khỏi chi: doanh thu trời cho được đầu tư, thường ở nước ngoài, và chỉ lợi nhuận bền vững vào ngân sách.",
+     "Quỹ Na Uy, xây từ dầu khí Biển Bắc từ 1996, nay trên một nghìn tỷ đô-la và sở hữu phần hàng nghìn công ty toàn thế giới; quy tắc tài khóa giới hạn chi hằng năm khoảng ba phần trăm, lợi nhuận thực kỳ vọng. Quỹ khác ổn định ngân sách ở Chile và Botswana, hoặc theo mục tiêu phát triển và chiến lược ở Singapore, Abu Dhabi và Saudi Arabia — minh bạch khác nhau.",
+     "Thiết kế quyết kết quả: quy tắc rõ, quản lý độc lập, công bố nắm giữ và bảo vệ khỏi cướp chính trị. Quỹ cũng có thể củng cố quyền lực nhà nước hay cược rủi ro. Ý cốt lõi là liên thế hệ: tài nguyên dưới đất thuộc một phần công dân chưa sinh, và quỹ biến tài sản cạn thành tài sản tài chính vĩnh viễn."
+    ],
+    "example": "Quy tắc Na Uy thường tóm: chi lợi nhuận, không chi dầu. Mỗi thế hệ dùng thu nhập trong khi vốn ở lại đầu tư.",
+    "misconception": "Quỹ tài sản quốc gia không phải dự trữ ngân hàng trung ương; dự trữ bảo vệ tiền tệ, trong khi quỹ đầu tư tiết kiệm quốc gia dài hạn.",
+    "quiz": {
+     "q": "Mục đích chính quy tắc tài khóa Na Uy?",
+     "options": [
+      "Chi doanh thu dầu nhanh",
+      "Giới hạn chi ở lợi nhuận kỳ vọng của quỹ, giữ vốn",
+      "Cấm đầu tư nước ngoài",
+      "Cố định tỷ giá"
+     ],
+     "answer_index": 1,
+     "explain": "Chỉ chi lợi nhuận thực kỳ vọng giữ vốn nguyên cho thế hệ sau."
+    },
+    "audio_script": "Quỹ tài sản quốc gia: tiết kiệm của trời cho cho cháu chắt. Bùng nổ tài nguyên cám dỗ chính phủ chi, quá nóng và sụp. Na Uy thay vào đó đầu tư doanh thu dầu Biển Bắc ở nước ngoài và chỉ chi lợi nhuận kỳ vọng. Quỹ nay trên một nghìn tỷ đô-la. Quy tắc rõ và minh bạch quyết của trời cho thành giàu vĩnh viễn hay lời nguyền thương hiệu tốt hơn."
+   }
+  },
+  {
+   "id": "etymology-word-roots-game",
+   "type": "article",
+   "category": "games-quizzes",
+   "subcategory": "word-and-language-games",
+   "icon": "🔤",
+   "threshold": "humans",
+   "fields": [
+    "etymology",
+    "language",
+    "roots"
+   ],
+   "related": [
+    "concept-language",
+    "literary-translation",
+    "logic-fallacy-spotting-quiz"
+   ],
+   "sources": [
+    {
+     "label": "Online Etymology Dictionary",
+     "url": "https://www.etymonline.com/"
+    },
+    {
+     "label": "Britannica — Etymology",
+     "url": "https://www.britannica.com/topic/etymology"
+    }
+   ],
+   "en": {
+    "title": "Word Roots Detective: An Etymology Game",
+    "summary": "Trace words to their roots and cousins across languages — a playable game where 'disaster' means a bad star and 'salary' once meant salt money.",
+    "body": [
+     "Rules: the host reads a word and three origin stories, only one true. Players bet one to three tokens on their choice; correct bets win double, and anyone who can name a cousin word from the same root earns a bonus. Ten rounds: disaster (Greek for bad star), salary (Latin sal, salt), robot (Czech robota, forced labour), quarantine (Italian quaranta, forty days), muscle (Latin musculus, little mouse), avocado, typhoon, algebra, coffee and kangaroo — the last two spark the best arguments.",
+     "The game teaches how words travel with trade, conquest and science. Latin and Greek roots unlock scientific vocabulary: photo, bio, geo, therm combine like bricks. False friends and folk etymologies are the traps — a story that sounds neat is often invented later, which is why dictionaries cite dated evidence, not vibes.",
+     "Score by tokens, but debrief by maps: plot each word's journey on a world map and notice that vocabulary is a fossil record of contact between peoples. Vietnamese players can add rounds from Sino-Vietnamese roots — học, sinh, điện — and French loans like cà phê, ga and xà phòng, proving every language is a museum of its history."
+    ],
+    "example": "Muscle as 'little mouse' makes sense once you flex a biceps and watch it scurry under the skin — Roman anatomists saw the same thing.",
+    "misconception": "Similar sound does not prove shared origin; etymology requires documented forms and regular sound changes, not resemblance alone.",
+    "quiz": {
+     "q": "The word 'salary' traces to which root?",
+     "options": [
+      "Gold",
+      "Salt",
+      "Soldier's sword",
+      "Sand"
+     ],
+     "answer_index": 1,
+     "explain": "Latin salarium linked pay to salt, once a precious preservative."
+    },
+    "audio_script": "Word roots detective: an etymology game. The host offers three origin stories per word; players bet tokens and earn bonuses for cousin words. Disaster is a bad star, salary is salt money, muscle is a little mouse. Plot each journey on a map and vocabulary becomes a fossil record of contact between peoples — every language a museum of its history."
+   },
+   "vi": {
+    "title": "Thám tử gốc từ: trò chơi từ nguyên",
+    "summary": "Truy từ về gốc và họ hàng qua các ngôn ngữ — trò chơi mà 'disaster' nghĩa sao xấu và 'salary' từng là tiền muối.",
+    "body": [
+     "Luật chơi: người dẫn đọc một từ và ba câu chuyện nguồn gốc, chỉ một đúng. Người chơi đặt một tới ba thẻ; đặt đúng thắng gấp đôi, ai nêu được từ họ hàng cùng gốc nhận thưởng thêm. Mười vòng: disaster (Hy Lạp sao xấu), salary (Latin sal, muối), robot (Séc robota, lao động cưỡng bức), quarantine (Ý quaranta, bốn mươi ngày), muscle (Latin musculus, chuột nhỏ), avocado, typhoon, algebra, coffee và kangaroo — hai từ cuối gây tranh luận hay nhất.",
+     "Trò chơi dạy từ du hành cùng thương mại, chinh phục và khoa học. Gốc Latin và Hy Lạp mở từ vựng khoa học: photo, bio, geo, therm ghép như gạch. Bạn giả và từ nguyên dân gian là bẫy — câu chuyện nghe gọn thường bịa sau, vì vậy từ điển trích bằng chứng có niên đại, không cảm tính.",
+     "Chấm bằng thẻ, nhưng tổng kết bằng bản đồ: vẽ hành trình mỗi từ lên bản đồ thế giới và nhận ra từ vựng là hóa thạch tiếp xúc giữa các dân tộc. Người chơi Việt thêm vòng gốc Hán-Việt — học, sinh, điện — và từ mượn Pháp như cà phê, ga, xà phòng, chứng minh mọi ngôn ngữ là bảo tàng lịch sử của nó."
+    ],
+    "example": "Muscle là 'chuột nhỏ' hợp lý khi gồng bắp tay xem nó chạy dưới da — nhà giải phẫu La Mã thấy cùng điều.",
+    "misconception": "Âm giống không chứng minh nguồn chung; từ nguyên cần dạng ghi chép và biến âm đều đặn, không chỉ giống nhau.",
+    "quiz": {
+     "q": "Từ 'salary' truy về gốc nào?",
+     "options": [
+      "Vàng",
+      "Muối",
+      "Kiếm lính",
+      "Cát"
+     ],
+     "answer_index": 1,
+     "explain": "Latin salarium nối lương với muối, xưa là chất bảo quản quý."
+    },
+    "audio_script": "Thám tử gốc từ: trò chơi từ nguyên. Người dẫn đưa ba câu chuyện nguồn gốc mỗi từ; người chơi đặt thẻ và nhận thưởng từ họ hàng. Disaster là sao xấu, salary là tiền muối, muscle là chuột nhỏ. Vẽ mỗi hành trình lên bản đồ, từ vựng thành hóa thạch tiếp xúc giữa các dân tộc — mọi ngôn ngữ là bảo tàng lịch sử của nó."
+   }
+  },
+  {
+   "id": "fermi-estimation-game",
+   "type": "article",
+   "category": "games-quizzes",
+   "subcategory": "logic-probability-puzzles",
+   "icon": "🧮",
+   "threshold": "modern",
+   "fields": [
+    "estimation",
+    "Fermi problems",
+    "orders of magnitude"
+   ],
+   "related": [
+    "probability-paradox-puzzles",
+    "cosmic-scale-number-line-game",
+    "concept-science"
+   ],
+   "sources": [
+    {
+     "label": "Britannica — Enrico Fermi",
+     "url": "https://www.britannica.com/biography/Enrico-Fermi"
+    },
+    {
+     "label": "University of Maryland — Fermi problems",
+     "url": "https://www.physics.umd.edu/perg/fermi/fermi.htm"
+    }
+   ],
+   "en": {
+    "title": "Fermi Estimation Game: How Many Piano Tuners in Chicago?",
+    "summary": "Break an impossible question into guessable pieces, multiply, and land within a factor of ten — Enrico Fermi's party trick turned classroom sport.",
+    "body": [
+     "Rules: teams draw a question — How many litres of water flow over Niagara Falls in a day? How many heartbeats in a lifetime? How many trees in your city? In five minutes, write a chain of estimates, each rounded to one significant figure, then multiply. Score by orders of magnitude: within a factor of ten of the researched answer earns three points, within a factor of a hundred earns one. Defending the chain matters more than the final number.",
+     "The method is decomposition plus cancellation: errors in opposite directions partly cancel, so a chain of decent guesses beats one wild guess. Fermi famously estimated the Trinity test's yield from scraps of paper dropped in the blast wave. The skill transfers to checking news claims, budgets and business plans: is this number even the right size?",
+     "Debrief by comparing chains, not just answers. Where did teams diverge — population, rate, or unit conversion? Replay with a question about your own life: total hours slept, words spoken, steps walked. Estimation turns innumeracy into a game you can win with a pencil and honest rounding."
+    ],
+    "example": "Piano tuners in Chicago: population three million, one household in twenty has a piano, tuned yearly, a tuner does four a day, 250 days a year — a few hundred tuners, close to reality.",
+    "misconception": "A Fermi estimate is not a precise answer; success means the right order of magnitude with a defensible chain of assumptions.",
+    "quiz": {
+     "q": "What is the goal of a Fermi estimate?",
+     "options": [
+      "Exact answer to many decimals",
+      "Right order of magnitude via decomposed guesses",
+      "Avoiding arithmetic",
+      "Memorising statistics"
+     ],
+     "answer_index": 1,
+     "explain": "Breaking the problem into rounded pieces yields an answer within roughly a factor of ten."
+    },
+    "audio_script": "Fermi estimation game: how many piano tuners in Chicago? Break the impossible question into guessable pieces, round each, multiply, and land within a factor of ten. Errors partly cancel; defending the chain matters most. Fermi estimated an atomic blast from falling paper scraps. The skill checks news claims and budgets alike: is this number even the right size?"
+   },
+   "vi": {
+    "title": "Trò chơi ước lượng Fermi: bao nhiêu thợ lên dây piano ở Chicago?",
+    "summary": "Chia câu hỏi không thể thành mảnh đoán được, nhân, và đáp trong hệ số mười — trò tiệc của Enrico Fermi thành thể thao lớp học.",
+    "body": [
+     "Luật chơi: đội rút câu hỏi — Bao nhiêu lít nước chảy qua thác Niagara một ngày? Bao nhiêu nhịp tim một đời? Bao nhiêu cây trong thành phố bạn? Trong năm phút, viết chuỗi ước lượng, mỗi làm tròn một chữ số có nghĩa, rồi nhân. Chấm theo bậc độ lớn: trong hệ số mười đáp án nghiên cứu được ba điểm, trong hệ số trăm một điểm. Bảo vệ chuỗi quan trọng hơn số cuối.",
+     "Phương pháp là phân rã cộng triệt tiêu: lỗi ngược hướng một phần triệt tiêu, nên chuỗi đoán tử tế thắng một đoán hoang. Fermi nổi tiếng ước lượng sức nổ thử Trinity từ mẩu giấy rơi trong sóng nổ. Kỹ năng chuyển sang kiểm tra tuyên bố tin tức, ngân sách và kế hoạch kinh doanh: số này có đúng cỡ không?",
+     "Tổng kết so chuỗi, không chỉ đáp án. Đội phân kỳ ở đâu — dân số, tỷ lệ, hay đổi đơn vị? Chơi lại câu hỏi đời bạn: tổng giờ ngủ, từ nói, bước đi. Ước lượng biến mù số thành trò chơi thắng bằng bút chì và làm tròn trung thực."
+    ],
+    "example": "Thợ lên dây piano ở Chicago: dân số ba triệu, một hộ hai mươi có piano, lên dây hằng năm, thợ làm bốn một ngày, 250 ngày năm — vài trăm thợ, gần thực tế.",
+    "misconception": "Ước lượng Fermi không phải đáp án chính xác; thành công nghĩa đúng bậc độ lớn với chuỗi giả định bảo vệ được.",
+    "quiz": {
+     "q": "Mục tiêu ước lượng Fermi?",
+     "options": [
+      "Đáp án chính xác nhiều thập phân",
+      "Đúng bậc độ lớn qua đoán phân rã",
+      "Tránh số học",
+      "Học thuộc thống kê"
+     ],
+     "answer_index": 1,
+     "explain": "Chia bài toán thành mảnh làm tròn cho đáp án trong khoảng hệ số mười."
+    },
+    "audio_script": "Trò chơi ước lượng Fermi: bao nhiêu thợ lên dây piano ở Chicago? Chia câu hỏi không thể thành mảnh đoán được, làm tròn mỗi mảnh, nhân, và đáp trong hệ số mười. Lỗi một phần triệt tiêu; bảo vệ chuỗi quan trọng nhất. Fermi ước lượng vụ nổ nguyên tử từ mẩu giấy rơi. Kỹ năng kiểm tra tuyên bố tin tức và ngân sách: số này có đúng cỡ không?"
+   }
+  },
+  {
+   "id": "video-guide-sylvia-earle-oceans",
+   "type": "videos",
+   "category": "videos",
+   "subcategory": "ocean-and-climate-films",
+   "icon": "🌊",
+   "threshold": "earth",
+   "fields": [
+    "ocean",
+    "conservation",
+    "TED"
+   ],
+   "related": [
+    "concept-ecosystem",
+    "sea-otters-kelp-forests",
+    "mangrove-forests-coasts"
+   ],
+   "sources": [
+    {
+     "label": "TED — Sylvia Earle: My wish: Protect our oceans",
+     "url": "https://www.ted.com/talks/sylvia_earle_my_wish_protect_our_oceans"
+    },
+    {
+     "label": "Mission Blue — Sylvia Earle",
+     "url": "https://missionblue.org/about/"
+    }
+   ],
+   "en": {
+    "title": "Sylvia Earle's Wish: Protect the Blue Heart",
+    "summary": "Oceanographer Sylvia Earle's TED talk argues the ocean is Earth's life-support system — and that marine protected areas, 'hope spots', can still save it.",
+    "body": [
+     "Watch for the framing: Earle, who has logged thousands of hours underwater and led the first all-women saturation dive team, calls the ocean the planet's blue heart — it drives climate, produces much of our oxygen through phytoplankton, and feeds billions. In eighteen minutes she moves from wonder, filming glowing deep-sea creatures, to warning: industrial fishing has removed most large fish, and less than a few percent of the ocean was protected when she spoke in 2009.",
+     "Her wish, funded by the TED Prize, became Mission Blue: identify and champion 'hope spots', special places critical to ocean health, and build public support to protect them. The talk is a model of science communication — personal story, one clear ask, and images that make an abstract crisis visible. Note what has changed since: marine protection has grown, though far from the thirty percent by 2030 that nations now pledge.",
+     "Use the video to practise claim-checking: pause at each statistic — large-fish decline, oxygen share, protected percentage — and ask what source and year stand behind it. Earle's core claim survives checking: no ocean, no life as we know it. The question she leaves is practical: which hope spot near you deserves defending first?"
+    ],
+    "example": "Earle's line that the ocean is 'the blue heart of the planet' reframes protection as healthcare for a body we live inside, not scenery we visit.",
+    "misconception": "The ocean's oxygen comes largely from phytoplankton photosynthesis, not from the water itself — and the same plankton sit at the base of marine food webs.",
+    "quiz": {
+     "q": "What are Sylvia Earle's 'hope spots'?",
+     "options": [
+      "Fishing grounds",
+      "Special ocean places critical to health, championed for protection",
+      "Underwater hotels",
+      "Oil reserves"
+     ],
+     "answer_index": 1,
+     "explain": "Mission Blue identifies hope spots and builds support to protect them."
+    },
+    "audio_script": "Sylvia Earle's wish: protect the blue heart. The ocean drives climate, makes much of our oxygen and feeds billions, yet industrial fishing has emptied it and protection lags. Earle's TED wish became Mission Blue and its hope spots — special places to defend first. Watch, check her statistics, then ask which hope spot near you deserves defending."
+   },
+   "vi": {
+    "title": "Điều ước Sylvia Earle: bảo vệ trái tim xanh",
+    "summary": "Bài TED của nhà hải dương học Sylvia Earle cho rằng đại dương là hệ hỗ trợ sự sống Trái Đất — và khu bảo vệ biển, 'điểm hy vọng', vẫn cứu được nó.",
+    "body": [
+     "Xem cách đóng khung: Earle, người ghi hàng nghìn giờ dưới nước và lãnh đạo đội lặn bão hòa toàn nữ đầu tiên, gọi đại dương trái tim xanh hành tinh — nó lái khí hậu, sản xuất phần lớn oxy qua thực vật phù du, và nuôi hàng tỷ người. Trong mười tám phút bà đi từ kỳ diệu, quay sinh vật biển sâu phát sáng, tới cảnh báo: đánh cá công nghiệp loại hầu hết cá lớn, và dưới vài phần trăm đại dương được bảo vệ khi bà nói năm 2009.",
+     "Điều ước của bà, tài trợ bởi Giải TED, thành Mission Blue: xác định và cổ vũ 'điểm hy vọng', nơi đặc biệt then chốt sức khỏe đại dương, và xây ủng hộ công chúng bảo vệ chúng. Bài nói là mẫu truyền thông khoa học — chuyện cá nhân, một yêu cầu rõ, và hình ảnh làm khủng hoảng trừu tượng hữu hình. Lưu ý thay đổi từ đó: bảo vệ biển tăng, dù xa ba mươi phần trăm đến 2030 các nước nay cam kết.",
+     "Dùng video luyện kiểm tra tuyên bố: dừng mỗi thống kê — suy giảm cá lớn, phần oxy, phần trăm bảo vệ — và hỏi nguồn và năm nào đứng sau. Tuyên bố cốt lõi Earle sống sót kiểm tra: không đại dương, không sự sống như ta biết. Câu hỏi bà để lại thực tế: điểm hy vọng nào gần bạn đáng bảo vệ trước?"
+    ],
+    "example": "Câu Earle đại dương là 'trái tim xanh của hành tinh' đóng khung bảo vệ thành chăm sóc sức khỏe cho cơ thể ta sống trong, không cảnh ta thăm.",
+    "misconception": "Oxy đại dương chủ yếu từ quang hợp thực vật phù du, không từ chính nước — và cùng phù du ở đáy lưới thức ăn biển.",
+    "quiz": {
+     "q": "'Điểm hy vọng' của Sylvia Earle là gì?",
+     "options": [
+      "Ngư trường",
+      "Nơi đại dương đặc biệt then chốt sức khỏe, cổ vũ bảo vệ",
+      "Khách sạn dưới nước",
+      "Dự trữ dầu"
+     ],
+     "answer_index": 1,
+     "explain": "Mission Blue xác định điểm hy vọng và xây ủng hộ bảo vệ chúng."
+    },
+    "audio_script": "Điều ước Sylvia Earle: bảo vệ trái tim xanh. Đại dương lái khí hậu, tạo phần lớn oxy và nuôi hàng tỷ, nhưng đánh cá công nghiệp làm rỗng và bảo vệ chậm. Điều ước TED của Earle thành Mission Blue và điểm hy vọng — nơi đặc biệt bảo vệ trước. Xem, kiểm tra thống kê, rồi hỏi điểm hy vọng nào gần bạn đáng bảo vệ."
+   },
+   "video": {
+    "provider": "TED",
+    "title": "Sylvia Earle: My wish: Protect our oceans",
+    "url": "https://www.ted.com/talks/sylvia_earle_my_wish_protect_our_oceans",
+    "credit": "TED / Sylvia Earle"
+   }
+  },
+  {
+   "id": "video-guide-deborah-gordon-ants",
+   "type": "videos",
+   "category": "videos",
+   "subcategory": "life-communication",
+   "icon": "🐜",
+   "threshold": "life",
+   "fields": [
+    "ants",
+    "collective behaviour",
+    "TED"
+   ],
+   "related": [
+    "honeybee-waggle-dance",
+    "concept-collective-learning",
+    "slime-mold-problem-solving"
+   ],
+   "sources": [
+    {
+     "label": "TED — Deborah Gordon: The emergent genius of ant colonies",
+     "url": "https://www.ted.com/talks/deborah_gordon_the_emergent_genius_of_ant_colonies"
+    },
+    {
+     "label": "Stanford — Deborah Gordon lab",
+     "url": "https://web.stanford.edu/~dmgordon/"
+    }
+   ],
+   "en": {
+    "title": "Deborah Gordon: The Genius of Ant Colonies",
+    "summary": "No ant is in charge, yet colonies allocate work, find food and adjust to drought. Deborah Gordon's talk shows collective intelligence from simple local rules.",
+    "body": [
+     "Deborah Gordon has studied harvester ants in the Arizona desert for decades, painting individuals with coloured dots to follow their jobs. Her TED talk opens with the puzzle: a colony of ten thousand ants, none giving orders, nevertheless sends out the right number of foragers, guards the nest entrance, and stores seeds — and colonies differ in personality, some bolder, some more cautious, in ways that affect survival in drought.",
+     "The mechanism is interaction rate. An ant decides to forage based on how often it meets returning foragers carrying food; if meetings are frequent, food is plentiful and more ants leave. No ant counts or plans — information flows through brief antennal touches, like packets in a network. Gordon draws the parallel to the internet's transmission control protocol, which independently evolved similar feedback rules.",
+     "Watch for the scientific method on display: long-term observation, marked individuals, experiments that block or mimic encounters. The colony becomes a model for decentralised systems — traffic, immune responses, even organisations. The lesson for Big History: collective learning, humanity's superpower, has deep precedents in insects that solved coordination without brains in charge."
+    ],
+    "example": "When Gordon's team placed glass beads at a nest entrance to mimic returning foragers, ants rushed out to forage — the colony read touch-rate as news about food.",
+    "misconception": "The queen does not command the colony; she is an egg-layer, and worker behaviour emerges from local interactions among workers.",
+    "quiz": {
+     "q": "How does a harvester ant decide to go foraging?",
+     "options": [
+      "The queen orders it",
+      "By the rate of encounters with returning foragers",
+      "By reading a map",
+      "At random only"
+     ],
+     "answer_index": 1,
+     "explain": "Frequent encounters with food-carrying nestmates signal plenty and trigger foraging — information by touch."
+    },
+    "audio_script": "Deborah Gordon: the genius of ant colonies. No ant is in charge, yet colonies allocate work and adjust to drought. The secret is interaction rate: an ant that often meets returning foragers carrying food heads out itself. Information flows by touch, like packets in a network. Collective intelligence, solved by insects long before us."
+   },
+   "vi": {
+    "title": "Deborah Gordon: thiên tài của đàn kiến",
+    "summary": "Không kiến nào chỉ huy, nhưng đàn phân bổ việc, tìm thức ăn và điều chỉnh hạn hán. Bài nói Deborah Gordon cho thấy trí tuệ tập thể từ luật địa phương đơn giản.",
+    "body": [
+     "Deborah Gordon nghiên cứu kiến thu hoạch sa mạc Arizona nhiều thập kỷ, sơn cá thể chấm màu theo việc của chúng. Bài TED mở bằng câu đố: đàn mười nghìn kiến, không ai ra lệnh, vẫn gửi đúng số kiến kiếm ăn, canh lối tổ, và trữ hạt — và đàn khác tính cách, một số táo bạo, một số thận trọng, ảnh hưởng sống sót hạn hán.",
+     "Cơ chế là tỷ lệ tương tác. Kiến quyết định kiếm ăn dựa tần suất gặp kiến kiếm ăn trở về mang thức ăn; nếu gặp thường, thức ăn dồi dào và nhiều kiến rời. Không kiến đếm hay hoạch định — thông tin chảy qua chạm râu ngắn, như gói trong mạng. Gordon vẽ song song giao thức điều khiển truyền internet, độc lập tiến hóa luật phản hồi tương tự.",
+     "Xem phương pháp khoa học trưng bày: quan sát dài hạn, cá thể đánh dấu, thí nghiệm chặn hay bắt chước gặp gỡ. Đàn thành mô hình hệ phân tán — giao thông, đáp ứng miễn dịch, cả tổ chức. Bài học Lịch Sử Vĩ Đại: học tập thể, siêu năng lực nhân loại, có tiền lệ sâu ở côn trùng giải phối hợp không não chỉ huy."
+    ],
+    "example": "Khi đội Gordon đặt hạt thủy tinh lối tổ bắt chước kiến kiếm ăn trở về, kiến lao ra kiếm ăn — đàn đọc tỷ lệ chạm thành tin thức ăn.",
+    "misconception": "Kiến chúa không chỉ huy đàn; nó đẻ trứng, và hành vi kiến thợ nảy từ tương tác địa phương giữa kiến thợ.",
+    "quiz": {
+     "q": "Kiến thu hoạch quyết định kiếm ăn thế nào?",
+     "options": [
+      "Chúa ra lệnh",
+      "Theo tỷ lệ gặp kiến kiếm ăn trở về",
+      "Đọc bản đồ",
+      "Chỉ ngẫu nhiên"
+     ],
+     "answer_index": 1,
+     "explain": "Gặp thường bạn tổ mang thức ăn báo dồi dào và kích hoạt kiếm ăn — thông tin bằng chạm."
+    },
+    "audio_script": "Deborah Gordon: thiên tài của đàn kiến. Không kiến chỉ huy, nhưng đàn phân bổ việc và điều chỉnh hạn hán. Bí mật là tỷ lệ tương tác: kiến thường gặp kiến kiếm ăn trở về mang thức ăn tự đi. Thông tin chảy bằng chạm, như gói trong mạng. Trí tuệ tập thể, côn trùng giải từ lâu trước ta."
+   },
+   "video": {
+    "provider": "TED",
+    "title": "Deborah Gordon: The emergent genius of ant colonies",
+    "url": "https://www.ted.com/talks/deborah_gordon_the_emergent_genius_of_ant_colonies",
+    "credit": "TED / Deborah Gordon"
+   }
+  }
+ ]
+}

@@ -1540,7 +1540,8 @@
     "ck-12-biology",
     "sensory-systems",
     "ck-12-life-science",
-    "kimball-s-biology-pages"
+    "kimball-s-biology-pages",
+    "classic-human-anatomy-in-motion"
    ],
    "related": [
     "physiology",
@@ -1756,7 +1757,8 @@
     "sensory-systems",
     "tissue-engineering",
     "introduction-to-cancer-biology",
-    "an-introduction-to-biological-aging-theory"
+    "an-introduction-to-biological-aging-theory",
+    "how-to-live-longer-feel-better"
    ],
    "related": [
     "physiology",
@@ -4051,7 +4053,13 @@
    },
    "books": [
     "tao-of-physics",
-    "western-esotericism-guide"
+    "western-esotericism-guide",
+    "college-physics-2e",
+    "college-physics-ap-courses-2e",
+    "physics-high-school",
+    "university-physics-volume-1",
+    "university-physics-volume-2",
+    "university-physics-volume-3"
    ],
    "related": [
     "big-bang",
@@ -4268,7 +4276,13 @@
     "audio_script": "Ngôi sao là sự cân bằng giữa trọng lực và tổng hợp hạt nhân. Trọng lực ép khí vào trong, trong khi tổng hợp trong lõi đẩy năng lượng ra ngoài thành ánh sáng và nhiệt. Sao lớn rèn nguyên tố nặng hơn và rải chúng khi chết. Cacbon trong cơ thể bạn và sắt trong máu bạn mang nguồn gốc sao ấy. Ngôi sao không phải vật trang trí xa xôi; chúng là lò rèn làm cho vật chất phức tạp trở nên khả thi."
    },
    "books": [
-    "tao-of-physics"
+    "tao-of-physics",
+    "college-physics-2e",
+    "college-physics-ap-courses-2e",
+    "physics-high-school",
+    "university-physics-volume-1",
+    "university-physics-volume-2",
+    "university-physics-volume-3"
    ],
    "related": [
     "universe",
@@ -5686,7 +5700,8 @@
     "ck-12-biology",
     "sensory-systems",
     "ck-12-life-science",
-    "kimball-s-biology-pages"
+    "kimball-s-biology-pages",
+    "classic-human-anatomy-in-motion"
    ],
    "related": [
     "brain",
@@ -7356,7 +7371,13 @@
    },
    "books": [
     "tao-of-physics",
-    "western-esotericism-guide"
+    "western-esotericism-guide",
+    "college-physics-2e",
+    "college-physics-ap-courses-2e",
+    "physics-high-school",
+    "university-physics-volume-1",
+    "university-physics-volume-2",
+    "university-physics-volume-3"
    ],
    "related": [
     "philosophy",

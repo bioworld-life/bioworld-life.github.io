@@ -113,7 +113,11 @@ def enrich_items():
 ENRICH=enrich_items();assert len(ENRICH)==128
 ELAB_TAX={};ELAB=[]
 for fn in sorted(glob.glob(os.path.join(ROOT,'data/enrichment/elaboration-*.json'))):
- d=json.load(open(fn));ELAB_TAX.update(d.get('taxonomy',{}));ELAB+=d.get('items',[])
+ d=json.load(open(fn))
+ for _cat,_subs in d.get('taxonomy',{}).items():
+  _have={x['id'] for x in ELAB_TAX.setdefault(_cat,[])}
+  ELAB_TAX[_cat]+=[x for x in _subs if x['id'] not in _have]
+ ELAB+=d.get('items',[])
 SUBM={(cat,sub['id']):sub for cat,subs in ELAB_TAX.items() for sub in subs}
 def enrich_url(cat,x,lang):
  base='/vi/' if lang=='vi' else '/';slug=x.get('slug') or x['id']
@@ -172,11 +176,19 @@ BW_MOBILE_FIX='<style id="bw-mobile-fix">html,body{overflow-x:clip;max-width:100
 def topbar(lang):
  root='/vi/' if lang=='vi' else '/'
  links=''.join(f'<a href="{root}category/{c[0]}/">{c[1]} {e(c[3] if lang=="vi" else c[2])}</a>' for c in CATS)
- return f'<nav class="topbar"><div class="topbar-in"><a class="brand" href="{root}">Bio<span>World</span></a><div class="nav-quick"><a href="{root}browse/" aria-label="Search">🔎</a><a href="{root}player/" aria-label="Player">🎧</a></div><button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest(\'.topbar\');b.classList.toggle(\'open\');this.setAttribute(\'aria-expanded\',b.classList.contains(\'open\'));this.textContent=b.classList.contains(\'open\')?\'✕\':\'☰\'">☰</button><div class="topnav"><a href="{root}browse/">🔎 {"Duyệt" if lang=="vi" else "Browse"}</a><a href="{root}concepts/">💡 {"Khái Niệm" if lang=="vi" else "Concepts"}</a><a href="{root}graph/">🕸️ {"Đồ Thị" if lang=="vi" else "Graph"}</a>{links}<a href="{"/" if lang=="vi" else "/vi/"}">{"English" if lang=="vi" else "Tiếng Việt"}</a></div></div></nav>'
+ return f'<nav class="topbar"><div class="topbar-in"><a class="brand" href="{root}">Bio<span>World</span></a><div class="nav-quick"><a href="{root}browse/" aria-label="Search">🔎</a><a href="{root}player/" aria-label="Player">🎧</a></div><button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false" onclick="var b=this.closest(\'.topbar\');b.classList.toggle(\'open\');this.setAttribute(\'aria-expanded\',b.classList.contains(\'open\'));this.textContent=b.classList.contains(\'open\')?\'✕\':\'☰\'">☰</button><div class="topnav"><a href="{root}browse/">🔎 {"Duyệt" if lang=="vi" else "Browse"}</a><a href="{root}concepts/">💡 {"Khái Niệm" if lang=="vi" else "Concepts"}</a><a href="{root}graph/">🕸️ {"Đồ Thị" if lang=="vi" else "Graph"}</a>{links}<a href="{root}apps/">📱 Apps</a><a href="{"/" if lang=="vi" else "/vi/"}">{"English" if lang=="vi" else "Tiếng Việt"}</a></div></div></nav>'
 def page(lang,title,body,desc=''):
  return f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)} — Bio World</title><meta name="description" content="{e(desc)}"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/encyclopedia.css?v={BW_V}"><link rel="stylesheet" href="/assets/player.css?v={BW_V}"><style>{CSS}</style>{BW_MOBILE_FIX}</head><body>{topbar(lang)}{body}<script src="/assets/player.js?v={BW_V}" defer></script><script src="/assets/encyclopedia.js?v={BW_V}" defer></script></body></html>'''
 def write(path,s):os.makedirs(os.path.dirname(path),exist_ok=True);open(path,'w').write(s)
+AUDIO_REG={}
+try:AUDIO_REG=json.load(open(os.path.join(ROOT,'data/article-audio.json')))['articles']
+except Exception:pass
 def player_block(lang,book_id,title,threshold,transcript='',pdf_url=''):
+ reg=AUDIO_REG.get(book_id)
+ if reg:
+  cfg={'bookId':book_id,'title':title,'rights_allow':False,'privateMode':False,'defaultLanguage':lang,'autoAdvance':False,
+  'languages':{l:{'label':'English' if l=='en' else 'Tiếng Việt','chapters':[{'id':'article','title':reg[l]['title'],'audioUrl':reg[l]['url'],'pdfUrl':'','pdfPage':1,'transcriptCues':reg[l].get('transcriptCues',[])}]} for l in ('en','vi') if l in reg}}
+  return f'<div class="bw-player" data-player="{e(json.dumps(cfg,ensure_ascii=False))}"></div>'+(f'<details><summary>{"Bản ghi bài học 90 giây" if lang=="vi" else "90-second lesson transcript"}</summary><p>{e(transcript)}</p></details>' if transcript else '')
  chap=THM[threshold]['chapter'].replace('.html','')
  cfg={'bookId':book_id,'title':title,'rights_allow':bool(pdf_url),'privateMode':False,'defaultLanguage':lang,'autoAdvance':False,
  'languages':{l:{'label':'English' if l=='en' else 'Tiếng Việt','chapters':[{'id':'lesson','title':('Big History lesson' if l=='en' else 'Bài học Lịch Sử Vĩ Đại'),'audioUrl':f'/assets/audio/{chap}-{l}.mp3','pdfUrl':pdf_url,'pdfPage':1,'transcriptCues':[]}]} for l in ('en','vi')}}
@@ -259,11 +271,12 @@ for lang in ('en','vi'):
  root='/vi/' if lang=='vi' else '/';base='vi/' if lang=='vi' else ''
  for b in BOOKS:
   p=os.path.join(ROOT,base+f'books/{b["slug"]}/index.html');s=open(p).read()
+  _keep=re.search(r'<section class="panel" id="ency-article-tools">.*?</section>',s,flags=re.S)
   s=re.sub(r'<section class="panel" id="ency-article-tools">.*?</section>','',s,flags=re.S)
   rel=[c for c in concepts if b['slug'] in c['books']][:8]
   pdf=b.get('pdf_url','') if str(b.get('pdf_url','')).lower().endswith('.pdf') else ''
   tools=f'''<section class="panel" id="ency-article-tools"><h2>{"Nghe & đọc tại chỗ" if lang=="vi" else "Listen & read inline"}</h2>{player_block(lang,'book-'+b['slug'],b[lang]['title'],b['threshold'],'',pdf)}<p class="credit">{"Âm thanh công khai là bài học ngưỡng Lịch Sử Vĩ Đại; audiobook/sách riêng chỉ hiện khi có liên kết riêng được cấp. PDF chỉ nhúng khi có URL PDF thật và quyền cho phép." if lang=="vi" else "Public audio is the Big History threshold lesson; private book audio appears only with an authorized private link. PDF embeds only with a real PDF URL and rights."}</p><h2>{"Mục lục & khái niệm" if lang=="vi" else "Contents & key concepts"}</h2><p>{' · '.join(f'<a href="{root}concepts/{c["slug"]}/">{e(c[lang]["title"])}</a>' for c in rel)}</p><p class="cite">{"Trích dẫn:" if lang=="vi" else "Cite:"} Bio World. “{e(b[lang]['title'])}.” Updated 2026-12-19. {"Nguồn/ghi công và giấy phép ở trên; âm thanh riêng không công khai." if lang=="vi" else "Source credit and license above; private audio is not public."}</p></section>'''
-  s=s.replace('<nav class="nav">',tools+'<nav class="nav">',1)
+  s=s.replace('<nav class="nav">',(_keep.group(0) if _keep else tools)+'<nav class="nav">',1)
   if '/assets/encyclopedia.css' not in s:s=s.replace('</style>','</style><link rel="stylesheet" href="/assets/encyclopedia.css?v={BW_V}">',1)
   if '/assets/player.css' not in s:s=s.replace('</head>','<link rel="stylesheet" href="/assets/player.css?v={BW_V}"></head>',1)
   if '/assets/player.js' not in s:s=s.replace('</body>','<script src="/assets/player.js?v={BW_V}" defer></script><script src="/assets/encyclopedia.js?v={BW_V}" defer></script></body>',1)
@@ -292,6 +305,22 @@ for lang in ('en','vi'):
  edu=f'''<main class="wrap"><h1>🍎 {"Tài Nguyên Giáo Viên" if lang=="vi" else "Educator Resources"}</h1>{searchbox(lang)}<section class="panel"><h2>{"Kế hoạch bài học" if lang=="vi" else "Lesson plans"}</h2><ol><li>{"Chọn một ngưỡng và một khái niệm." if lang=="vi" else "Choose one threshold and one concept."}</li><li>{"Đọc bài, nghe âm thanh, xem sơ đồ." if lang=="vi" else "Read the article, listen, view the diagram."}</li><li>{"Làm trắc nghiệm và nối với đời sống." if lang=="vi" else "Take the quiz and connect it to daily life."}</li></ol></section><section class="panel"><h2>{"Lộ trình theo lớp" if lang=="vi" else "Classroom paths"}</h2><p>{' · '.join(f'<a href="{root}journey/{t["id"]}/">{t["icon"]} {e(t[lang])}</a>' for t in TH)}</p></section><section class="panel"><h2>{"Thảo luận & đánh giá" if lang=="vi" else "Discussion & assessment"}</h2><ul><li>{"Bằng chứng nào mạnh nhất?" if lang=="vi" else "What is the strongest evidence?"}</li><li>{"Điều gì thay đổi ở ngưỡng này?" if lang=="vi" else "What changed at this threshold?"}</li></ul><p><a href="{root}category/games-quizzes/">🎮 {"Trắc nghiệm →" if lang=="vi" else "Quizzes →"}</a> · <a href="{root}graph/">🕸️ {"Đồ thị lớp học →" if lang=="vi" else "Classroom graph →"}</a></p></section></main>'''
  write(os.path.join(ROOT,base+'educators/index.html'),page(lang,'Educators',edu))
 
+def preserved_player(path,aid):
+ # Some pages intentionally carry another work's (private) player, e.g. a
+ # biography page with the author's book player. Keep that config verbatim.
+ try:s=open(path).read()
+ except Exception:return ''
+ m=re.search(r'<div class="bw-player" data-player="([^"]*)"></div>',s)
+ if not m:return ''
+ try:cfg=json.loads(html.unescape(m.group(1)))
+ except Exception:return ''
+ return m.group(0) if cfg.get('bookId') not in (aid,'book-'+aid) else ''
+def preserved_extra(path):
+ # Hand-added sections (e.g. a full-audiobook panel) survive regeneration.
+ try:s=open(path).read()
+ except Exception:return ''
+ m=re.search(r'<section class="panel" id="full-audiobook">.*?</section>',s,flags=re.S)
+ return m.group(0) if m else ''
 # Enrichment article/event/lesson pages (128), timeline + educators from dataset
 json.dump({'events':[{'date':x['date'],'year':x['year'],'id':x['id'],'en':x['en']['title'],'vi':x['vi']['title'],'text_en':x['en']['summary'],'text_vi':x['vi']['summary'],'threshold':THNUM.get(x['threshold'],'modern'),'url':{'en':enrich_url('today_in_history',x,'en'),'vi':enrich_url('today_in_history',x,'vi')}} for x in ENR['today_in_history']]},open(os.path.join(ROOT,'data/events.json'),'w'),ensure_ascii=False,indent=1)
 for lang in ('en','vi'):
@@ -312,8 +341,9 @@ for lang in ('en','vi'):
   rel=' · '.join(e(v) for v in x.get('related_concepts',[])+x.get('related_books',[]))
   body=f'''<main class="wrap"><p><a href="{root}browse/">← Browse</a></p><p class="eyebrow">{CATM[CATMAP[cat]][1]} {e(CATM[CATMAP[cat]][3 if lang=='vi' else 2])} · {THM[th]['icon']} {e(THM[th][lang])}</p><h1 style="font-size:clamp(34px,6vw,58px)">{e(y['title'])}</h1>
   <section class="panel"><p>{e(y['summary'])}</p></section>{extra}
-  <section class="panel"><h2>{"Nghe bài học" if lang=="vi" else "Listen"}</h2>{player_block(lang,x['id'],y['title'],th,y.get('audio_script',''))}</section>
+  <section class="panel"><h2>{"Nghe bài học" if lang=="vi" else "Listen"}</h2>{preserved_player(os.path.join(ROOT,enrich_url(cat,x,lang).strip('/'),'index.html'),x['id']) or player_block(lang,x['id'],y['title'],th,y.get('audio_script',''))}</section>
   <section class="panel"><h2>{"Trắc nghiệm" if lang=="vi" else "Quiz"}</h2><details><summary>{e(y.get('quiz',{}).get('question',''))}</summary><p>{e(y.get('quiz',{}).get('answer',''))}</p></details></section>
+  {preserved_extra(os.path.join(ROOT,enrich_url(cat,x,lang).strip('/'),'index.html'))}
   <section class="panel"><h2>{"Liên quan" if lang=="vi" else "Related"}</h2><p>{rel}</p><p><a href="{root}journey/{th}/">{THM[th]['icon']} {e(THM[th][lang])} →</a> · <a href="{root}graph/">Graph</a></p><p class="cite">Bio World Encyclopedia · 2026-12-19</p></section></main>'''
   path=enrich_url(cat,x,lang).strip('/');write(os.path.join(ROOT,path,'index.html'),page(lang,y['title'],body,y['summary']))
  ev=sorted(ENR['today_in_history'],key=lambda x:(x['month'],x['day'],x['year']))
@@ -342,9 +372,10 @@ for lang in ('en','vi'):
   <section class="panel"><p>{e(y['summary'])}</p></section>
   <section class="panel">{''.join(f'<p>{e(par)}</p>' for par in y.get('body',[]))}<p><b>{'Ví dụ:' if lang=='vi' else 'Example:'}</b> {e(y.get('example',''))}</p><p><b>{'Hiểu lầm thường gặp:' if lang=='vi' else 'Common misconception:'}</b> {e(y.get('misconception',''))}</p></section>
   {vid}
-  <section class="panel"><h2>{'Nghe bài học' if lang=='vi' else 'Listen'}</h2>{player_block(lang,x['id'],y['title'],th,y.get('audio_script',''))}</section>
+  <section class="panel"><h2>{'Nghe bài học' if lang=='vi' else 'Listen'}</h2>{preserved_player(os.path.join(ROOT,base+f"articles/{x['id']}/index.html"),x['id']) or player_block(lang,x['id'],y['title'],th,y.get('audio_script',''))}</section>
   <section class="panel quizbox"><h2>{'Trắc nghiệm' if lang=='vi' else 'Quiz'}</h2><p>{e(quiz.get('q',''))}</p><div class="controls">{opts}</div><p class="quiz-msg"></p><details><summary>{'Giải thích' if lang=='vi' else 'Explanation'}</summary><p>{e(quiz.get('explain',''))}</p></details></section>
   <script>document.querySelectorAll('.quizbox button').forEach(b=>b.onclick=()=>{{b.className='chip '+(b.dataset.ok==='1'?'on':'');b.closest('.quizbox').querySelector('.quiz-msg').textContent=b.dataset.ok==='1'?'✓':'✗'}})</script>
+  {preserved_extra(os.path.join(ROOT,base+f"articles/{x['id']}/index.html"))}
   <section class="panel"><h2>{'Liên quan' if lang=='vi' else 'Related'}</h2><p>{' · '.join(rel)}</p><p><a href="{root}journey/{th}/">{THM[th]['icon']} {e(THM[th][lang])} →</a> · <a href="{root}graph/">Graph</a> · <a href="{root}player/">🎧 Player</a></p>
   <h3>{'Nguồn' if lang=='vi' else 'Sources'}</h3><ul>{''.join(f'<li><a href="{e(src.get("url",""))}">{e(src.get("label",""))}</a></li>' for src in x.get('sources',[]))}</ul>
   <p class="cite">Bio World Encyclopedia · 2026-12-19</p></section></main>'''
