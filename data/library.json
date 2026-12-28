@@ -2517,6 +2517,90 @@
    "threshold": "humans",
    "cross": [],
    "path_order": 82
+  },
+  {
+   "slug": "workplace-software-skills",
+   "category": "society",
+   "icon": "💻",
+   "color": "#0369a1",
+   "fields": [
+    "Computing",
+    "Workplace",
+    "Software"
+   ],
+   "source_url": "https://openstax-viet.github.io/books/workplace-software-skills/ch01.html",
+   "license": "CC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Workplace Software and Skills",
+    "author": "OpenStax",
+    "summary": "Computing from its inception to today: hardware, software, the internet and workplace digital skills. Chapter 1 reader and audio are ready in English and Vietnamese."
+   },
+   "vi": {
+    "title": "Phần Mềm và Kỹ Năng Nơi Làm Việc",
+    "author": "OpenStax",
+    "summary": "Máy tính từ khởi nguồn đến hôm nay: phần cứng, phần mềm, internet và kỹ năng số nơi làm việc. Chương 1 đã có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+   },
+   "threshold": "modern",
+   "cross": [],
+   "path_order": 99
+  },
+  {
+   "slug": "introduction-computer-science",
+   "category": "society",
+   "icon": "🖥️",
+   "color": "#7c3aed",
+   "fields": [
+    "Computer Science",
+    "Algorithms",
+    "Data"
+   ],
+   "source_url": "https://openstax-viet.github.io/books/introduction-computer-science/ch01.html",
+   "license": "CC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Introduction to Computer Science",
+    "author": "OpenStax",
+    "summary": "What computer science is, how computers represent data, and how algorithms solve problems. Chapter 1 reader and audio are ready in English and Vietnamese."
+   },
+   "vi": {
+    "title": "Nhập Môn Khoa Học Máy Tính",
+    "author": "OpenStax",
+    "summary": "Khoa học máy tính là gì, máy tính biểu diễn dữ liệu ra sao, và thuật toán giải quyết vấn đề thế nào. Chương 1 đã có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+   },
+   "threshold": "ai-revolution",
+   "cross": [],
+   "path_order": 99
+  },
+  {
+   "slug": "additive-manufacturing-essentials",
+   "category": "society",
+   "icon": "🏭",
+   "color": "#b45309",
+   "fields": [
+    "Manufacturing",
+    "3D Printing",
+    "Engineering"
+   ],
+   "source_url": "https://openstax-viet.github.io/books/additive-manufacturing-essentials/ch01.html",
+   "license": "CC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Additive Manufacturing Essentials",
+    "author": "OpenStax",
+    "summary": "How additive manufacturing builds parts layer by layer, and where it changes production. Chapter 1 full reader and audio are ready in English and Vietnamese."
+   },
+   "vi": {
+    "title": "Nền Tảng Sản Xuất Bồi Đắp",
+    "author": "OpenStax",
+    "summary": "Sản xuất bồi đắp tạo chi tiết từng lớp như thế nào, và nó thay đổi sản xuất ở đâu. Chương 1 đã có bản đọc đầy đủ và âm thanh tiếng Anh và tiếng Việt."
+   },
+   "threshold": "future",
+   "cross": [],
+   "path_order": 99
   }
  ],
  "thresholds": [
