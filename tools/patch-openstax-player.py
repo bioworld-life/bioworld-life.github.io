@@ -31,7 +31,7 @@ for slug in sorted({s for s, _ in by_slug_lang}):
         cfg = {
             "bookId": slug,
             "title": titles[slug].get(page_lang) or titles[slug].get("en", slug),
-            "rights_allow": False,
+            "rights_allow": any(t.get("rights_allow") for t in tracks if re.search(r"/books/([^/]+)/?$", t["page"]) and re.search(r"/books/([^/]+)/?$", t["page"]).group(1) == slug),
             "privateMode": False,
             "defaultLanguage": page_lang,
             "autoAdvance": True,
@@ -45,7 +45,7 @@ for slug in sorted({s for s, _ in by_slug_lang}):
                     "title": t["title"],
                     "audioUrl": t["url"],
                     "pdfUrl": t.get("pdfUrl",""),
-                    "pdfPage": 1,
+                    "pdfPage": t.get("pdfPage", 1),
                     "transcriptCues": t.get("transcriptCues") or [{"start": 0, "text": t["title"]}],
                 })
             if chapters:

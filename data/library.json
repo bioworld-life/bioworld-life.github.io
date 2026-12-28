@@ -65,7 +65,8 @@
    },
    "threshold": "life",
    "cross": [],
-   "path_order": 0
+   "path_order": 0,
+   "pdf_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Biology-2e_-_WEB.pdf"
   },
   {
    "slug": "anatomy-and-physiology-2e",
@@ -93,7 +94,8 @@
    },
    "threshold": "life",
    "cross": [],
-   "path_order": 1
+   "path_order": 1,
+   "pdf_url": "https://assets.openstax.org/oscms-prodcms/media/documents/anatomy-and-physiology-2e_-_WEB.pdf"
   },
   {
    "slug": "fundamentals-of-cell-biology",
@@ -150,7 +152,68 @@
    },
    "threshold": "life",
    "cross": [],
-   "path_order": 3
+   "path_order": 3,
+   "pdf_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Concepts-Biology_-_WEB.pdf"
+  },
+  {
+   "slug": "microbiology",
+   "category": "biology",
+   "icon": "🦠",
+   "color": "#0e7490",
+   "fields": [
+    "Microbes",
+    "Cell",
+    "Health",
+    "Genetics"
+   ],
+   "source_url": "https://openstax.org/details/books/microbiology",
+   "license": "Web reader · PDFCC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Microbiology",
+    "author": "OpenStax · College / health",
+    "summary": "Microorganisms, immunity and disease — the invisible world that shapes health and ecosystems."
+   },
+   "vi": {
+    "title": "Vi Sinh Vật Học",
+    "author": "OpenStax · Đại học / y tế",
+    "summary": "Vi sinh vật, miễn dịch và bệnh tật — thế giới vô hình định hình sức khỏe và hệ sinh thái."
+   },
+   "threshold": "life",
+   "cross": [],
+   "path_order": 31,
+   "pdf_url": "https://assets.openstax.org/oscms-prodcms/media/documents/microbiology_-_WEB.pdf"
+  },
+  {
+   "slug": "biology-ap-courses",
+   "category": "biology",
+   "icon": "🧬",
+   "color": "#15803d",
+   "fields": [
+    "Evolution",
+    "Cell",
+    "Ecology",
+    "Genetics"
+   ],
+   "source_url": "https://openstax.org/details/books/biology-ap-courses",
+   "license": "Web reader · PDFCC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Biology for AP Courses",
+    "author": "OpenStax · Advanced high school",
+    "summary": "Advanced biology aligned to AP courses: evolution, cells, genetics, ecology and inquiry."
+   },
+   "vi": {
+    "title": "Sinh Học cho Khóa Học AP",
+    "author": "OpenStax · Trung học nâng cao",
+    "summary": "Sinh học nâng cao theo chương trình AP: tiến hóa, tế bào, di truyền, sinh thái và tìm tòi khoa học."
+   },
+   "threshold": "life",
+   "cross": [],
+   "path_order": 32,
+   "pdf_url": "https://assets.openstax.org/oscms-prodcms/media/documents/Biology-AP-Courses_-_WEB.pdf"
   },
   {
    "slug": "concepts-of-biology-1st-canadian-edition",
