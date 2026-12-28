@@ -571,6 +571,36 @@
    "kind": "book",
    "pdfUrl": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch01-vi.pdf",
    "readerUrl": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch01-vi.html"
+  },
+  {
+   "id": "openstax-astronomy-2e-ch03-en",
+   "chapter": "ch03",
+   "lang": "en",
+   "threshold": "stars",
+   "title": "Astronomy 2e — Chapter 3 · Orbits and Gravity",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-en.mp3",
+   "bytes": 160591725,
+   "duration": 4015,
+   "page": "https://bioworld-life.github.io/books/astronomy-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-en.pdf",
+   "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-en.html"
+  },
+  {
+   "id": "openstax-astronomy-2e-ch03-vi",
+   "chapter": "ch03",
+   "lang": "vi",
+   "threshold": "stars",
+   "title": "Thiên Văn Học 2e — Chương 3 · Quỹ Đạo và Lực Hấp Dẫn",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-vi.mp3",
+   "bytes": 147985005,
+   "duration": 3700,
+   "page": "https://bioworld-life.github.io/books/astronomy-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-vi.pdf",
+   "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-vi.html"
   }
  ]
 }
