@@ -61,6 +61,36 @@ def tracks():
                   "page":BASE+a["url"][lang]})
     arts={a["id"]:a for a in load("data/articles.json")["articles"]}
     out+=book_tracks({t["id"] for t in out},arts)
+    out+=openstax_tracks({t["id"] for t in out})
+    return out
+
+def openstax_tracks(existing_ids):
+    # OpenStax wiring (Dec 28): source of truth data/openstax-tracks.json
+    # (wiring writes there). Also preserve any openstax-* tracks already
+    # in data/player.json so hourly rebuild never drops them (890->872).
+    # Merge by id; an archive.org URL wins over a Drive URL so the
+    # Drive->archive playback migration is never overwritten.
+    merged={}
+    src=os.path.join(ROOT,"data/openstax-tracks.json")
+    if os.path.exists(src):
+        for t in load("data/openstax-tracks.json").get("tracks",[]):
+            if str(t.get("id","")).startswith("openstax-"):
+                merged[t["id"]]=dict(t)
+    pj=os.path.join(ROOT,"data/player.json")
+    if os.path.exists(pj):
+        for t in json.load(open(pj,encoding="utf-8")).get("tracks",[]):
+            if not str(t.get("id","")).startswith("openstax-"):
+                continue
+            cur=merged.get(t["id"])
+            if cur is None or ("archive.org" in t.get("url","")
+                               and "archive.org" not in cur.get("url","")):
+                merged[t["id"]]=dict(t)
+    out=[]
+    for tid in merged:
+        if tid in existing_ids:
+            continue
+        t=merged[tid]; t.setdefault("kind","book")
+        out.append(t); existing_ids.add(tid)
     return out
 
 # --- Audiobook auto-wiring (Henry Dec 20) ---
