@@ -573,6 +573,36 @@
    "readerUrl": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch01-vi.html"
   },
   {
+   "id": "openstax-astronomy-2e-ch02-en",
+   "chapter": "ch02",
+   "lang": "en",
+   "threshold": "stars",
+   "title": "Astronomy 2e — Chapter 2 · Observing the Sky: The Birth of Astronomy",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch02-en.mp3",
+   "bytes": 237416685,
+   "duration": 5935,
+   "page": "https://bioworld-life.github.io/books/astronomy-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch02-en.pdf",
+   "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch02-en.html"
+  },
+  {
+   "id": "openstax-astronomy-2e-ch02-vi",
+   "chapter": "ch02",
+   "lang": "vi",
+   "threshold": "stars",
+   "title": "Thiên Văn Học 2e — Chương 2 · Quan Sát Bầu Trời: Sự Ra Đời của Thiên Văn Học",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch02-vi.mp3",
+   "bytes": 221475285,
+   "duration": 5537,
+   "page": "https://bioworld-life.github.io/books/astronomy-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch02-vi.pdf",
+   "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch02-vi.html"
+  },
+  {
    "id": "openstax-astronomy-2e-ch03-en",
    "chapter": "ch03",
    "lang": "en",
@@ -601,6 +631,36 @@
    "kind": "book",
    "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-vi.pdf",
    "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch03-vi.html"
+  },
+  {
+   "id": "openstax-chemistry-2e-ch02-en",
+   "chapter": "ch02",
+   "lang": "en",
+   "threshold": "stars",
+   "title": "Chemistry 2e — Chapter 2 · Atoms, Molecules, and Ions",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch02-en.mp3",
+   "bytes": 374579565,
+   "duration": 9364,
+   "page": "https://bioworld-life.github.io/books/chemistry-2e/",
+   "kind": "book",
+   "pdfUrl": "https://assets.openstax.org/oscms-prodcms/media/documents/chemistry-2e_-_WEB.pdf",
+   "readerUrl": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch02-en.html"
+  },
+  {
+   "id": "openstax-chemistry-2e-ch02-vi",
+   "chapter": "ch02",
+   "lang": "vi",
+   "threshold": "stars",
+   "title": "Hóa Học 2e — Chương 2 · Nguyên Tử, Phân Tử và Ion",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch02-vi.mp3",
+   "bytes": 353457645,
+   "duration": 8836,
+   "page": "https://bioworld-life.github.io/books/chemistry-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch02-vi.pdf",
+   "readerUrl": "https://archive.org/download/openstax-chemistry-2e-en-vi/chemistry-2e-ch02-vi.html"
   }
  ]
 }
