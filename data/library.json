@@ -1649,7 +1649,8 @@
     "stars",
     "earth"
    ],
-   "path_order": 0
+   "path_order": 0,
+   "pdf_url": "https://archive.org/download/bioworld-openstax-college-physics-2e-en/college-physics-2e_-_WEB.pdf"
   },
   {
    "slug": "college-physics-ap-courses-2e",
@@ -1682,7 +1683,8 @@
    "cross": [
     "stars"
    ],
-   "path_order": 1
+   "path_order": 1,
+   "pdf_url": "https://archive.org/download/bioworld-openstax-college-physics-ap-courses-2e-en/college-physics-ap-courses-2e_-_WEB.pdf"
   },
   {
    "slug": "physics-high-school",
@@ -1715,7 +1717,8 @@
    "cross": [
     "stars"
    ],
-   "path_order": 2
+   "path_order": 2,
+   "pdf_url": "https://archive.org/download/bioworld-openstax-physics-high-school-en/Physics_-_WEB.pdf"
   },
   {
    "slug": "university-physics-volume-1",
@@ -1749,7 +1752,8 @@
     "stars",
     "earth"
    ],
-   "path_order": 3
+   "path_order": 3,
+   "pdf_url": "https://archive.org/download/bioworld-openstax-university-physics-volume-1-en/university-physics-volume-1_-_WEB.pdf"
   },
   {
    "slug": "university-physics-volume-2",
@@ -1783,7 +1787,8 @@
     "universe",
     "earth"
    ],
-   "path_order": 4
+   "path_order": 4,
+   "pdf_url": "https://archive.org/download/bioworld-openstax-university-physics-volume-2-en/university-physics-volume-2_-_WEB.pdf"
   },
   {
    "slug": "university-physics-volume-3",
@@ -1816,7 +1821,8 @@
    "cross": [
     "stars"
    ],
-   "path_order": 5
+   "path_order": 5,
+   "pdf_url": "https://archive.org/download/bioworld-openstax-university-physics-volume-3-en/university-physics-volume-3_-_WEB.pdf"
   },
   {
    "slug": "neuroscience-purves",
