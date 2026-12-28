@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:58:02.049996+00:00",
+ "generated": "2026-12-28T15:46:42.025414+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -12309,6 +12309,36 @@
    "duration": 0,
    "page": "https://bioworld-life.github.io/vi/books/anatomy-and-physiology-2e/",
    "kind": "book"
+  },
+  {
+   "id": "openstax-astronomy-2e-ch01-en",
+   "chapter": "ch01",
+   "lang": "en",
+   "threshold": "stars",
+   "title": "Astronomy 2e — Chapter 1 · Science and the Universe: A Brief Tour",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch01-en.mp3",
+   "bytes": 104496045,
+   "duration": 2612,
+   "page": "https://bioworld-life.github.io/books/astronomy-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch01-en.pdf",
+   "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch01-en.html"
+  },
+  {
+   "id": "openstax-astronomy-2e-ch01-vi",
+   "chapter": "ch01",
+   "lang": "vi",
+   "threshold": "stars",
+   "title": "Thiên Văn Học 2e — Chương 1 · Khoa Học và Vũ Trụ: Một Chuyến Tham Quan Ngắn",
+   "desc": "",
+   "url": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch01-vi.mp3",
+   "bytes": 102377325,
+   "duration": 2559,
+   "page": "https://bioworld-life.github.io/books/astronomy-2e/",
+   "kind": "book",
+   "pdfUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch01-vi.pdf",
+   "readerUrl": "https://archive.org/download/openstax-astronomy-2e/astronomy-2e-ch01-vi.html"
   }
  ],
  "playlists": [

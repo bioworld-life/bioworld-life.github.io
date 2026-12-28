@@ -44,7 +44,7 @@ for slug in sorted({s for s, _ in by_slug_lang}):
                     "id": t["id"],
                     "title": t["title"],
                     "audioUrl": t["url"],
-                    "pdfUrl": "",
+                    "pdfUrl": t.get("pdfUrl",""),
                     "pdfPage": 1,
                     "transcriptCues": t.get("transcriptCues") or [{"start": 0, "text": t["title"]}],
                 })
