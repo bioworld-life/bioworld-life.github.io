@@ -383,7 +383,7 @@ def main():
         items=[{"title":t["title"],"link":t["page"],"guid":"bw-"+t["id"],"desc":t["desc"],
                 "enclosure":{"url":t["url"],"bytes":t["bytes"]}} for t in tr if t["lang"]==lang]
         write(f"audio-{lang}.xml",rss(
-          "Bio World Audio Lessons" if lang=="en" else "Bio World — Bài Học Âm Thanh",
+          "Bio World Audio Lessons — English Only" if lang=="en" else "Bio World — Bài Học Âm Thanh, Chỉ Tiếng Việt",
           "Big History chapter audio lessons. BioWorld content only." if lang=="en" else "Bài học âm thanh Lịch Sử Vĩ Đại. Chỉ nội dung BioWorld.",
           f"{BASE}/{'vi/' if lang=='vi' else ''}player/",items,lang,f"audio-{lang}.xml"))
         for typ,name_en,name_vi in (("book","Books","Sách"),("concept","Key Concepts","Khái Niệm Then Chốt"),(None,"Articles","Bài Viết")):
