@@ -98,7 +98,8 @@ def openstax_tracks(existing_ids):
 # local Drive manifests, deduped by track id. Private/commercial audio
 # (Harari trilogy, commercial companions) is NEVER put in public
 # tracks/feeds; only counts + a noindex private-shelf link are emitted.
-ARCHIVE_ITEMS=[("bio-world-companion-audiobooks","book"),
+ARCHIVE_ITEMS=[("bioworld-why-nations-fail-en-vi","book"),("bioworld-why-nations-fail-vi","book"),
+ ("bio-world-companion-audiobooks","book"),
  ("introduction-to-human-geography-chapter-1-en-vi","book"),
  ("bioworld-article-audio","article")]
 def archive_files(ident):
@@ -120,6 +121,7 @@ def humanize(stem):
     stem=re.sub(r"^\d+-","",stem); stem=stem.replace("-final","")
     return " ".join(w if w.isupper() else w.capitalize() for w in stem.split("-"))
 VI_BOOK_TITLES={
+ "why-nations-fail-preface-chapter-1":"Vì Sao Các Quốc Gia Thất Bại — Lời Tựa và Chương Một",
  "an-introduction-to-biological-aging-theory":"Nhập Môn Lý Thuyết Lão Hóa Sinh Học",
  "anatomy-and-physiology-2e":"Giải Phẫu và Sinh Lý Học (Ấn Bản 2)",
  "behaviour-development-and-evolution":"Hành Vi, Phát Triển và Tiến Hóa",
@@ -189,7 +191,7 @@ def book_tracks(existing_ids, arts):
                            else f"Địa Lý Nhân Văn — Chương {n}")
                 out.append({"id":tid,"kind":"book","chapter":"book","lang":lang,
                   "threshold":"","title":title,
-                  "desc":"Open textbook audiobook." if lang=="en" else "Sách nói giáo trình mở.",
+                  "desc":("Complete-book audiobook chapter." if ident.startswith("bioworld-why-nations-fail") else "Open textbook audiobook.") if lang=="en" else ("Chương sách nói đầy đủ." if ident.startswith("bioworld-why-nations-fail") else "Sách nói giáo trình mở."),
                   "url":f"https://archive.org/download/{ident}/{name}",
                   "bytes":int(f.get("size",0)),"duration":float(f.get("length",0) or 0),
                   "page":f"{BASE}/{'vi/' if lang=='vi' else ''}player/#track={tid}"})

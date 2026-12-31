@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:55:59.641845+00:00",
+ "generated": "2026-12-31T20:15:15.634832+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -10645,6 +10645,32 @@
    "bytes": 386925,
    "duration": 10,
    "page": "https://bioworld-life.github.io/vi/timeline/history-12-24-1968/"
+  },
+  {
+   "id": "book-why-nations-fail-preface-chapter-1-en",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "en",
+   "threshold": "",
+   "title": "Why Nations Fail Preface Chapter 1",
+   "desc": "Complete-book audiobook chapter.",
+   "url": "https://archive.org/download/bioworld-why-nations-fail-en-vi/why-nations-fail-preface-chapter-1-en.mp3",
+   "bytes": 225164375,
+   "duration": 5627.86,
+   "page": "https://bioworld-life.github.io/player/#track=book-why-nations-fail-preface-chapter-1-en"
+  },
+  {
+   "id": "book-why-nations-fail-preface-chapter-1-vi",
+   "kind": "book",
+   "chapter": "book",
+   "lang": "vi",
+   "threshold": "",
+   "title": "Vì Sao Các Quốc Gia Thất Bại — Lời Tựa và Chương Một",
+   "desc": "Chương sách nói đầy đủ.",
+   "url": "https://archive.org/download/bioworld-why-nations-fail-vi/why-nations-fail-preface-chapter-1-vi.mp3",
+   "bytes": 203149207,
+   "duration": 5077.37,
+   "page": "https://bioworld-life.github.io/vi/player/#track=book-why-nations-fail-preface-chapter-1-vi"
   },
   {
    "id": "book-an-introduction-to-biological-aging-theory-en",
