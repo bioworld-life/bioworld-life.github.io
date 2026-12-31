@@ -56,12 +56,12 @@
    "en": {
     "title": "Biology 2e",
     "author": "OpenStax · College majors",
-    "summary": "Two-semester introduction for science majors, evolution as the unifying thread, with practice questions."
+    "summary": "Two-semester introduction for science majors, evolution as the unifying thread, with practice questions. 47/47 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Sinh Học 2e",
     "author": "OpenStax · Đại học chuyên ngành",
-    "summary": "Giáo trình hai học kỳ cho sinh viên khoa học, lấy tiến hóa làm sợi chỉ xuyên suốt, kèm câu hỏi luyện tập."
+    "summary": "Giáo trình hai học kỳ cho sinh viên khoa học, lấy tiến hóa làm sợi chỉ xuyên suốt, kèm câu hỏi luyện tập. 47/47 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "life",
    "cross": [],
@@ -85,12 +85,12 @@
    "en": {
     "title": "Anatomy and Physiology 2e",
     "author": "OpenStax · College / health",
-    "summary": "Systems-based human body reference for life-science and health tracks, rich diagrams and media."
+    "summary": "Systems-based human body reference for life-science and health tracks, rich diagrams and media. 28/28 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Giải Phẫu và Sinh Lý Học 2e",
     "author": "OpenStax · Đại học / y tế",
-    "summary": "Tài liệu cơ thể người theo hệ cơ quan cho ngành khoa học sự sống và y tế, nhiều hình minh họa."
+    "summary": "Tài liệu cơ thể người theo hệ cơ quan cho ngành khoa học sự sống và y tế, nhiều hình minh họa. 28/28 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "life",
    "cross": [],
@@ -143,12 +143,12 @@
    "en": {
     "title": "Concepts of Biology",
     "author": "OpenStax · Non-majors / high school+",
-    "summary": "Everyday applications and scientific literacy — the friendliest first door into biology."
+    "summary": "Everyday applications and scientific literacy — the friendliest first door into biology. 21/21 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Khái Niệm Sinh Học",
     "author": "OpenStax · Không chuyên / phổ thông+",
-    "summary": "Ứng dụng đời thường và hiểu biết khoa học — cánh cửa đầu tiên thân thiện nhất vào sinh học."
+    "summary": "Ứng dụng đời thường và hiểu biết khoa học — cánh cửa đầu tiên thân thiện nhất vào sinh học. 21/21 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "life",
    "cross": [],
@@ -173,12 +173,12 @@
    "en": {
     "title": "Microbiology",
     "author": "OpenStax · College / health",
-    "summary": "Microorganisms, immunity and disease — the invisible world that shapes health and ecosystems."
+    "summary": "Microorganisms, immunity and disease — the invisible world that shapes health and ecosystems. 24/26 chapters + Appendices A–D available with reader and audio; remaining chapters are not included."
    },
    "vi": {
     "title": "Vi Sinh Vật Học",
     "author": "OpenStax · Đại học / y tế",
-    "summary": "Vi sinh vật, miễn dịch và bệnh tật — thế giới vô hình định hình sức khỏe và hệ sinh thái."
+    "summary": "Vi sinh vật, miễn dịch và bệnh tật — thế giới vô hình định hình sức khỏe và hệ sinh thái. 24/26 chương + Phụ lục A–D đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào."
    },
    "threshold": "life",
    "cross": [],
@@ -203,12 +203,12 @@
    "en": {
     "title": "Biology for AP Courses",
     "author": "OpenStax · Advanced high school",
-    "summary": "Advanced biology aligned to AP courses: evolution, cells, genetics, ecology and inquiry."
+    "summary": "Advanced biology aligned to AP courses: evolution, cells, genetics, ecology and inquiry. 38/38 chapters available with reader and audio; remaining chapters are not included."
    },
    "vi": {
     "title": "Sinh Học cho Khóa Học AP",
     "author": "OpenStax · Trung học nâng cao",
-    "summary": "Sinh học nâng cao theo chương trình AP: tiến hóa, tế bào, di truyền, sinh thái và tìm tòi khoa học."
+    "summary": "Sinh học nâng cao theo chương trình AP: tiến hóa, tế bào, di truyền, sinh thái và tìm tòi khoa học. 38/38 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào."
    },
    "threshold": "life",
    "cross": [],
@@ -1564,12 +1564,12 @@
    "en": {
     "title": "Astronomy 2e",
     "author": "Fraknoi, Morrison & Wolff · OpenStax, Rice University",
-    "summary": "Clear, non-technical tour of the universe in 30 chapters: observing the sky, orbits and gravity, the Sun, birth and death of stars, galaxies, the Big Bang and life in the universe — how stars forge the elements."
+    "summary": "Clear, non-technical tour of the universe in 30 chapters: observing the sky, orbits and gravity, the Sun, birth and death of stars, galaxies, the Big Bang and life in the universe — how stars forge the elements. 30/30 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Thiên Văn Học 2e",
     "author": "Fraknoi, Morrison & Wolff · OpenStax, Đại học Rice",
-    "summary": "Hành trình vũ trụ dễ hiểu trong 30 chương: quan sát bầu trời, quỹ đạo và trọng lực, Mặt Trời, sự ra đời và cái chết của các sao, thiên hà, Vụ Nổ Lớn và sự sống trong vũ trụ — cách các sao tạo nên nguyên tố."
+    "summary": "Hành trình vũ trụ dễ hiểu trong 30 chương: quan sát bầu trời, quỹ đạo và trọng lực, Mặt Trời, sự ra đời và cái chết của các sao, thiên hà, Vụ Nổ Lớn và sự sống trong vũ trụ — cách các sao tạo nên nguyên tố. 30/30 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "stars",
    "cross": [
@@ -1596,13 +1596,13 @@
    "en": {
     "title": "Chemistry 2e",
     "author": "Flowers, Theopold, Langley & Robinson · OpenStax, Rice University",
-    "summary": "General chemistry in 21 chapters: atoms, molecules and ions, stoichiometry, thermochemistry, electronic structure and periodic properties, bonding, gases, equilibrium, acids and bases, electrochemistry, metals and nonmetals, organic and nuclear chemistry — the elements stars forged, at work on Earth.",
+    "summary": "General chemistry in 21 chapters: atoms, molecules and ions, stoichiometry, thermochemistry, electronic structure and periodic properties, bonding, gases, equilibrium, acids and bases, electrochemistry, metals and nonmetals, organic and nuclear chemistry — the elements stars forged, at work on Earth. 21/21 chapters with reader and audio in English and Vietnamese.",
     "chapters": "Atoms and molecules · Periodic properties · Bonding · Reactions and energy · Equilibrium · Electrochemistry"
    },
    "vi": {
     "title": "Hóa Học 2e",
     "author": "Flowers, Theopold, Langley & Robinson · OpenStax, Đại học Rice",
-    "summary": "Hóa học đại cương trong 21 chương: nguyên tử, phân tử và ion, tỉ lượng, nhiệt hóa học, cấu trúc electron và tính chất tuần hoàn, liên kết, chất khí, cân bằng, axit và bazơ, điện hóa, kim loại và phi kim, hóa hữu cơ và hóa hạt nhân — các nguyên tố do sao tạo nên, đang vận hành trên Trái Đất.",
+    "summary": "Hóa học đại cương trong 21 chương: nguyên tử, phân tử và ion, tỉ lượng, nhiệt hóa học, cấu trúc electron và tính chất tuần hoàn, liên kết, chất khí, cân bằng, axit và bazơ, điện hóa, kim loại và phi kim, hóa hữu cơ và hóa hạt nhân — các nguyên tố do sao tạo nên, đang vận hành trên Trái Đất. 21/21 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt.",
     "chapters": "Nguyên tử và phân tử · Tính chất tuần hoàn · Liên kết · Phản ứng và năng lượng · Cân bằng · Điện hóa"
    },
    "threshold": "stars",
@@ -1630,13 +1630,13 @@
    "en": {
     "title": "Chemistry: Atoms First 2e",
     "author": "Flowers, Neth, Robinson, Theopold & Langley · OpenStax, Rice University",
-    "summary": "The same 21-chapter general chemistry, reordered atoms-first: atomic structure, electron configuration and bonding come early, stoichiometry later — start from the atom and build up to reactions, equilibrium, electrochemistry and organic chemistry.",
+    "summary": "The same 21-chapter general chemistry, reordered atoms-first: atomic structure, electron configuration and bonding come early, stoichiometry later — start from the atom and build up to reactions, equilibrium, electrochemistry and organic chemistry. 21/21 chapters with reader and audio in English and Vietnamese.",
     "chapters": "Atoms first · Electronic structure · Bonding · Composition and stoichiometry · Thermodynamics · Nuclear and organic"
    },
    "vi": {
     "title": "Hóa Học: Nguyên Tử Trước 2e",
     "author": "Flowers, Neth, Robinson, Theopold & Langley · OpenStax, Đại học Rice",
-    "summary": "Cùng chương trình hóa học đại cương 21 chương, sắp xếp lại theo hướng nguyên tử trước: cấu trúc nguyên tử, cấu hình electron và liên kết đến sớm, tỉ lượng đến sau — bắt đầu từ nguyên tử rồi xây lên phản ứng, cân bằng, điện hóa và hóa hữu cơ.",
+    "summary": "Cùng chương trình hóa học đại cương 21 chương, sắp xếp lại theo hướng nguyên tử trước: cấu trúc nguyên tử, cấu hình electron và liên kết đến sớm, tỉ lượng đến sau — bắt đầu từ nguyên tử rồi xây lên phản ứng, cân bằng, điện hóa và hóa hữu cơ. 21/21 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt.",
     "chapters": "Nguyên tử trước · Cấu trúc electron · Liên kết · Thành phần và tỉ lượng · Nhiệt động lực học · Hạt nhân và hữu cơ"
    },
    "threshold": "stars",
@@ -1698,13 +1698,13 @@
    "en": {
     "title": "College Physics 2e",
     "author": "Urone & Hinrichs · OpenStax, Rice University",
-    "summary": "Algebra-based college physics with real-world and biological applications: motion, forces, energy, momentum, fluids, thermodynamics, waves, electricity, magnetism, optics and modern physics — the laws that govern stars and elements alike.",
+    "summary": "Algebra-based college physics with real-world and biological applications: motion, forces, energy, momentum, fluids, thermodynamics, waves, electricity, magnetism, optics and modern physics — the laws that govern stars and elements alike. 30/34 chapters available with reader and audio; remaining chapters are not included.",
     "chapters": "Motion and forces · Energy · Thermodynamics · Electricity and magnetism · Optics · Modern physics"
    },
    "vi": {
     "title": "Vật Lý Đại Học 2e",
     "author": "Urone & Hinrichs · OpenStax, Đại học Rice",
-    "summary": "Vật lý đại học dựa trên đại số với ứng dụng thực tế và sinh học: chuyển động, lực, năng lượng, động lượng, chất lưu, nhiệt động lực học, sóng, điện, từ, quang học và vật lý hiện đại — các định luật chi phối sao và nguyên tố.",
+    "summary": "Vật lý đại học dựa trên đại số với ứng dụng thực tế và sinh học: chuyển động, lực, năng lượng, động lượng, chất lưu, nhiệt động lực học, sóng, điện, từ, quang học và vật lý hiện đại — các định luật chi phối sao và nguyên tố. 30/34 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào.",
     "chapters": "Chuyển động và lực · Năng lượng · Nhiệt động lực học · Điện và từ · Quang học · Vật lý hiện đại"
    },
    "threshold": "universe",
@@ -1733,13 +1733,13 @@
    "en": {
     "title": "College Physics for AP Courses 2e",
     "author": "Wolfe, Gasper, Stoke et al. · OpenStax, Rice University",
-    "summary": "AP-aligned college physics: kinematics, Newton's laws, gravitation, energy, momentum, rotation, oscillations, waves, electricity, magnetism and optics, built for inquiry and the Advanced Placement exam.",
+    "summary": "AP-aligned college physics: kinematics, Newton's laws, gravitation, energy, momentum, rotation, oscillations, waves, electricity, magnetism and optics, built for inquiry and the Advanced Placement exam. 31/34 chapters available with reader and audio; remaining chapters are not included.",
     "chapters": "Kinematics · Gravitation · Energy and momentum · Rotation · Waves · Electricity and optics"
    },
    "vi": {
     "title": "Vật Lý Đại Học Cho Khóa AP 2e",
     "author": "Wolfe, Gasper, Stoke và cộng sự · OpenStax, Đại học Rice",
-    "summary": "Vật lý đại học theo chương trình AP: động học, định luật Newton, hấp dẫn, năng lượng, động lượng, chuyển động quay, dao động, sóng, điện, từ và quang học, xây dựng cho học tập khám phá và kỳ thi Advanced Placement.",
+    "summary": "Vật lý đại học theo chương trình AP: động học, định luật Newton, hấp dẫn, năng lượng, động lượng, chuyển động quay, dao động, sóng, điện, từ và quang học, xây dựng cho học tập khám phá và kỳ thi Advanced Placement. 31/34 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào.",
     "chapters": "Động học · Hấp dẫn · Năng lượng và động lượng · Chuyển động quay · Sóng · Điện và quang học"
    },
    "threshold": "universe",
@@ -1767,13 +1767,13 @@
    "en": {
     "title": "Physics (High School)",
     "author": "Urone & Hinrichs · OpenStax, Rice University",
-    "summary": "One-year high-school physics in 23 chapters: motion, Newton's laws, energy, thermodynamics, waves and sound, light and optics, electricity and magnetism, the atom and particle physics — a first map of how the universe works.",
+    "summary": "One-year high-school physics in 23 chapters: motion, Newton's laws, energy, thermodynamics, waves and sound, light and optics, electricity and magnetism, the atom and particle physics — a first map of how the universe works. 20/23 chapters available with reader and audio; remaining chapters are not included.",
     "chapters": "Motion · Newton's laws · Energy · Waves and light · Electricity and magnetism · Atom and particles"
    },
    "vi": {
     "title": "Vật Lý (Trung Học)",
     "author": "Urone & Hinrichs · OpenStax, Đại học Rice",
-    "summary": "Vật lý trung học một năm trong 23 chương: chuyển động, định luật Newton, năng lượng, nhiệt động lực học, sóng và âm thanh, ánh sáng và quang học, điện và từ, nguyên tử và vật lý hạt — bản đồ đầu tiên về cách vũ trụ vận hành.",
+    "summary": "Vật lý trung học một năm trong 23 chương: chuyển động, định luật Newton, năng lượng, nhiệt động lực học, sóng và âm thanh, ánh sáng và quang học, điện và từ, nguyên tử và vật lý hạt — bản đồ đầu tiên về cách vũ trụ vận hành. 20/23 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào.",
     "chapters": "Chuyển động · Định luật Newton · Năng lượng · Sóng và ánh sáng · Điện và từ · Nguyên tử và hạt"
    },
    "threshold": "universe",
@@ -1801,13 +1801,13 @@
    "en": {
     "title": "University Physics Volume 1",
     "author": "Moebs, Ling & Sanny · OpenStax, Rice University",
-    "summary": "Calculus-based physics, volume 1: units and vectors, motion, Newton's laws, energy, momentum, rotation, gravitation, fluids, oscillations, waves and sound — mechanics from falling apples to orbiting worlds.",
+    "summary": "Calculus-based physics, volume 1: units and vectors, motion, Newton's laws, energy, momentum, rotation, gravitation, fluids, oscillations, waves and sound — mechanics from falling apples to orbiting worlds. 17/17 chapters available with reader and audio; remaining chapters are not included.",
     "chapters": "Vectors and motion · Newton's laws · Energy and momentum · Rotation · Gravitation · Waves and sound"
    },
    "vi": {
     "title": "Vật Lý Đại Học Tập 1",
     "author": "Moebs, Ling & Sanny · OpenStax, Đại học Rice",
-    "summary": "Vật lý dựa trên giải tích, tập 1: đơn vị và vectơ, chuyển động, định luật Newton, năng lượng, động lượng, chuyển động quay, hấp dẫn, chất lưu, dao động, sóng và âm thanh — cơ học từ quả táo rơi đến các thế giới trên quỹ đạo.",
+    "summary": "Vật lý dựa trên giải tích, tập 1: đơn vị và vectơ, chuyển động, định luật Newton, năng lượng, động lượng, chuyển động quay, hấp dẫn, chất lưu, dao động, sóng và âm thanh — cơ học từ quả táo rơi đến các thế giới trên quỹ đạo. 17/17 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào.",
     "chapters": "Vectơ và chuyển động · Định luật Newton · Năng lượng và động lượng · Chuyển động quay · Hấp dẫn · Sóng và âm thanh"
    },
    "threshold": "universe",
@@ -1836,13 +1836,13 @@
    "en": {
     "title": "University Physics Volume 2",
     "author": "Ling, Sanny & Moebs · OpenStax, Rice University",
-    "summary": "Calculus-based physics, volume 2: temperature and heat, kinetic theory, the laws of thermodynamics, electric charges and fields, circuits, magnetism, induction and electromagnetic waves — the energy physics inside stars.",
+    "summary": "Calculus-based physics, volume 2: temperature and heat, kinetic theory, the laws of thermodynamics, electric charges and fields, circuits, magnetism, induction and electromagnetic waves — the energy physics inside stars. 16/16 chapters available with reader and audio; remaining chapters are not included.",
     "chapters": "Temperature and heat · Laws of thermodynamics · Electric fields · Circuits · Magnetism · Electromagnetic waves"
    },
    "vi": {
     "title": "Vật Lý Đại Học Tập 2",
     "author": "Ling, Sanny & Moebs · OpenStax, Đại học Rice",
-    "summary": "Vật lý dựa trên giải tích, tập 2: nhiệt độ và nhiệt, thuyết động học, các định luật nhiệt động lực học, điện tích và điện trường, mạch điện, từ trường, cảm ứng và sóng điện từ — vật lý năng lượng bên trong các sao.",
+    "summary": "Vật lý dựa trên giải tích, tập 2: nhiệt độ và nhiệt, thuyết động học, các định luật nhiệt động lực học, điện tích và điện trường, mạch điện, từ trường, cảm ứng và sóng điện từ — vật lý năng lượng bên trong các sao. 16/16 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào.",
     "chapters": "Nhiệt độ và nhiệt · Định luật nhiệt động lực học · Điện trường · Mạch điện · Từ trường · Sóng điện từ"
    },
    "threshold": "stars",
@@ -1871,13 +1871,13 @@
    "en": {
     "title": "University Physics Volume 3",
     "author": "Ling, Sanny & Moebs · OpenStax, Rice University",
-    "summary": "Calculus-based physics, volume 3: optics, interference and diffraction, special relativity, photons, quantum mechanics, atoms, molecules, condensed matter, nuclear and particle physics — from starlight to the building blocks of matter.",
+    "summary": "Calculus-based physics, volume 3: optics, interference and diffraction, special relativity, photons, quantum mechanics, atoms, molecules, condensed matter, nuclear and particle physics — from starlight to the building blocks of matter. 8/11 chapters available with reader and audio; remaining chapters are not included.",
     "chapters": "Optics · Relativity · Photons and quantum · Atoms and molecules · Nuclear physics · Particles"
    },
    "vi": {
     "title": "Vật Lý Đại Học Tập 3",
     "author": "Ling, Sanny & Moebs · OpenStax, Đại học Rice",
-    "summary": "Vật lý dựa trên giải tích, tập 3: quang học, giao thoa và nhiễu xạ, thuyết tương đối hẹp, photon, cơ học lượng tử, nguyên tử, phân tử, vật chất ngưng tụ, vật lý hạt nhân và hạt — từ ánh sáng sao đến các khối xây dựng của vật chất.",
+    "summary": "Vật lý dựa trên giải tích, tập 3: quang học, giao thoa và nhiễu xạ, thuyết tương đối hẹp, photon, cơ học lượng tử, nguyên tử, phân tử, vật chất ngưng tụ, vật lý hạt nhân và hạt — từ ánh sáng sao đến các khối xây dựng của vật chất. 8/11 chương đã có bản đọc và âm thanh; các chương còn lại chưa được đưa vào.",
     "chapters": "Quang học · Tương đối · Photon và lượng tử · Nguyên tử và phân tử · Vật lý hạt nhân · Hạt"
    },
    "threshold": "universe",
@@ -2604,12 +2604,12 @@
    "en": {
     "title": "Workplace Software and Skills",
     "author": "OpenStax",
-    "summary": "Computing from its inception to today: hardware, software, the internet and workplace digital skills. Chapter 1 reader and audio are ready in English and Vietnamese."
+    "summary": "Computing from its inception to today: hardware, software, the internet and workplace digital skills. 15/15 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Phần Mềm và Kỹ Năng Nơi Làm Việc",
     "author": "OpenStax",
-    "summary": "Máy tính từ khởi nguồn đến hôm nay: phần cứng, phần mềm, internet và kỹ năng số nơi làm việc. Chương 1 đã có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+    "summary": "Máy tính từ khởi nguồn đến hôm nay: phần cứng, phần mềm, internet và kỹ năng số nơi làm việc. 15/15 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "modern",
    "cross": [],
@@ -2632,12 +2632,12 @@
    "en": {
     "title": "Introduction to Computer Science",
     "author": "OpenStax",
-    "summary": "What computer science is, how computers represent data, and how algorithms solve problems. Chapter 1 reader and audio are ready in English and Vietnamese."
+    "summary": "What computer science is, how computers represent data, and how algorithms solve problems. 14/14 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Nhập Môn Khoa Học Máy Tính",
     "author": "OpenStax",
-    "summary": "Khoa học máy tính là gì, máy tính biểu diễn dữ liệu ra sao, và thuật toán giải quyết vấn đề thế nào. Chương 1 đã có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+    "summary": "Khoa học máy tính là gì, máy tính biểu diễn dữ liệu ra sao, và thuật toán giải quyết vấn đề thế nào. 14/14 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "ai-revolution",
    "cross": [],
@@ -2660,14 +2660,98 @@
    "en": {
     "title": "Additive Manufacturing Essentials",
     "author": "OpenStax",
-    "summary": "How additive manufacturing builds parts layer by layer, and where it changes production. Chapter 1 full reader and audio are ready in English and Vietnamese."
+    "summary": "How additive manufacturing builds parts layer by layer, and where it changes production. 8/8 chapters with reader and audio in English and Vietnamese."
    },
    "vi": {
     "title": "Nền Tảng Sản Xuất Bồi Đắp",
     "author": "OpenStax",
-    "summary": "Sản xuất bồi đắp tạo chi tiết từng lớp như thế nào, và nó thay đổi sản xuất ở đâu. Chương 1 đã có bản đọc đầy đủ và âm thanh tiếng Anh và tiếng Việt."
+    "summary": "Sản xuất bồi đắp tạo chi tiết từng lớp như thế nào, và nó thay đổi sản xuất ở đâu. 8/8 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
    },
    "threshold": "future",
+   "cross": [],
+   "path_order": 99
+  },
+  {
+   "slug": "foundations-information-systems",
+   "category": "society",
+   "icon": "🗄️",
+   "color": "#0369a1",
+   "fields": [
+    "Information Systems",
+    "Organizations",
+    "Technology"
+   ],
+   "source_url": "https://openstax-viet.github.io/books/foundations-information-systems/ch01.html",
+   "license": "CC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Foundations of Information Systems",
+    "author": "OpenStax",
+    "summary": "How information systems support organizations, decisions, and everyday work. 12/12 chapters with reader and audio in English and Vietnamese."
+   },
+   "vi": {
+    "title": "Nền Tảng Hệ Thống Thông Tin",
+    "author": "OpenStax",
+    "summary": "Hệ thống thông tin hỗ trợ tổ chức, quyết định và công việc hằng ngày như thế nào. 12/12 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+   },
+   "threshold": "modern",
+   "cross": [],
+   "path_order": 99
+  },
+  {
+   "slug": "principles-data-science",
+   "category": "society",
+   "icon": "📊",
+   "color": "#0e7490",
+   "fields": [
+    "Data Science",
+    "Statistics",
+    "Computing"
+   ],
+   "source_url": "https://openstax-viet.github.io/books/principles-data-science/ch01.html",
+   "license": "CC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Principles of Data Science",
+    "author": "OpenStax",
+    "summary": "How data is collected, explored, modeled, and turned into decisions. 10/10 chapters with reader and audio in English and Vietnamese."
+   },
+   "vi": {
+    "title": "Nguyên Lý Khoa Học Dữ Liệu",
+    "author": "OpenStax",
+    "summary": "Dữ liệu được thu thập, khám phá, mô hình hóa và biến thành quyết định như thế nào. 10/10 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+   },
+   "threshold": "modern",
+   "cross": [],
+   "path_order": 99
+  },
+  {
+   "slug": "introduction-python-programming",
+   "category": "society",
+   "icon": "🐍",
+   "color": "#166534",
+   "fields": [
+    "Python",
+    "Programming",
+    "Computing"
+   ],
+   "source_url": "https://openstax-viet.github.io/books/introduction-python-programming/ch01.html",
+   "license": "CC BY-NC-SA 4.0",
+   "access": "open",
+   "status": "available",
+   "en": {
+    "title": "Introduction to Python Programming",
+    "author": "OpenStax",
+    "summary": "A first course in programming with Python, from values and control flow to data structures. 15/15 chapters with reader and audio in English and Vietnamese."
+   },
+   "vi": {
+    "title": "Nhập Môn Lập Trình Python",
+    "author": "OpenStax",
+    "summary": "Khóa học lập trình đầu tiên với Python, từ giá trị và luồng điều khiển đến cấu trúc dữ liệu. 15/15 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+   },
+   "threshold": "modern",
    "cross": [],
    "path_order": 99
   }
