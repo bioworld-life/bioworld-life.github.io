@@ -85,12 +85,12 @@
    "en": {
     "title": "Anatomy and Physiology 2e",
     "author": "OpenStax · College / health",
-    "summary": "Systems-based human body reference for life-science and health tracks, rich diagrams and media. 28/28 chapters with reader and audio in English and Vietnamese."
+    "summary": "A systems-based human body reference for life-science and health tracks, with rich diagrams and media. OpenStax Anatomy and Physiology 2e for college readers."
    },
    "vi": {
     "title": "Giải Phẫu và Sinh Lý Học 2e",
     "author": "OpenStax · Đại học / y tế",
-    "summary": "Tài liệu cơ thể người theo hệ cơ quan cho ngành khoa học sự sống và y tế, nhiều hình minh họa. 28/28 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+    "summary": "Tài liệu cơ thể người theo hệ cơ quan cho ngành khoa học sự sống và y tế, nhiều hình minh họa và phương tiện. Giải phẫu và Sinh lý học 2e của OpenStax cho độc giả đại học."
    },
    "threshold": "life",
    "cross": [],
@@ -114,12 +114,12 @@
    "en": {
     "title": "Fundamentals of Cell Biology",
     "author": "Oregon State Open Textbooks · Upper-division",
-    "summary": "Modern cell biology emphasizing 21st-century experimental methods, 200+ illustrations and animations."
+    "summary": "Modern cell biology emphasizing 21st-century experimental methods, with 200+ illustrations and animations. Oregon State Open Textbooks' upper-division fundamentals."
    },
    "vi": {
     "title": "Nền Tảng Sinh Học Tế Bào",
     "author": "Oregon State Open Textbooks · Đại học nâng cao",
-    "summary": "Sinh học tế bào hiện đại, nhấn mạnh phương pháp thực nghiệm thế kỷ 21, hơn 200 hình và hoạt họa."
+    "summary": "Sinh học tế bào hiện đại, nhấn mạnh phương pháp thực nghiệm thế kỷ 21, với hơn 200 hình minh họa và hoạt họa. Nền tảng cho năm cuối của Oregon State Open Textbooks."
    },
    "threshold": "life",
    "cross": [],
@@ -143,12 +143,12 @@
    "en": {
     "title": "Concepts of Biology",
     "author": "OpenStax · Non-majors / high school+",
-    "summary": "Everyday applications and scientific literacy — the friendliest first door into biology. 21/21 chapters with reader and audio in English and Vietnamese."
+    "summary": "Everyday applications and scientific literacy — the friendliest first door into biology for new learners. OpenStax concepts for non-majors, cells to health."
    },
    "vi": {
     "title": "Khái Niệm Sinh Học",
     "author": "OpenStax · Không chuyên / phổ thông+",
-    "summary": "Ứng dụng đời thường và hiểu biết khoa học — cánh cửa đầu tiên thân thiện nhất vào sinh học. 21/21 chương có bản đọc và âm thanh tiếng Anh và tiếng Việt."
+    "summary": "Ứng dụng đời thường và hiểu biết khoa học — cánh cửa đầu tiên thân thiện nhất vào sinh học. Khái niệm OpenStax cho người không chuyên, từ tế bào đến sức khỏe."
    },
    "threshold": "life",
    "cross": [],
@@ -232,12 +232,12 @@
    "en": {
     "title": "Concepts of Biology — 1st Canadian Edition",
     "author": "BCcampus Open Education · Non-majors",
-    "summary": "British Columbia adaptation of the intro survey, close to home for BC learners."
+    "summary": "A British Columbia adaptation of the introductory biology survey, close to home for BC learners. BCcampus Open Education's edition for non-majors, ecology to evolution."
    },
    "vi": {
     "title": "Khái Niệm Sinh Học — Ấn Bản Canada",
     "author": "BCcampus Open Education · Không chuyên",
-    "summary": "Bản thích ứng tại British Columbia của giáo trình nhập môn, gần gũi với người học ở BC."
+    "summary": "Bản thích ứng tại British Columbia của giáo trình sinh học nhập môn, gần gũi với người học ở BC. Ấn bản BCcampus Open Education cho người không chuyên, từ sinh thái đến tiến hóa."
    },
    "threshold": "life",
    "cross": [],
@@ -261,12 +261,12 @@
    "en": {
     "title": "CK-12 Biology",
     "author": "CK-12 Foundation · High school",
-    "summary": "Unit-based open text: cells, genetics, ecology and human systems, bite-size lessons."
+    "summary": "A unit-based open biology text: cells, genetics, ecology and human systems in bite-size lessons. CK-12 Foundation's high-school course, from cells to anatomy."
    },
    "vi": {
     "title": "Sinh Học CK-12",
     "author": "CK-12 Foundation · Trung học",
-    "summary": "Giáo trình mở theo đơn vị: tế bào, di truyền, sinh thái và cơ thể người, bài học ngắn gọn."
+    "summary": "Giáo trình sinh học mở theo đơn vị: tế bào, di truyền, sinh thái và cơ thể người trong bài học ngắn gọn. Khóa học trung học của CK-12 Foundation, từ tế bào đến giải phẫu."
    },
    "threshold": "life",
    "cross": [],
@@ -290,12 +290,12 @@
    "en": {
     "title": "Open Textbook Library — Biology",
     "author": "Open Textbook Library (UMN) · All levels",
-    "summary": "Peer-reviewed open biology textbooks catalog — start here to compare before you commit."
+    "summary": "A peer-reviewed open biology textbooks catalog — start here to compare before you commit to a text. Open Textbook Library (UMN) for readers at all levels."
    },
    "vi": {
     "title": "Thư Viện Giáo Trình Mở — Sinh Học",
     "author": "Open Textbook Library (UMN) · Mọi trình độ",
-    "summary": "Danh mục giáo trình sinh học mở đã bình duyệt — bắt đầu tại đây để so sánh trước khi chọn."
+    "summary": "Danh mục giáo trình sinh học mở đã bình duyệt — bắt đầu tại đây để so sánh trước khi chọn một cuốn sách. Open Textbook Library (UMN) cho độc giả mọi trình độ."
    },
    "threshold": "life",
    "cross": [],
@@ -318,12 +318,12 @@
    "en": {
     "title": "Open Library — Biology",
     "author": "Open Library / Internet Archive · All levels",
-    "summary": "Vast biology collection including classics — borrowable digital editions."
+    "summary": "A vast biology collection including the classics, in borrowable digital editions for readers at all levels. Open Library and Internet Archive's catalog of life science."
    },
    "vi": {
     "title": "Thư Viện Mở — Sinh Học",
     "author": "Open Library / Internet Archive · Mọi trình độ",
-    "summary": "Bộ sưu tập sinh học đồ sộ gồm cả tác phẩm kinh điển — bản số cho mượn."
+    "summary": "Bộ sưu tập sinh học đồ sộ gồm cả các tác phẩm kinh điển, dưới dạng bản số cho mượn cho mọi trình độ. Danh mục khoa học sự sống của Open Library và Internet Archive."
    },
    "threshold": "life",
    "cross": [],
@@ -346,12 +346,12 @@
    "en": {
     "title": "U. of Alberta Biological Sciences Guide",
     "author": "University of Alberta Library · College / research",
-    "summary": "Canadian academic gateway to open texts, theses and databases."
+    "summary": "A Canadian academic gateway to open texts, theses and databases in the biological sciences. University of Alberta Library's guide for college and research."
    },
    "vi": {
     "title": "Hướng Dẫn Khoa Học Sinh Học — ĐH Alberta",
     "author": "University of Alberta Library · Đại học / nghiên cứu",
-    "summary": "Cổng học thuật Canada tới giáo trình mở, luận văn và cơ sở dữ liệu."
+    "summary": "Cổng học thuật Canada tới giáo trình mở, luận văn và cơ sở dữ liệu khoa học sinh học. Cẩm nang Thư viện Đại học Alberta cho đại học và nghiên cứu."
    },
    "threshold": "life",
    "cross": [],
@@ -403,12 +403,12 @@
    "en": {
     "title": "Introduction to Systems Biology",
     "author": "Open Book Publishers, 2023 · Upper-division",
-    "summary": "Biochemical networks, metabolic modeling and system dynamics across disciplines."
+    "summary": "Biochemical networks, metabolic modeling and system dynamics studied across disciplines, from cells to methods. Open Book Publishers' 2023 upper-division introduction."
    },
    "vi": {
     "title": "Nhập Môn Sinh Học Hệ Thống",
     "author": "Open Book Publishers, 2023 · Đại học nâng cao",
-    "summary": "Mạng sinh hóa, mô hình chuyển hóa và động lực hệ thống liên ngành."
+    "summary": "Mạng sinh hóa, mô hình chuyển hóa và động lực hệ thống được nghiên cứu liên ngành, từ tế bào đến phương pháp. Sách nhập môn năm 2023 của Open Book Publishers cho năm cuối."
    },
    "threshold": "life",
    "cross": [],
@@ -431,12 +431,12 @@
    "en": {
     "title": "Radiobiology Textbook",
     "author": "Springer, 2023 · Upper-division / health",
-    "summary": "Radiation biology, physics, radiopharmacy, nuclear medicine and protection."
+    "summary": "Radiation biology with its physics, radiopharmacy, nuclear medicine and protection, for health and research. Springer's 2023 textbook for upper-division readers."
    },
    "vi": {
     "title": "Giáo Trình Sinh Học Phóng Xạ",
     "author": "Springer, 2023 · Nâng cao / y tế",
-    "summary": "Sinh học phóng xạ, vật lý, dược phóng xạ, y học hạt nhân và bảo vệ bức xạ."
+    "summary": "Sinh học phóng xạ cùng vật lý, dược phóng xạ, y học hạt nhân và bảo vệ bức xạ, cho y tế và nghiên cứu. Giáo trình Springer năm 2023 cho độc giả năm cuối."
    },
    "threshold": "life",
    "cross": [],
@@ -458,12 +458,12 @@
    "en": {
     "title": "Behaviour, Development and Evolution",
     "author": "Open Book Publishers, 2017 · College",
-    "summary": "Whole systems, not simple causes, in development and evolution."
+    "summary": "Whole systems, not simple causes, in how behaviour develops and evolves. Open Book Publishers' 2017 college text on development, evolution and research."
    },
    "vi": {
     "title": "Hành Vi, Phát Triển và Tiến Hóa",
     "author": "Open Book Publishers, 2017 · Đại học",
-    "summary": "Hệ thống toàn thể, không phải nguyên nhân đơn giản, trong phát triển và tiến hóa."
+    "summary": "Hệ thống toàn thể, không phải nguyên nhân đơn giản, trong cách hành vi phát triển và tiến hóa. Sách đại học Open Book Publishers năm 2017 về phát triển và tiến hóa."
    },
    "threshold": "life",
    "cross": [],
@@ -485,12 +485,12 @@
    "en": {
     "title": "Biology and its Makers",
     "author": "H. Holt, 1908 · All levels / history",
-    "summary": "Classic untechnical story of biology through its leaders' lives."
+    "summary": "A classic, untechnical story of biology told through its leaders' lives, across history and evolution. H. Holt's 1908 book for readers at all levels."
    },
    "vi": {
     "title": "Sinh Học và Những Người Kiến Tạo",
     "author": "H. Holt, 1908 · Mọi trình độ / lịch sử",
-    "summary": "Câu chuyện kinh điển dễ hiểu về sinh học qua cuộc đời các nhà tiên phong."
+    "summary": "Câu chuyện kinh điển, dễ hiểu về sinh học kể qua cuộc đời các nhà tiên phong, qua lịch sử và tiến hóa. Sách H. Holt năm 1908 cho độc giả mọi trình độ."
    },
    "threshold": "modern",
    "cross": [
@@ -516,12 +516,12 @@
    "en": {
     "title": "Boundless Biology",
     "author": "Lumen Learning, 2017 · College",
-    "summary": "Brain activity, genetic engineering and evolution in one open survey."
+    "summary": "A general survey of cells, genetics, ecology and evolution, from molecular life to whole ecosystems together. Lumen Learning's 2017 Boundless Biology for college readers."
    },
    "vi": {
     "title": "Sinh Học Boundless",
     "author": "Lumen Learning, 2017 · Đại học",
-    "summary": "Hoạt động não, kỹ thuật di truyền và tiến hóa trong một giáo trình mở."
+    "summary": "Giáo trình tổng quan về tế bào, di truyền, sinh thái và tiến hóa, từ sự sống phân tử đến toàn bộ hệ sinh thái. Boundless Biology của Lumen Learning năm 2017 cho độc giả đại học."
    },
    "threshold": "life",
    "cross": [],
@@ -544,12 +544,12 @@
    "en": {
     "title": "General Biology — Wikibooks",
     "author": "Wikibooks, 2013 · High school / college",
-    "summary": "Chemical building blocks, cells, genetics, classification, evolution, systems."
+    "summary": "Chemical building blocks, cells, genetics, classification, evolution and body systems in one survey. A Wikibooks general biology text for high school and college."
    },
    "vi": {
     "title": "Sinh Học Đại Cương — Wikibooks",
     "author": "Wikibooks, 2013 · Trung học / đại học",
-    "summary": "Khối xây dựng hóa học, tế bào, di truyền, phân loại, tiến hóa, hệ cơ quan."
+    "summary": "Khối xây dựng hóa học, tế bào, di truyền, phân loại, tiến hóa và hệ cơ quan trong một giáo trình tổng quan. Sách sinh học đại cương Wikibooks cho trung học và đại học."
    },
    "threshold": "life",
    "cross": [],
@@ -572,12 +572,12 @@
    "en": {
     "title": "Biology: Answering the Big Questions of Life",
     "author": "Wikibooks, 2012 · College intro",
-    "summary": "Readable introductory lectures, easy to browse by anyone."
+    "summary": "Readable introductory biology lectures answering life's big questions, from cells to ecology and evolution. A Wikibooks college-intro text anyone can browse."
    },
    "vi": {
     "title": "Sinh Học: Trả Lời Những Câu Hỏi Lớn Của Sự Sống",
     "author": "Wikibooks, 2012 · Nhập môn đại học",
-    "summary": "Bài giảng nhập môn dễ đọc, ai cũng tra cứu được."
+    "summary": "Bài giảng sinh học nhập môn dễ đọc, trả lời các câu hỏi lớn của sự sống, từ tế bào đến sinh thái và tiến hóa. Giáo trình Wikibooks cho bậc đại học, ai cũng tra cứu được."
    },
    "threshold": "life",
    "cross": [],
@@ -600,12 +600,12 @@
    "en": {
     "title": "Sensory Systems",
     "author": "Wikibooks, 2012 · Upper-division",
-    "summary": "Senses from engineering and information-processing viewpoints."
+    "summary": "The senses viewed from engineering and information-processing viewpoints, across anatomy, physiology and methods. A Wikibooks upper-division text, 2012."
    },
    "vi": {
     "title": "Hệ Giác Quan",
     "author": "Wikibooks, 2012 · Đại học nâng cao",
-    "summary": "Giác quan dưới góc nhìn kỹ thuật và xử lý thông tin."
+    "summary": "Giác quan dưới góc nhìn kỹ thuật và xử lý thông tin, qua giải phẫu, sinh lý và phương pháp. Giáo trình Wikibooks cho sinh viên năm cuối, 2012."
    },
    "threshold": "life",
    "cross": [],
@@ -628,12 +628,12 @@
    "en": {
     "title": "Mathematical Biology",
     "author": "HKUST, 2010 · Upper-division",
-    "summary": "Mathematical modeling with biology as the application area."
+    "summary": "Mathematical modeling with biology as the application area, across methods, research and ecology. HKUST's 2010 text for upper-division students."
    },
    "vi": {
     "title": "Sinh Học Toán Học",
     "author": "HKUST, 2010 · Đại học nâng cao",
-    "summary": "Mô hình toán học với sinh học là lĩnh vực ứng dụng."
+    "summary": "Mô hình toán học với sinh học là lĩnh vực ứng dụng, trải qua phương pháp, nghiên cứu và sinh thái. Giáo trình HKUST năm 2010 cho sinh viên năm cuối."
    },
    "threshold": "life",
    "cross": [],
@@ -656,12 +656,12 @@
    "en": {
     "title": "Tissue Engineering",
     "author": "InTech, 2010 · Upper-division / health",
-    "summary": "Starting point and obstacles in tissue engineering applications."
+    "summary": "A starting point on tissue engineering applications and their obstacles, across health, cells and research. InTech's 2010 text for upper-division readers."
    },
    "vi": {
     "title": "Kỹ Thuật Mô",
     "author": "InTech, 2010 · Nâng cao / y tế",
-    "summary": "Điểm khởi đầu và thách thức trong ứng dụng kỹ thuật mô."
+    "summary": "Điểm khởi đầu về ứng dụng kỹ thuật mô và các thách thức của nó, qua sức khỏe, tế bào và nghiên cứu. Giáo trình InTech năm 2010 cho độc giả năm cuối."
    },
    "threshold": "life",
    "cross": [],
@@ -684,12 +684,12 @@
    "en": {
     "title": "Rediscovering Biology",
     "author": "2010 · Teachers / college",
-    "summary": "New discoveries and research methods for biology teachers."
+    "summary": "New discoveries and research methods in biology, from research practice to genetics, for the classroom. A 2010 resource for teachers and college readers."
    },
    "vi": {
     "title": "Khám Phá Lại Sinh Học",
     "author": "2010 · Giáo viên / đại học",
-    "summary": "Khám phá mới và phương pháp nghiên cứu cho giáo viên sinh học."
+    "summary": "Khám phá mới và phương pháp nghiên cứu trong sinh học, từ thực hành nghiên cứu đến di truyền, cho lớp học. Tài liệu năm 2010 cho giáo viên và độc giả đại học."
    },
    "threshold": "life",
    "cross": [],
@@ -712,12 +712,12 @@
    "en": {
     "title": "Practical Biology",
     "author": "Allyn and Bacon, 1916 · High school / history",
-    "summary": "Simple, flexible classic course in plain language."
+    "summary": "A simple, flexible classic biology course in plain language, spanning cells, ecology and history. Allyn and Bacon's 1916 text for high-school readers."
    },
    "vi": {
     "title": "Sinh Học Thực Hành",
     "author": "Allyn and Bacon, 1916 · Trung học / lịch sử",
-    "summary": "Giáo trình kinh điển đơn giản, linh hoạt, ngôn ngữ dễ hiểu."
+    "summary": "Giáo trình sinh học kinh điển đơn giản, linh hoạt, ngôn ngữ dễ hiểu, gồm tế bào, sinh thái và lịch sử. Sách Allyn and Bacon năm 1916 cho học sinh trung học."
    },
    "threshold": "life",
    "cross": [],
@@ -739,12 +739,12 @@
    "en": {
     "title": "Biology for Beginners",
     "author": "H. Holt, 1921 · Beginners",
-    "summary": "Fundamental facts of elementary biology, evolution as unity."
+    "summary": "Fundamental facts of elementary biology, with evolution as the unifying thread through cells and life. H. Holt's 1921 introduction written for beginners."
    },
    "vi": {
     "title": "Sinh Học Cho Người Mới Bắt Đầu",
     "author": "H. Holt, 1921 · Người mới",
-    "summary": "Kiến thức nền tảng sinh học sơ cấp, tiến hóa là sợi thống nhất."
+    "summary": "Kiến thức nền tảng của sinh học sơ cấp, với tiến hóa là sợi thống nhất xuyên suốt tế bào và sự sống. Sách nhập môn H. Holt năm 1921 viết cho người mới bắt đầu."
    },
    "threshold": "life",
    "cross": [],
@@ -767,12 +767,12 @@
    "en": {
     "title": "Proteomics",
     "author": "Wikibooks, 2009 · Undergraduate",
-    "summary": "Analytical methods and data analysis for protein separation."
+    "summary": "Analytical methods and data analysis for separating and studying proteins, linking cells, methods and genetics. A Wikibooks undergraduate text from 2009."
    },
    "vi": {
     "title": "Hệ Protein Học",
     "author": "Wikibooks, 2009 · Đại học",
-    "summary": "Phương pháp phân tích và xử lý dữ liệu tách protein."
+    "summary": "Phương pháp phân tích và xử lý dữ liệu để tách và nghiên cứu protein, nối tế bào, phương pháp và di truyền. Giáo trình Wikibooks bậc đại học năm 2009."
    },
    "threshold": "life",
    "cross": [],
@@ -796,12 +796,12 @@
    "en": {
     "title": "CK-12 Life Science",
     "author": "CK-12 Foundation, 2009 · Middle / high school",
-    "summary": "Seven units: living things, cells, genetics, kingdoms, human body, ecology."
+    "summary": "Seven units: living things, cells, genetics, kingdoms, the human body and ecology, in one course. CK-12 Foundation's 2009 life science for middle and high school."
    },
    "vi": {
     "title": "Khoa Học Sự Sống CK-12",
     "author": "CK-12 Foundation, 2009 · Trung học",
-    "summary": "Bảy đơn vị: sinh vật, tế bào, di truyền, các giới, cơ thể người, sinh thái."
+    "summary": "Bảy đơn vị: sinh vật, tế bào, di truyền, các giới, cơ thể người và sinh thái, trong một khóa học. Khoa học sự sống CK-12 Foundation năm 2009 cho trung học cơ sở và phổ thông."
    },
    "threshold": "life",
    "cross": [],
@@ -824,12 +824,12 @@
    "en": {
     "title": "Introduction to Cancer Biology",
     "author": "BookBoon, 2009 · College / health",
-    "summary": "Short primer on how cancers develop, six basic principles."
+    "summary": "A short primer on how cancers develop, built around six basic principles of health, cells and genetics. BookBoon's 2009 text for college and health readers."
    },
    "vi": {
     "title": "Nhập Môn Sinh Học Ung Thư",
     "author": "BookBoon, 2009 · Đại học / y tế",
-    "summary": "Nhập môn ngắn về ung thư hình thành, sáu nguyên lý cơ bản."
+    "summary": "Nhập môn ngắn về cách ung thư hình thành, xây quanh sáu nguyên lý cơ bản về sức khỏe, tế bào và di truyền. Sách BookBoon năm 2009 cho độc giả đại học và y tế."
    },
    "threshold": "life",
    "cross": [],
@@ -854,12 +854,12 @@
    "en": {
     "title": "Kimball's Biology Pages",
     "author": "John W. Kimball, 2008 · All levels",
-    "summary": "Vast reference: DNA, cancer, aging, development, ecology, diversity."
+    "summary": "A vast biology reference: DNA, cancer, aging, development, ecology and diversity, from cells to anatomy. John W. Kimball's pages, 2008, for readers at all levels."
    },
    "vi": {
     "title": "Trang Sinh Học Kimball",
     "author": "John W. Kimball, 2008 · Mọi trình độ",
-    "summary": "Tài liệu đồ sộ: DNA, ung thư, lão hóa, phát triển, sinh thái, đa dạng."
+    "summary": "Tài liệu sinh học đồ sộ: DNA, ung thư, lão hóa, phát triển, sinh thái và đa dạng, từ tế bào đến giải phẫu. Trang của John W. Kimball, 2008, cho độc giả mọi trình độ."
    },
    "threshold": "life",
    "cross": [],
@@ -881,12 +881,12 @@
    "en": {
     "title": "Guide to Life Science Careers",
     "author": "NPG Education, 2010 · Students",
-    "summary": "Assess yourself and explore life-science career paths."
+    "summary": "Assess yourself and explore life-science career paths, from research roles to wider catalog options. NPG Education's 2010 guide written for students."
    },
    "vi": {
     "title": "Hướng Dẫn Nghề Nghiệp Khoa Học Sự Sống",
     "author": "NPG Education, 2010 · Học sinh, sinh viên",
-    "summary": "Tự đánh giá và khám phá các con đường nghề nghiệp khoa học sự sống."
+    "summary": "Tự đánh giá và khám phá các con đường nghề nghiệp khoa học sự sống, từ nghiên cứu đến nhiều lựa chọn. Cẩm nang NPG Education năm 2010 cho học sinh."
    },
    "threshold": "future",
    "cross": [
@@ -911,12 +911,12 @@
    "en": {
     "title": "An Introduction to Biological Aging Theory",
     "author": "Azinet Press, 2011 · College / health",
-    "summary": "Aging theories, mortality functions, mechanisms and medicine."
+    "summary": "Aging theories, mortality functions, mechanisms and medicine, linking health, evolution and research. Azinet Press's 2011 introduction for college readers."
    },
    "vi": {
     "title": "Nhập Môn Lý Thuyết Lão Hóa Sinh Học",
     "author": "Azinet Press, 2011 · Đại học / y tế",
-    "summary": "Lý thuyết lão hóa, hàm tử vong, cơ chế và y học."
+    "summary": "Lý thuyết lão hóa, hàm tử vong, cơ chế và y học, nối sức khỏe, tiến hóa và nghiên cứu. Sách nhập môn Azinet Press năm 2011 cho độc giả đại học."
    },
    "threshold": "life",
    "cross": [
@@ -940,12 +940,12 @@
    "en": {
     "title": "Bone Wars",
     "author": "Univ. of Pittsburgh Press, 2001 · All levels / history",
-    "summary": "Cultural history of early paleontology and Carnegie's dinosaur."
+    "summary": "A cultural history of early paleontology and Carnegie's dinosaur, where history meets evolution. University of Pittsburgh Press, 2001, for all levels."
    },
    "vi": {
     "title": "Chiến Tranh Xương Khủng Long",
     "author": "Univ. of Pittsburgh Press, 2001 · Mọi trình độ / lịch sử",
-    "summary": "Lịch sử văn hóa cổ sinh học buổi đầu và khủng long Carnegie."
+    "summary": "Lịch sử văn hóa của cổ sinh học buổi đầu và khủng long Carnegie, nơi lịch sử gặp tiến hóa. Nhà xuất bản Đại học Pittsburgh, 2001, cho mọi trình độ."
    },
    "threshold": "earth",
    "cross": [
@@ -971,12 +971,12 @@
    "en": {
     "title": "FreeBookCentre — Biology Books Online",
     "author": "FreeBookCentre · All levels",
-    "summary": "Large free biology ebook directory by subfield — a discovery shelf beside the peer-reviewed core."
+    "summary": "A large free biology ebook directory by subfield — a discovery shelf beside the peer-reviewed core texts. FreeBookCentre's catalog for readers at all levels."
    },
    "vi": {
     "title": "FreeBookCentre — Sách Sinh Học Trực Tuyến",
     "author": "FreeBookCentre · Mọi trình độ",
-    "summary": "Danh mục sách sinh học miễn phí lớn theo chuyên ngành — kệ khám phá bên cạnh lõi giáo trình bình duyệt."
+    "summary": "Danh mục sách sinh học miễn phí lớn theo chuyên ngành — kệ khám phá bên cạnh lõi giáo trình đã bình duyệt. Danh mục FreeBookCentre cho độc giả mọi trình độ."
    },
    "threshold": "life",
    "cross": [],
@@ -998,13 +998,13 @@
    "en": {
     "title": "Sapiens: A Brief History of Humankind",
     "author": "Yuval Noah Harari",
-    "summary": "How shared stories, money, empires and science let Homo sapiens cooperate at planetary scale.",
+    "summary": "How shared stories, money, empires and science let Homo sapiens cooperate at planetary scale together. Yuval Noah Harari's brief history of humankind and evolution.",
     "chapters": "Cognitive Revolution · Agricultural Revolution · Unification · Scientific Revolution"
    },
    "vi": {
     "title": "Sapiens: Lược Sử Loài Người",
     "author": "Yuval Noah Harari",
-    "summary": "Cách những câu chuyện chung, tiền bạc, đế chế và khoa học giúp Homo sapiens hợp tác ở quy mô hành tinh.",
+    "summary": "Cách những câu chuyện chung, tiền bạc, đế chế và khoa học giúp Homo sapiens hợp tác ở quy mô hành tinh cùng nhau. Lịch sử ngắn gọn về loài người và tiến hóa của Yuval Noah Harari.",
     "chapters": "Cách mạng Nhận thức · Cách mạng Nông nghiệp · Thống nhất · Cách mạng Khoa học"
    },
    "threshold": "humans",
@@ -1062,13 +1062,13 @@
    "en": {
     "title": "21 Lessons for the 21st Century",
     "author": "Yuval Noah Harari",
-    "summary": "A field guide to technology, politics, truth, resilience and meaning in a disorienting century.",
+    "summary": "A field guide to technology, politics, truth, resilience and meaning in a disorienting century ahead. Yuval Noah Harari's 21 lessons for society and the future.",
     "chapters": "Technological challenge · Political challenge · Despair and hope · Truth · Resilience"
    },
    "vi": {
     "title": "21 Bài Học Cho Thế Kỷ 21",
     "author": "Yuval Noah Harari",
-    "summary": "Cẩm nang về công nghệ, chính trị, sự thật, khả năng thích ứng và ý nghĩa trong một thế kỷ đầy biến động.",
+    "summary": "Cẩm nang về công nghệ, chính trị, sự thật, khả năng thích ứng và ý nghĩa trong một thế kỷ đầy biến động phía trước. 21 bài học của Yuval Noah Harari cho xã hội và tương lai.",
     "chapters": "Thách thức công nghệ · Thách thức chính trị · Tuyệt vọng và hy vọng · Sự thật · Thích ứng"
    },
    "threshold": "future",
@@ -1094,13 +1094,13 @@
    "en": {
     "title": "Why Nations Fail",
     "author": "Daron Acemoglu & James A. Robinson",
-    "summary": "Inclusive institutions spread opportunity and innovation; extractive institutions concentrate power and stall prosperity.",
+    "summary": "Inclusive institutions spread opportunity and innovation; extractive ones concentrate power and stall prosperity. Acemoglu and Robinson on economics, history and nations.",
     "chapters": "Audio companion EN+VI: preface + chapters 1-15 done (complete) · Institutions · Critical junctures · The turning point · Reversing development"
    },
    "vi": {
     "title": "Vì Sao Các Quốc Gia Thất Bại",
     "author": "Daron Acemoglu & James A. Robinson",
-    "summary": "Thể chế bao trùm lan tỏa cơ hội và đổi mới; thể chế chiếm đoạt tập trung quyền lực và kìm hãm thịnh vượng.",
+    "summary": "Thể chế bao trùm lan tỏa cơ hội và đổi mới; thể chế chiếm đoạt tập trung quyền lực và kìm hãm thịnh vượng. Acemoglu và Robinson viết về kinh tế, lịch sử và các quốc gia.",
     "chapters": "Bản âm thanh đồng hành EN+VI: lời nói đầu + chương 1-15 đã xong (hoàn tất) · Thể chế · Bước ngoặt lịch sử · Đảo ngược sự phát triển"
    },
    "threshold": "agriculture",
@@ -1124,13 +1124,13 @@
    "en": {
     "title": "Essentials of Ecology",
     "author": "Michael Begon, Robert W. Howarth & Colin R. Townsend",
-    "summary": "Populations, communities, ecosystems and the human footprint, built from evidence and clear models.",
+    "summary": "Populations, communities, ecosystems and the human footprint, built from evidence and clear models. Begon, Howarth and Townsend's essentials of ecology.",
     "chapters": "Organisms · Populations · Communities · Ecosystems · Global change"
    },
    "vi": {
     "title": "Những Nền Tảng Của Sinh Thái Học",
     "author": "Michael Begon, Robert W. Howarth & Colin R. Townsend",
-    "summary": "Quần thể, quần xã, hệ sinh thái và dấu chân con người, xây dựng từ bằng chứng và mô hình rõ ràng.",
+    "summary": "Quần thể, quần xã, hệ sinh thái và dấu chân con người, xây dựng từ bằng chứng và mô hình rõ ràng. Nền tảng sinh thái học của Begon, Howarth và Townsend.",
     "chapters": "Sinh vật · Quần thể · Quần xã · Hệ sinh thái · Biến đổi toàn cầu"
    },
    "threshold": "earth",
@@ -1155,13 +1155,13 @@
    "en": {
     "title": "Plant Ecology",
     "author": "Ernst-Detlef Schulze et al.",
-    "summary": "How plants capture light, water and nutrients, compete, cooperate and shape whole landscapes.",
+    "summary": "How plants capture light, water and nutrients, compete, cooperate and shape whole landscapes around them. Ernst-Detlef Schulze and colleagues on plant ecology and botany.",
     "chapters": "Plant and environment · Growth · Competition · Ecosystems"
    },
    "vi": {
     "title": "Sinh Thái Học Thực Vật",
     "author": "Ernst-Detlef Schulze et al.",
-    "summary": "Cách thực vật thu nhận ánh sáng, nước và dinh dưỡng, cạnh tranh, hợp tác và định hình cảnh quan.",
+    "summary": "Cách thực vật thu nhận ánh sáng, nước và dinh dưỡng, cạnh tranh, hợp tác và định hình cảnh quan quanh chúng. Ernst-Detlef Schulze và cộng sự viết về sinh thái thực vật và thực vật học.",
     "chapters": "Thực vật và môi trường · Sinh trưởng · Cạnh tranh · Hệ sinh thái"
    },
    "threshold": "life",
@@ -1186,13 +1186,13 @@
    "en": {
     "title": "Introduction to Human Geography",
     "author": "David Dorrell & Joseph P. Henderson (eds.)",
-    "summary": "Place, migration, cities, culture and globalization: how people make landscapes and landscapes remake people.",
+    "summary": "Place, migration, cities, culture and globalization: how people make landscapes and landscapes remake people. Dorrell and Henderson, editors, on human geography and society.",
     "chapters": "Public audio EN+VI: chapters 1-6 done · Place and space · Population and health · Migration · Folk and popular culture · Geography of language · Religion"
    },
    "vi": {
     "title": "Nhập Môn Địa Lý Nhân Văn",
     "author": "David Dorrell & Joseph P. Henderson (biên tập)",
-    "summary": "Địa điểm, di cư, đô thị, văn hóa và toàn cầu hóa: con người tạo cảnh quan và cảnh quan tái tạo con người.",
+    "summary": "Địa điểm, di cư, đô thị, văn hóa và toàn cầu hóa: con người tạo cảnh quan và cảnh quan tái tạo con người. Dorrell và Henderson biên tập về địa lý nhân văn và xã hội.",
     "chapters": "Âm thanh công khai EN+VI: chương 1-6 đã xong · Địa điểm và không gian · Dân số và sức khỏe · Di cư · Văn hóa dân gian và đại chúng · Địa lý ngôn ngữ · Tôn giáo"
    },
    "threshold": "agriculture",
@@ -1219,13 +1219,13 @@
    "en": {
     "title": "Atomic Habits",
     "author": "James Clear",
-    "summary": "Tiny improvements compound: make good habits obvious, attractive, easy and satisfying.",
+    "summary": "Tiny improvements compound: make good habits obvious, attractive, easy and satisfying, day after day. James Clear on habits, psychology and small gains that last.",
     "chapters": "Audio companion EN+VI: intro + chapters 1-20 done (complete) · Make it obvious · Make it attractive · Make it easy · Make it satisfying"
    },
    "vi": {
     "title": "Thay Đổi Tí Hon, Hiệu Quả Bất Ngờ",
     "author": "James Clear",
-    "summary": "Cải thiện nhỏ tích lũy thành kết quả lớn: làm thói quen tốt rõ ràng, hấp dẫn, dễ dàng và thỏa mãn.",
+    "summary": "Cải thiện nhỏ tích lũy thành kết quả lớn: làm thói quen tốt rõ ràng, hấp dẫn, dễ dàng và thỏa mãn, ngày qua ngày. James Clear viết về thói quen, tâm lý và tiến bộ nhỏ bền lâu.",
     "chapters": "Bản âm thanh đồng hành EN+VI: mở đầu + chương 1-20 đã xong (hoàn tất) · Làm cho rõ ràng · Làm cho hấp dẫn · Làm cho dễ dàng · Làm cho thỏa mãn"
    },
    "threshold": "humans",
@@ -1250,13 +1250,13 @@
    "en": {
     "title": "Cognitive Neuroscience: A Very Short Introduction",
     "author": "Richard Passingham",
-    "summary": "How brain networks produce perception, memory, language, decision and consciousness.",
+    "summary": "How brain networks produce perception, memory, language, decision and consciousness in the mind. Richard Passingham's very short introduction to cognitive neuroscience.",
     "chapters": "Brain organization · Perception · Memory · Language · Consciousness"
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Nhận Thức: Dẫn Nhập Ngắn",
     "author": "Richard Passingham",
-    "summary": "Cách các mạng lưới não tạo ra tri giác, trí nhớ, ngôn ngữ, quyết định và ý thức.",
+    "summary": "Cách các mạng lưới não tạo ra tri giác, trí nhớ, ngôn ngữ, quyết định và ý thức trong tâm trí. Sách nhập môn rất ngắn của Richard Passingham về khoa học thần kinh nhận thức.",
     "chapters": "Tổ chức não · Tri giác · Trí nhớ · Ngôn ngữ · Ý thức"
    },
    "threshold": "humans",
@@ -1281,13 +1281,13 @@
    "en": {
     "title": "Braintrust",
     "author": "Patricia S. Churchland",
-    "summary": "Morality grows from brain systems for care, attachment, reward and social learning.",
+    "summary": "Morality grows from brain systems for care, attachment, reward and social learning in human life. Patricia S. Churchland on neuroscience, ethics and what we owe each other.",
     "chapters": "Audio companion EN+VI: done · Care · Attachment · Conscience · Social learning"
    },
    "vi": {
     "title": "Braintrust: Não Bộ Và Đạo Đức",
     "author": "Patricia S. Churchland",
-    "summary": "Đạo đức nảy sinh từ các hệ thống não về chăm sóc, gắn bó, phần thưởng và học tập xã hội.",
+    "summary": "Đạo đức nảy sinh từ các hệ thống não về chăm sóc, gắn bó, phần thưởng và học tập xã hội trong đời sống. Patricia S. Churchland viết về khoa học thần kinh, đạo đức và trách nhiệm với nhau.",
     "chapters": "Bản âm thanh đồng hành EN+VI: đã xong · Chăm sóc · Gắn bó · Lương tâm · Học tập xã hội"
    },
    "threshold": "humans",
@@ -1312,13 +1312,13 @@
    "en": {
     "title": "Understanding Psychology",
     "author": "Glencoe / McGraw-Hill",
-    "summary": "A structured tour of mind, behavior, development, learning, personality and mental health.",
+    "summary": "A structured tour of mind, behavior, development, learning, personality and mental health in one course. Glencoe and McGraw-Hill's psychology survey for students.",
     "chapters": "Mind and behavior · Development · Learning · Personality · Disorders"
    },
    "vi": {
     "title": "Hiểu Về Tâm Lý Học",
     "author": "Glencoe / McGraw-Hill",
-    "summary": "Hành trình có hệ thống về tâm trí, hành vi, phát triển, học tập, nhân cách và sức khỏe tinh thần.",
+    "summary": "Hành trình có hệ thống về tâm trí, hành vi, phát triển, học tập, nhân cách và sức khỏe tinh thần trong một khóa học. Giáo trình tâm lý học Glencoe và McGraw-Hill cho học sinh.",
     "chapters": "Tâm trí và hành vi · Phát triển · Học tập · Nhân cách · Rối loạn"
    },
    "threshold": "humans",
@@ -1343,13 +1343,13 @@
    "en": {
     "title": "Essential Neuroscience",
     "author": "Allan Siegel & Hreday N. Sapru",
-    "summary": "Neural signaling, sensory and motor systems, cognition and clinical correlations in one map.",
+    "summary": "Neural signaling, sensory and motor systems, cognition and clinical correlations in one map of the brain. Allan Siegel and Hreday N. Sapru's essential neuroscience.",
     "chapters": "Neurons · Sensory systems · Motor systems · Cognition"
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Thiết Yếu",
     "author": "Allan Siegel & Hreday N. Sapru",
-    "summary": "Tín hiệu thần kinh, hệ cảm giác và vận động, nhận thức và liên hệ lâm sàng trong một bản đồ.",
+    "summary": "Tín hiệu thần kinh, hệ cảm giác và vận động, nhận thức và liên hệ lâm sàng trong một bản đồ não. Khoa học thần kinh thiết yếu của Allan Siegel và Hreday N. Sapru.",
     "chapters": "Nơ-ron · Hệ cảm giác · Hệ vận động · Nhận thức"
    },
    "threshold": "humans",
@@ -1374,13 +1374,13 @@
    "en": {
     "title": "Rise of the Robots",
     "author": "Martin Ford",
-    "summary": "Automation, artificial intelligence and the future of jobs, income and economic security.",
+    "summary": "Automation, artificial intelligence and the future of jobs, income and economic security for workers. Martin Ford on robots, economics and the technology ahead.",
     "chapters": "Audio companion EN+VI: chapters 1-6 done · Automation wave · White-collar robots · Education · Policy responses"
    },
    "vi": {
     "title": "Sự Trỗi Dậy Của Robot",
     "author": "Martin Ford",
-    "summary": "Tự động hóa, trí tuệ nhân tạo và tương lai việc làm, thu nhập cùng an ninh kinh tế.",
+    "summary": "Tự động hóa, trí tuệ nhân tạo và tương lai việc làm, thu nhập cùng an ninh kinh tế cho người lao động. Martin Ford viết về robot, kinh tế và công nghệ phía trước.",
     "chapters": "Bản âm thanh đồng hành EN+VI: đã xong · Làn sóng tự động hóa · Robot trí thức · Giáo dục · Phản ứng chính sách"
    },
    "threshold": "future",
@@ -1405,13 +1405,13 @@
    "en": {
     "title": "Architects of Intelligence",
     "author": "Martin Ford (editor)",
-    "summary": "Leading AI researchers explain where artificial intelligence is going and what could go wrong.",
+    "summary": "Leading AI researchers explain where artificial intelligence is going and what could go wrong on the way. Martin Ford, editor, on the future architects of intelligence.",
     "chapters": "Deep learning · General intelligence · Safety · Society"
    },
    "vi": {
     "title": "Những Kiến Trúc Sư Của Trí Tuệ",
     "author": "Martin Ford (editor)",
-    "summary": "Các nhà nghiên cứu AI hàng đầu giải thích trí tuệ nhân tạo sẽ đi về đâu và rủi ro có thể xảy ra.",
+    "summary": "Các nhà nghiên cứu AI hàng đầu giải thích trí tuệ nhân tạo sẽ đi về đâu và điều gì có thể sai trên đường đi. Martin Ford biên tập về những kiến trúc sư tương lai của trí tuệ.",
     "chapters": "Học sâu · Trí tuệ tổng quát · An toàn · Xã hội"
    },
    "threshold": "future",
@@ -1437,13 +1437,13 @@
    "en": {
     "title": "The Tao of Physics",
     "author": "Fritjof Capra",
-    "summary": "A dialogue between modern physics and Eastern thought on interconnection, change and unity.",
+    "summary": "A dialogue between modern physics and Eastern thought on interconnection, change and unity in nature. Fritjof Capra on philosophy, physics and the tao of both.",
     "chapters": "Audio companion EN+VI: parts 1-4 done (parts 3-4 critical) · Ways of knowing · Eastern thought · New physics · Parallels"
    },
    "vi": {
     "title": "Đạo Của Vật Lý",
     "author": "Fritjof Capra",
-    "summary": "Đối thoại giữa vật lý hiện đại và tư tưởng phương Đông về liên kết, biến đổi và thống nhất.",
+    "summary": "Đối thoại giữa vật lý hiện đại và tư tưởng phương Đông về liên kết, biến đổi và thống nhất trong tự nhiên. Fritjof Capra viết về triết học, vật lý và đạo của cả hai.",
     "chapters": "Bản âm thanh đồng hành EN+VI: phần 1-4 đã xong (phần 3-4 phê phán) · Cách nhận biết · Tư tưởng phương Đông · Vật lý mới · Những tương đồng"
    },
    "threshold": "universe",
@@ -1468,13 +1468,13 @@
    "en": {
     "title": "Western Esotericism: A Guide for the Perplexed",
     "author": "Wouter J. Hanegraaff",
-    "summary": "A scholarly map of esoteric currents, their history, claims and cultural influence.",
+    "summary": "A scholarly map of Western esoteric currents, their history, claims and cultural influence over time. Wouter J. Hanegraaff's guide for the perplexed, philosophy to history.",
     "chapters": "Definitions · Ancient roots · Renaissance · Modern esotericism"
    },
    "vi": {
     "title": "Huyền Học Phương Tây: Cẩm Nang Dẫn Đường",
     "author": "Wouter J. Hanegraaff",
-    "summary": "Bản đồ học thuật về các dòng huyền học, lịch sử, luận điểm và ảnh hưởng văn hóa của chúng.",
+    "summary": "Bản đồ học thuật về các dòng huyền học phương Tây, lịch sử, luận điểm và ảnh hưởng văn hóa của chúng theo thời gian. Cẩm nang của Wouter J. Hanegraaff cho người bối rối.",
     "chapters": "Định nghĩa · Cội nguồn cổ đại · Phục hưng · Huyền học hiện đại"
    },
    "threshold": "agriculture",
@@ -1499,13 +1499,13 @@
    "en": {
     "title": "Evolution",
     "author": "Evolution textbook authors",
-    "summary": "Variation, selection, speciation and the evidence linking all life in one branching tree.",
+    "summary": "Variation, selection, speciation and the evidence linking all life in one branching tree of descent. An evolution textbook account of how species arise and diverge.",
     "chapters": "Evidence · Mechanisms · Adaptation · Speciation · Macroevolution"
    },
    "vi": {
     "title": "Tiến Hóa",
     "author": "Evolution textbook authors",
-    "summary": "Biến dị, chọn lọc, hình thành loài và bằng chứng nối mọi sự sống trong một cây phân nhánh.",
+    "summary": "Biến dị, chọn lọc, hình thành loài và bằng chứng nối mọi sự sống trong một cây phân nhánh nguồn gốc. Giáo trình tiến hóa về cách các loài xuất hiện và phân hóa.",
     "chapters": "Bằng chứng · Cơ chế · Thích nghi · Hình thành loài · Tiến hóa vĩ mô"
    },
    "threshold": "life",
@@ -1530,13 +1530,13 @@
    "en": {
     "title": "The Lives of a Cell",
     "author": "Lewis Thomas",
-    "summary": "Lyrical essays seeing cells, organisms and Earth as interdependent living systems.",
+    "summary": "Lyrical essays seeing cells, organisms and Earth itself as interdependent living systems. Lewis Thomas's classic essays on the cell and our shared life.",
     "chapters": "Cell as ecosystem · Symbiosis · Language · Earth as organism"
    },
    "vi": {
     "title": "Những Cuộc Đời Của Một Tế Bào",
     "author": "Lewis Thomas",
-    "summary": "Tiểu luận giàu hình ảnh nhìn tế bào, sinh vật và Trái Đất như hệ sống phụ thuộc lẫn nhau.",
+    "summary": "Tiểu luận giàu hình ảnh nhìn tế bào, sinh vật và chính Trái Đất như những hệ sống phụ thuộc lẫn nhau. Tiểu luận kinh điển của Lewis Thomas về tế bào và sự sống chung.",
     "chapters": "Tế bào như hệ sinh thái · Cộng sinh · Ngôn ngữ · Trái Đất như sinh vật"
    },
    "threshold": "life",
