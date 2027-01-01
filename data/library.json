@@ -1904,12 +1904,12 @@
    "en": {
     "title": "Neuroscience",
     "author": "Dale Purves et al.",
-    "summary": "Flagship systems neuroscience: neurons, circuits, sensation, movement, development and cognition."
+    "summary": "Flagship systems neuroscience: neurons, circuits, sensation, movement, development and cognition together. Dale Purves and colleagues' neuroscience of brain and mind."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh",
     "author": "Dale Purves và cộng sự",
-    "summary": "Giáo trình thần kinh hệ thống: tế bào thần kinh, mạch, cảm giác, vận động, phát triển và nhận thức."
+    "summary": "Giáo trình thần kinh hệ thống: tế bào thần kinh, mạch, cảm giác, vận động, phát triển và nhận thức. Khoa học thần kinh của Dale Purves và cộng sự về não và tâm trí."
    },
    "threshold": "humans",
    "cross": [
@@ -1934,12 +1934,12 @@
    "en": {
     "title": "Principles of Neurobiology",
     "author": "Liqun Luo",
-    "summary": "Molecular and cellular neurobiology, from ion channels to circuit assembly and behavior."
+    "summary": "Molecular and cellular neurobiology, from ion channels to circuit assembly, genes and behavior. Liqun Luo's principles of how nervous systems are built and work."
    },
    "vi": {
     "title": "Nguyên Lý Sinh Học Thần Kinh",
     "author": "Liqun Luo",
-    "summary": "Sinh học thần kinh phân tử và tế bào, từ kênh ion đến lắp ráp mạch và hành vi."
+    "summary": "Sinh học thần kinh phân tử và tế bào, từ kênh ion đến lắp ráp mạch, gen và hành vi. Nguyên lý của Liqun Luo về cách hệ thần kinh được tạo nên và vận hành."
    },
    "threshold": "humans",
    "cross": [
@@ -1964,12 +1964,12 @@
    "en": {
     "title": "Neuroscience: Exploring the Brain",
     "author": "Mark F. Bear et al.",
-    "summary": "Accessible tour of brain structure, signaling, perception, movement and mental life."
+    "summary": "An accessible tour of brain structure, signaling, perception, movement and mental life, step by step. Mark F. Bear and colleagues exploring the brain for learners."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh: Khám Phá Bộ Não",
     "author": "Mark F. Bear và cộng sự",
-    "summary": "Hành trình dễ tiếp cận về cấu trúc não, tín hiệu, tri giác, vận động và đời sống tinh thần."
+    "summary": "Hành trình dễ tiếp cận về cấu trúc não, tín hiệu, tri giác, vận động và đời sống tinh thần, từng bước một. Mark F. Bear và cộng sự khám phá bộ não cho người học."
    },
    "threshold": "humans",
    "cross": [
@@ -1994,12 +1994,12 @@
    "en": {
     "title": "Cognitive Neuroscience",
     "author": "Michael S. Gazzaniga et al.",
-    "summary": "How brain systems produce perception, attention, memory, language and consciousness."
+    "summary": "How brain systems produce perception, attention, memory, language and consciousness in the mind. Michael S. Gazzaniga and colleagues on cognitive neuroscience."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Nhận Thức",
     "author": "Michael S. Gazzaniga và cộng sự",
-    "summary": "Cách các hệ não tạo tri giác, chú ý, trí nhớ, ngôn ngữ và ý thức."
+    "summary": "Cách các hệ não tạo ra tri giác, chú ý, trí nhớ, ngôn ngữ và ý thức trong tâm trí. Michael S. Gazzaniga và cộng sự viết về khoa học thần kinh nhận thức."
    },
    "threshold": "humans",
    "cross": [
@@ -2024,12 +2024,12 @@
    "en": {
     "title": "The Neuroscience of Emotion",
     "author": "Ralph Adolphs & David J. Anderson",
-    "summary": "Emotion as brain states that organize perception, action and social life across species."
+    "summary": "Emotion as brain states that organize perception, action and social life across species and behavior. Ralph Adolphs and David J. Anderson on the neuroscience of emotion."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Về Cảm Xúc",
     "author": "Ralph Adolphs & David J. Anderson",
-    "summary": "Cảm xúc là trạng thái não tổ chức tri giác, hành động và đời sống xã hội ở nhiều loài."
+    "summary": "Cảm xúc là trạng thái não tổ chức tri giác, hành động và đời sống xã hội ở nhiều loài và hành vi. Ralph Adolphs và David J. Anderson viết về khoa học thần kinh của cảm xúc."
    },
    "threshold": "humans",
    "cross": [
@@ -2054,12 +2054,12 @@
    "en": {
     "title": "The Student's Guide to Cognitive Neuroscience",
     "author": "Jamie Ward",
-    "summary": "Clear undergraduate map of methods, perception, memory, language and social cognition."
+    "summary": "A clear undergraduate map of methods, perception, memory, language and social cognition in the brain. Jamie Ward's student's guide to cognitive neuroscience."
    },
    "vi": {
     "title": "Cẩm Nang Sinh Viên Về Khoa Học Thần Kinh Nhận Thức",
     "author": "Jamie Ward",
-    "summary": "Bản đồ rõ ràng cho sinh viên về phương pháp, tri giác, trí nhớ, ngôn ngữ và nhận thức xã hội."
+    "summary": "Bản đồ rõ ràng cho sinh viên về phương pháp, tri giác, trí nhớ, ngôn ngữ và nhận thức xã hội trong não. Cẩm nang khoa học thần kinh nhận thức của Jamie Ward cho sinh viên."
    },
    "threshold": "humans",
    "cross": [
@@ -2084,12 +2084,12 @@
    "en": {
     "title": "The Brain: A Very Short Introduction",
     "author": "Michael O'Shea",
-    "summary": "Compact introduction to neurons, brain organization, plasticity and mind."
+    "summary": "A compact introduction to neurons, brain organization, plasticity and mind in one short volume. Michael O'Shea's very short guide to how the brain is built and changes."
    },
    "vi": {
     "title": "Bộ Não: Giới Thiệu Ngắn",
     "author": "Michael O'Shea",
-    "summary": "Giới thiệu ngắn gọn về tế bào thần kinh, tổ chức não, tính dẻo và tâm trí."
+    "summary": "Giới thiệu ngắn gọn về tế bào thần kinh, tổ chức não, tính dẻo và tâm trí trong một cuốn sách mỏng. Cẩm nang rất ngắn của Michael O'Shea về cách não được tạo nên và thay đổi."
    },
    "threshold": "humans",
    "cross": [
@@ -2114,12 +2114,12 @@
    "en": {
     "title": "Neuroplasticity",
     "author": "Moheb Costandi",
-    "summary": "How experience rewires synapses and circuits across the lifespan."
+    "summary": "How experience rewires synapses and brain circuits across the lifespan, through plasticity, learning and recovery. Moheb Costandi on the adaptable brain."
    },
    "vi": {
     "title": "Tính Dẻo Thần Kinh",
     "author": "Moheb Costandi",
-    "summary": "Cách trải nghiệm tái nối khớp thần kinh và mạch não suốt đời."
+    "summary": "Cách trải nghiệm tái nối khớp thần kinh và mạch não suốt đời, qua tính dẻo, học tập và phục hồi. Moheb Costandi viết về bộ não thích ứng và học hỏi."
    },
    "threshold": "humans",
    "cross": [
@@ -2144,12 +2144,12 @@
    "en": {
     "title": "Social Neuroscience",
     "author": "Russell K. Schutt et al.",
-    "summary": "Brain mechanisms behind empathy, status, cooperation, prejudice and social bonds."
+    "summary": "Brain mechanisms behind empathy, status, cooperation, prejudice and social bonds between people. Russell K. Schutt and colleagues on the social brain."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Xã Hội",
     "author": "Russell K. Schutt và cộng sự",
-    "summary": "Cơ chế não đằng sau đồng cảm, địa vị, hợp tác, định kiến và gắn kết xã hội."
+    "summary": "Cơ chế não đằng sau đồng cảm, địa vị, hợp tác, định kiến và gắn kết xã hội giữa con người. Russell K. Schutt và cộng sự viết về bộ não xã hội."
    },
    "threshold": "humans",
    "cross": [
@@ -2174,12 +2174,12 @@
    "en": {
     "title": "Neuroeconomics",
     "author": "Paul W. Glimcher",
-    "summary": "Choice, value and reward studied where economics meets neuroscience."
+    "summary": "Choice, value and reward studied where economics meets neuroscience, at the meeting point of brain and decision. Paul W. Glimcher on how the brain values options."
    },
    "vi": {
     "title": "Kinh Tế Học Thần Kinh",
     "author": "Paul W. Glimcher",
-    "summary": "Lựa chọn, giá trị và phần thưởng ở giao điểm kinh tế học và khoa học thần kinh."
+    "summary": "Lựa chọn, giá trị và phần thưởng ở giao điểm kinh tế học và khoa học thần kinh, nơi não và quyết định gặp nhau. Paul W. Glimcher viết về cách não định giá."
    },
    "threshold": "humans",
    "cross": [
@@ -2204,12 +2204,12 @@
    "en": {
     "title": "The Neuroscience of Creativity",
     "author": "Oshin Vartanian et al.",
-    "summary": "Brain networks for imagination, insight, art and original problem solving."
+    "summary": "Brain networks for imagination, insight, art and original problem solving in creative minds. Oshin Vartanian and colleagues on the neuroscience of creativity."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Về Sáng Tạo",
     "author": "Oshin Vartanian và cộng sự",
-    "summary": "Mạng lưới não cho tưởng tượng, ngộ ra, nghệ thuật và giải quyết vấn đề sáng tạo."
+    "summary": "Mạng lưới não cho tưởng tượng, ngộ ra, nghệ thuật và giải quyết vấn đề sáng tạo trong tâm trí sáng tạo. Oshin Vartanian và cộng sự viết về khoa học thần kinh của sáng tạo."
    },
    "threshold": "humans",
    "cross": [
@@ -2234,12 +2234,12 @@
    "en": {
     "title": "Lectures in Neuroscience",
     "author": "Rafael Yuste",
-    "summary": "Neuronal ensembles and modern tools for recording and understanding brain activity."
+    "summary": "Neuronal ensembles and the modern tools for recording and understanding brain activity as a whole. Rafael Yuste's lectures on ensembles, tools and the living brain."
    },
    "vi": {
     "title": "Bài Giảng Khoa Học Thần Kinh",
     "author": "Rafael Yuste",
-    "summary": "Quần thể tế bào thần kinh và công cụ hiện đại ghi, hiểu hoạt động não."
+    "summary": "Quần thể tế bào thần kinh và các công cụ hiện đại để ghi lại, hiểu hoạt động não như một tổng thể. Bài giảng của Rafael Yuste về quần thể, công cụ và bộ não sống."
    },
    "threshold": "humans",
    "cross": [
@@ -2264,12 +2264,12 @@
    "en": {
     "title": "Fundamentals of Human Neuropsychology",
     "author": "Bryan Kolb & Ian Q. Whishaw",
-    "summary": "Brain-behavior relations, assessment, recovery and disorders of cognition."
+    "summary": "Brain-behavior relations, assessment, recovery and disorders of cognition in human neuropsychology. Bryan Kolb and Ian Q. Whishaw's fundamentals of the field."
    },
    "vi": {
     "title": "Nền Tảng Tâm Lý Thần Kinh Người",
     "author": "Bryan Kolb & Ian Q. Whishaw",
-    "summary": "Quan hệ não-hành vi, đánh giá, hồi phục và rối loạn nhận thức."
+    "summary": "Quan hệ não-hành vi, đánh giá, hồi phục và rối loạn nhận thức trong tâm lý học thần kinh người. Nền tảng của lĩnh vực do Bryan Kolb và Ian Q. Whishaw viết."
    },
    "threshold": "humans",
    "cross": [
@@ -2294,12 +2294,12 @@
    "en": {
     "title": "Behavioral Neuroscience: Essentials and Beyond",
     "author": "Stephane Gaskin",
-    "summary": "Biological bases of learning, motivation, emotion, sleep and mental health."
+    "summary": "Biological bases of learning, motivation, emotion, sleep and mental health, from behavior to brain. Stephane Gaskin's essentials of behavioral neuroscience and beyond."
    },
    "vi": {
     "title": "Khoa Học Thần Kinh Hành Vi: Nền Tảng Và Hơn Nữa",
     "author": "Stephane Gaskin",
-    "summary": "Cơ sở sinh học của học tập, động lực, cảm xúc, giấc ngủ và sức khỏe tinh thần."
+    "summary": "Cơ sở sinh học của học tập, động lực, cảm xúc, giấc ngủ và sức khỏe tinh thần, từ hành vi đến não. Nền tảng khoa học thần kinh hành vi của Stephane Gaskin và xa hơn."
    },
    "threshold": "humans",
    "cross": [
@@ -2324,12 +2324,12 @@
    "en": {
     "title": "Developmental Neurobiology",
     "author": "Mahendra S. Rao et al.",
-    "summary": "How the nervous system is built: stem cells, migration, axons, synapses and repair."
+    "summary": "How the nervous system is built: stem cells, migration, axons, synapses and repair after damage. Mahendra S. Rao and colleagues on development and repair."
    },
    "vi": {
     "title": "Sinh Học Thần Kinh Phát Triển",
     "author": "Mahendra S. Rao và cộng sự",
-    "summary": "Cách hệ thần kinh được xây dựng: tế bào gốc, di cư, sợi trục, khớp thần kinh và sửa chữa."
+    "summary": "Cách hệ thần kinh được xây dựng: tế bào gốc, di cư, sợi trục, khớp thần kinh và sửa chữa sau tổn thương. Mahendra S. Rao và cộng sự viết về phát triển và sửa chữa."
    },
    "threshold": "life",
    "cross": [],
@@ -2352,12 +2352,12 @@
    "en": {
     "title": "Adult Neurogenesis",
     "author": "Gerd Kempermann",
-    "summary": "New neurons in the adult hippocampus, plasticity, aging and disease."
+    "summary": "New neurons in the adult hippocampus, and what they mean for plasticity, aging and disease. Gerd Kempermann on neurogenesis across the adult lifespan."
    },
    "vi": {
     "title": "Sinh Tế Bào Thần Kinh Ở Người Trưởng Thành",
     "author": "Gerd Kempermann",
-    "summary": "Tế bào thần kinh mới ở hồi hải mã trưởng thành, tính dẻo, lão hóa và bệnh."
+    "summary": "Tế bào thần kinh mới ở hồi hải mã trưởng thành, và ý nghĩa của chúng với tính dẻo, lão hóa và bệnh. Gerd Kempermann viết về sinh thần kinh suốt đời trưởng thành."
    },
    "threshold": "life",
    "cross": [],
@@ -2380,12 +2380,12 @@
    "en": {
     "title": "The Descent of Man",
     "author": "Charles Darwin",
-    "summary": "Darwin on human evolution, sexual selection and the moral sense."
+    "summary": "Darwin on human evolution, sexual selection and the moral sense, linking humans to the wider tree of life. Charles Darwin's account of our descent and selection."
    },
    "vi": {
     "title": "Nguồn Gốc Con Người",
     "author": "Charles Darwin",
-    "summary": "Darwin về tiến hóa con người, chọn lọc giới tính và cảm thức đạo đức."
+    "summary": "Darwin về tiến hóa con người, chọn lọc giới tính và cảm thức đạo đức, nối con người với cây sự sống rộng lớn. Tác phẩm của Charles Darwin về nguồn gốc và chọn lọc của chúng ta."
    },
    "threshold": "humans",
    "cross": [],
@@ -2408,12 +2408,12 @@
    "en": {
     "title": "A Brief History of Time",
     "author": "Stephen Hawking",
-    "summary": "Universe, black holes, relativity and quantum theory for general readers; Vietnamese edition in Drive."
+    "summary": "The universe, black holes, relativity and quantum theory for general readers, in one brief history. Stephen Hawking on time, black holes and where it all began."
    },
    "vi": {
     "title": "Lược Sử Thời Gian",
     "author": "Stephen Hawking",
-    "summary": "Vũ trụ, lỗ đen, tương đối và lượng tử cho độc giả phổ thông; bản tiếng Việt trong Drive."
+    "summary": "Vũ trụ, lỗ đen, thuyết tương đối và lượng tử cho độc giả phổ thông, trong một lịch sử ngắn gọn. Stephen Hawking viết về thời gian, lỗ đen và khởi đầu của tất cả."
    },
    "threshold": "universe",
    "cross": [],
@@ -2436,12 +2436,12 @@
    "en": {
     "title": "Classic Human Anatomy in Motion",
     "author": "Valerie L. Winslow",
-    "summary": "Anatomy through movement: muscles, joints and the dynamics of figure drawing."
+    "summary": "Human anatomy through movement: muscles, joints and the dynamics of figure drawing. Valerie L. Winslow's classic guide linking anatomy, movement and art."
    },
    "vi": {
     "title": "Giải Phẫu Người Trong Vận Động",
     "author": "Valerie L. Winslow",
-    "summary": "Giải phẫu qua vận động: cơ, khớp và động lực học vẽ hình người."
+    "summary": "Giải phẫu người qua vận động: cơ, khớp và động lực học của vẽ hình người. Cẩm nang kinh điển của Valerie L. Winslow nối giải phẫu, vận động và nghệ thuật."
    },
    "threshold": "humans",
    "cross": [],
@@ -2464,12 +2464,12 @@
    "en": {
     "title": "How to Live Longer and Feel Better",
     "author": "Linus Pauling",
-    "summary": "Nutrition, vitamins and longevity argued by a Nobel laureate; read critically with modern evidence."
+    "summary": "Nutrition, vitamins and longevity argued by a Nobel laureate; read critically with modern evidence in hand. Linus Pauling on living longer and feeling better."
    },
    "vi": {
     "title": "Sống Lâu Hơn Và Khỏe Hơn",
     "author": "Linus Pauling",
-    "summary": "Dinh dưỡng, vitamin và trường thọ theo một Nobel; đọc phản biện với bằng chứng hiện đại."
+    "summary": "Dinh dưỡng, vitamin và trường thọ theo lập luận của một Nobel; hãy đọc phản biện với bằng chứng hiện đại trong tay. Linus Pauling viết về sống lâu hơn và cảm thấy tốt hơn."
    },
    "threshold": "humans",
    "cross": [],
@@ -2492,12 +2492,12 @@
    "en": {
     "title": "The Yellow Emperor's Canon of Medicine",
     "author": "Traditional Chinese medicine classic",
-    "summary": "Foundational dialogue on qi, yin-yang, organs, seasons and preventive health."
+    "summary": "A foundational dialogue on qi, yin-yang, organs, seasons and preventive health in Chinese medicine. The classic canon behind TCM practice and prevention."
    },
    "vi": {
     "title": "Hoàng Đế Nội Kinh",
     "author": "Kinh điển y học cổ truyền Trung Hoa",
-    "summary": "Đối thoại nền tảng về khí, âm dương, tạng phủ, mùa và phòng bệnh."
+    "summary": "Đối thoại nền tảng về khí, âm dương, tạng phủ, mùa và phòng bệnh trong y học Trung Hoa. Kinh điển nền tảng của thực hành và phòng bệnh y học cổ truyền."
    },
    "threshold": "humans",
    "cross": [],
@@ -2520,12 +2520,12 @@
    "en": {
     "title": "The Three Adjustments of Body, Breath, and Mind",
     "author": "Tianjun Liu",
-    "summary": "Qigong and meditation through posture, breathing and mental regulation."
+    "summary": "Qigong and meditation through posture, breathing and mental regulation — body, breath and mind adjusted together. Tianjun Liu's guide to the three adjustments."
    },
    "vi": {
     "title": "Ba Điều Chỉnh Thân, Hơi Thở Và Tâm",
     "author": "Tianjun Liu",
-    "summary": "Khí công và thiền qua tư thế, hơi thở và điều tâm."
+    "summary": "Khí công và thiền qua tư thế, hơi thở và điều tâm — thân, hơi thở và tâm cùng điều chỉnh hài hòa. Cẩm nang ba điều chỉnh của Tianjun Liu về khí công."
    },
    "threshold": "humans",
    "cross": [],
@@ -2548,12 +2548,12 @@
    "en": {
     "title": "Ikigai",
     "author": "Héctor García & Francesc Miralles",
-    "summary": "Japanese purpose, community, movement and diet in long-lived Okinawa."
+    "summary": "Japanese purpose, community, movement and diet in long-lived Okinawa — the ikigai way to a long life. Héctor García and Francesc Miralles on purpose and longevity."
    },
    "vi": {
     "title": "Ikigai: Bí Quyết Sống Lâu Hạnh Phúc",
     "author": "Héctor García & Francesc Miralles",
-    "summary": "Mục đích sống, cộng đồng, vận động và ăn uống ở Okinawa trường thọ."
+    "summary": "Mục đích sống, cộng đồng, vận động và ăn uống ở Okinawa trường thọ — con đường ikigai tới đời sống dài lâu. Héctor García và Francesc Miralles viết về mục đích và trường thọ."
    },
    "threshold": "humans",
    "cross": [],
@@ -2576,12 +2576,12 @@
    "en": {
     "title": "The Power of Now",
     "author": "Eckhart Tolle",
-    "summary": "Presence, ego and freedom from compulsive thought; Senior Wisdom anchor, now in BioWorld mind shelf."
+    "summary": "Presence, ego and freedom from compulsive thought, in the mind's search for meaning now. Eckhart Tolle's anchor text on presence, mind and the power of now."
    },
    "vi": {
     "title": "Sức Mạnh Của Hiện Tại",
     "author": "Eckhart Tolle",
-    "summary": "Hiện diện, bản ngã và tự do khỏi suy nghĩ cưỡng bức; sách neo của Senior Wisdom."
+    "summary": "Hiện diện, bản ngã và tự do khỏi suy nghĩ cưỡng bức, trong hành trình tìm ý nghĩa. Eckhart Tolle viết về hiện diện, tâm trí và sức mạnh của hiện tại."
    },
    "threshold": "humans",
    "cross": [],
