@@ -3748,10 +3748,10 @@
     "en": "Science & Tech",
     "vi": "Khoa Học & Công Nghệ"
    },
-   "threshold": "future",
+   "threshold": "humans",
    "threshold_label": {
-    "en": "Future",
-    "vi": "Tương Lai"
+    "en": "Humans",
+    "vi": "Con Người"
    },
    "fields": [
     "Ensembles",
