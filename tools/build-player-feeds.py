@@ -61,9 +61,26 @@ def tracks():
                   "page":BASE+a["url"][lang]})
     arts={a["id"]:a for a in load("data/articles.json")["articles"]}
     out+=book_tracks({t["id"] for t in out},arts)
+    out+=harari_tracks({t["id"] for t in out})
     out+=openstax_tracks({t["id"] for t in out})
     return out
 
+def harari_tracks(existing_ids):
+    # Harari audiobooks ported to archive.org (Henry Dec 28 + Jan 1
+    # "port to archive and serve from there", all audiobooks).
+    # Source of truth data/harari-tracks.json; preserve player.json
+    # copies on rebuild so hourly cron never drops them.
+    merged={}
+    src=os.path.join(ROOT,"data/harari-tracks.json")
+    if os.path.exists(src):
+        for t in load("data/harari-tracks.json").get("tracks",[]):
+            merged[t["id"]]=dict(t)
+    pj=os.path.join(ROOT,"data/player.json")
+    if os.path.exists(pj):
+        for t in json.load(open(pj,encoding="utf-8")).get("tracks",[]):
+            if t["id"] in merged:
+                merged.setdefault(t["id"],dict(t))
+    return [merged[i] for i in sorted(merged) if i not in existing_ids]
 def openstax_tracks(existing_ids):
     # OpenStax wiring (Dec 28): source of truth data/openstax-tracks.json
     # (wiring writes there). Also preserve any openstax-* tracks already
@@ -283,7 +300,11 @@ def mv_audiobooks_feed(tr):
             # All audiobooks in feed -> player (Henry Dec 22): chapter
             # tracks group into ONE book item per language (Human
             # Geography was 20 one-track items), sorted by chapter.
-            if "human-geography" in t["id"] or "dia-ly-nhan-van" in t["id"]:
+            hm=re.match(r"book-(sapiens|homo-deus|21-lessons)-ch\d+-(en|vi)$",t["id"])
+            if hm:
+                key=f"book-{hm.group(1)}-{hm.group(2)}"
+                title=re.sub(r" — (Chapter|Chương) .*$","",t["title"])
+            elif "human-geography" in t["id"] or "dia-ly-nhan-van" in t["id"]:
                 key="book-human-geography-"+t["lang"]
                 title=("Introduction to Human Geography" if t["lang"]=="en"
                        else "Địa Lý Nhân Văn")
@@ -307,8 +328,8 @@ def mv_audiobooks_feed(tr):
         g["tracks"].sort(key=_chap)
         items.append({"title":g["title"],"link":BASE+"/player/#"+key,"guid":"bw-mv-"+key,
           "desc":"BioWorld audiobook / audio series.","tracks":g["tracks"]})
-    items.append({"title":"Harari Trilogy — Private Library","link":BASE+"/harari/",
-      "guid":"bw-mv-harari-private","desc":"Sapiens · Homo Deus · 21 Lessons. Private shelf.",
+    items.append({"title":"Homo Deus · 21 Lessons — Private Library","link":BASE+"/harari/",
+      "guid":"bw-mv-harari-private","desc":"Homo Deus · 21 Lessons. Private shelf.",
       "tracks":[]})
     body=[]
     for it in items:
