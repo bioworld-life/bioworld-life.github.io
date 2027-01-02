@@ -19525,6 +19525,51 @@
     "en": "",
     "vi": ""
    }
+  },
+  {
+   "id": "media-studies-101",
+   "type": "book",
+   "icon": "📺",
+   "color": "#0a4566",
+   "category": "science-tech",
+   "category_label": {
+    "en": "Science & Tech",
+    "vi": "Khoa Học & Công Nghệ"
+   },
+   "threshold": "humans",
+   "threshold_label": {
+    "en": "Humans",
+    "vi": "Con Người"
+   },
+   "fields": [
+    "Media Studies",
+    "Communication",
+    "Culture"
+   ],
+   "en": {
+    "title": "Media Studies 101",
+    "author": "Media Texthack Team · BCcampus",
+    "summary": "Reading media texts, intercultural communication, semiotics, ideology and power, democracy, media effects, political economies, technology, audiences, fan cultures and gender. All 11 of 11 chapters published in English and Vietnamese with audiobooks.",
+    "chapters": "Reading Media Texts: Analysing Texts, Communication and Culture · Intercultural Communication and Semiotics · From Two-Step Flow to Institutions: Ideology and Power · Discourse, Democracy, and Media Effects · Agenda Setting, Framing, and Political Economies · Propaganda, Digital Media, and the Commons · Media Ecologies, Technology, Agency, and the Body · Technology, Time, Space, Politics, and Convergence · Audiences, Consumer Cultures, and Fan Identity · Impression Management, Fandom, and Gender · A History of Modern Political Economy and Glossary"
+   },
+   "vi": {
+    "title": "Nghiên cứu truyền thông 101",
+    "author": "Media Texthack Team · BCcampus",
+    "summary": "Đọc văn bản truyền thông, giao tiếp liên văn hóa, ký hiệu học, hệ tư tưởng và quyền lực, dân chủ, tác động của truyền thông, kinh tế chính trị, công nghệ, khán giả, văn hóa người hâm mộ và giới. Đã đăng đủ 11 trong 11 chương bằng tiếng Việt và tiếng Anh kèm sách nói.",
+    "chapters": "Đọc văn bản truyền thông: Phân tích văn bản, giao tiếp và văn hóa · Giao tiếp liên văn hóa và ký hiệu học · Từ dòng chảy hai bước đến các thiết chế: Hệ tư tưởng và quyền lực · Diễn ngôn, dân chủ và tác động của truyền thông · Thiết lập chương trình nghị sự, đóng khung và kinh tế chính trị · Tuyên truyền, truyền thông số và tài sản chung · Sinh thái truyền thông, công nghệ, năng lực hành động và cơ thể · Công nghệ, thời gian, không gian, chính trị và hội tụ · Khán giả, văn hóa tiêu dùng và bản sắc người hâm mộ · Quản lý ấn tượng, cộng đồng người hâm mộ và giới · Lịch sử kinh tế chính trị hiện đại và bảng thuật ngữ"
+   },
+   "url": {
+    "en": "/books/media-studies-101/",
+    "vi": "/vi/books/media-studies-101/"
+   },
+   "updated": "2027-01-02",
+   "path_order": 93,
+   "trending": false,
+   "subcategory": "",
+   "subcategory_label": {
+    "en": "",
+    "vi": ""
+   }
   }
  ]
 }
