@@ -63,6 +63,13 @@ def tracks():
     out+=book_tracks({t["id"] for t in out},arts)
     out+=harari_tracks({t["id"] for t in out})
     out+=openstax_tracks({t["id"] for t in out})
+    # Archive-port overrides (Henry Jan 1 all-audiobooks): track_id ->
+    # archive.org url/bytes/duration; GUIDs (bw-<id>) unchanged.
+    ovp=os.path.join(ROOT,"data/archive-overrides.json")
+    if os.path.exists(ovp):
+        ov=json.load(open(ovp,encoding="utf-8"))
+        for t in out:
+            if t["id"] in ov: t.update(ov[t["id"]])
     return out
 
 def harari_tracks(existing_ids):

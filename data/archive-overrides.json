@@ -1,0 +1,137 @@
+{
+ "book-openculture-animals-and-ethics-101-en": {
+  "bytes": 417690285,
+  "duration": 10442.19,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/animals-and-ethics-101-en.mp3"
+ },
+ "book-openculture-animals-and-ethics-101-vi": {
+  "bytes": 425893485,
+  "duration": 10647.27,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/animals-and-ethics-101-vi.mp3"
+ },
+ "book-openculture-business-ethics-en": {
+  "bytes": 982499565,
+  "duration": 24562.42,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-ethics-en.mp3"
+ },
+ "book-openculture-business-ethics-vi": {
+  "bytes": 993844845,
+  "duration": 24846.05,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-ethics-vi.mp3"
+ },
+ "book-openculture-business-fundamentals-en": {
+  "bytes": 2170945005,
+  "duration": 54273.57,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-fundamentals-en.mp3"
+ },
+ "book-openculture-business-fundamentals-vi": {
+  "bytes": 12363885,
+  "duration": 309.04,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-fundamentals-vi.mp3"
+ },
+ "book-openculture-core-concepts-of-marketing-vi": {
+  "bytes": 12183405,
+  "duration": 304.51,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/core-concepts-of-marketing-vi.mp3"
+ },
+ "book-openculture-create-or-perish-en": {
+  "bytes": 900489645,
+  "duration": 22512.19,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/create-or-perish-en.mp3"
+ },
+ "book-openculture-create-or-perish-vi": {
+  "bytes": 860512365,
+  "duration": 21512.74,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/create-or-perish-vi.mp3"
+ },
+ "book-openculture-educational-psychology-vi": {
+  "bytes": 11676525,
+  "duration": 291.86,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/educational-psychology-vi.mp3"
+ },
+ "book-openculture-introduction-to-sociology-vi": {
+  "bytes": 11221485,
+  "duration": 280.48,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/introduction-to-sociology-vi.mp3"
+ },
+ "book-openculture-sound-reasoning-en": {
+  "bytes": 772812525,
+  "duration": 19320.25,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/sound-reasoning-en.mp3"
+ },
+ "book-openculture-sound-reasoning-vi": {
+  "bytes": 756828525,
+  "duration": 18920.66,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/sound-reasoning-vi.mp3"
+ },
+ "book-openculture-understanding-basic-music-theory-en": {
+  "bytes": 905744685,
+  "duration": 22643.55,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/understanding-basic-music-theory-en.mp3"
+ },
+ "book-openculture-understanding-basic-music-theory-vi": {
+  "bytes": 923525805,
+  "duration": 23088.08,
+  "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/understanding-basic-music-theory-vi.mp3"
+ },
+ "chapter-1-en": {
+  "bytes": 198765,
+  "duration": 16.5,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-1-universe-en.mp3"
+ },
+ "chapter-1-vi": {
+  "bytes": 232749,
+  "duration": 19.34,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-1-universe-vi.mp3"
+ },
+ "chapter-2-en": {
+  "bytes": 380205,
+  "duration": 31.61,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-2-solar-system-earth-en.mp3"
+ },
+ "chapter-2-vi": {
+  "bytes": 431757,
+  "duration": 35.92,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-2-solar-system-earth-vi.mp3"
+ },
+ "chapter-3-en": {
+  "bytes": 298989,
+  "duration": 24.84,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-3-life-en.mp3"
+ },
+ "chapter-3-vi": {
+  "bytes": 370989,
+  "duration": 30.85,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-3-life-vi.mp3"
+ },
+ "chapter-4-en": {
+  "bytes": 237357,
+  "duration": 19.73,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-4-humans-en.mp3"
+ },
+ "chapter-4-vi": {
+  "bytes": 242829,
+  "duration": 20.18,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-4-humans-vi.mp3"
+ },
+ "chapter-5-en": {
+  "bytes": 354861,
+  "duration": 29.52,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-5-modern-revolution-future-en.mp3"
+ },
+ "chapter-5-vi": {
+  "bytes": 375885,
+  "duration": 31.26,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-5-modern-revolution-future-vi.mp3"
+ },
+ "overview-en": {
+  "bytes": 1657485,
+  "duration": 138.06,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/big-history-project-en.mp3"
+ },
+ "overview-vi": {
+  "bytes": 1626093,
+  "duration": 135.45,
+  "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/big-history-project-vi.mp3"
+ }
+}

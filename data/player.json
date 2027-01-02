@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T00:07:37.547625+00:00",
+ "generated": "2027-01-02T04:49:18.193040+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -9,7 +9,7 @@
    "threshold": "universe",
    "title": "Big History Project — Overview",
    "desc": "How 13.8 billion years connect in one story.",
-   "url": "https://bioworld-life.github.io/assets/audio/big-history-project-en.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/big-history-project-en.mp3",
    "bytes": 1657485,
    "duration": 138.06,
    "page": "https://bioworld-life.github.io/player/#track=overview-en"
@@ -21,7 +21,7 @@
    "threshold": "universe",
    "title": "Lịch Sử Vĩ Đại — Tổng Quan",
    "desc": "13,8 tỷ năm nối thành một câu chuyện như thế nào.",
-   "url": "https://bioworld-life.github.io/assets/audio/big-history-project-vi.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/big-history-project-vi.mp3",
    "bytes": 1626093,
    "duration": 135.45,
    "page": "https://bioworld-life.github.io/vi/player/#track=overview-vi"
@@ -33,7 +33,7 @@
    "threshold": "universe",
    "title": "Chapter 1 — Our Universe",
    "desc": "How everything began and first structures formed.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-1-universe-en.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-1-universe-en.mp3",
    "bytes": 198765,
    "duration": 16.5,
    "page": "https://bioworld-life.github.io/player/#track=chapter-1-en"
@@ -45,7 +45,7 @@
    "threshold": "universe",
    "title": "Chương 1 — Vũ Trụ Của Chúng Ta",
    "desc": "Mọi thứ bắt đầu và cấu trúc đầu tiên hình thành ra sao.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-1-universe-vi.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-1-universe-vi.mp3",
    "bytes": 232749,
    "duration": 19.34,
    "page": "https://bioworld-life.github.io/vi/player/#track=chapter-1-vi"
@@ -57,7 +57,7 @@
    "threshold": "earth",
    "title": "Chapter 2 — Solar System & Earth",
    "desc": "How planets, and one habitable planet, came together.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-2-solar-system-earth-en.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-2-solar-system-earth-en.mp3",
    "bytes": 380205,
    "duration": 31.61,
    "page": "https://bioworld-life.github.io/player/#track=chapter-2-en"
@@ -69,7 +69,7 @@
    "threshold": "earth",
    "title": "Chương 2 — Hệ Mặt Trời & Trái Đất",
    "desc": "Các hành tinh và một hành tinh có thể sống hình thành thế nào.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-2-solar-system-earth-vi.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-2-solar-system-earth-vi.mp3",
    "bytes": 431757,
    "duration": 35.92,
    "page": "https://bioworld-life.github.io/vi/player/#track=chapter-2-vi"
@@ -81,7 +81,7 @@
    "threshold": "life",
    "title": "Chapter 3 — Life",
    "desc": "How chemistry became cells, evolution and ecosystems.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-3-life-en.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-3-life-en.mp3",
    "bytes": 298989,
    "duration": 24.84,
    "page": "https://bioworld-life.github.io/player/#track=chapter-3-en"
@@ -93,7 +93,7 @@
    "threshold": "life",
    "title": "Chương 3 — Sự Sống",
    "desc": "Hóa học trở thành tế bào, tiến hóa và hệ sinh thái ra sao.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-3-life-vi.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-3-life-vi.mp3",
    "bytes": 370989,
    "duration": 30.85,
    "page": "https://bioworld-life.github.io/vi/player/#track=chapter-3-vi"
@@ -105,7 +105,7 @@
    "threshold": "humans",
    "title": "Chapter 4 — Humans",
    "desc": "How collective learning made our species different.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-4-humans-en.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-4-humans-en.mp3",
    "bytes": 237357,
    "duration": 19.73,
    "page": "https://bioworld-life.github.io/player/#track=chapter-4-en"
@@ -117,7 +117,7 @@
    "threshold": "humans",
    "title": "Chương 4 — Con Người",
    "desc": "Học tập tập thể làm loài người khác biệt thế nào.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-4-humans-vi.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-4-humans-vi.mp3",
    "bytes": 242829,
    "duration": 20.18,
    "page": "https://bioworld-life.github.io/vi/player/#track=chapter-4-vi"
@@ -129,7 +129,7 @@
    "threshold": "future",
    "title": "Chapter 5 — Modern World & Future",
    "desc": "How complexity accelerated — and what comes next.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-5-modern-revolution-future-en.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-5-modern-revolution-future-en.mp3",
    "bytes": 354861,
    "duration": 29.52,
    "page": "https://bioworld-life.github.io/player/#track=chapter-5-en"
@@ -141,7 +141,7 @@
    "threshold": "future",
    "title": "Chương 5 — Thế Giới Hiện Đại & Tương Lai",
    "desc": "Độ phức tạp tăng tốc ra sao — và điều gì tiếp theo.",
-   "url": "https://bioworld-life.github.io/assets/audio/chapter-5-modern-revolution-future-vi.mp3",
+   "url": "https://archive.org/download/bioworld-big-history-lessons-en-vi/chapter-5-modern-revolution-future-vi.mp3",
    "bytes": 375885,
    "duration": 31.26,
    "page": "https://bioworld-life.github.io/vi/player/#track=chapter-5-vi"
@@ -11915,8 +11915,8 @@
    "threshold": "",
    "title": "Animals and Ethics 101",
    "desc": "Open textbook audiobook.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=16eTg0BPSwtzZaebr_zX9D_1XIdQsKujm",
-   "bytes": 167076525,
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/animals-and-ethics-101-en.mp3",
+   "bytes": 417690285,
    "duration": 10442.19,
    "page": "https://bioworld-life.github.io/player/#track=book-openculture-animals-and-ethics-101-en"
   },
@@ -11928,7 +11928,7 @@
    "threshold": "",
    "title": "Create or Perish",
    "desc": "Open textbook audiobook.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1Fl-EY68ecaHvdVRsFd3IbT3uQV0z1oi7",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/create-or-perish-en.mp3",
    "bytes": 900489645,
    "duration": 22512.19,
    "page": "https://bioworld-life.github.io/player/#track=book-openculture-create-or-perish-en"
@@ -11941,7 +11941,7 @@
    "threshold": "",
    "title": "Sound Reasoning",
    "desc": "Open textbook audiobook.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1dUK0BpteP8wuiiBTtCQi5a8CIYpZzYNy",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/sound-reasoning-en.mp3",
    "bytes": 772812525,
    "duration": 19320.25,
    "page": "https://bioworld-life.github.io/player/#track=book-openculture-sound-reasoning-en"
@@ -11954,7 +11954,7 @@
    "threshold": "",
    "title": "Understanding Basic Music Theory",
    "desc": "Open textbook audiobook.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1_hGEr4lyKgKXEYqmQvA8jPs88r3NYe1N",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/understanding-basic-music-theory-en.mp3",
    "bytes": 905744685,
    "duration": 22643.55,
    "page": "https://bioworld-life.github.io/player/#track=book-openculture-understanding-basic-music-theory-en"
@@ -11967,7 +11967,7 @@
    "threshold": "",
    "title": "Business Ethics",
    "desc": "Open textbook audiobook.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1afEy2bHVtmwjy9ym8Lq0OIjQfJd9sMEO",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-ethics-en.mp3",
    "bytes": 982499565,
    "duration": 24562.42,
    "page": "https://bioworld-life.github.io/player/#track=book-openculture-business-ethics-en"
@@ -11980,7 +11980,7 @@
    "threshold": "",
    "title": "Business Fundamentals",
    "desc": "Open textbook audiobook.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1i6tllKzGJ4dwdYx80HDnROrtqmtTlV0B",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-fundamentals-en.mp3",
    "bytes": 2170945005,
    "duration": 54273.57,
    "page": "https://bioworld-life.github.io/player/#track=book-openculture-business-fundamentals-en"
@@ -11993,7 +11993,7 @@
    "threshold": "",
    "title": "Động Vật và Đạo Đức",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1vugpf8M9bkLT1zCXKbZRx4z8MmavAPFo",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/animals-and-ethics-101-vi.mp3",
    "bytes": 425893485,
    "duration": 10647.27,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-animals-and-ethics-101-vi"
@@ -12006,7 +12006,7 @@
    "threshold": "",
    "title": "Sáng Tạo Hay Lụi Tàn",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1ivGZd9mZXz9bZEkSTOi1JC43maODmgrv",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/create-or-perish-vi.mp3",
    "bytes": 860512365,
    "duration": 21512.74,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-create-or-perish-vi"
@@ -12019,9 +12019,9 @@
    "threshold": "",
    "title": "Lập Luận Vững Chắc",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1sVJ9T3stToPBlSYh1tpFe5ICvmWqBRMS",
-   "bytes": 769627245,
-   "duration": 19240.62,
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/sound-reasoning-vi.mp3",
+   "bytes": 756828525,
+   "duration": 18920.66,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-sound-reasoning-vi"
   },
   {
@@ -12032,7 +12032,7 @@
    "threshold": "",
    "title": "Lý Thuyết Âm Nhạc Căn Bản",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=19aM8n-5eYmfVEQ4tqkqbh2Mw1ag9hxDo",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/understanding-basic-music-theory-vi.mp3",
    "bytes": 923525805,
    "duration": 23088.08,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-understanding-basic-music-theory-vi"
@@ -12045,7 +12045,7 @@
    "threshold": "",
    "title": "Đạo Đức Kinh Doanh",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=19Hrfm9KvxGKKjSKg6v4rPruouclxIkEc",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-ethics-vi.mp3",
    "bytes": 993844845,
    "duration": 24846.05,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-business-ethics-vi"
@@ -12058,7 +12058,7 @@
    "threshold": "",
    "title": "Khái Niệm Cốt Lõi Marketing (bản rút gọn)",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1i98UM6BS8-F3gQkDuAoEOGEJrA6wgYdx",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/core-concepts-of-marketing-vi.mp3",
    "bytes": 12183405,
    "duration": 304.51,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-core-concepts-of-marketing-vi"
@@ -12071,7 +12071,7 @@
    "threshold": "",
    "title": "Nền Tảng Kinh Doanh (bản rút gọn)",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1L2Qtawk7A4SdRsIPVplTEVeo4H0Cp0lc",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/business-fundamentals-vi.mp3",
    "bytes": 12363885,
    "duration": 309.04,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-business-fundamentals-vi"
@@ -12084,7 +12084,7 @@
    "threshold": "",
    "title": "Tâm Lý Học Giáo Dục (bản rút gọn)",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1EvITYkdsldcuECE4qO5mxh8Q3nHBkGAH",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/educational-psychology-vi.mp3",
    "bytes": 11676525,
    "duration": 291.86,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-educational-psychology-vi"
@@ -12097,7 +12097,7 @@
    "threshold": "",
    "title": "Nhập Môn Xã Hội Học (bản rút gọn)",
    "desc": "Sách nói giáo trình mở.",
-   "url": "https://drive.usercontent.google.com/download?export=download&confirm=t&id=1XIb-rVRy5YFWL5Q27sebsDf-Fp2vum5G",
+   "url": "https://archive.org/download/bioworld-openculture-audiobooks-en-vi/introduction-to-sociology-vi.mp3",
    "bytes": 11221485,
    "duration": 280.48,
    "page": "https://bioworld-life.github.io/vi/player/#track=book-openculture-introduction-to-sociology-vi"
