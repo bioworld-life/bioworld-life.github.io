@@ -2772,14 +2772,14 @@
    "en": {
     "title": "Psychology of Language",
     "author": "Dinesh Ramoo · Thompson Rivers University / BCcampus",
-    "summary": "How language changes, how language families are classified, and how psycholinguists study language. Chapter 1 of 9 published in English and Vietnamese with audiobooks.",
-    "chapters": "Speaking in Tongues · Language change · Language families · Research methods · Themes and variations"
+    "summary": "How language changes, the sounds and structure of speech, the biological basis of language, learning to speak, bilingualism, visual language, reading and speaking. 9 of 9 chapters published in English and Vietnamese with audiobooks.",
+    "chapters": "Speaking in Tongues · The Sounds of Language · The Parts of Speech · The Biological Basis of Language · Learning to Speak · Bilingualism · Visual Language · Reading · Speaking"
    },
    "vi": {
     "title": "Tâm Lý Học Ngôn Ngữ",
     "author": "Dinesh Ramoo · Đại học Thompson Rivers / BCcampus",
-    "summary": "Ngôn ngữ thay đổi như thế nào, các họ ngôn ngữ được phân loại ra sao, và các nhà tâm lý học ngôn ngữ nghiên cứu ngôn ngữ bằng cách nào. Đã đăng chương 1 trong 9 chương bằng tiếng Việt và tiếng Anh kèm sách nói.",
-    "chapters": "Nói bằng nhiều thứ tiếng · Thay đổi ngôn ngữ · Họ ngôn ngữ · Phương pháp nghiên cứu · Chủ đề và biến thể"
+    "summary": "Ngôn ngữ thay đổi như thế nào, âm thanh và cấu trúc của lời nói, cơ sở sinh học của ngôn ngữ, học nói, song ngữ, ngôn ngữ thị giác, đọc và nói. Đã đăng 9 trong 9 chương bằng tiếng Việt và tiếng Anh kèm sách nói.",
+    "chapters": "Nói Bằng Nhiều Thứ Tiếng · Âm Thanh của Ngôn Ngữ · Các Thành Phần của Lời Nói · Cơ Sở Sinh Học của Ngôn Ngữ · Học Nói · Song Ngữ · Ngôn Ngữ Thị Giác · Đọc · Nói"
    },
    "threshold": "humans",
    "cross": [
