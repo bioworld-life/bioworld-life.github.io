@@ -328,9 +328,6 @@ def mv_audiobooks_feed(tr):
         g["tracks"].sort(key=_chap)
         items.append({"title":g["title"],"link":BASE+"/player/#"+key,"guid":"bw-mv-"+key,
           "desc":"BioWorld audiobook / audio series.","tracks":g["tracks"]})
-    items.append({"title":"Homo Deus · 21 Lessons — Private Library","link":BASE+"/harari/",
-      "guid":"bw-mv-harari-private","desc":"Homo Deus · 21 Lessons. Private shelf.",
-      "tracks":[]})
     body=[]
     for it in items:
         trk=json.dumps(it["tracks"],ensure_ascii=False)
