@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T04:49:18.193040+00:00",
+ "generated": "2027-01-02T05:57:53.667235+00:00",
  "scope": "BioWorld/Big History only — no audiophile, music, CD or karaoke",
  "tracks": [
   {
@@ -33030,6 +33030,34 @@
    "page": "https://bioworld-life.github.io/vi/books/university-physics-volume-3/",
    "kind": "book",
    "readerUrl": "https://openstax-viet.github.io/vi/books/university-physics-volume-3/ch08.html"
+  },
+  {
+   "id": "openstax-psychology-of-language-ch01-en",
+   "chapter": "ch01",
+   "lang": "en",
+   "threshold": "humans",
+   "title": "Psychology of Language — Chapter 1: Speaking in Tongues",
+   "desc": "Chapter 1 of 9. Dinesh Ramoo, Thompson Rivers University / BCcampus, CC BY-NC-SA 4.0.",
+   "url": "https://archive.org/download/openstax-viet-psychology-of-language-ch01-en-vi/psychology-of-language-ch01-en.mp3",
+   "bytes": 77345325,
+   "duration": 1933.58,
+   "page": "https://bioworld-life.github.io/books/psychology-of-language/",
+   "kind": "book",
+   "readerUrl": "https://openstax-viet.github.io/books/psychology-of-language/ch01.html"
+  },
+  {
+   "id": "openstax-psychology-of-language-ch01-vi",
+   "chapter": "ch01",
+   "lang": "vi",
+   "threshold": "humans",
+   "title": "Tâm Lý Học Ngôn Ngữ — Chương 1: Nói Bằng Nhiều Thứ Tiếng",
+   "desc": "Chương 1 trong 9 chương. Dinesh Ramoo, Đại học Thompson Rivers / BCcampus, CC BY-NC-SA 4.0.",
+   "url": "https://archive.org/download/openstax-viet-psychology-of-language-ch01-en-vi/psychology-of-language-ch01-vi.mp3",
+   "bytes": 74355885,
+   "duration": 1858.83,
+   "page": "https://bioworld-life.github.io/vi/books/psychology-of-language/",
+   "kind": "book",
+   "readerUrl": "https://openstax-viet.github.io/vi/books/psychology-of-language/ch01.html"
   }
  ],
  "playlists": [
